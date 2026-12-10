@@ -1,0 +1,259 @@
+/* Interfaz simple y funcional: capa visual sin alterar la lógica del juego. */
+:root{
+  --simple-ink:#202938;
+  --simple-muted:#647184;
+  --simple-line:#d9e0e8;
+  --simple-bg:#f4f6f8;
+  --simple-surface:#ffffff;
+  --simple-accent:#510333;
+  --simple-accent-soft:#f7edf3;
+  --simple-good:#176b54;
+  --simple-danger:#b4233d;
+}
+html,body{background:var(--simple-bg);color:var(--simple-ink)}
+button{touch-action:manipulation}
+button:focus-visible{outline:3px solid #d58ab5;outline-offset:2px}
+.home{
+  background:var(--simple-bg);
+  color:var(--simple-ink);
+}
+.home:before,.home:after{display:none}
+.homeHero{gap:.65rem}
+.homeLogo{
+  width:min(38vw,310px);
+  max-height:42vh;
+  filter:none;
+}
+.homeTitle{
+  color:var(--simple-accent);
+  text-shadow:none;
+  font-size:clamp(24px,3.2vw,42px);
+  line-height:1.08;
+}
+.homeTitle span{color:#8a426d}
+.homeSubtitle{
+  color:var(--simple-muted);
+  letter-spacing:.12em;
+  font-size:clamp(10px,1vw,13px);
+}
+.homeActions{gap:.65rem}
+.homeActions button{
+  min-height:48px;
+  min-width:min(220px,42vw);
+  padding:.75rem 1.2rem;
+  border:1px solid var(--simple-line);
+  border-radius:12px;
+  background:var(--simple-surface);
+  color:var(--simple-ink);
+  box-shadow:none;
+  font-size:clamp(14px,1.5vw,18px);
+  font-weight:750;
+}
+.homeActions .primary{
+  background:var(--simple-accent);
+  color:#fff;
+  border-color:var(--simple-accent);
+  box-shadow:none;
+}
+.topbar{
+  background:var(--simple-surface);
+  color:var(--simple-ink);
+  border-bottom:1px solid var(--simple-line);
+  box-shadow:none;
+}
+.iconBtn{
+  background:#f7f8fa;
+  color:var(--simple-ink);
+  border:1px solid var(--simple-line);
+  border-radius:10px;
+  box-shadow:none;
+}
+.board{
+  background:var(--simple-surface);
+  color:var(--simple-ink);
+  border:1px solid var(--simple-line);
+  border-radius:16px;
+  box-shadow:none;
+}
+.questionRow h1{color:var(--simple-ink)}
+.timerBox,.bank{
+  background:#fff;
+  border:1px solid var(--simple-line);
+  box-shadow:none;
+}
+.timerBox span,.bank span,.timerBox small{color:var(--simple-muted)}
+.timerBox #timer,.bank strong{color:var(--simple-accent);text-shadow:none}
+.answer{
+  background:#fff;
+  color:var(--simple-ink);
+  border:1px solid var(--simple-line);
+  border-radius:10px;
+  box-shadow:none;
+}
+.answer.covered{
+  background:#f7f8fa;
+  color:var(--simple-ink);
+  border-color:#cbd3dd;
+}
+.answer.covered .num{
+  background:var(--simple-accent);
+  color:#fff;
+  border:0;
+}
+.answer.revealed{
+  background:#edf7f2;
+  border-color:#9bcbb8;
+  color:#174f40;
+}
+.answer .pts{color:var(--simple-accent)}
+.strikes{color:var(--simple-danger);text-shadow:none}
+.scorebar{
+  background:var(--simple-surface);
+  color:var(--simple-ink);
+  border-top:1px solid var(--simple-line);
+}
+.team{border:1px solid transparent;box-shadow:none}
+.team.active{background:#edf7f2;border-color:#9bcbb8;box-shadow:none}
+.team.steal{background:#f7edf3;border-color:#d9b5ca;box-shadow:none}
+.teamName,.award,.centerControls button{
+  background:#f7f8fa;
+  color:var(--simple-ink);
+  border:1px solid var(--simple-line);
+  border-radius:9px;
+  box-shadow:none;
+}
+.award{background:#edf7f2;color:var(--simple-good);border-color:#b7d9ca}
+.centerControls .danger,.danger{
+  background:#fff0f2!important;
+  color:var(--simple-danger)!important;
+  border:1px solid #f0c1ca!important;
+}
+.modal{background:rgba(24,32,43,.42);backdrop-filter:none}
+.modalCard{
+  background:#fff;
+  color:var(--simple-ink);
+  border:1px solid var(--simple-line);
+  border-radius:16px;
+  box-shadow:0 12px 36px rgba(24,32,43,.16);
+}
+.modalCard h2{color:var(--simple-accent)}
+.menuStack button{
+  background:#f7f8fa;
+  color:var(--simple-ink);
+  border:1px solid var(--simple-line);
+  border-radius:10px;
+}
+.strikeFlash{background:rgba(24,32,43,.24);backdrop-filter:none}
+.strikeFlash div{color:var(--simple-danger);text-shadow:none}
+@media(max-width:700px) and (orientation:portrait){
+  #game.screen:not(.hidden){
+    display:flex;
+    flex-direction:column;
+    min-height:0;
+  }
+  #game .topbar{
+    height:auto;
+    min-height:66px;
+    flex:none;
+    flex-wrap:wrap;
+    gap:6px;
+    padding:7px max(8px,env(safe-area-inset-left,0px));
+  }
+  #game .iconBtn{
+    min-width:38px;
+    height:38px;
+    font-size:17px;
+  }
+  #game .roundInfo{
+    min-width:0;
+    flex:1;
+    gap:6px;
+    justify-content:center;
+  }
+  #game .roundInfo #round{font-size:14px}
+  #game .roundInfo #progress{font-size:11px}
+  #game .roundInfo #turn{
+    font-size:10px;
+    padding:4px 6px;
+    white-space:normal;
+    text-align:center;
+  }
+  #game .board{
+    width:auto;
+    height:auto;
+    min-height:0;
+    flex:1;
+    margin:8px;
+    padding:10px;
+    border-radius:12px;
+    overflow:hidden;
+  }
+  #game .questionRow{
+    flex-wrap:wrap;
+    align-items:center;
+    gap:8px;
+    margin-bottom:8px;
+  }
+  #game .questionRow h1{
+    flex:1 0 100%;
+    font-size:clamp(18px,5vw,24px);
+    line-height:1.15;
+  }
+  #game .timerBox,#game .bank{
+    min-width:0;
+    flex:1;
+    padding:5px 8px;
+  }
+  #game .timerBox strong,#game .bank strong{font-size:26px}
+  #game .answers{
+    min-height:0;
+    overflow-y:auto;
+    justify-content:flex-start;
+    gap:6px;
+    padding:2px 1px;
+    overscroll-behavior:contain;
+  }
+  #game .answer{
+    min-height:46px;
+    flex:0 0 auto;
+    gap:8px;
+    padding:7px 9px;
+    font-size:clamp(14px,3.8vw,17px);
+  }
+  #game .answer .num{width:28px;height:28px;flex:none}
+  #game .strikes{min-height:28px;font-size:24px}
+  #game .scorebar{
+    height:auto;
+    flex:none;
+    grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+    grid-template-areas:"team1 team2" "controls controls";
+    gap:6px;
+    padding:7px max(8px,env(safe-area-inset-right,0px)) max(7px,env(safe-area-inset-bottom,0px)) max(8px,env(safe-area-inset-left,0px));
+  }
+  #game .team{min-width:0;grid-template-columns:1fr auto;gap:5px;padding:5px}
+  #game .teamOne{grid-area:team1}
+  #game .teamTwo{grid-area:team2}
+  #game .teamName{grid-column:1;max-width:100%;font-size:11px;padding:6px 4px}
+  #game .team strong{grid-column:2;grid-row:1;font-size:25px}
+  #game .award{grid-column:1 / -1;font-size:10px;padding:6px}
+  #game .centerControls{
+    grid-area:controls;
+    gap:6px;
+  }
+  #game .centerControls button{
+    min-height:36px;
+    padding:6px 10px;
+    font-size:12px;
+  }
+}
+@media(max-height:560px) and (orientation:landscape){
+  .homeLogo{max-height:34vh;width:min(25vw,210px)}
+  .homeTitle{font-size:clamp(20px,3vw,34px)}
+  .homeSubtitle{display:none}
+  .homeActions button{min-height:40px;padding:.55rem 1rem}
+  #game .board{padding:.8% 3%}
+  #game .answer{min-height:13%;font-size:clamp(14px,2vw,24px)}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}
+}
