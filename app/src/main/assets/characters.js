@@ -162,7 +162,8 @@ function showCharacterSetup() {
   `);
 
   setupCharacterCards(0, $('#charactersTeam1'));
-  setupCharacterCards(1, $('#charactersTeam2'));\n  mascotApplyTheme(0);
+  setupCharacterCards(1, $('#charactersTeam2'));
+  mascotApplyTheme(0);
 
   $('#confirmTeams').onclick = () => {
     const name1 = ($('#setupName1').value || 'EQUIPO 1').trim().toUpperCase().slice(0, 18);
