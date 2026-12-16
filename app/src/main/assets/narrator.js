@@ -38,8 +38,11 @@ function narratorStop(){
   narratorFallbackHandle=null;
   narratorReading=false;
   narratorBadge(false);
+  try{if(window.AndroidNarrator&&AndroidNarrator.stop)AndroidNarrator.stop();}catch(_){}
   try{if(window.Android&&Android.stopSpeaking)Android.stopSpeaking();}catch(_){}
   try{if(window.speechSynthesis)window.speechSynthesis.cancel();}catch(_){}
+  const pending=window.DentistasNarratorPending||{};
+  Object.keys(pending).forEach(id=>delete pending[id]);
 }
 
 function narratorFinish(id){
@@ -225,3 +228,14 @@ v2Settings=function(){
     if(gameVisible()&&phase!=='over'&&phase!=='faceoff')startTimer();
   };
 };
+
+
+// Read each new round aloud in both languages before the response timer begins.
+if(typeof showRound==='function'){
+  const narratorOriginalShowRound=showRound;
+  showRound=function(...args){
+    narratorOriginalShowRound.apply(this,args);
+    if(phase==='over'||phase==='sudden'||!gameVisible())return;
+    narratorReadQuestion(()=>{if(gameVisible()&&phase!=='over'&&phase!=='sudden')startTimer();});
+  };
+}
