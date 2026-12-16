@@ -111,4 +111,4 @@ jobs:
 
 # Release build trigger: compile current main after completed app changes.
 
-# Build includes the animal mascot themes and their sound assets.
+# Build includes animal mascot themes, sound assets, and syntax correction.
