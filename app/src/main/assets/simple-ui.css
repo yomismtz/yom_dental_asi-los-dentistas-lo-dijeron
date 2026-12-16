@@ -355,3 +355,25 @@ button:focus-visible{outline:3px solid #d58ab5;outline-offset:2px}
   background:var(--mascot-primary)!important;
   border-color:var(--mascot-fire)!important;
 }
+
+/* Compact bilingual language switch */
+.languageToggle{
+  min-width:48px;
+  padding:.45rem .7rem;
+  border:1px solid rgba(255,255,255,.35);
+  border-radius:999px;
+  background:rgba(255,255,255,.12);
+  color:inherit;
+  font-weight:800;
+  letter-spacing:.04em;
+  cursor:pointer;
+}
+#languageToggleHome{
+  align-self:center;
+  color:#510333;
+  background:#fff;
+  border:1px solid rgba(81,3,51,.22);
+}
+#languageToggle{
+  color:inherit;
+}
