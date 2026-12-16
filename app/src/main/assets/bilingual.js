@@ -117,7 +117,7 @@
       else if(selector==='#prev'||selector==='#next'||selector==='#menu'||selector==='#undo')el.title=value;
       else el.textContent=value;
     });
-    const response=$('#responseInput');
+    const response=document.querySelector('#responseInput');
     if(response)response.placeholder=english?'Type an answer…':'Escribe la respuesta…';
     setText('#voiceBtn',english?'🎙️ ANSWER':'🎙️ RESPONDER');
     setText('#checkBtn',english?'CHECK':'COMPROBAR');
