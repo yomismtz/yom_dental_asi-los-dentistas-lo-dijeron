@@ -312,3 +312,46 @@ button:focus-visible{outline:3px solid #d58ab5;outline-offset:2px}
   }
   .modalCard .setupStart{min-height:50px}
 }
+
+/* Temas dinámicos por mascota: cambia el fuego y los controles con el equipo activo. */
+:root{
+  --mascot-primary:#510333;
+  --mascot-deep:#210b22;
+  --mascot-accent:#f0c5dc;
+  --mascot-fire:#d9b45b;
+  --mascot-panel:#210b22;
+}
+#game .topbar{
+  background:linear-gradient(135deg,var(--mascot-deep),var(--mascot-primary));
+  border-bottom-color:var(--mascot-accent);
+}
+#game .board{
+  border-color:var(--mascot-accent);
+  background:radial-gradient(circle at 50% 30%,color-mix(in srgb,var(--mascot-primary) 28%,#ffffff),var(--mascot-deep) 72%);
+  box-shadow:inset 0 0 28px color-mix(in srgb,var(--mascot-fire) 35%,transparent),0 0 18px color-mix(in srgb,var(--mascot-primary) 35%,transparent);
+}
+#game .timerBox,#game .bank{
+  border-color:var(--mascot-accent);
+  background:var(--mascot-deep);
+}
+#game .timerBox #timer{color:var(--mascot-fire);text-shadow:0 0 10px var(--mascot-fire)}
+#game .answer .num{background:var(--mascot-deep);border-color:var(--mascot-accent)}
+#game .answer.covered{background:linear-gradient(180deg,var(--mascot-primary),var(--mascot-deep));border-color:var(--mascot-accent)}
+#game .team.active{
+  border-color:var(--team-mascot-color,var(--mascot-accent));
+  background:color-mix(in srgb,var(--team-mascot-color,var(--mascot-primary)) 22%,#ffffff);
+  box-shadow:0 0 18px color-mix(in srgb,var(--team-mascot-color,var(--mascot-primary)) 42%,transparent);
+}
+#game .teamName,#game .centerControls button,#game .iconBtn{
+  border-color:var(--mascot-accent);
+  background:var(--mascot-primary);
+  color:#fff;
+}
+#game .strikes{
+  color:var(--mascot-fire);
+  text-shadow:0 0 12px var(--mascot-fire);
+}
+#game .modalCard .setupStart,.modalCard .setupStart{
+  background:var(--mascot-primary)!important;
+  border-color:var(--mascot-fire)!important;
+}
