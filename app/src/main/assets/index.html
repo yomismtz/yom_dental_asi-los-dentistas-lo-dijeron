@@ -18,6 +18,7 @@
   <link rel="stylesheet" href="engagement.css">
   <link rel="stylesheet" href="cpu-opponent.css">
   <link rel="stylesheet" href="simple-ui.css">
+  <link rel="stylesheet" href="study-mode.css">
 </head>
 <body>
   <main id="home" class="screen home">
@@ -28,8 +29,24 @@
     </div>
     <div class="homeActions">
       <button id="start" class="primary">PARTIDA EN EQUIPO</button>
+      <button id="studyStart">MODO ESTUDIO · PREGUNTAS Y RESPUESTAS</button>
       <button id="help">¿CÓMO SE JUEGA?</button>
     </div>
+  </main>
+  <main id="study" class="screen hidden" aria-label="Modo Estudio">
+    <header class="studyHeader">
+      <div><h1>Modo Estudio</h1><div class="studyIntro">Consulta las preguntas y revisa las respuestas del banco completo.</div></div>
+      <button id="studyBack" type="button">← Portada</button>
+    </header>
+    <section class="studyFilters" aria-label="Filtros de preguntas">
+      <input id="studySearch" type="search" placeholder="Buscar pregunta o respuesta…" aria-label="Buscar pregunta o respuesta">
+      <select id="studyCategory" aria-label="Filtrar por categoría"><option value="">Todas las categorías</option></select>
+      <select id="studyDifficulty" aria-label="Filtrar por dificultad">
+        <option value="">Todas las dificultades</option><option value="facil">Fácil</option><option value="medio">Intermedio</option><option value="dificil">Avanzado</option>
+      </select>
+    </section>
+    <div class="studyTools"><span id="studyCount">Cargando preguntas…</span><button id="studyExpand" type="button">Mostrar todas las respuestas</button></div>
+    <section id="studyList" aria-live="polite"></section>
   </main>
   <main id="game" class="screen hidden" aria-live="polite">
     <header class="topbar">
@@ -119,6 +136,7 @@
   <script src="english_auto_global_cleanup.js"></script>
   <script src="english_postprocess.js"></script>
   <script src="app.js"></script>
+  <script src="study-mode.js"></script>
   <script src="characters.js"></script>
   <script src="v2.js"></script>
   <script src="v2-extras.js"></script>
