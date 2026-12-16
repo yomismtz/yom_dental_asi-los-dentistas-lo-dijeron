@@ -36,6 +36,8 @@ jobs:
       - name: Validar JavaScript del juego
         run: |
           node --check app/src/main/assets/app.js
+          node --check app/src/main/assets/bilingual.js
+          node --check app/src/main/assets/v2.js
           node --check app/src/main/assets/characters.js
           node --check app/src/main/assets/narrator.js
 
