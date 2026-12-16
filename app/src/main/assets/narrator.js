@@ -101,8 +101,62 @@ function narratorReadQuestion(onDone){
   const q=questions?.[roundIndex];
   if(!q){if(onDone)onDone();return;}
   stopTimer();
-  narratorRead(q.q,onDone,'🔊 ESCUCHA LA PREGUNTA…');
+  if(window.DentistasBilingual)window.DentistasBilingual.translateQuestion(q);
+  const segments=[{text:q.q,lang:'es-MX'}];
+  if(q.q_en&&q.q_en.trim()&&q.q_en.trim()!==q.q.trim()){
+    segments.push({text:q.q_en,lang:'en-US'});
+  }
+  narratorReadSegments(segments,onDone);
 }
+
+function narratorReadSegments(segments,onDone){
+  narratorStop();
+  narratorDoneCallback=typeof onDone==='function'?onDone:null;
+  if(!narratorEnabled||!segments.length){
+    const cb=narratorDoneCallback;narratorDoneCallback=null;if(cb)cb();return;
+  }
+  narratorReading=true;
+  narratorCurrentId='question_'+Date.now()+'_'+Math.floor(Math.random()*10000);
+  narratorBadge(true,'🔊 ESPAÑOL / ENGLISH…');
+  if(typeof tvSfx==='function')tvSfx('listen');
+  const valid=segments.filter(part=>part&&String(part.text||'').trim());
+  const total=valid.reduce((sum,part)=>sum+String(part.text).length,0);
+  narratorFallbackHandle=setTimeout(()=>narratorFinish(narratorCurrentId),Math.min(52000,Math.max(9000,total*105)));
+  let index=0;
+  const speakNext=()=>{
+    if(!narratorReading)return;
+    if(index>=valid.length){narratorFinish(narratorCurrentId);return;}
+    const part=valid[index++];
+    const utteranceId='js-'+narratorCurrentId+'-'+index;
+    const done=()=>{if(index>=valid.length)narratorFinish(narratorCurrentId);else speakNext();};
+    try{
+      if(window.AndroidNarrator&&typeof AndroidNarrator.speakWithId==='function'){
+        window.DentistasNarratorPending=window.DentistasNarratorPending||{};
+        window.DentistasNarratorPending[utteranceId]=done;
+        AndroidNarrator.speakWithId(String(part.text),part.lang,utteranceId,.90,1.0);
+        return;
+      }
+    }catch(_){}
+    try{
+      if('speechSynthesis' in window){
+        const utterance=new SpeechSynthesisUtterance(String(part.text));
+        utterance.lang=part.lang;utterance.rate=.90;utterance.pitch=1.0;
+        utterance.onend=done;utterance.onerror=done;
+        speechSynthesis.speak(utterance);
+        return;
+      }
+    }catch(_){}
+    done();
+  };
+  speakNext();
+}
+
+window.DentistasNarrator=window.DentistasNarrator||{};
+window.DentistasNarrator.nativeFinished=function(id,ok){
+  const pending=window.DentistasNarratorPending||{};
+  const done=pending[id];if(!done)return;
+  delete pending[id];done();
+};
 
 function narratorReadAnnouncement(text,onDone,statusText='🔊 ESCUCHA…'){
   narratorRead(text,onDone,statusText);
