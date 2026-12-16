@@ -4,12 +4,12 @@
   let expandedAll = false;
   let filtered = [];
   const escapeHtml = (value) => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const labelDifficulty = value => ({facil:'Fácil',medio:'Intermedio',dificil:'Avanzado'}[String(value||'').toLowerCase()] || (value ? String(value) : 'Sin clasificar'));
+  const labelDifficulty = value => {const en=window.DentistasBilingual?.isEnglish();const map=en?{facil:'Basic',medio:'Intermediate',dificil:'Advanced'}:{facil:'Fácil',medio:'Intermedio',dificil:'Avanzado'};return map[String(value||'').toLowerCase()] || (value ? String(value) : (en?'Unclassified':'Sin clasificar'));};
   function answersHtml(q){
     return (Array.isArray(q.a) ? q.a : []).map((a,i)=>{
-      const answer = Array.isArray(a) ? a[0] : a;
-      const synonyms = Array.isArray(a) && Array.isArray(a[2]) ? a[2] : [];
-      return '<li><strong>'+escapeHtml(answer)+'</strong>'+(synonyms.length ? '<div class="studySynonyms"><span>Sinónimos:</span> '+synonyms.map(escapeHtml).join(' · ')+'</div>' : '')+'</li>';
+      const answer = window.DentistasBilingual ? window.DentistasBilingual.answer(q,i) : (Array.isArray(a) ? a[0] : a);
+      const synonyms = window.DentistasBilingual?.isEnglish() ? (q.a_aliases_en?.[i]||[]) : (Array.isArray(a) && Array.isArray(a[2]) ? a[2] : []);
+      return '<li><strong>'+escapeHtml(answer)+'</strong>'+(synonyms.length ? '<div class="studySynonyms"><span>'+(window.DentistasBilingual?.isEnglish()?'Also accepted:':'Sinónimos:')+'</span> '+synonyms.map(escapeHtml).join(' · ')+'</div>' : '')+'</li>';
     }).join('');
   }
   function render(){
@@ -22,11 +22,11 @@
       const category=q.cat||q.category||'Sin categoría';
       if(cat && category!==cat) return false;
       if(diff && String(q.difficulty||'').toLowerCase()!==diff) return false;
-      const haystack=[q.q,...(q.a||[]).map(a=>Array.isArray(a)?a[0]:a),...(q.a||[]).flatMap(a=>Array.isArray(a)&&Array.isArray(a[2])?a[2]:[])].join(' ').toLocaleLowerCase('es');
+      const haystack=[q.q,q.q_en,...(q.a||[]).map((a,i)=>Array.isArray(a)?a[0]+' '+(q.a_en?.[i]||''):a),...(q.a||[]).flatMap(a=>Array.isArray(a)&&Array.isArray(a[2])?a[2]:[])].join(' ').toLocaleLowerCase();
       return !term || haystack.includes(term);
     });
-    $('#studyCount').textContent=filtered.length+' de '+(questionPool||[]).length+' preguntas';
-    list.innerHTML=filtered.map((q,i)=>'<article class="studyCard"><div class="studyMeta"><span>'+escapeHtml(q.cat||q.category||'Sin categoría')+'</span><span>'+escapeHtml(labelDifficulty(q.difficulty))+'</span></div><h3>'+escapeHtml(q.q||q.open_q||'Pregunta sin texto')+'</h3><details '+(expandedAll?'open':'')+'><summary>Ver respuestas ('+(q.a||[]).length+')</summary><ol>'+answersHtml(q)+'</ol>'+(q.source?'<p class="studySource">Fuente: '+escapeHtml(q.source)+'</p>':'')+'</details></article>').join('') || '<p class="studyEmpty">No hay preguntas que coincidan con estos filtros.</p>';
+    $('#studyCount').textContent=window.DentistasBilingual?.isEnglish()?filtered.length+' of '+(questionPool||[]).length+' questions':filtered.length+' de '+(questionPool||[]).length+' preguntas';
+    list.innerHTML=filtered.map((q,i)=>'<article class="studyCard"><div class="studyMeta"><span>'+escapeHtml(q.cat||q.category||'Sin categoría')+'</span><span>'+escapeHtml(labelDifficulty(q.difficulty))+'</span></div><h3>'+escapeHtml(window.DentistasBilingual?window.DentistasBilingual.question(q):(q.q||q.open_q||'Pregunta sin texto'))+'</h3><details '+(expandedAll?'open':'')+'><summary>Ver respuestas ('+(q.a||[]).length+')</summary><ol>'+answersHtml(q)+'</ol>'+(q.source?'<p class="studySource">'+(window.DentistasBilingual?.isEnglish()?'Source: ':'Fuente: ')+escapeHtml(q.source)+'</p>':'')+'</details></article>').join('') || '<p class="studyEmpty">'+(window.DentistasBilingual?.isEnglish()?'No questions match these filters.':'No hay preguntas que coincidan con estos filtros.')+'</p>';
   }
   function openStudy(){
     $('#home').classList.add('hidden');
@@ -40,6 +40,7 @@
     render();
   }
   function closeStudy(){ $('#study').classList.add('hidden'); $('#home').classList.remove('hidden'); }
+  document.addEventListener('dentistas-language-change',render);
   document.addEventListener('DOMContentLoaded',()=>{
     $('#studyStart').addEventListener('click',openStudy);
     $('#studyBack').addEventListener('click',closeStudy);
@@ -48,7 +49,7 @@
     $('#studyDifficulty').addEventListener('change',render);
     $('#studyExpand').addEventListener('click',()=>{
       expandedAll=!expandedAll;
-      $('#studyExpand').textContent=expandedAll?'Contraer todas las respuestas':'Mostrar todas las respuestas';
+      $('#studyExpand').textContent=expandedAll?(window.DentistasBilingual?.isEnglish()?'Collapse all answers':'Contraer todas las respuestas'):(window.DentistasBilingual?.isEnglish()?'Show all answers':'Mostrar todas las respuestas');
       render();
     });
   });
