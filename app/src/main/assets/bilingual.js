@@ -96,22 +96,6 @@
       else if(selector==='#prev'||selector==='#next'||selector==='#menu'||selector==='#undo')el.title=value;
       else el.textContent=value;
     });
-    const turn=document.querySelector('#turn');
-    if(turn&&window.phase!=='over'){
-      const names=Array.isArray(window.teamNames)?window.teamNames:['TEAM 1','TEAM 2'];
-      const team=names[window.currentTeam||0];
-      turn.textContent=window.phase==='steal'?(english?'STEAL: ':'ROBO: ')+team:(english?'TURN: ':'TURNO: ')+team;
-    }
-    const questionEl=document.querySelector('#question');
-    if(questionEl&&Array.isArray(window.questions)&&window.questions[window.roundIndex]){
-      const q=window.questions[window.roundIndex];
-      questionEl.textContent=question(q);
-      const nodes=document.querySelectorAll('#answers .answer');
-      nodes.forEach((node,index)=>{
-        const label=node.querySelector('.txt');
-        if(label&&q.a[index]){label.textContent=(typeof window.v2ShortLabel==='function'?window.v2ShortLabel(answer(q,index)):answer(q,index));label.title=answer(q,index);}
-      });
-    }
     const response=$('#responseInput');
     if(response)response.placeholder=english?'Type an answer…':'Escribe la respuesta…';
     setText('#voiceBtn',english?'🎙️ ANSWER':'🎙️ RESPONDER');
@@ -121,10 +105,6 @@
     document.querySelectorAll('.teamName').forEach((button,index)=>{
       if(/^EQUIPO [12]$/i.test(button.textContent.trim()))button.textContent=english?'TEAM '+(index+1):'EQUIPO '+(index+1);
     });
-    const round=document.querySelector('#round');
-    if(round&&Number.isFinite(window.roundIndex))round.textContent=(english?'ROUND ':'RONDA ')+(window.roundIndex+1)+' · ×'+(typeof window.roundMultiplier==='function'?window.roundMultiplier():1);
-    const progress=document.querySelector('#progress');
-    if(progress&&Array.isArray(window.questions))progress.textContent=(window.roundIndex+1)+' / '+window.questions.length;
     const responseBar=document.querySelector('#responseBar');
     if(responseBar){
       const voice=document.querySelector('#voiceBtn');if(voice)voice.textContent=english?'🎙️ ANSWER':'🎙️ RESPONDER';
