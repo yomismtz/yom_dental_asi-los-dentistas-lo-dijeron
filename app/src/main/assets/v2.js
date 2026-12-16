@@ -537,10 +537,17 @@ function v2Match(text, q=questions[roundIndex]){
   let best=null;
   const isCurrent=(Array.isArray(questions)&&q===questions[roundIndex]);
 
+  const answerAliases=(ans,idx)=>{
+    const aliases=new Set(v2Aliases(ans[0],q));
+    if(Array.isArray(ans[2]))ans[2].forEach(value=>v2Aliases(value,q).forEach(alias=>aliases.add(alias)));
+    if(Array.isArray(q.a_en)&&q.a_en[idx])v2Aliases(q.a_en[idx],q).forEach(alias=>aliases.add(alias));
+    if(Array.isArray(q.a_aliases_en)&&Array.isArray(q.a_aliases_en[idx]))q.a_aliases_en[idx].forEach(value=>v2Aliases(value,q).forEach(alias=>aliases.add(alias)));
+    return [...aliases].filter(Boolean);
+  };
   const partialOwners=[];
   if(input.length>=5){
     q.a.forEach((ans,idx)=>{
-      const aliases=v2Aliases(ans[0],q);
+      const aliases=answerAliases(ans,idx);
       const hit=aliases.some(alias=>{
         const a=' '+alias+' ',i=' '+input+' ';
         return a.includes(i) || (input.split(' ').length>=2 && alias.includes(input));
@@ -553,7 +560,7 @@ function v2Match(text, q=questions[roundIndex]){
   q.a.forEach((ans,idx)=>{
     if(isCurrent && revealed[idx] && phase!=='faceoff' && phase!=='sudden') return;
     let score=0;
-    v2Aliases(ans[0],q).forEach(alias=>{
+    answerAliases(ans,idx).forEach(alias=>{
       let candidate=0;
       if(input===alias) candidate=1;
       else candidate=Math.max(v2ContainmentScore(input,alias),.58*v2Lev(input,alias)+.42*v2Jaccard(input,alias));
@@ -593,11 +600,42 @@ window.onSpeechResult=function(text){
   else if(v2VoiceTarget==='study'&&$('#studyInput')) $('#studyInput').value=t;
   else if($('#responseInput')) { $('#responseInput').value=t; v2SubmitMainResponse(); }
 };
-window.onSpeechError=function(){ v2Host('No pude escuchar con claridad. Puedes escribir la respuesta.','bad'); };
+window.onSpeechError=function(){
+  v2Host(window.DentistasBilingual?.isEnglish()?'I could not hear clearly. You can type your answer.':'No pude escuchar con claridad. Puedes escribir la respuesta.','bad');
+};
+window.DentistasVoice=window.DentistasVoice||{};
+window.DentistasVoice.nativeResult=function(text,ok){
+  if(ok&&String(text||'').trim())window.onSpeechResult(text);
+  else window.onSpeechError();
+};
+let v2BrowserRecognition=null;
 function v2Speak(target='main'){
   v2VoiceTarget=target;
-  try{ if(window.Android&&Android.startSpeechRecognition) Android.startSpeechRecognition(); else v2Host('El reconocimiento de voz no está disponible en este dispositivo.','bad'); }
-  catch(_){v2Host('El reconocimiento de voz no está disponible.','bad');}
+  const language=window.DentistasBilingual?.voiceLocale()||'es-MX';
+  try{
+    if(window.AndroidVoice&&typeof AndroidVoice.start==='function'){
+      AndroidVoice.start(language);
+      return;
+    }
+    const Speech=window.SpeechRecognition||window.webkitSpeechRecognition;
+    if(Speech){
+      v2BrowserRecognition=new Speech();
+      v2BrowserRecognition.lang=language;
+      v2BrowserRecognition.interimResults=false;
+      v2BrowserRecognition.maxAlternatives=3;
+      v2BrowserRecognition.onresult=function(event){
+        const result=event.results&&event.results[0];
+        const text=result&&result[0]&&result[0].transcript;
+        if(text)window.onSpeechResult(text);else window.onSpeechError();
+      };
+      v2BrowserRecognition.onerror=window.onSpeechError;
+      v2BrowserRecognition.start();
+      return;
+    }
+    v2Host(window.DentistasBilingual?.isEnglish()?'Speech recognition is not available on this device.':'El reconocimiento de voz no está disponible en este dispositivo.','bad');
+  }catch(_){
+    v2Host(window.DentistasBilingual?.isEnglish()?'Speech recognition is not available.':'El reconocimiento de voz no está disponible.','bad');
+  }
 }
 function v2OpenUrl(url){ try{ if(window.Android&&Android.openUrl) Android.openUrl(url); }catch(_){} }
 
@@ -610,6 +648,7 @@ function v2EnsureResponseBar(){
   $('#checkBtn').onclick=v2SubmitMainResponse;
   $('#responseInput').addEventListener('keydown',e=>{if(e.key==='Enter')v2SubmitMainResponse();});
   $('#teacherBtn').onclick=v2TeacherMode;
+  window.DentistasBilingual?.apply();
 }
 
 function v2SubmitMainResponse(){
