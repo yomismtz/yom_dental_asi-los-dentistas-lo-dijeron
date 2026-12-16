@@ -99,6 +99,8 @@
       const el=document.querySelector(selector);if(el){el.textContent=next;el.setAttribute('aria-label',isEnglish()?'Switch to Spanish':'Cambiar a inglés');}
     });
     const english=isEnglish();
+    const homeTitle=document.querySelector('.homeTitle');if(homeTitle)homeTitle.innerHTML=english?'Knowledge that <span>smiles</span>':'Conocimiento que <span>sonríe</span>';
+    const homeSubtitle=document.querySelector('.homeSubtitle');if(homeSubtitle)homeSubtitle.textContent=english?'DENTISTRY EDUCATIONAL PLATFORM':'PLATAFORMA EDUCATIVA DE ODONTOLOGÍA';
     const labels=english?{
       '#start':'TEAM GAME','#studyStart':'STUDY MODE · QUESTIONS AND ANSWERS','#help':'HOW TO PLAY',
       '#prev':'Previous round','#next':'Next round','#menu':'Menu','#buzz':'✖ STRIKE',
