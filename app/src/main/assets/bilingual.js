@@ -34,7 +34,7 @@
       [/^Caso de laboratorio:\\s*/i,'Laboratory case: '],
       [/^Selecciona como respuesta principal una opción válida para esta consigna:\\s*/i,'Select one valid primary answer for this prompt: '],
       [/^En una práctica de ortodoncia u ortopedia,\\s*/i,'In an orthodontic or orthopedic lab exercise, '],
-      [/^Indica\\s+/i,'Menciona ']
+      [/^Indica\\s+/i,'Name ']
     ];
     for(const [pattern,replacement] of patterns){
       if(pattern.test(source)){source=source.replace(pattern,'');prefix=replacement;break;}
