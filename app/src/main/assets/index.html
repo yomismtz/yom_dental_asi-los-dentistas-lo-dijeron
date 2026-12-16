@@ -28,6 +28,7 @@
       <div class="homeSubtitle">PLATAFORMA EDUCATIVA DE ODONTOLOGÍA</div>
     </div>
     <div class="homeActions">
+      <button id="languageToggleHome" class="languageToggle" type="button">EN</button>
       <button id="start" class="primary">PARTIDA EN EQUIPO</button>
       <button id="studyStart">MODO ESTUDIO · PREGUNTAS Y RESPUESTAS</button>
       <button id="help">¿CÓMO SE JUEGA?</button>
@@ -56,6 +57,7 @@
         <span id="progress">1 / 8</span>
         <span id="turn">TURNO: EQUIPO 1</span>
       </div>
+      <button id="languageToggle" class="iconBtn languageToggle" type="button">EN</button>
       <button id="soundToggle" class="iconBtn soundToggle" aria-label="Apagar todo el sonido" title="Sonido">🔊</button>
       <button id="menu" class="iconBtn" aria-label="Menú">☰</button>
       <button id="next" class="iconBtn" aria-label="Ronda siguiente">▶</button>
@@ -64,10 +66,10 @@
       <div class="questionRow">
         <h1 id="question"></h1>
         <div class="timerBox" title="Tiempo para responder">
-          <span>TIEMPO</span>
+          <span id="timerLabel">TIEMPO</span>
           <div><strong id="timer">30</strong><small>s</small></div>
         </div>
-        <div class="bank" title="Puntos revelados en esta ronda"><span>BANCO</span><strong id="bank">0</strong></div>
+        <div class="bank" title="Puntos revelados en esta ronda"><span id="bankLabel">BANCO</span><strong id="bank">0</strong></div>
       </div>
       <div id="answers" class="answers"></div>
       <div id="strikes" class="strikes" aria-label="Errores"></div>
@@ -135,6 +137,7 @@
   <script src="english_auto_32_45.js"></script>
   <script src="english_auto_global_cleanup.js"></script>
   <script src="english_postprocess.js"></script>
+  <script src="bilingual.js"></script>
   <script src="app.js"></script>
   <script src="study-mode.js"></script>
   <script src="characters.js"></script>
