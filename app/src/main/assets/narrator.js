@@ -104,12 +104,12 @@ function narratorReadQuestion(onDone){
   const q=questions?.[roundIndex];
   if(!q){if(onDone)onDone();return;}
   stopTimer();
-  if(window.DentistasBilingual)window.DentistasBilingual.translateQuestion(q);
-  const segments=[{text:q.q,lang:'es-MX'}];
-  if(q.q_en&&q.q_en.trim()&&q.q_en.trim()!==q.q.trim()){
-    segments.push({text:q.q_en,lang:'en-US'});
-  }
-  narratorReadSegments(segments,onDone);
+  const bilingual=window.DentistasBilingual;
+  if(bilingual)bilingual.translateQuestion(q);
+  const english=!!(bilingual&&bilingual.isEnglish());
+  const text=english?(q.q_en||q.q):q.q;
+  const lang=english?'en-US':'es-MX';
+  narratorReadSegments([{text,lang}],onDone);
 }
 
 function narratorReadSegments(segments,onDone){
@@ -120,7 +120,7 @@ function narratorReadSegments(segments,onDone){
   }
   narratorReading=true;
   narratorCurrentId='question_'+Date.now()+'_'+Math.floor(Math.random()*10000);
-  narratorBadge(true,'🔊 ESPAÑOL / ENGLISH…');
+  narratorBadge(true,window.DentistasBilingual?.isEnglish()?'🔊 READING QUESTION…':'🔊 LEYENDO PREGUNTA…');
   if(typeof tvSfx==='function')tvSfx('listen');
   const valid=segments.filter(part=>part&&String(part.text||'').trim());
   const total=valid.reduce((sum,part)=>sum+String(part.text).length,0);
