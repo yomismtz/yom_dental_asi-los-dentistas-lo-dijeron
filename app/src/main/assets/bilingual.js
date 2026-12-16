@@ -21,6 +21,27 @@
     if(category>=32&&category<=45)return window.DentistasEnglishAutoTranslate3245;
     return null;
   }
+  function supplementalTranslator(q){
+    const id=String(q&&q.id||'');
+    if(/^ORTPREV-/i.test(id))return window.DentistasEnglishAutoTranslate1924||window.DentistasEnglishAutoTranslate;
+    if(/^(ETY|LAB)-/i.test(id))return window.DentistasEnglishAutoTranslate1924||window.DentistasEnglishAutoTranslate3245;
+    return null;
+  }
+  function translatePrompt(text,translator,q){
+    let source=String(text||'');
+    let prefix='';
+    const patterns=[
+      [/^Caso de laboratorio:\\s*/i,'Laboratory case: '],
+      [/^Selecciona como respuesta principal una opción válida para esta consigna:\\s*/i,'Select one valid primary answer for this prompt: '],
+      [/^En una práctica de ortodoncia u ortopedia,\\s*/i,'In an orthodontic or orthopedic lab exercise, '],
+      [/^Indica\\s+/i,'Menciona ']
+    ];
+    for(const [pattern,replacement] of patterns){
+      if(pattern.test(source)){source=source.replace(pattern,'');prefix=replacement;break;}
+    }
+    const translated=translator&&typeof translator.translate==='function'?translator.translate(source):source;
+    return postprocess(prefix+translated);
+  }
   function postprocess(value){
     const text=String(value||'').trim();
     return typeof window.DentistasEnglishPostprocess==='function'
@@ -39,9 +60,9 @@
         translatedAnswers=override[1].map(postprocess);
       }
     } else {
-      const translator=translatorFor(category);
+      const translator=translatorFor(category)||supplementalTranslator(q);
       if(translator&&typeof translator.translate==='function'){
-        translatedQuestion=postprocess(translator.translate(q.q));
+        translatedQuestion=translatePrompt(q.q,translator,q);
         translatedAnswers=q.a.map(answer=>postprocess(translator.translate(String(answer&&answer[0]||''))));
       }
     }
@@ -50,7 +71,7 @@
       q.a_en=translatedAnswers;
       q.a_aliases_en=q.a.map(answer=>{
         const aliases=Array.isArray(answer&&answer[2])?answer[2]:[];
-        const translator=category>=1&&category<=6?null:translatorFor(category);
+        const translator=category>=1&&category<=6?null:(translatorFor(category)||supplementalTranslator(q));
         if(category>=1&&category<=6)return [];
         return aliases.map(alias=>postprocess(translator&&translator.translate?translator.translate(String(alias)):alias)).filter(Boolean);
       });
