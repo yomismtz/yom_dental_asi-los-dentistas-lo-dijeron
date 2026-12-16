@@ -177,13 +177,13 @@ function updateTurnUI() {
   });
 
   if (phase === 'steal') {
-    turn.textContent = `ROBO: ${teamNames[currentTeam]}`;
+    turn.textContent = window.DentistasBilingual?.isEnglish() ? `STEAL: ${teamNames[currentTeam]}` : `ROBO: ${teamNames[currentTeam]}`;
     $('#buzz').textContent = '✖ FALLÓ ROBO';
   } else if (phase === 'over') {
-    turn.textContent = 'RONDA TERMINADA';
+    turn.textContent = window.DentistasBilingual?.isEnglish() ? 'ROUND OVER' : 'RONDA TERMINADA';
     $('#buzz').textContent = '✖ ERROR';
   } else {
-    turn.textContent = `TURNO: ${teamNames[currentTeam]}`;
+    turn.textContent = window.DentistasBilingual?.isEnglish() ? `TURN: ${teamNames[currentTeam]}` : `TURNO: ${teamNames[currentTeam]}`;
     $('#buzz').textContent = '✖ ERROR';
   }
 
@@ -207,9 +207,9 @@ function showRound(reset = true) {
 
   const q = questions[roundIndex];
   const mult = roundMultiplier();
-  $('#round').textContent = `RONDA ${roundIndex + 1} · ×${mult}`;
+  $('#round').textContent = `${window.DentistasBilingual?.isEnglish() ? 'ROUND' : 'RONDA'} ${roundIndex + 1} · ×${mult}`;
   $('#progress').textContent = `${roundIndex + 1} / ${questions.length}`;
-  $('#question').textContent = q.q;
+  $('#question').textContent = window.DentistasBilingual ? window.DentistasBilingual.question(q) : q.q;
 
   updateStrikesUI();
   updateBankUI();
@@ -219,8 +219,9 @@ function showRound(reset = true) {
   q.a.forEach((answer, idx) => {
     const btn = document.createElement('button');
     btn.className = 'answer covered';
-    const displayLabel=(typeof v2ShortLabel==='function')?v2ShortLabel(answer[0]):answer[0];
-    btn.innerHTML = `<span class="num">${idx + 1}</span><span class="txt" title="${String(answer[0]).replace(/"/g,'&quot;')}">${displayLabel}</span><span class="pts">${answer[1]}</span>`;
+    const answerText=window.DentistasBilingual ? window.DentistasBilingual.answer(q,idx) : answer[0];
+    const displayLabel=(typeof v2ShortLabel==='function')?v2ShortLabel(answerText):answerText;
+    btn.innerHTML = `<span class="num">${idx + 1}</span><span class="txt" title="${String(answerText).replace(/"/g,'&quot;')}">${displayLabel}</span><span class="pts">${answer[1]}</span>`;
     btn.addEventListener('click', () => revealAnswer(idx, btn));
     box.appendChild(btn);
   });
@@ -548,6 +549,7 @@ async function loadQuestionPool() {
       seen.add(key);
       return true;
     });
+    if(window.DentistasBilingual) questionPool=window.DentistasBilingual.preparePool(questionPool);
     updateScoreUI();
   } catch (err) {
     openModal(`<h2>Error</h2><p>No se pudo cargar la base completa de preguntas.</p><p>${String(err.message || err)}</p>`);
@@ -574,3 +576,20 @@ $('#modal').addEventListener('click', (e) => {
 });
 document.querySelectorAll('.award').forEach(b => b.onclick = () => awardBank(Number(b.dataset.team)));
 document.querySelectorAll('.teamName').forEach(b => b.onclick = () => renameTeam(Number(b.dataset.team)));
+
+
+document.addEventListener('dentistas-language-change',function(){
+  if(!Array.isArray(questions)||!questions.length)return;
+  const q=questions[roundIndex];if(!q)return;
+  if(window.DentistasBilingual){
+    $('#question').textContent=window.DentistasBilingual.question(q);
+    document.querySelectorAll('#answers .answer').forEach((button,index)=>{
+      const answer=q.a[index];if(!answer)return;
+      const value=window.DentistasBilingual.answer(q,index);
+      const label=button.querySelector('.txt');
+      if(label){label.textContent=typeof v2ShortLabel==='function'?v2ShortLabel(value):value;label.title=value;}
+    });
+    $('#round').textContent=`${window.DentistasBilingual.isEnglish()?'ROUND':'RONDA'} ${roundIndex+1} · ×${roundMultiplier()}`;
+  }
+  updateTurnUI();
+});
