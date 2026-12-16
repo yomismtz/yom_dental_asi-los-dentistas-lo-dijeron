@@ -117,6 +117,16 @@
       else if(selector==='#prev'||selector==='#next'||selector==='#menu'||selector==='#undo')el.title=value;
       else el.textContent=value;
     });
+    const studyTitle=document.querySelector('#studyTitle');if(studyTitle)studyTitle.textContent=english?'Study Mode':'Modo Estudio';
+    const studyIntro=document.querySelector('#studyIntro');if(studyIntro)studyIntro.textContent=english?'Browse the questions and answers in the full bank.':'Consulta las preguntas y revisa las respuestas del banco completo.';
+    const studyCategory=document.querySelector('#studyCategory');if(studyCategory&&studyCategory.options.length)studyCategory.options[0].textContent=english?'All categories':'Todas las categorías';
+    const studyDifficulty=document.querySelector('#studyDifficulty');
+    if(studyDifficulty&&studyDifficulty.options.length>=4){
+      studyDifficulty.options[0].textContent=english?'All difficulty levels':'Todas las dificultades';
+      studyDifficulty.options[1].textContent=english?'Basic':'Fácil';
+      studyDifficulty.options[2].textContent=english?'Intermediate':'Intermedio';
+      studyDifficulty.options[3].textContent=english?'Advanced':'Avanzado';
+    }
     const response=document.querySelector('#responseInput');
     if(response)response.placeholder=english?'Type an answer…':'Escribe la respuesta…';
     setText('#voiceBtn',english?'🎙️ ANSWER':'🎙️ RESPONDER');
