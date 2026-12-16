@@ -95,7 +95,7 @@
   function apply(){
     document.documentElement.lang=isEnglish()?'en':'es';
     const next=isEnglish()?'ES':'EN';
-    ['#languageToggle','#languageToggleHome'].forEach(selector=>{
+    ['#languageToggle','#languageToggleHome','#languageToggleStudy'].forEach(selector=>{
       const el=document.querySelector(selector);if(el){el.textContent=next;el.setAttribute('aria-label',isEnglish()?'Switch to Spanish':'Cambiar a inglés');}
     });
     const english=isEnglish();
