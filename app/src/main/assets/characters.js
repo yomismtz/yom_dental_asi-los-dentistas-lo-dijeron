@@ -90,7 +90,7 @@ updateScoreUI = function updateScoreUIWithCharacters() {
   originalUpdateScoreUI();
   document.querySelectorAll('.teamName').forEach((button, idx) => {
     const character = characterFor(idx);
-    button.innerHTML = `<img class="avatarArt" src="${character.art}" alt="" aria-hidden="true"><span>${teamNames[idx]}</span>`;
+    button.innerHTML = `<span class="avatar" aria-hidden="true">${character.icon}</span><span>${teamNames[idx]}</span>`;
     button.title = character.name;
   });
 };
