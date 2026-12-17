@@ -561,7 +561,7 @@
     "q": "¿Qué músculos participan en la expresión de la región frontal y periocular?",
     "a": [
       [
-        "Frontal",
+        "Vientre frontal del músculo occipitofrontal",
         30,
         []
       ],
@@ -584,7 +584,7 @@
     "source": "StatPearls. Anatomy, Head and Neck: Facial Muscles. NCBI Bookshelf, NBK493209. https://www.ncbi.nlm.nih.gov/books/NBK493209/",
     "q_en": "Which muscles contribute to expression in the forehead and periocular region?",
     "a_en": [
-      "Frontalis",
+      "Frontal belly of the occipitofrontalis muscle",
       "Orbicularis oculi",
       "Corrugator supercilii",
       "Procerus"
@@ -661,7 +661,7 @@
         []
       ],
       [
-        "Temporal",
+        "Músculo temporal",
         25,
         []
       ],
@@ -680,7 +680,7 @@
     "q_en": "What are the four primary muscles of mastication?",
     "a_en": [
       "Masseter",
-      "Temporalis",
+      "Temporalis muscle",
       "Medial pterygoid",
       "Lateral pterygoid"
     ],
@@ -1158,7 +1158,7 @@
     "q": "¿Qué estructuras delimitan la cavidad oral?",
     "a": [
       [
-        "Paladar como techo",
+        "Paladar duro y blando como techo",
         25,
         []
       ],
@@ -1168,7 +1168,7 @@
         []
       ],
       [
-        "Carrillos como límites laterales",
+        "Carrillos y arcadas dentoalveolares como límites laterales",
         25,
         []
       ],
@@ -1176,17 +1176,24 @@
         "Istmo de las fauces como comunicación posterior",
         25,
         []
+      ],
+      [
+        "Labios como límite anterior",
+        25,
+        []
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Oral Cavity. NCBI Bookshelf, NBK545271. https://www.ncbi.nlm.nih.gov/books/NBK545271/",
     "q_en": "Which structures form the boundaries of the oral cavity?",
     "a_en": [
-      "Palate as the roof",
+      "Hard and soft palate as the roof",
       "Muscular floor of the mouth as the inferior boundary",
-      "Cheeks as the lateral boundaries",
-      "Oropharyngeal isthmus as the posterior opening"
+      "Cheeks and dentoalveolar arches as lateral boundaries",
+      "Oropharyngeal isthmus as the posterior opening",
+      "Lips as the anterior boundary"
     ],
     "a_aliases_en": [
+      [],
       [],
       [],
       [],
@@ -1341,7 +1348,9 @@
       [
         "Submandibulares",
         33,
-        []
+        [
+          "glándula submaxilar"
+        ]
       ],
       [
         "Sublinguales",
@@ -1358,7 +1367,9 @@
     ],
     "a_aliases_en": [
       [],
-      [],
+      [
+        "submaxillary gland"
+      ],
       []
     ],
     "translation_status": "complete",
@@ -1694,7 +1705,7 @@
     "id": "HNC-043",
     "cat": "Anatomía de cabeza y cuello",
     "difficulty": "dificil",
-    "q": "¿Qué músculos infrahioideos reciben inervación de la raíz inferior del asa cervical?",
+    "q": "¿Qué músculos infrahioideos reciben inervación del asa cervical?",
     "a": [
       [
         "Esternohioideo",
@@ -1713,7 +1724,7 @@
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Anterior Cervical Region. NCBI Bookshelf, NBK557475. https://www.ncbi.nlm.nih.gov/books/NBK557475/",
-    "q_en": "Which infrahyoid muscles receive innervation from the inferior root of the ansa cervicalis?",
+    "q_en": "Which infrahyoid muscles receive innervation from the ansa cervicalis?",
     "a_en": [
       "Sternohyoid",
       "Sternothyroid",
@@ -1848,7 +1859,8 @@
         "Presenta el diente o apófisis odontoides",
         40,
         [
-          "apófisis odontoides"
+          "apófisis odontoides",
+          "diente del axis"
         ]
       ],
       [
@@ -1871,7 +1883,8 @@
     ],
     "a_aliases_en": [
       [
-        "odontoid process"
+        "odontoid process",
+        "dens"
       ],
       [],
       []
