@@ -244,3 +244,7 @@ const mascotTurnObserver=setInterval(()=>{
   mascotLastTeam=currentTeam;mascotApplyTheme(currentTeam);mascotPlaySound(currentTeam);
  }
 },180);
+
+
+// Public API consumed by the Android home-screen controller.
+window.DentistasCharacterActions = { setup: showCharacterSetup };
