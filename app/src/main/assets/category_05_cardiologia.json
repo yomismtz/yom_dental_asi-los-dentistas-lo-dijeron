@@ -1,0 +1,1880 @@
+[
+  {
+    "id": "CAR-001",
+    "cat": "Cardiología",
+    "difficulty": "facil",
+    "q": "¿Qué información cardiovascular debe recabarse en la historia clínica odontológica?",
+    "a": [
+      [
+        "Diagnóstico cardiovascular previo",
+        34,
+        []
+      ],
+      [
+        "Medicamentos cardiovasculares actuales",
+        33,
+        []
+      ],
+      [
+        "Antecedentes de eventos cardiovasculares",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "Which cardiovascular information should be collected in the dental history?",
+    "a_en": [
+      "Previous cardiovascular diagnosis",
+      "Current cardiovascular medications",
+      "History of cardiovascular events"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-002",
+    "cat": "Cardiología",
+    "difficulty": "medio",
+    "q": "¿Qué datos ayudan a caracterizar la hipertensión arterial?",
+    "a": [
+      [
+        "Mediciones repetidas de presión arterial",
+        34,
+        []
+      ],
+      [
+        "Tratamiento antihipertensivo y adherencia",
+        33,
+        []
+      ],
+      [
+        "Antecedentes de daño a órgano blanco",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "Which data help characterize hypertension?",
+    "a_en": [
+      "Repeated blood pressure measurements",
+      "Antihypertensive treatment and adherence",
+      "History of target-organ damage"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-003",
+    "cat": "Cardiología",
+    "difficulty": "dificil",
+    "q": "¿Qué factores pueden elevar transitoriamente la presión arterial en consulta?",
+    "a": [
+      [
+        "Ansiedad o dolor",
+        34,
+        []
+      ],
+      [
+        "Cafeína o nicotina recientes",
+        33,
+        []
+      ],
+      [
+        "Actividad física inmediatamente previa",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "Which factors may transiently raise blood pressure during a visit?",
+    "a_en": [
+      "Anxiety or pain",
+      "Recent caffeine or nicotine",
+      "Immediately preceding physical activity"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-004",
+    "cat": "Cardiología",
+    "difficulty": "facil",
+    "q": "¿Qué técnica mejora la precisión de la medición de presión arterial?",
+    "a": [
+      [
+        "Paciente sentado y en reposo",
+        34,
+        []
+      ],
+      [
+        "Brazo apoyado a nivel del corazón",
+        33,
+        []
+      ],
+      [
+        "Manguito de tamaño apropiado",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "Which technique improves blood pressure measurement accuracy?",
+    "a_en": [
+      "Patient seated and rested",
+      "Arm supported at heart level",
+      "Appropriately sized cuff"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-005",
+    "cat": "Cardiología",
+    "difficulty": "medio",
+    "q": "¿Qué manifestaciones pueden sugerir una crisis hipertensiva con daño agudo?",
+    "a": [
+      [
+        "Dolor torácico agudo",
+        34,
+        []
+      ],
+      [
+        "Déficit neurológico nuevo",
+        33,
+        []
+      ],
+      [
+        "Disnea intensa o edema pulmonar",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "Which findings may suggest a hypertensive crisis with acute injury?",
+    "a_en": [
+      "Acute chest pain",
+      "New neurological deficit",
+      "Severe dyspnea or pulmonary edema"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-006",
+    "cat": "Cardiología",
+    "difficulty": "dificil",
+    "q": "¿Qué caracteriza a la angina estable?",
+    "a": [
+      [
+        "Molestia torácica desencadenada por esfuerzo o estrés",
+        34,
+        []
+      ],
+      [
+        "Patrón relativamente predecible",
+        33,
+        []
+      ],
+      [
+        "Alivio habitual con reposo o medicación prescrita",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "What characterizes stable angina?",
+    "a_en": [
+      "Chest discomfort triggered by exertion or stress",
+      "Relatively predictable pattern",
+      "Usual relief with rest or prescribed medication"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-007",
+    "cat": "Cardiología",
+    "difficulty": "facil",
+    "q": "¿Qué hallazgos hacen sospechar un síndrome coronario agudo?",
+    "a": [
+      [
+        "Dolor o presión torácica nueva o en reposo",
+        34,
+        []
+      ],
+      [
+        "Disnea o diaforesis asociadas",
+        33,
+        []
+      ],
+      [
+        "Síntomas persistentes o progresivos",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "Which findings raise suspicion of acute coronary syndrome?",
+    "a_en": [
+      "New chest pain or pressure at rest",
+      "Associated dyspnea or diaphoresis",
+      "Persistent or worsening symptoms"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-008",
+    "cat": "Cardiología",
+    "difficulty": "medio",
+    "q": "¿Qué debe hacer el equipo dental ante dolor torácico sugestivo de evento coronario agudo?",
+    "a": [
+      [
+        "Suspender el procedimiento",
+        34,
+        []
+      ],
+      [
+        "Activar el sistema de emergencias médicas",
+        33,
+        []
+      ],
+      [
+        "Vigilar estado clínico y seguir protocolo de soporte vital",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "What should the dental team do for chest pain suggestive of an acute coronary event?",
+    "a_en": [
+      "Stop the procedure",
+      "Activate emergency medical services",
+      "Monitor clinical status and follow the life-support protocol"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-009",
+    "cat": "Cardiología",
+    "difficulty": "dificil",
+    "q": "¿Qué antecedentes son relevantes tras un infarto de miocardio?",
+    "a": [
+      [
+        "Fecha del evento",
+        34,
+        []
+      ],
+      [
+        "Complicaciones y evolución",
+        33,
+        []
+      ],
+      [
+        "Tratamiento actual y seguimiento cardiológico",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "Which history is relevant after myocardial infarction?",
+    "a_en": [
+      "Date of the event",
+      "Complications and course",
+      "Current treatment and cardiology follow-up"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-010",
+    "cat": "Cardiología",
+    "difficulty": "facil",
+    "q": "¿Qué condiciones deben considerarse antes de una atención electiva tras un evento coronario?",
+    "a": [
+      [
+        "Estabilidad clínica actual",
+        34,
+        []
+      ],
+      [
+        "Recomendaciones del equipo tratante",
+        33,
+        []
+      ],
+      [
+        "Urgencia y riesgo del procedimiento dental",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "Which conditions should be considered before elective care after a coronary event?",
+    "a_en": [
+      "Current clinical stability",
+      "Recommendations from the treating team",
+      "Urgency and risk of the dental procedure"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-011",
+    "cat": "Cardiología",
+    "difficulty": "medio",
+    "q": "¿Qué síntomas pueden indicar insuficiencia cardiaca descompensada?",
+    "a": [
+      [
+        "Disnea en reposo o progresiva",
+        34,
+        []
+      ],
+      [
+        "Ortopnea o disnea paroxística nocturna",
+        33,
+        []
+      ],
+      [
+        "Edema periférico de aparición o aumento reciente",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "Which symptoms may indicate decompensated heart failure?",
+    "a_en": [
+      "Dyspnea at rest or worsening dyspnea",
+      "Orthopnea or paroxysmal nocturnal dyspnea",
+      "New or worsening peripheral edema"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-012",
+    "cat": "Cardiología",
+    "difficulty": "dificil",
+    "q": "¿Qué consideraciones posturales pueden beneficiar a algunos pacientes con insuficiencia cardiaca?",
+    "a": [
+      [
+        "Evitar el decúbito plano si provoca disnea",
+        34,
+        []
+      ],
+      [
+        "Usar posición semisentada según tolerancia",
+        33,
+        []
+      ],
+      [
+        "Vigilar síntomas durante la consulta",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "Which positioning considerations may benefit some patients with heart failure?",
+    "a_en": [
+      "Avoiding a flat supine position if it causes dyspnea",
+      "Using a semi-upright position as tolerated",
+      "Monitoring symptoms during the visit"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-013",
+    "cat": "Cardiología",
+    "difficulty": "facil",
+    "q": "¿Qué alteraciones del ritmo pueden aparecer en la historia cardiovascular?",
+    "a": [
+      [
+        "Fibrilación auricular",
+        34,
+        []
+      ],
+      [
+        "Taquicardias supraventriculares",
+        33,
+        []
+      ],
+      [
+        "Bradicardias clínicamente significativas",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "Which rhythm disorders may appear in cardiovascular history?",
+    "a_en": [
+      "Atrial fibrillation",
+      "Supraventricular tachycardias",
+      "Clinically significant bradycardias"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-014",
+    "cat": "Cardiología",
+    "difficulty": "medio",
+    "q": "¿Qué síntomas pueden acompañar una arritmia significativa?",
+    "a": [
+      [
+        "Palpitaciones",
+        34,
+        []
+      ],
+      [
+        "Síncope o presíncope",
+        33,
+        []
+      ],
+      [
+        "Disnea o dolor torácico",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "Which symptoms may accompany a significant arrhythmia?",
+    "a_en": [
+      "Palpitations",
+      "Syncope or presyncope",
+      "Dyspnea or chest pain"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-015",
+    "cat": "Cardiología",
+    "difficulty": "dificil",
+    "q": "¿Qué información es importante en pacientes con fibrilación auricular?",
+    "a": [
+      [
+        "Control de frecuencia o ritmo",
+        34,
+        []
+      ],
+      [
+        "Antecedentes de embolia o accidente cerebrovascular",
+        33,
+        []
+      ],
+      [
+        "Uso de anticoagulantes",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "Which information is important in patients with atrial fibrillation?",
+    "a_en": [
+      "Rate or rhythm control",
+      "History of embolism or stroke",
+      "Use of anticoagulants"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-016",
+    "cat": "Cardiología",
+    "difficulty": "facil",
+    "q": "¿Qué fármacos pueden formar parte del tratamiento cardiovascular?",
+    "a": [
+      [
+        "Antihipertensivos",
+        25,
+        []
+      ],
+      [
+        "Antiagregantes plaquetarios",
+        25,
+        []
+      ],
+      [
+        "Anticoagulantes",
+        25,
+        []
+      ],
+      [
+        "Antiarrítmicos",
+        25,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "Which drugs may be part of cardiovascular treatment?",
+    "a_en": [
+      "Antihypertensives",
+      "Antiplatelet agents",
+      "Anticoagulants",
+      "Antiarrhythmics"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-017",
+    "cat": "Cardiología",
+    "difficulty": "medio",
+    "q": "¿Qué debe revisarse en un paciente que toma warfarina?",
+    "a": [
+      [
+        "Indicación y dosis prescrita",
+        34,
+        []
+      ],
+      [
+        "Último INR disponible y estabilidad",
+        33,
+        []
+      ],
+      [
+        "Interacciones y coordinación con el prescriptor",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "What should be reviewed in a patient taking warfarin?",
+    "a_en": [
+      "Indication and prescribed dose",
+      "Most recent available INR and stability",
+      "Interactions and coordination with the prescriber"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-018",
+    "cat": "Cardiología",
+    "difficulty": "dificil",
+    "q": "¿Qué principio guía el manejo dental de anticoagulantes orales directos?",
+    "a": [
+      [
+        "Valorar riesgo hemorrágico del procedimiento",
+        34,
+        []
+      ],
+      [
+        "Considerar función renal y esquema farmacológico",
+        33,
+        []
+      ],
+      [
+        "No suspender por cuenta propia el fármaco",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "Which principle guides dental management of direct oral anticoagulants?",
+    "a_en": [
+      "Assess procedural bleeding risk",
+      "Consider renal function and medication schedule",
+      "Do not stop the medication independently"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-019",
+    "cat": "Cardiología",
+    "difficulty": "facil",
+    "q": "¿Qué medidas locales ayudan a controlar el sangrado odontológico?",
+    "a": [
+      [
+        "Compresión directa",
+        25,
+        []
+      ],
+      [
+        "Sutura cuando está indicada",
+        25,
+        []
+      ],
+      [
+        "Agentes hemostáticos locales",
+        25,
+        []
+      ],
+      [
+        "Instrucciones postoperatorias claras",
+        25,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "Which local measures help control dental bleeding?",
+    "a_en": [
+      "Direct pressure",
+      "Suturing when indicated",
+      "Local hemostatic agents",
+      "Clear postoperative instructions"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-020",
+    "cat": "Cardiología",
+    "difficulty": "medio",
+    "q": "¿Qué diferencia a los antiagregantes de los anticoagulantes?",
+    "a": [
+      [
+        "Los antiagregantes interfieren con la función plaquetaria",
+        34,
+        []
+      ],
+      [
+        "Los anticoagulantes actúan sobre la cascada de coagulación",
+        33,
+        []
+      ],
+      [
+        "Ambos pueden aumentar el sangrado",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "How do antiplatelet agents differ from anticoagulants?",
+    "a_en": [
+      "Antiplatelet agents interfere with platelet function",
+      "Anticoagulants act on the coagulation cascade",
+      "Both may increase bleeding"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-021",
+    "cat": "Cardiología",
+    "difficulty": "dificil",
+    "q": "¿Qué es la endocarditis infecciosa?",
+    "a": [
+      [
+        "Infección del endocardio, con frecuencia valvular",
+        34,
+        []
+      ],
+      [
+        "Puede asociarse a bacteriemia",
+        33,
+        []
+      ],
+      [
+        "Puede producir complicaciones sistémicas graves",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "What is infective endocarditis?",
+    "a_en": [
+      "Infection of the endocardium, often involving valves",
+      "It may be associated with bacteremia",
+      "It can cause serious systemic complications"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-022",
+    "cat": "Cardiología",
+    "difficulty": "facil",
+    "q": "¿En qué pacientes se considera profilaxis antibiótica para endocarditis antes de ciertos procedimientos dentales?",
+    "a": [
+      [
+        "Portadores de válvula cardiaca protésica o material protésico de reparación valvular",
+        25,
+        []
+      ],
+      [
+        "Antecedente de endocarditis infecciosa",
+        25,
+        []
+      ],
+      [
+        "Ciertas cardiopatías congénitas de alto riesgo",
+        25,
+        []
+      ],
+      [
+        "Trasplante cardiaco con valvulopatía estructural, según guía vigente",
+        25,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "For which patients is infective endocarditis antibiotic prophylaxis considered before certain dental procedures?",
+    "a_en": [
+      "Patients with prosthetic heart valves or prosthetic material used for valve repair",
+      "Previous infective endocarditis",
+      "Selected high-risk congenital heart conditions",
+      "Heart transplant with structural valve disease, according to current guidance"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-023",
+    "cat": "Cardiología",
+    "difficulty": "medio",
+    "q": "¿Qué procedimientos dentales suelen activar la consideración de profilaxis en pacientes de alto riesgo?",
+    "a": [
+      [
+        "Manipulación de tejido gingival",
+        34,
+        []
+      ],
+      [
+        "Procedimientos en región periapical",
+        33,
+        []
+      ],
+      [
+        "Perforación de mucosa oral",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "Which dental procedures generally trigger consideration of prophylaxis in high-risk patients?",
+    "a_en": [
+      "Manipulation of gingival tissue",
+      "Procedures in the periapical region",
+      "Perforation of oral mucosa"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-024",
+    "cat": "Cardiología",
+    "difficulty": "dificil",
+    "q": "¿Qué procedimientos suelen quedar fuera de la profilaxis de endocarditis?",
+    "a": [
+      [
+        "Radiografías dentales",
+        34,
+        []
+      ],
+      [
+        "Anestesia rutinaria a través de tejido no infectado",
+        33,
+        []
+      ],
+      [
+        "Ajuste de aparatos removibles u ortodóncicos",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "Which procedures are generally excluded from infective endocarditis prophylaxis?",
+    "a_en": [
+      "Dental radiographs",
+      "Routine anesthesia through noninfected tissue",
+      "Adjustment of removable or orthodontic appliances"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-025",
+    "cat": "Cardiología",
+    "difficulty": "facil",
+    "q": "¿Qué objetivo tiene la profilaxis de endocarditis cuando está indicada?",
+    "a": [
+      [
+        "Reducir el riesgo de endocarditis en pacientes seleccionados",
+        34,
+        []
+      ],
+      [
+        "Cubrir procedimientos con riesgo de bacteriemia relevante",
+        33,
+        []
+      ],
+      [
+        "Aplicarse según guías vigentes y antecedentes confirmados",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "What is the purpose of infective endocarditis prophylaxis when indicated?",
+    "a_en": [
+      "Reduce endocarditis risk in selected patients",
+      "Cover procedures with relevant bacteremia risk",
+      "Be applied according to current guidelines and confirmed history"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-026",
+    "cat": "Cardiología",
+    "difficulty": "medio",
+    "q": "¿Qué dispositivos cardiacos implantables deben identificarse en la historia?",
+    "a": [
+      [
+        "Marcapasos",
+        34,
+        []
+      ],
+      [
+        "Desfibriladores automáticos implantables",
+        33,
+        []
+      ],
+      [
+        "Dispositivos de resincronización cardiaca",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "Which implanted cardiac devices should be identified in the history?",
+    "a_en": [
+      "Pacemakers",
+      "Implantable cardioverter-defibrillators",
+      "Cardiac resynchronization devices"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-027",
+    "cat": "Cardiología",
+    "difficulty": "dificil",
+    "q": "¿Qué precauciones se consideran con dispositivos cardiacos y equipos odontológicos?",
+    "a": [
+      [
+        "Identificar tipo de dispositivo y dependencia del paciente",
+        34,
+        []
+      ],
+      [
+        "Consultar recomendaciones específicas del fabricante y equipo tratante",
+        33,
+        []
+      ],
+      [
+        "Evitar asumir que todos los equipos eléctricos están contraindicados",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "Which precautions are considered with cardiac devices and dental equipment?",
+    "a_en": [
+      "Identify device type and patient dependence",
+      "Consult device-specific and treating-team recommendations",
+      "Avoid assuming all electrical equipment is contraindicated"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-028",
+    "cat": "Cardiología",
+    "difficulty": "facil",
+    "q": "¿Qué caracteriza a una cardiopatía valvular?",
+    "a": [
+      [
+        "Estenosis o insuficiencia de una válvula",
+        34,
+        []
+      ],
+      [
+        "Puede alterar el flujo intracardiaco",
+        33,
+        []
+      ],
+      [
+        "Su gravedad y repercusión varían entre pacientes",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "What characterizes valvular heart disease?",
+    "a_en": [
+      "Valve stenosis or regurgitation",
+      "It may alter intracardiac blood flow",
+      "Severity and impact vary among patients"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-029",
+    "cat": "Cardiología",
+    "difficulty": "medio",
+    "q": "¿Qué aspectos importan en pacientes con prótesis valvular?",
+    "a": [
+      [
+        "Tipo y fecha de colocación",
+        34,
+        []
+      ],
+      [
+        "Anticoagulación prescrita",
+        33,
+        []
+      ],
+      [
+        "Antecedentes de endocarditis y seguimiento",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "Which aspects matter in patients with a prosthetic valve?",
+    "a_en": [
+      "Type and date of placement",
+      "Prescribed anticoagulation",
+      "History of endocarditis and follow-up"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-030",
+    "cat": "Cardiología",
+    "difficulty": "dificil",
+    "q": "¿Qué datos deben conocerse en una cardiopatía congénita?",
+    "a": [
+      [
+        "Diagnóstico anatómico específico",
+        34,
+        []
+      ],
+      [
+        "Corrección quirúrgica o paliativa previa",
+        33,
+        []
+      ],
+      [
+        "Lesiones residuales y estado funcional",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "Which details should be known in congenital heart disease?",
+    "a_en": [
+      "Specific anatomical diagnosis",
+      "Previous surgical or palliative repair",
+      "Residual lesions and functional status"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-031",
+    "cat": "Cardiología",
+    "difficulty": "facil",
+    "q": "¿Qué manifestaciones pueden asociarse a enfermedad vascular periférica?",
+    "a": [
+      [
+        "Claudicación al caminar",
+        34,
+        []
+      ],
+      [
+        "Disminución de pulsos periféricos",
+        33,
+        []
+      ],
+      [
+        "Antecedentes de enfermedad aterosclerótica",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "Which findings may be associated with peripheral arterial disease?",
+    "a_en": [
+      "Exertional claudication",
+      "Reduced peripheral pulses",
+      "History of atherosclerotic disease"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-032",
+    "cat": "Cardiología",
+    "difficulty": "medio",
+    "q": "¿Qué relación existe entre enfermedad cardiovascular y diabetes?",
+    "a": [
+      [
+        "La diabetes aumenta el riesgo cardiovascular",
+        34,
+        []
+      ],
+      [
+        "Pueden coexistir hipertensión y dislipidemia",
+        33,
+        []
+      ],
+      [
+        "La evaluación debe considerar riesgo global",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "What relationship exists between cardiovascular disease and diabetes?",
+    "a_en": [
+      "Diabetes increases cardiovascular risk",
+      "Hypertension and dyslipidemia may coexist",
+      "Assessment should consider overall risk"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-033",
+    "cat": "Cardiología",
+    "difficulty": "dificil",
+    "q": "¿Qué factores modificables aumentan el riesgo cardiovascular?",
+    "a": [
+      [
+        "Tabaquismo",
+        25,
+        []
+      ],
+      [
+        "Hipertensión no controlada",
+        25,
+        []
+      ],
+      [
+        "Dislipidemia",
+        25,
+        []
+      ],
+      [
+        "Sedentarismo y dieta no saludable",
+        25,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "Which modifiable factors increase cardiovascular risk?",
+    "a_en": [
+      "Smoking",
+      "Uncontrolled hypertension",
+      "Dyslipidemia",
+      "Physical inactivity and unhealthy diet"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-034",
+    "cat": "Cardiología",
+    "difficulty": "facil",
+    "q": "¿Qué síntomas pueden sugerir un accidente cerebrovascular?",
+    "a": [
+      [
+        "Debilidad facial o de una extremidad de inicio súbito",
+        34,
+        []
+      ],
+      [
+        "Alteración súbita del habla",
+        33,
+        []
+      ],
+      [
+        "Pérdida súbita de visión o equilibrio",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "Which symptoms may suggest a stroke?",
+    "a_en": [
+      "Sudden facial or limb weakness",
+      "Sudden speech disturbance",
+      "Sudden loss of vision or balance"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-035",
+    "cat": "Cardiología",
+    "difficulty": "medio",
+    "q": "¿Qué debe hacerse ante sospecha de accidente cerebrovascular en consulta?",
+    "a": [
+      [
+        "Activar emergencias inmediatamente",
+        34,
+        []
+      ],
+      [
+        "Registrar la hora de inicio o última vez visto bien",
+        33,
+        []
+      ],
+      [
+        "No retrasar el traslado para completar atención dental",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "What should be done if stroke is suspected during a visit?",
+    "a_en": [
+      "Activate emergency services immediately",
+      "Record symptom onset or last-known-well time",
+      "Do not delay transfer to complete dental care"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-036",
+    "cat": "Cardiología",
+    "difficulty": "dificil",
+    "q": "¿Qué puede desencadenar un síncope vasovagal en el consultorio?",
+    "a": [
+      [
+        "Ansiedad o miedo",
+        34,
+        []
+      ],
+      [
+        "Dolor o estímulos desagradables",
+        33,
+        []
+      ],
+      [
+        "Permanecer de pie o cambios posturales",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "What may trigger vasovagal syncope in the dental office?",
+    "a_en": [
+      "Anxiety or fear",
+      "Pain or unpleasant stimuli",
+      "Standing or postural changes"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-037",
+    "cat": "Cardiología",
+    "difficulty": "facil",
+    "q": "¿Qué signos pueden preceder a un síncope vasovagal?",
+    "a": [
+      [
+        "Náusea y sudoración",
+        34,
+        []
+      ],
+      [
+        "Palidez y sensación de calor",
+        33,
+        []
+      ],
+      [
+        "Mareo o visión en túnel",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "Which signs may precede vasovagal syncope?",
+    "a_en": [
+      "Nausea and sweating",
+      "Pallor and feeling warm",
+      "Dizziness or tunnel vision"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-038",
+    "cat": "Cardiología",
+    "difficulty": "medio",
+    "q": "¿Qué medidas iniciales se consideran ante un síncope?",
+    "a": [
+      [
+        "Interrumpir el tratamiento y evaluar respuesta",
+        34,
+        []
+      ],
+      [
+        "Colocar al paciente en posición supina si es apropiado",
+        33,
+        []
+      ],
+      [
+        "Valorar vía aérea, respiración y circulación",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "Which initial measures are considered for syncope?",
+    "a_en": [
+      "Stop treatment and assess responsiveness",
+      "Place the patient supine if appropriate",
+      "Assess airway, breathing, and circulation"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-039",
+    "cat": "Cardiología",
+    "difficulty": "dificil",
+    "q": "¿Qué datos ayudan a diferenciar síncope de paro cardiaco?",
+    "a": [
+      [
+        "Presencia de respiración normal",
+        34,
+        []
+      ],
+      [
+        "Respuesta a estímulos",
+        33,
+        []
+      ],
+      [
+        "Pulso y signos de circulación",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "Which findings help distinguish syncope from cardiac arrest?",
+    "a_en": [
+      "Presence of normal breathing",
+      "Response to stimuli",
+      "Pulse and signs of circulation"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-040",
+    "cat": "Cardiología",
+    "difficulty": "facil",
+    "q": "¿Qué debe conocer el equipo dental sobre soporte vital básico?",
+    "a": [
+      [
+        "Reconocimiento de paro cardiaco",
+        34,
+        []
+      ],
+      [
+        "Activación del sistema de emergencias",
+        33,
+        []
+      ],
+      [
+        "RCP de alta calidad y uso de DEA",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "What should the dental team know about basic life support?",
+    "a_en": [
+      "Recognition of cardiac arrest",
+      "Activation of emergency response",
+      "High-quality CPR and AED use"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-041",
+    "cat": "Cardiología",
+    "difficulty": "medio",
+    "q": "¿Qué características definen una RCP de alta calidad en adultos?",
+    "a": [
+      [
+        "Compresiones a ritmo y profundidad recomendados",
+        34,
+        []
+      ],
+      [
+        "Permitir retroceso completo del tórax",
+        33,
+        []
+      ],
+      [
+        "Minimizar interrupciones",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "Which features define high-quality adult CPR?",
+    "a_en": [
+      "Compressions at recommended rate and depth",
+      "Allow full chest recoil",
+      "Minimize interruptions"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-042",
+    "cat": "Cardiología",
+    "difficulty": "dificil",
+    "q": "¿Qué función tiene el desfibrilador externo automático?",
+    "a": [
+      [
+        "Analizar el ritmo cardiaco",
+        34,
+        []
+      ],
+      [
+        "Indicar si se recomienda una descarga",
+        33,
+        []
+      ],
+      [
+        "Guiar al reanimador mediante instrucciones",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "What is the function of an automated external defibrillator?",
+    "a_en": [
+      "Analyze the cardiac rhythm",
+      "Advise whether a shock is recommended",
+      "Guide the rescuer with prompts"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-043",
+    "cat": "Cardiología",
+    "difficulty": "facil",
+    "q": "¿Qué consideraciones se aplican al uso de vasoconstrictores en pacientes cardiovasculares?",
+    "a": [
+      [
+        "Valorar estabilidad y diagnóstico cardiovascular",
+        34,
+        []
+      ],
+      [
+        "Usar la menor dosis eficaz cuando esté indicada",
+        33,
+        []
+      ],
+      [
+        "Aspirar y administrar lentamente según técnica",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "What considerations apply to vasoconstrictors in cardiovascular patients?",
+    "a_en": [
+      "Assess cardiovascular diagnosis and stability",
+      "Use the lowest effective dose when indicated",
+      "Aspirate and inject slowly according to technique"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-044",
+    "cat": "Cardiología",
+    "difficulty": "medio",
+    "q": "¿Qué factores influyen en la respuesta cardiovascular a la epinefrina?",
+    "a": [
+      [
+        "Dosis total administrada",
+        34,
+        []
+      ],
+      [
+        "Inyección intravascular accidental",
+        33,
+        []
+      ],
+      [
+        "Ansiedad y liberación endógena de catecolaminas",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "Which factors influence the cardiovascular response to epinephrine?",
+    "a_en": [
+      "Total administered dose",
+      "Accidental intravascular injection",
+      "Anxiety and endogenous catecholamine release"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-045",
+    "cat": "Cardiología",
+    "difficulty": "dificil",
+    "q": "¿Qué medicamentos pueden interactuar con vasoconstrictores?",
+    "a": [
+      [
+        "Algunos betabloqueadores no selectivos",
+        34,
+        []
+      ],
+      [
+        "Antidepresivos tricíclicos",
+        33,
+        []
+      ],
+      [
+        "Ciertos estimulantes o simpaticomiméticos",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "Which medications may interact with vasoconstrictors?",
+    "a_en": [
+      "Some nonselective beta-blockers",
+      "Tricyclic antidepressants",
+      "Certain stimulants or sympathomimetics"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-046",
+    "cat": "Cardiología",
+    "difficulty": "facil",
+    "q": "¿Qué información debe verificarse en pacientes que toman antihipertensivos?",
+    "a": [
+      [
+        "Nombre y dosis de los fármacos",
+        34,
+        []
+      ],
+      [
+        "Efectos adversos como hipotensión ortostática",
+        33,
+        []
+      ],
+      [
+        "Adherencia y control reciente",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "What information should be verified in patients taking antihypertensives?",
+    "a_en": [
+      "Medication names and doses",
+      "Adverse effects such as orthostatic hypotension",
+      "Adherence and recent control"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-047",
+    "cat": "Cardiología",
+    "difficulty": "medio",
+    "q": "¿Qué efectos orales pueden asociarse a algunos medicamentos cardiovasculares?",
+    "a": [
+      [
+        "Xerostomía",
+        34,
+        []
+      ],
+      [
+        "Hiperplasia gingival asociada a ciertos fármacos",
+        33,
+        []
+      ],
+      [
+        "Alteración del gusto",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "Which oral effects may be associated with some cardiovascular medications?",
+    "a_en": [
+      "Xerostomia",
+      "Gingival overgrowth associated with certain drugs",
+      "Taste alteration"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-048",
+    "cat": "Cardiología",
+    "difficulty": "dificil",
+    "q": "¿Qué datos apoyan una valoración de riesgo cardiovascular integral?",
+    "a": [
+      [
+        "Presión arterial y perfil lipídico",
+        34,
+        []
+      ],
+      [
+        "Tabaquismo y diabetes",
+        33,
+        []
+      ],
+      [
+        "Antecedentes familiares y personales",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "Which data support comprehensive cardiovascular risk assessment?",
+    "a_en": [
+      "Blood pressure and lipid profile",
+      "Smoking and diabetes",
+      "Family and personal history"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-049",
+    "cat": "Cardiología",
+    "difficulty": "facil",
+    "q": "¿Qué debe hacerse si un paciente presenta disnea aguda durante el tratamiento?",
+    "a": [
+      [
+        "Suspender el procedimiento",
+        34,
+        []
+      ],
+      [
+        "Evaluar respiración y estado circulatorio",
+        33,
+        []
+      ],
+      [
+        "Activar emergencias si hay gravedad o persistencia",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "What should be done if a patient develops acute dyspnea during treatment?",
+    "a_en": [
+      "Stop the procedure",
+      "Assess breathing and circulatory status",
+      "Activate emergency services if severe or persistent"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-050",
+    "cat": "Cardiología",
+    "difficulty": "medio",
+    "q": "¿Qué principio debe guiar la atención odontológica de pacientes con cardiopatía estable?",
+    "a": [
+      [
+        "Plan individual basado en diagnóstico y capacidad funcional",
+        34,
+        []
+      ],
+      [
+        "Reducción de estrés y control adecuado del dolor",
+        33,
+        []
+      ],
+      [
+        "Comunicación con el equipo médico cuando sea necesario",
+        33,
+        []
+      ]
+    ],
+    "source": "Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. Circulation. 2021; ADA. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures (current guidance); AHA/ACC clinical practice guidelines for cardiovascular evaluation and management; American Heart Association CPR and ECC Guidelines (current edition). Question-level source verification pending.",
+    "q_en": "Which principle should guide dental care for patients with stable heart disease?",
+    "a_en": [
+      "Individualized planning based on diagnosis and functional capacity",
+      "Stress reduction and adequate pain control",
+      "Communication with the medical team when needed"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  }
+]
