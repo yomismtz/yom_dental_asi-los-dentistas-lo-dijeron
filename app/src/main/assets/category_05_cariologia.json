@@ -6,27 +6,27 @@
     "q": "¿Qué estudia la cariología?",
     "a": [
       [
-        "Proceso salud-enfermedad de caries",
-        34,
+        "Estudio de la caries dental y sus determinantes",
+        40,
         []
       ],
       [
-        "Factores biológicos, conductuales y sociales",
-        33,
+        "Prevención y control de las lesiones cariosas",
+        35,
         []
       ],
       [
-        "Prevención, detección y manejo",
-        33,
+        "Diagnóstico, actividad y manejo clínico",
+        25,
         []
       ]
     ],
     "source": "Fejerskov O, Nyvad B, Kidd E, eds. Dental Caries: The Disease and Its Clinical Management. 3rd ed. Wiley-Blackwell; 2015.",
     "q_en": "What does cariology study?",
     "a_en": [
-      "Caries health-disease process",
-      "Biological, behavioral, and social factors",
-      "Prevention, detection, and management"
+      "Study of dental caries and its determinants",
+      "Prevention and control of carious lesions",
+      "Diagnosis, activity, and clinical management"
     ],
     "a_aliases_en": [
       [],
@@ -43,27 +43,27 @@
     "q": "¿Cómo se define la caries dental?",
     "a": [
       [
-        "Proceso salud-enfermedad de caries",
-        34,
+        "Enfermedad dinámica, multifactorial y mediada por biopelícula",
+        40,
         []
       ],
       [
-        "Factores biológicos, conductuales y sociales",
-        33,
+        "Desequilibrio entre desmineralización y remineralización",
+        35,
         []
       ],
       [
-        "Prevención, detección y manejo",
-        33,
+        "Proceso influido por dieta, huésped y ambiente",
+        25,
         []
       ]
     ],
     "source": "WHO. Global Oral Health Status Report. 2022.",
     "q_en": "How is dental caries defined?",
     "a_en": [
-      "Caries health-disease process",
-      "Biological, behavioral, and social factors",
-      "Prevention, detection, and management"
+      "A dynamic, multifactorial, biofilm-mediated disease",
+      "An imbalance between demineralization and remineralization",
+      "A process influenced by diet, host, and environment"
     ],
     "a_aliases_en": [
       [],
@@ -80,27 +80,27 @@
     "q": "¿Qué factores intervienen en el proceso de caries?",
     "a": [
       [
-        "Proceso salud-enfermedad de caries",
-        34,
+        "Biopelícula, azúcares fermentables y huésped susceptible",
+        40,
         []
       ],
       [
-        "Factores biológicos, conductuales y sociales",
-        33,
+        "Tiempo y frecuencia de exposiciones ácidas",
+        35,
         []
       ],
       [
-        "Prevención, detección y manejo",
-        33,
+        "Factores sociales, conductuales y protectores",
+        25,
         []
       ]
     ],
     "source": "ICDAS Foundation. International Caries Detection and Assessment System: criteria and clinical guide.",
     "q_en": "Which factors contribute to the caries process?",
     "a_en": [
-      "Caries health-disease process",
-      "Biological, behavioral, and social factors",
-      "Prevention, detection, and management"
+      "Biofilm, fermentable sugars, and a susceptible host",
+      "Time and frequency of acid challenges",
+      "Social, behavioral, and protective factors"
     ],
     "a_aliases_en": [
       [],
@@ -117,27 +117,27 @@
     "q": "¿Qué papel tiene la biopelícula dental?",
     "a": [
       [
-        "Biopelícula dental",
-        34,
+        "Organiza comunidades microbianas adheridas a la superficie dental",
+        40,
         []
       ],
       [
-        "Azúcares fermentables frecuentes",
-        33,
+        "Metaboliza carbohidratos y produce ácidos",
+        35,
         []
       ],
       [
-        "Susceptibilidad del huésped y tiempo",
-        33,
+        "Modifica el ambiente local y el equilibrio mineral",
+        25,
         []
       ]
     ],
     "source": "AAPD. Caries-risk Assessment and Management for Infants, Children, and Adolescents. Latest revision.",
     "q_en": "What role does dental biofilm play?",
     "a_en": [
-      "Dental biofilm",
-      "Frequent fermentable sugars",
-      "Host susceptibility and time"
+      "Organizes microbial communities attached to tooth surfaces",
+      "Metabolizes carbohydrates and produces acids",
+      "Changes the local environment and mineral balance"
     ],
     "a_aliases_en": [
       [],
@@ -154,27 +154,27 @@
     "q": "¿Qué caracteriza a una biopelícula cariogénica?",
     "a": [
       [
-        "Biopelícula dental",
-        34,
+        "Microbiota acidogénica y acidúrica enriquecida",
+        40,
         []
       ],
       [
-        "Azúcares fermentables frecuentes",
-        33,
+        "Producción repetida de ácidos tras consumir azúcares",
+        35,
         []
       ],
       [
-        "Susceptibilidad del huésped y tiempo",
-        33,
+        "Disminución sostenida del pH y selección ecológica",
+        25,
         []
       ]
     ],
     "source": "ADA. Evidence-based clinical practice guidelines on nonrestorative treatments for carious lesions. JADA. 2018;149(10):837-849.e19.",
     "q_en": "What characterizes cariogenic biofilm?",
     "a_en": [
-      "Dental biofilm",
-      "Frequent fermentable sugars",
-      "Host susceptibility and time"
+      "Enrichment of acidogenic and aciduric microbiota",
+      "Repeated acid production after sugar intake",
+      "Sustained pH reduction and ecological selection"
     ],
     "a_aliases_en": [
       [],
@@ -191,27 +191,27 @@
     "q": "¿Qué significa que una bacteria sea acidogénica?",
     "a": [
       [
-        "Biopelícula dental",
-        34,
+        "Capacidad de producir ácidos al fermentar carbohidratos",
+        40,
         []
       ],
       [
-        "Azúcares fermentables frecuentes",
-        33,
+        "Generación de lactato y otros ácidos orgánicos",
+        35,
         []
       ],
       [
-        "Susceptibilidad del huésped y tiempo",
-        33,
+        "Contribución a la caída del pH de la biopelícula",
+        25,
         []
       ]
     ],
     "source": "ADA. Evidence-based clinical practice guideline on pit-and-fissure sealants. JADA. 2016;147(8):631-645.",
     "q_en": "What does acidogenic mean?",
     "a_en": [
-      "Dental biofilm",
-      "Frequent fermentable sugars",
-      "Host susceptibility and time"
+      "Ability to produce acids by fermenting carbohydrates",
+      "Production of lactate and other organic acids",
+      "Contribution to biofilm pH decline"
     ],
     "a_aliases_en": [
       [],
@@ -228,27 +228,27 @@
     "q": "¿Qué significa que una bacteria sea acidúrica?",
     "a": [
       [
-        "Producción de ácidos",
-        34,
+        "Capacidad de sobrevivir y multiplicarse en pH bajo",
+        40,
         []
       ],
       [
-        "Tolerancia a pH bajo",
-        33,
+        "Tolerancia a ambientes ácidos repetidos",
+        35,
         []
       ],
       [
-        "Cambio ecológico por exposiciones repetidas",
-        33,
+        "Ventaja ecológica durante exposiciones frecuentes a azúcar",
+        25,
         []
       ]
     ],
     "source": "Fejerskov O, Nyvad B, Kidd E, eds. Dental Caries: The Disease and Its Clinical Management. 3rd ed. Wiley-Blackwell; 2015.",
     "q_en": "What does aciduric mean?",
     "a_en": [
-      "Acid production",
-      "Tolerance to low pH",
-      "Ecological shift from repeated exposures"
+      "Ability to survive and grow at low pH",
+      "Tolerance to repeated acidic conditions",
+      "Ecological advantage during frequent sugar exposures"
     ],
     "a_aliases_en": [
       [],
@@ -265,27 +265,27 @@
     "q": "¿Qué microorganismos se asocian con caries?",
     "a": [
       [
-        "Producción de ácidos",
-        34,
+        "Streptococcus mutans y otros estreptococos del grupo mutans",
+        40,
         []
       ],
       [
-        "Tolerancia a pH bajo",
-        33,
+        "Lactobacillus spp., asociados con progresión de lesiones",
+        35,
         []
       ],
       [
-        "Cambio ecológico por exposiciones repetidas",
-        33,
+        "Actinomyces spp., relacionados especialmente con caries radicular",
+        25,
         []
       ]
     ],
     "source": "WHO. Global Oral Health Status Report. 2022.",
     "q_en": "Which microorganisms are associated with caries?",
     "a_en": [
-      "Acid production",
-      "Tolerance to low pH",
-      "Ecological shift from repeated exposures"
+      "Streptococcus mutans and other mutans-group streptococci",
+      "Lactobacillus spp., associated with lesion progression",
+      "Actinomyces spp., particularly associated with root caries"
     ],
     "a_aliases_en": [
       [],
@@ -302,27 +302,27 @@
     "q": "¿Cómo influyen los azúcares libres?",
     "a": [
       [
-        "Producción de ácidos",
-        34,
+        "Son fermentados por la biopelícula y generan ácidos",
+        40,
         []
       ],
       [
-        "Tolerancia a pH bajo",
-        33,
+        "La exposición frecuente favorece la desmineralización",
+        35,
         []
       ],
       [
-        "Cambio ecológico por exposiciones repetidas",
-        33,
+        "Su reducción disminuye el riesgo de caries",
+        25,
         []
       ]
     ],
     "source": "ICDAS Foundation. International Caries Detection and Assessment System: criteria and clinical guide.",
     "q_en": "How do free sugars influence caries?",
     "a_en": [
-      "Acid production",
-      "Tolerance to low pH",
-      "Ecological shift from repeated exposures"
+      "Are fermented by biofilm and generate acids",
+      "Frequent exposure favors demineralization",
+      "Reducing intake lowers caries risk"
     ],
     "a_aliases_en": [
       [],
@@ -339,27 +339,27 @@
     "q": "¿Por qué importa la frecuencia de consumo de azúcar?",
     "a": [
       [
-        "Caída y recuperación del pH",
-        34,
+        "Cada ingesta provoca una caída del pH de la biopelícula",
+        40,
         []
       ],
       [
-        "Balance mineral del esmalte",
-        33,
+        "Exposiciones repetidas reducen el tiempo de recuperación",
+        35,
         []
       ],
       [
-        "Efecto de exposiciones dietéticas",
-        33,
+        "La frecuencia puede ser tan importante como la cantidad",
+        25,
         []
       ]
     ],
     "source": "AAPD. Caries-risk Assessment and Management for Infants, Children, and Adolescents. Latest revision.",
     "q_en": "Why does sugar-consumption frequency matter?",
     "a_en": [
-      "pH drop and recovery",
-      "Enamel mineral balance",
-      "Effect of dietary exposures"
+      "Each intake causes a biofilm pH drop",
+      "Repeated exposures shorten recovery time",
+      "Frequency can be as important as quantity"
     ],
     "a_aliases_en": [
       [],
@@ -376,27 +376,27 @@
     "q": "¿Qué funciones protectoras tiene la saliva?",
     "a": [
       [
-        "Caída y recuperación del pH",
-        34,
+        "Amortigua ácidos mediante sistemas buffer",
+        40,
         []
       ],
       [
-        "Balance mineral del esmalte",
-        33,
+        "Aporta calcio, fosfato y fluoruro al medio oral",
+        35,
         []
       ],
       [
-        "Efecto de exposiciones dietéticas",
-        33,
+        "Favorece aclaramiento de azúcares y lubricación",
+        25,
         []
       ]
     ],
     "source": "ADA. Evidence-based clinical practice guidelines on nonrestorative treatments for carious lesions. JADA. 2018;149(10):837-849.e19.",
     "q_en": "What protective functions does saliva have?",
     "a_en": [
-      "pH drop and recovery",
-      "Enamel mineral balance",
-      "Effect of dietary exposures"
+      "Buffers acids through buffering systems",
+      "Provides calcium, phosphate, and fluoride to the oral environment",
+      "Promotes sugar clearance and lubrication"
     ],
     "a_aliases_en": [
       [],
@@ -413,27 +413,27 @@
     "q": "¿Qué factores reducen el flujo salival?",
     "a": [
       [
-        "Caída y recuperación del pH",
-        34,
+        "Fármacos con efecto anticolinérgico",
+        40,
         []
       ],
       [
-        "Balance mineral del esmalte",
-        33,
+        "Radioterapia de cabeza y cuello o enfermedades glandulares",
+        35,
         []
       ],
       [
-        "Efecto de exposiciones dietéticas",
-        33,
+        "Deshidratación y ciertas condiciones sistémicas",
+        25,
         []
       ]
     ],
     "source": "ADA. Evidence-based clinical practice guideline on pit-and-fissure sealants. JADA. 2016;147(8):631-645.",
     "q_en": "Which factors reduce salivary flow?",
     "a_en": [
-      "pH drop and recovery",
-      "Enamel mineral balance",
-      "Effect of dietary exposures"
+      "Medications with anticholinergic effects",
+      "Head and neck radiotherapy or salivary gland disorders",
+      "Dehydration and certain systemic conditions"
     ],
     "a_aliases_en": [
       [],
@@ -450,27 +450,27 @@
     "q": "¿Qué consecuencias tiene la hiposalivación?",
     "a": [
       [
-        "Capacidad amortiguadora",
-        34,
+        "Mayor riesgo de caries y erosión por menor protección salival",
+        40,
         []
       ],
       [
-        "Aclaramiento de azúcares y ácidos",
-        33,
+        "Dificultad para masticar, hablar y deglutir",
+        35,
         []
       ],
       [
-        "Aporte de calcio y fosfato",
-        33,
+        "Sensación de boca seca y mucosas vulnerables",
+        25,
         []
       ]
     ],
     "source": "Fejerskov O, Nyvad B, Kidd E, eds. Dental Caries: The Disease and Its Clinical Management. 3rd ed. Wiley-Blackwell; 2015.",
     "q_en": "What are the consequences of hyposalivation?",
     "a_en": [
-      "Buffering capacity",
-      "Clearance of sugars and acids",
-      "Supply of calcium and phosphate"
+      "Higher caries and erosion risk due to reduced salivary protection",
+      "Difficulty chewing, speaking, and swallowing",
+      "Dry-mouth sensation and vulnerable mucosa"
     ],
     "a_aliases_en": [
       [],
@@ -487,27 +487,27 @@
     "q": "¿Qué es la desmineralización?",
     "a": [
       [
-        "Capacidad amortiguadora",
-        34,
+        "Pérdida de minerales del tejido dental por acción de ácidos",
+        40,
         []
       ],
       [
-        "Aclaramiento de azúcares y ácidos",
-        33,
+        "Salida de calcio y fosfato desde el esmalte o dentina",
+        35,
         []
       ],
       [
-        "Aporte de calcio y fosfato",
-        33,
+        "Proceso que puede revertirse en etapas iniciales",
+        25,
         []
       ]
     ],
     "source": "WHO. Global Oral Health Status Report. 2022.",
     "q_en": "What is demineralization?",
     "a_en": [
-      "Buffering capacity",
-      "Clearance of sugars and acids",
-      "Supply of calcium and phosphate"
+      "Loss of minerals from dental tissue due to acids",
+      "Movement of calcium and phosphate out of enamel or dentin",
+      "A process that can be reversed in early stages"
     ],
     "a_aliases_en": [
       [],
@@ -524,27 +524,27 @@
     "q": "¿Qué es la remineralización?",
     "a": [
       [
-        "Capacidad amortiguadora",
-        34,
+        "Reposición de minerales en el tejido dental parcialmente desmineralizado",
+        40,
         []
       ],
       [
-        "Aclaramiento de azúcares y ácidos",
-        33,
+        "Proceso favorecido por saliva y fluoruro",
+        35,
         []
       ],
       [
-        "Aporte de calcio y fosfato",
-        33,
+        "Recuperación mineral sin reconstruir tejido cavitado",
+        25,
         []
       ]
     ],
     "source": "ICDAS Foundation. International Caries Detection and Assessment System: criteria and clinical guide.",
     "q_en": "What is remineralization?",
     "a_en": [
-      "Buffering capacity",
-      "Clearance of sugars and acids",
-      "Supply of calcium and phosphate"
+      "Replacement of minerals in partially demineralized dental tissue",
+      "A process promoted by saliva and fluoride",
+      "Mineral recovery without rebuilding cavitated tissue"
     ],
     "a_aliases_en": [
       [],
@@ -561,27 +561,27 @@
     "q": "¿Qué describe la curva de Stephan?",
     "a": [
       [
-        "Pérdida neta de mineral",
-        34,
+        "Descenso del pH tras exposición a carbohidratos fermentables",
+        40,
         []
       ],
       [
-        "Cambios visuales de esmalte",
-        33,
+        "Tiempo que tarda el pH en recuperarse",
+        35,
         []
       ],
       [
-        "Posibilidad de progresión o detención",
-        33,
+        "Relación entre metabolismo de biopelícula y ambiente ácido",
+        25,
         []
       ]
     ],
     "source": "AAPD. Caries-risk Assessment and Management for Infants, Children, and Adolescents. Latest revision.",
     "q_en": "What does the Stephan curve describe?",
     "a_en": [
-      "Net mineral loss",
-      "Visual enamel changes",
-      "Potential progression or arrest"
+      "pH decline after exposure to fermentable carbohydrates",
+      "Time required for pH to recover",
+      "Relationship between biofilm metabolism and acidic environment"
     ],
     "a_aliases_en": [
       [],
@@ -598,27 +598,27 @@
     "q": "¿Qué caracteriza una lesión no cavitada?",
     "a": [
       [
-        "Pérdida neta de mineral",
-        34,
+        "Pérdida mineral sin ruptura macroscópica de la superficie",
+        40,
         []
       ],
       [
-        "Cambios visuales de esmalte",
-        33,
+        "Puede presentarse como mancha blanca",
+        35,
         []
       ],
       [
-        "Posibilidad de progresión o detención",
-        33,
+        "Puede detenerse o remineralizarse con control de riesgo",
+        25,
         []
       ]
     ],
     "source": "ADA. Evidence-based clinical practice guidelines on nonrestorative treatments for carious lesions. JADA. 2018;149(10):837-849.e19.",
     "q_en": "What characterizes a noncavitated lesion?",
     "a_en": [
-      "Net mineral loss",
-      "Visual enamel changes",
-      "Potential progression or arrest"
+      "Mineral loss without macroscopic surface breakdown",
+      "May appear as a white-spot lesion",
+      "May arrest or remineralize with risk-factor control"
     ],
     "a_aliases_en": [
       [],
@@ -635,27 +635,27 @@
     "q": "¿Qué caracteriza una lesión cavitada?",
     "a": [
       [
-        "Pérdida neta de mineral",
-        34,
+        "Ruptura localizada de la superficie dental",
+        40,
         []
       ],
       [
-        "Cambios visuales de esmalte",
-        33,
+        "Pérdida de continuidad anatómica del esmalte o dentina",
+        35,
         []
       ],
       [
-        "Posibilidad de progresión o detención",
-        33,
+        "Puede dificultar el control de biopelícula en la cavidad",
+        25,
         []
       ]
     ],
     "source": "ADA. Evidence-based clinical practice guideline on pit-and-fissure sealants. JADA. 2016;147(8):631-645.",
     "q_en": "What characterizes a cavitated lesion?",
     "a_en": [
-      "Net mineral loss",
-      "Visual enamel changes",
-      "Potential progression or arrest"
+      "Localized breakdown of the tooth surface",
+      "Loss of anatomical continuity of enamel or dentin",
+      "May make biofilm control within the cavity difficult"
     ],
     "a_aliases_en": [
       [],
@@ -672,27 +672,27 @@
     "q": "¿Qué hallazgos sugieren actividad de caries?",
     "a": [
       [
-        "Códigos visuales estandarizados",
-        34,
+        "Opacidad mate y aspecto blanquecino en zona de estancamiento de placa",
+        40,
         []
       ],
       [
-        "Superficie limpia e iluminada",
-        33,
+        "Superficie rugosa al tacto suave y tras secado",
+        35,
         []
       ],
       [
-        "Secado controlado y examen sistemático",
-        33,
+        "Cambio reciente o progresión documentada",
+        25,
         []
       ]
     ],
     "source": "Fejerskov O, Nyvad B, Kidd E, eds. Dental Caries: The Disease and Its Clinical Management. 3rd ed. Wiley-Blackwell; 2015.",
     "q_en": "Which findings suggest caries activity?",
     "a_en": [
-      "Standardized visual codes",
-      "Clean, illuminated surface",
-      "Controlled drying and systematic examination"
+      "Matte opacity and whitish appearance in a plaque-stagnation area",
+      "Rough surface on gentle tactile assessment and drying",
+      "Recent change or documented progression"
     ],
     "a_aliases_en": [
       [],
@@ -709,27 +709,27 @@
     "q": "¿Qué hallazgos sugieren una lesión detenida?",
     "a": [
       [
-        "Códigos visuales estandarizados",
-        34,
+        "Superficie brillante, lisa y dura",
+        40,
         []
       ],
       [
-        "Superficie limpia e iluminada",
-        33,
+        "Ausencia de cambios en controles sucesivos",
+        35,
         []
       ],
       [
-        "Secado controlado y examen sistemático",
-        33,
+        "Color oscuro por sí solo no demuestra actividad",
+        25,
         []
       ]
     ],
     "source": "WHO. Global Oral Health Status Report. 2022.",
     "q_en": "Which findings suggest an arrested lesion?",
     "a_en": [
-      "Standardized visual codes",
-      "Clean, illuminated surface",
-      "Controlled drying and systematic examination"
+      "Shiny, smooth, and hard surface",
+      "No change at successive follow-ups",
+      "Dark color alone does not prove activity"
     ],
     "a_aliases_en": [
       [],
@@ -746,27 +746,27 @@
     "q": "¿Qué evalúa el sistema ICDAS?",
     "a": [
       [
-        "Códigos visuales estandarizados",
-        34,
+        "Clasifica visualmente la severidad de lesiones de caries",
+        40,
         []
       ],
       [
-        "Superficie limpia e iluminada",
-        33,
+        "Registra cambios desde esmalte inicial hasta cavitación extensa",
+        35,
         []
       ],
       [
-        "Secado controlado y examen sistemático",
-        33,
+        "Estandariza la detección clínica de lesiones",
+        25,
         []
       ]
     ],
     "source": "ICDAS Foundation. International Caries Detection and Assessment System: criteria and clinical guide.",
     "q_en": "What does ICDAS assess?",
     "a_en": [
-      "Standardized visual codes",
-      "Clean, illuminated surface",
-      "Controlled drying and systematic examination"
+      "Visually classifies caries lesion severity",
+      "Records changes from initial enamel lesions to extensive cavitation",
+      "Standardizes clinical lesion detection"
     ],
     "a_aliases_en": [
       [],
@@ -783,27 +783,27 @@
     "q": "¿Qué mejora el examen visual ICDAS?",
     "a": [
       [
-        "Información complementaria a la clínica",
-        34,
+        "Mejora la detección temprana con limpieza y secado adecuados",
+        40,
         []
       ],
       [
-        "Detección de lesiones proximales",
-        33,
+        "Estandariza la descripción de cambios visuales",
+        35,
         []
       ],
       [
-        "No determina por sí sola actividad",
-        33,
+        "Facilita registrar severidad y comparar controles",
+        25,
         []
       ]
     ],
     "source": "AAPD. Caries-risk Assessment and Management for Infants, Children, and Adolescents. Latest revision.",
     "q_en": "What improves ICDAS visual examination?",
     "a_en": [
-      "Information complementary to clinical examination",
-      "Detection of proximal lesions",
-      "It does not independently determine activity"
+      "Improves early detection with proper cleaning and drying",
+      "Standardizes description of visual changes",
+      "Facilitates severity recording and follow-up comparison"
     ],
     "a_aliases_en": [
       [],
@@ -820,27 +820,27 @@
     "q": "¿Qué diferencia detección y diagnóstico?",
     "a": [
       [
-        "Información complementaria a la clínica",
-        34,
+        "Detección identifica un hallazgo; diagnóstico integra su significado clínico",
+        40,
         []
       ],
       [
-        "Detección de lesiones proximales",
-        33,
+        "El diagnóstico integra riesgo, actividad y contexto del paciente",
+        35,
         []
       ],
       [
-        "No determina por sí sola actividad",
-        33,
+        "La detección no determina por sí sola el plan terapéutico",
+        25,
         []
       ]
     ],
     "source": "ADA. Evidence-based clinical practice guidelines on nonrestorative treatments for carious lesions. JADA. 2018;149(10):837-849.e19.",
     "q_en": "What is the difference between detection and diagnosis?",
     "a_en": [
-      "Information complementary to clinical examination",
-      "Detection of proximal lesions",
-      "It does not independently determine activity"
+      "Detection identifies a finding; diagnosis interprets its clinical meaning",
+      "Diagnosis integrates risk, activity, and patient context",
+      "Detection alone does not determine the treatment plan"
     ],
     "a_aliases_en": [
       [],
@@ -857,27 +857,27 @@
     "q": "¿Qué aporta la radiografía en caries?",
     "a": [
       [
-        "Información complementaria a la clínica",
-        34,
+        "Puede revelar lesiones proximales no visibles directamente",
+        40,
         []
       ],
       [
-        "Detección de lesiones proximales",
-        33,
+        "Ayuda a estimar extensión en dentina cuando está indicada",
+        35,
         []
       ],
       [
-        "No determina por sí sola actividad",
-        33,
+        "Complementa la exploración clínica y el riesgo",
+        25,
         []
       ]
     ],
     "source": "ADA. Evidence-based clinical practice guideline on pit-and-fissure sealants. JADA. 2016;147(8):631-645.",
     "q_en": "What does radiography contribute to caries assessment?",
     "a_en": [
-      "Information complementary to clinical examination",
-      "Detection of proximal lesions",
-      "It does not independently determine activity"
+      "May reveal proximal lesions not directly visible",
+      "Helps estimate dentin involvement when indicated",
+      "Complements clinical examination and risk assessment"
     ],
     "a_aliases_en": [
       [],
@@ -894,27 +894,27 @@
     "q": "¿Qué limitaciones tiene la radiografía?",
     "a": [
       [
-        "Integración de factores de riesgo",
-        34,
+        "Puede no detectar lesiones iniciales de esmalte",
+        40,
         []
       ],
       [
-        "Consideración de factores protectores",
-        33,
+        "La imagen bidimensional puede subestimar extensión",
+        35,
         []
       ],
       [
-        "Reevaluación periódica",
-        33,
+        "No determina por sí sola actividad ni cavitación clínica",
+        25,
         []
       ]
     ],
     "source": "Fejerskov O, Nyvad B, Kidd E, eds. Dental Caries: The Disease and Its Clinical Management. 3rd ed. Wiley-Blackwell; 2015.",
     "q_en": "What are the limitations of radiography?",
     "a_en": [
-      "Integration of risk factors",
-      "Consideration of protective factors",
-      "Periodic reassessment"
+      "May miss early enamel lesions",
+      "Two-dimensional imaging may underestimate lesion extent",
+      "It does not independently determine activity or clinical cavitation"
     ],
     "a_aliases_en": [
       [],
@@ -931,27 +931,27 @@
     "q": "¿Qué significa evaluar riesgo de caries?",
     "a": [
       [
-        "Integración de factores de riesgo",
-        34,
+        "Estimar probabilidad de aparición o progresión de lesiones",
+        40,
         []
       ],
       [
-        "Consideración de factores protectores",
-        33,
+        "Integrar factores de riesgo y factores protectores",
+        35,
         []
       ],
       [
-        "Reevaluación periódica",
-        33,
+        "Orientar intensidad y frecuencia de prevención y seguimiento",
+        25,
         []
       ]
     ],
     "source": "WHO. Global Oral Health Status Report. 2022.",
     "q_en": "What does caries risk assessment mean?",
     "a_en": [
-      "Integration of risk factors",
-      "Consideration of protective factors",
-      "Periodic reassessment"
+      "Estimate the likelihood of lesion development or progression",
+      "Integrate risk and protective factors",
+      "Guide the intensity and frequency of prevention and follow-up"
     ],
     "a_aliases_en": [
       [],
@@ -968,27 +968,27 @@
     "q": "¿Qué factores aumentan el riesgo de caries?",
     "a": [
       [
-        "Integración de factores de riesgo",
-        34,
+        "Experiencia previa de caries y lesiones activas",
+        40,
         []
       ],
       [
-        "Consideración de factores protectores",
-        33,
+        "Consumo frecuente de azúcares y biopelícula visible",
+        35,
         []
       ],
       [
-        "Reevaluación periódica",
-        33,
+        "Hiposalivación, ortodoncia fija y barreras de acceso preventivo",
+        25,
         []
       ]
     ],
     "source": "ICDAS Foundation. International Caries Detection and Assessment System: criteria and clinical guide.",
     "q_en": "Which factors increase caries risk?",
     "a_en": [
-      "Integration of risk factors",
-      "Consideration of protective factors",
-      "Periodic reassessment"
+      "Previous caries experience and active lesions",
+      "Frequent sugar intake and visible biofilm",
+      "Hyposalivation, fixed orthodontics, and barriers to preventive care"
     ],
     "a_aliases_en": [
       [],
@@ -1005,27 +1005,27 @@
     "q": "¿Qué factores protegen frente a caries?",
     "a": [
       [
-        "Dentífrico fluorado",
-        34,
+        "Exposición adecuada a fluoruro",
+        40,
         []
       ],
       [
-        "Control de azúcares",
-        33,
+        "Saliva suficiente y buena capacidad buffer",
+        35,
         []
       ],
       [
-        "Higiene y control de biopelícula",
-        33,
+        "Control de biopelícula y dieta baja en azúcares frecuentes",
+        25,
         []
       ]
     ],
     "source": "AAPD. Caries-risk Assessment and Management for Infants, Children, and Adolescents. Latest revision.",
     "q_en": "Which factors protect against caries?",
     "a_en": [
-      "Fluoride toothpaste",
-      "Sugar control",
-      "Hygiene and biofilm control"
+      "Adequate fluoride exposure",
+      "Adequate saliva and buffering capacity",
+      "Biofilm control and a diet low in frequent sugar exposures"
     ],
     "a_aliases_en": [
       [],
@@ -1042,27 +1042,27 @@
     "q": "¿Cuál es el objetivo del manejo no operatorio?",
     "a": [
       [
-        "Dentífrico fluorado",
-        34,
+        "Controlar actividad de lesiones sin restaurar de inmediato",
+        40,
         []
       ],
       [
-        "Control de azúcares",
-        33,
+        "Reducir factores etiológicos y reforzar protección",
+        35,
         []
       ],
       [
-        "Higiene y control de biopelícula",
-        33,
+        "Preservar tejido dental y evitar progresión",
+        25,
         []
       ]
     ],
     "source": "ADA. Evidence-based clinical practice guidelines on nonrestorative treatments for carious lesions. JADA. 2018;149(10):837-849.e19.",
     "q_en": "What is the goal of nonoperative management?",
     "a_en": [
-      "Fluoride toothpaste",
-      "Sugar control",
-      "Hygiene and biofilm control"
+      "Control lesion activity without immediate restoration",
+      "Reduce etiologic factors and strengthen protection",
+      "Preserve dental tissue and prevent progression"
     ],
     "a_aliases_en": [
       [],
@@ -1079,27 +1079,27 @@
     "q": "¿Qué medidas integran el manejo no operatorio?",
     "a": [
       [
-        "Dentífrico fluorado",
-        34,
+        "Higiene con dentífrico fluorado y control de biopelícula",
+        40,
         []
       ],
       [
-        "Control de azúcares",
-        33,
+        "Reducción de frecuencia de azúcares y asesoría dietética",
+        35,
         []
       ],
       [
-        "Higiene y control de biopelícula",
-        33,
+        "Fluoruro profesional, selladores y seguimiento según riesgo",
+        25,
         []
       ]
     ],
     "source": "ADA. Evidence-based clinical practice guideline on pit-and-fissure sealants. JADA. 2016;147(8):631-645.",
     "q_en": "Which measures are part of nonoperative management?",
     "a_en": [
-      "Fluoride toothpaste",
-      "Sugar control",
-      "Hygiene and biofilm control"
+      "Brushing with fluoride toothpaste and biofilm control",
+      "Reducing sugar frequency and dietary counseling",
+      "Professional fluoride, sealants, and risk-based follow-up"
     ],
     "a_aliases_en": [
       [],
@@ -1116,27 +1116,27 @@
     "q": "¿Cómo actúa el fluoruro?",
     "a": [
       [
-        "Reduce desmineralización",
-        34,
+        "Favorece remineralización e inhibe desmineralización",
+        40,
         []
       ],
       [
-        "Favorece remineralización",
-        33,
+        "Interfiere con el metabolismo bacteriano a concentraciones adecuadas",
+        35,
         []
       ],
       [
-        "Disminuye pérdida mineral ante ácidos",
-        33,
+        "Reduce la pérdida mineral durante desafíos ácidos",
+        25,
         []
       ]
     ],
     "source": "Fejerskov O, Nyvad B, Kidd E, eds. Dental Caries: The Disease and Its Clinical Management. 3rd ed. Wiley-Blackwell; 2015.",
     "q_en": "How does fluoride work?",
     "a_en": [
-      "Reduces demineralization",
-      "Promotes remineralization",
-      "Reduces mineral loss during acid attacks"
+      "Promotes remineralization and inhibits demineralization",
+      "Interferes with bacterial metabolism at appropriate concentrations",
+      "Reduces mineral loss during acid challenges"
     ],
     "a_aliases_en": [
       [],
@@ -1153,27 +1153,27 @@
     "q": "¿Qué considerar al indicar dentífrico fluorado a niños?",
     "a": [
       [
-        "Reduce desmineralización",
-        34,
+        "Edad, riesgo individual y capacidad para escupir",
+        40,
         []
       ],
       [
-        "Favorece remineralización",
-        33,
+        "Concentración y cantidad según guías vigentes",
+        35,
         []
       ],
       [
-        "Disminuye pérdida mineral ante ácidos",
-        33,
+        "Supervisión adulta y evitar ingestión excesiva",
+        25,
         []
       ]
     ],
     "source": "WHO. Global Oral Health Status Report. 2022.",
     "q_en": "What should be considered when recommending fluoride toothpaste to children?",
     "a_en": [
-      "Reduces demineralization",
-      "Promotes remineralization",
-      "Reduces mineral loss during acid attacks"
+      "Age, individual risk, and ability to spit",
+      "Concentration and amount according to current guidelines",
+      "Adult supervision and avoidance of excessive swallowing"
     ],
     "a_aliases_en": [
       [],
@@ -1190,27 +1190,27 @@
     "q": "¿Qué es el barniz de fluoruro?",
     "a": [
       [
-        "Reduce desmineralización",
-        34,
+        "Preparación tópica concentrada que se aplica profesionalmente",
+        40,
         []
       ],
       [
-        "Favorece remineralización",
-        33,
+        "Libera fluoruro sobre superficies dentales",
+        35,
         []
       ],
       [
-        "Disminuye pérdida mineral ante ácidos",
-        33,
+        "Se utiliza como medida preventiva según riesgo",
+        25,
         []
       ]
     ],
     "source": "ICDAS Foundation. International Caries Detection and Assessment System: criteria and clinical guide.",
     "q_en": "What is fluoride varnish?",
     "a_en": [
-      "Reduces demineralization",
-      "Promotes remineralization",
-      "Reduces mineral loss during acid attacks"
+      "A concentrated topical preparation applied professionally",
+      "Releases fluoride onto tooth surfaces",
+      "Used as a preventive measure according to risk"
     ],
     "a_aliases_en": [
       [],
@@ -1227,27 +1227,27 @@
     "q": "¿Qué es un sellador de fosas y fisuras?",
     "a": [
       [
-        "Edad y riesgo del niño",
-        34,
+        "Material que cubre fosas y fisuras para aislarlas de la biopelícula",
+        40,
         []
       ],
       [
-        "Cantidad y concentración apropiadas",
-        33,
+        "Método preventivo para superficies oclusales susceptibles",
+        35,
         []
       ],
       [
-        "Supervisión para evitar deglución",
-        33,
+        "Puede ser resinoso o ionomérico según indicación",
+        25,
         []
       ]
     ],
     "source": "AAPD. Caries-risk Assessment and Management for Infants, Children, and Adolescents. Latest revision.",
     "q_en": "What is a pit-and-fissure sealant?",
     "a_en": [
-      "Child's age and risk",
-      "Appropriate amount and concentration",
-      "Supervision to prevent swallowing"
+      "Material covering pits and fissures to isolate them from biofilm",
+      "Preventive method for susceptible occlusal surfaces",
+      "May be resin-based or glass-ionomer depending on indication"
     ],
     "a_aliases_en": [
       [],
@@ -1264,27 +1264,27 @@
     "q": "¿En qué dientes se consideran selladores?",
     "a": [
       [
-        "Edad y riesgo del niño",
-        34,
+        "Molares permanentes con fosas y fisuras susceptibles",
+        40,
         []
       ],
       [
-        "Cantidad y concentración apropiadas",
-        33,
+        "Molares temporales seleccionados según riesgo",
+        35,
         []
       ],
       [
-        "Supervisión para evitar deglución",
-        33,
+        "Superficies oclusales sanas o con lesiones iniciales no cavitadas",
+        25,
         []
       ]
     ],
     "source": "ADA. Evidence-based clinical practice guidelines on nonrestorative treatments for carious lesions. JADA. 2018;149(10):837-849.e19.",
     "q_en": "On which teeth are sealants considered?",
     "a_en": [
-      "Child's age and risk",
-      "Appropriate amount and concentration",
-      "Supervision to prevent swallowing"
+      "Permanent molars with susceptible pits and fissures",
+      "Selected primary molars according to risk",
+      "Sound occlusal surfaces or initial noncavitated lesions"
     ],
     "a_aliases_en": [
       [],
@@ -1301,27 +1301,27 @@
     "q": "¿Qué revisar tras colocar un sellador?",
     "a": [
       [
-        "Edad y riesgo del niño",
-        34,
+        "Retención, cobertura y ausencia de defectos marginales",
+        40,
         []
       ],
       [
-        "Cantidad y concentración apropiadas",
-        33,
+        "Oclusión y comodidad del paciente",
+        35,
         []
       ],
       [
-        "Supervisión para evitar deglución",
-        33,
+        "Necesidad de reparación o reaplicación en controles",
+        25,
         []
       ]
     ],
     "source": "ADA. Evidence-based clinical practice guideline on pit-and-fissure sealants. JADA. 2016;147(8):631-645.",
     "q_en": "What should be checked after sealant placement?",
     "a_en": [
-      "Child's age and risk",
-      "Appropriate amount and concentration",
-      "Supervision to prevent swallowing"
+      "Retention, coverage, and absence of marginal defects",
+      "Occlusion and patient comfort",
+      "Need for repair or reapplication at follow-up"
     ],
     "a_aliases_en": [
       [],
@@ -1338,27 +1338,27 @@
     "q": "¿Qué es la infiltración resinosa?",
     "a": [
       [
-        "Barrera física en fosas y fisuras",
-        34,
+        "Resina de baja viscosidad que penetra poros de lesiones no cavitadas",
+        40,
         []
       ],
       [
-        "Menor retención de biopelícula",
-        33,
+        "Sella vías de difusión dentro de la lesión",
+        35,
         []
       ],
       [
-        "Revisión de integridad y retención",
-        33,
+        "Puede frenar progresión en lesiones seleccionadas",
+        25,
         []
       ]
     ],
     "source": "Fejerskov O, Nyvad B, Kidd E, eds. Dental Caries: The Disease and Its Clinical Management. 3rd ed. Wiley-Blackwell; 2015.",
     "q_en": "What is resin infiltration?",
     "a_en": [
-      "Physical barrier in pits and fissures",
-      "Less biofilm retention",
-      "Review of integrity and retention"
+      "Low-viscosity resin that penetrates pores of noncavitated lesions",
+      "Seals diffusion pathways within the lesion",
+      "May arrest progression in selected lesions"
     ],
     "a_aliases_en": [
       [],
@@ -1375,27 +1375,27 @@
     "q": "¿Qué caracteriza al tratamiento restaurador atraumático?",
     "a": [
       [
-        "Barrera física en fosas y fisuras",
-        34,
+        "Remoción manual de tejido cariado y restauración con ionómero de vidrio",
+        40,
         []
       ],
       [
-        "Menor retención de biopelícula",
-        33,
+        "Enfoque de mínima intervención con instrumental sencillo",
+        35,
         []
       ],
       [
-        "Revisión de integridad y retención",
-        33,
+        "Útil en determinados contextos comunitarios o de acceso limitado",
+        25,
         []
       ]
     ],
     "source": "WHO. Global Oral Health Status Report. 2022.",
     "q_en": "What characterizes atraumatic restorative treatment?",
     "a_en": [
-      "Physical barrier in pits and fissures",
-      "Less biofilm retention",
-      "Review of integrity and retention"
+      "Manual carious-tissue removal and glass-ionomer restoration",
+      "A minimally invasive approach using simple instruments",
+      "Useful in selected community or limited-access settings"
     ],
     "a_aliases_en": [
       [],
@@ -1412,27 +1412,27 @@
     "q": "¿Qué principio guía la remoción en lesiones profundas?",
     "a": [
       [
-        "Barrera física en fosas y fisuras",
-        34,
+        "Remover dentina infectada periférica y conservar dentina afectada cercana a pulpa",
+        40,
         []
       ],
       [
-        "Menor retención de biopelícula",
-        33,
+        "Evitar exposición pulpar innecesaria",
+        35,
         []
       ],
       [
-        "Revisión de integridad y retención",
-        33,
+        "Asegurar un sellado restaurador periférico adecuado",
+        25,
         []
       ]
     ],
     "source": "ICDAS Foundation. International Caries Detection and Assessment System: criteria and clinical guide.",
     "q_en": "Which principle guides removal in deep lesions?",
     "a_en": [
-      "Physical barrier in pits and fissures",
-      "Less biofilm retention",
-      "Review of integrity and retention"
+      "Remove infected peripheral dentin and preserve affected dentin near the pulp",
+      "Avoid unnecessary pulp exposure",
+      "Ensure an adequate peripheral restorative seal"
     ],
     "a_aliases_en": [
       [],
@@ -1449,27 +1449,27 @@
     "q": "¿Qué significa odontología mínimamente invasiva?",
     "a": [
       [
-        "Técnica microinvasiva",
-        34,
+        "Prevenir, detectar temprano y controlar la enfermedad",
+        40,
         []
       ],
       [
-        "Infiltración de porosidad",
-        33,
+        "Conservar la mayor cantidad posible de tejido sano",
+        35,
         []
       ],
       [
-        "Puede limitar progresión proximal",
-        33,
+        "Intervenir según actividad, riesgo y posibilidad de limpieza",
+        25,
         []
       ]
     ],
     "source": "AAPD. Caries-risk Assessment and Management for Infants, Children, and Adolescents. Latest revision.",
     "q_en": "What does minimally invasive dentistry mean?",
     "a_en": [
-      "Microinvasive technique",
-      "Infiltration of lesion porosity",
-      "May limit proximal progression"
+      "Prevent, detect early, and control disease",
+      "Preserve as much sound tissue as possible",
+      "Intervene according to activity, risk, and cleanability"
     ],
     "a_aliases_en": [
       [],
@@ -1486,27 +1486,27 @@
     "q": "¿Qué diferencia lesión de caries y cavidad?",
     "a": [
       [
-        "Técnica microinvasiva",
-        34,
+        "Una lesión es el proceso de pérdida mineral; una cavidad es una ruptura superficial",
+        40,
         []
       ],
       [
-        "Infiltración de porosidad",
-        33,
+        "Puede existir lesión no cavitada sin cavidad visible",
+        35,
         []
       ],
       [
-        "Puede limitar progresión proximal",
-        33,
+        "La presencia de cavidad influye en limpieza y decisión restauradora",
+        25,
         []
       ]
     ],
     "source": "ADA. Evidence-based clinical practice guidelines on nonrestorative treatments for carious lesions. JADA. 2018;149(10):837-849.e19.",
     "q_en": "What is the difference between a caries lesion and a cavity?",
     "a_en": [
-      "Microinvasive technique",
-      "Infiltration of lesion porosity",
-      "May limit proximal progression"
+      "A lesion is the mineral-loss process; a cavity is surface breakdown",
+      "A noncavitated lesion can exist without a visible cavity",
+      "Cavitation affects cleanability and restorative decisions"
     ],
     "a_aliases_en": [
       [],
@@ -1523,27 +1523,27 @@
     "q": "¿Qué define la caries de primera infancia?",
     "a": [
       [
-        "Técnica microinvasiva",
-        34,
+        "Una o más superficies cariadas, perdidas u obturadas en dentición temporal antes de los 6 años",
+        40,
         []
       ],
       [
-        "Infiltración de porosidad",
-        33,
+        "Puede ser severa según extensión y edad de inicio",
+        35,
         []
       ],
       [
-        "Puede limitar progresión proximal",
-        33,
+        "Se relaciona con exposición frecuente a azúcares y otros factores de riesgo",
+        25,
         []
       ]
     ],
     "source": "ADA. Evidence-based clinical practice guideline on pit-and-fissure sealants. JADA. 2016;147(8):631-645.",
     "q_en": "What defines early childhood caries?",
     "a_en": [
-      "Microinvasive technique",
-      "Infiltration of lesion porosity",
-      "May limit proximal progression"
+      "One or more decayed, missing, or filled surfaces in primary teeth before age 6",
+      "It may be severe depending on extent and age of onset",
+      "It is associated with frequent sugar exposure and other risk factors"
     ],
     "a_aliases_en": [
       [],
@@ -1560,27 +1560,27 @@
     "q": "¿Qué prácticas elevan el riesgo de caries temprana?",
     "a": [
       [
-        "Remoción selectiva de tejido afectado",
-        34,
+        "Biberón nocturno con líquidos azucarados o bebidas endulzadas frecuentes",
+        40,
         []
       ],
       [
-        "Menor riesgo de exposición pulpar",
-        33,
+        "Exposición repetida a azúcares entre comidas",
+        35,
         []
       ],
       [
-        "Preservación de tejido sano",
-        33,
+        "Ausencia de cepillado con fluoruro y controles preventivos",
+        25,
         []
       ]
     ],
     "source": "Fejerskov O, Nyvad B, Kidd E, eds. Dental Caries: The Disease and Its Clinical Management. 3rd ed. Wiley-Blackwell; 2015.",
     "q_en": "Which practices increase early caries risk?",
     "a_en": [
-      "Selective removal of affected tissue",
-      "Lower risk of pulp exposure",
-      "Preservation of sound tissue"
+      "Night-time bottle use with sugary liquids or frequent sweetened drinks",
+      "Repeated sugar exposure between meals",
+      "Lack of fluoride-toothpaste brushing and preventive visits"
     ],
     "a_aliases_en": [
       [],
@@ -1597,27 +1597,27 @@
     "q": "¿Qué medidas previenen caries de primera infancia?",
     "a": [
       [
-        "Remoción selectiva de tejido afectado",
-        34,
+        "Cepillado desde la erupción del primer diente con pasta fluorada apropiada",
+        40,
         []
       ],
       [
-        "Menor riesgo de exposición pulpar",
-        33,
+        "Evitar bebidas azucaradas frecuentes y biberón nocturno con azúcar",
+        35,
         []
       ],
       [
-        "Preservación de tejido sano",
-        33,
+        "Orientación familiar, evaluación de riesgo y atención temprana",
+        25,
         []
       ]
     ],
     "source": "WHO. Global Oral Health Status Report. 2022.",
     "q_en": "Which measures prevent early childhood caries?",
     "a_en": [
-      "Selective removal of affected tissue",
-      "Lower risk of pulp exposure",
-      "Preservation of sound tissue"
+      "Brushing from the first tooth eruption with appropriate fluoride toothpaste",
+      "Avoid frequent sugary drinks and sugary night-time bottles",
+      "Family guidance, risk assessment, and early dental care"
     ],
     "a_aliases_en": [
       [],
@@ -1634,27 +1634,27 @@
     "q": "¿Qué caracteriza la caries radicular?",
     "a": [
       [
-        "Remoción selectiva de tejido afectado",
-        34,
+        "Lesión en cemento o dentina de una superficie radicular expuesta",
+        40,
         []
       ],
       [
-        "Menor riesgo de exposición pulpar",
-        33,
+        "Se asocia con recesión gingival y edad avanzada, entre otros factores",
+        35,
         []
       ],
       [
-        "Preservación de tejido sano",
-        33,
+        "Puede progresar con rapidez en ambientes de hiposalivación",
+        25,
         []
       ]
     ],
     "source": "ICDAS Foundation. International Caries Detection and Assessment System: criteria and clinical guide.",
     "q_en": "What characterizes root caries?",
     "a_en": [
-      "Selective removal of affected tissue",
-      "Lower risk of pulp exposure",
-      "Preservation of sound tissue"
+      "Lesion in cementum or dentin of an exposed root surface",
+      "Associated with gingival recession and older age, among other factors",
+      "May progress rapidly in hyposalivary conditions"
     ],
     "a_aliases_en": [
       [],
@@ -1671,27 +1671,27 @@
     "q": "¿Qué factores favorecen la caries radicular?",
     "a": [
       [
-        "Lesiones en dentición temporal antes de seis años",
-        34,
+        "Recesión gingival y exposición de superficies radiculares",
+        40,
         []
       ],
       [
-        "Exposición frecuente a azúcares",
-        33,
+        "Hiposalivación y consumo frecuente de carbohidratos fermentables",
+        35,
         []
       ],
       [
-        "Prevención desde el primer diente",
-        33,
+        "Higiene deficiente y antecedentes de caries",
+        25,
         []
       ]
     ],
     "source": "AAPD. Caries-risk Assessment and Management for Infants, Children, and Adolescents. Latest revision.",
     "q_en": "Which factors favor root caries?",
     "a_en": [
-      "Lesions in primary dentition before age six",
-      "Frequent sugar exposure",
-      "Prevention from the first tooth"
+      "Gingival recession and exposure of root surfaces",
+      "Hyposalivation and frequent fermentable-carbohydrate intake",
+      "Poor oral hygiene and previous caries experience"
     ],
     "a_aliases_en": [
       [],
@@ -1708,27 +1708,27 @@
     "q": "¿Por qué realizar seguimiento longitudinal?",
     "a": [
       [
-        "Lesiones en dentición temporal antes de seis años",
-        34,
+        "Determinar si la lesión progresa, se detiene o responde al manejo",
+        40,
         []
       ],
       [
-        "Exposición frecuente a azúcares",
-        33,
+        "Actualizar riesgo y ajustar medidas preventivas",
+        35,
         []
       ],
       [
-        "Prevención desde el primer diente",
-        33,
+        "Detectar fallas de selladores o restauraciones y nuevas lesiones",
+        25,
         []
       ]
     ],
     "source": "ADA. Evidence-based clinical practice guidelines on nonrestorative treatments for carious lesions. JADA. 2018;149(10):837-849.e19.",
     "q_en": "Why perform longitudinal follow-up?",
     "a_en": [
-      "Lesions in primary dentition before age six",
-      "Frequent sugar exposure",
-      "Prevention from the first tooth"
+      "Determine whether a lesion progresses, arrests, or responds to management",
+      "Update risk and adjust preventive measures",
+      "Detect sealant or restoration failures and new lesions"
     ],
     "a_aliases_en": [
       [],
@@ -1745,27 +1745,27 @@
     "q": "¿Qué incluye un plan individualizado de caries?",
     "a": [
       [
-        "Lesiones en dentición temporal antes de seis años",
-        34,
+        "Evaluación de riesgo, diagnóstico de lesiones y preferencias del paciente",
+        40,
         []
       ],
       [
-        "Exposición frecuente a azúcares",
-        33,
+        "Intervenciones dietéticas, higiene, fluoruro y control de biopelícula",
+        35,
         []
       ],
       [
-        "Prevención desde el primer diente",
-        33,
+        "Intervalos de seguimiento y tratamiento operatorio cuando esté indicado",
+        25,
         []
       ]
     ],
     "source": "ADA. Evidence-based clinical practice guideline on pit-and-fissure sealants. JADA. 2016;147(8):631-645.",
     "q_en": "What does an individualized caries plan include?",
     "a_en": [
-      "Lesions in primary dentition before age six",
-      "Frequent sugar exposure",
-      "Prevention from the first tooth"
+      "Risk assessment, lesion diagnosis, and patient preferences",
+      "Dietary interventions, hygiene, fluoride, and biofilm control",
+      "Follow-up intervals and operative treatment when indicated"
     ],
     "a_aliases_en": [
       [],
@@ -1782,27 +1782,27 @@
     "q": "¿Qué papel tiene la educación del paciente?",
     "a": [
       [
-        "Superficies radiculares expuestas",
-        34,
+        "Facilita comprensión y participación en el autocuidado",
+        40,
         []
       ],
       [
-        "Recesión gingival e hiposalivación",
-        33,
+        "Apoya cambios sostenibles en dieta e higiene",
+        35,
         []
       ],
       [
-        "Control de placa y fluoruro",
-        33,
+        "Mejora adherencia y seguimiento del plan preventivo",
+        25,
         []
       ]
     ],
     "source": "Fejerskov O, Nyvad B, Kidd E, eds. Dental Caries: The Disease and Its Clinical Management. 3rd ed. Wiley-Blackwell; 2015.",
     "q_en": "What role does patient education play?",
     "a_en": [
-      "Exposed root surfaces",
-      "Gingival recession and hyposalivation",
-      "Plaque control and fluoride"
+      "Promotes understanding and participation in self-care",
+      "Supports sustainable dietary and hygiene changes",
+      "Improves adherence to and follow-up of the preventive plan"
     ],
     "a_aliases_en": [
       [],
@@ -1819,27 +1819,27 @@
     "q": "¿Qué índices miden experiencia de caries?",
     "a": [
       [
-        "Superficies radiculares expuestas",
-        34,
+        "Índice CPOD/DMFT para dientes permanentes",
+        40,
         []
       ],
       [
-        "Recesión gingival e hiposalivación",
-        33,
+        "Índice ceod/dmft para dentición temporal",
+        35,
         []
       ],
       [
-        "Control de placa y fluoruro",
-        33,
+        "Índices de superficies como CPOS/DMFS y ceos/dmfs",
+        25,
         []
       ]
     ],
     "source": "WHO. Global Oral Health Status Report. 2022.",
     "q_en": "Which indices measure caries experience?",
     "a_en": [
-      "Exposed root surfaces",
-      "Gingival recession and hyposalivation",
-      "Plaque control and fluoride"
+      "DMFT index for permanent teeth",
+      "dmft index for primary teeth",
+      "Surface indices such as DMFS and dmfs"
     ],
     "a_aliases_en": [
       [],
