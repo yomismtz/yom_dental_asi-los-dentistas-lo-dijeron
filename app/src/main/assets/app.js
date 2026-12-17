@@ -20,7 +20,8 @@ const BANK_FILES = [
   'category_02_anatomia_dental.json',
   'category_03_anestesia_dental.json',
   'category_04_aparatos_dentomaxilares.json',
-  'category_05_cariologia.json'
+  'category_05_cariologia.json',
+  'category_06_cirugia_oral.json'
 ];
 
 let questionPool = [];
