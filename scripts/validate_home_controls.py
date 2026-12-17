@@ -24,9 +24,13 @@ class HomeParser(HTMLParser):
         element_id = attrs.get("id")
         if element_id:
             self.ids[element_id] = self.ids.get(element_id, 0) + 1
-        if "homeActions" in self.stack and tag == "button":
+        inside_actions = any(
+            opened_id == "homeActions" or "homeActions" in (classes or "").split()
+            for _, opened_id, classes in self.stack
+        )
+        if inside_actions and tag == "button":
             self.home_buttons.append(element_id)
-        if element_id == "languageToggleHome" and "homeActions" in self.stack:
+        if element_id == "languageToggleHome" and inside_actions:
             self.language_inside_actions = True
         if tag not in self.VOID:
             self.stack.append((tag, attrs.get("id"), attrs.get("class")))
