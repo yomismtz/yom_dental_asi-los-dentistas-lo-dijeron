@@ -75,6 +75,30 @@ jobs:
 
 
 
+
+      - name: Validar categoría 17 — nomenclatura
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          p = Path("app/src/main/assets/category_17_nomenclatura.json")
+          q = json.loads(p.read_text(encoding="utf-8"))
+          assert len(q) == 50
+          ids = [x["id"] for x in q]
+          assert len(set(ids)) == 50
+          assert set(ids) == {f"NOM-{i:03d}" for i in range(1, 51)}
+          for x in q:
+              assert x.get("cat") == "Nomenclatura"
+              assert x.get("q") and x.get("q_en")
+              assert len(x.get("a", [])) == 3 and len(x.get("a_en", [])) == 3
+              assert [a[1] for a in x["a"]] == [40, 35, 25]
+              assert sum(a[1] for a in x["a"]) == 100
+              assert len(x.get("a_aliases_en", [])) == 3 and x.get("source")
+              assert x.get("translation_status") == "complete"
+              assert x.get("review_status") == "requires_revision"
+          print("Categoría 17: 50 reactivos bilingües validados.")
+          PY
+
       - name: Validar categoría 16 — microbiología oral
         run: |
           python3 - <<'PY'
