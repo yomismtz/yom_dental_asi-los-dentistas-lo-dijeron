@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "NOM-001",
+    "cat": "Nomenclatura",
+    "difficulty": "medio",
+    "q": "¿Qué sistema de numeración dental utiliza dos dígitos según la FDI?",
+    "q_en": "Which dental numbering system uses two digits according to FDI?",
+    "a": [
+      [
+        "Sistema FDI",
+        40,
+        []
+      ],
+      [
+        "Sistema ISO 3950",
+        35,
+        []
+      ],
+      [
+        "Notación de dos dígitos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "FDI system",
+      "ISO 3950 system",
+      "Two-digit notation"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 3950:2016. Dentistry — Designation system for teeth and areas of the oral cavity.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-002",
+    "cat": "Nomenclatura",
+    "difficulty": "facil",
+    "q": "En el sistema FDI, ¿qué indica el primer dígito en dientes permanentes?",
+    "q_en": "In the FDI system, what does the first digit indicate for permanent teeth?",
+    "a": [
+      [
+        "El cuadrante",
+        40,
+        []
+      ],
+      [
+        "La hemiarcada",
+        35,
+        []
+      ],
+      [
+        "La posición anatómica del cuadrante",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "The quadrant",
+      "The dental quadrant",
+      "The anatomical quadrant position"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 3950:2016. Dentistry — Designation system for teeth and areas of the oral cavity.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-003",
+    "cat": "Nomenclatura",
+    "difficulty": "facil",
+    "q": "En FDI, ¿qué indica el segundo dígito?",
+    "q_en": "In FDI, what does the second digit indicate?",
+    "a": [
+      [
+        "La posición del diente desde la línea media",
+        40,
+        []
+      ],
+      [
+        "El orden dentro del cuadrante",
+        35,
+        []
+      ],
+      [
+        "La ubicación mesiodistal del diente",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Tooth position from the midline",
+      "The order within the quadrant",
+      "The mesiodistal position of the tooth"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 3950:2016. Dentistry — Designation system for teeth and areas of the oral cavity.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-004",
+    "cat": "Nomenclatura",
+    "difficulty": "facil",
+    "q": "En FDI, ¿qué cuadrante corresponde al 1 en dentición permanente?",
+    "q_en": "In FDI, which quadrant is represented by 1 in permanent dentition?",
+    "a": [
+      [
+        "Superior derecho",
+        40,
+        []
+      ],
+      [
+        "Maxilar derecho del paciente",
+        35,
+        []
+      ],
+      [
+        "Cuadrante 1 permanente",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Upper right",
+      "Patient's right maxilla",
+      "Permanent quadrant 1"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 3950:2016. Dentistry — Designation system for teeth and areas of the oral cavity.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-005",
+    "cat": "Nomenclatura",
+    "difficulty": "facil",
+    "q": "En FDI, ¿qué cuadrante corresponde al 2 en dentición permanente?",
+    "q_en": "In FDI, which quadrant is represented by 2 in permanent dentition?",
+    "a": [
+      [
+        "Superior izquierdo",
+        40,
+        []
+      ],
+      [
+        "Maxilar izquierdo del paciente",
+        35,
+        []
+      ],
+      [
+        "Cuadrante 2 permanente",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Upper left",
+      "Patient's left maxilla",
+      "Permanent quadrant 2"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 3950:2016. Dentistry — Designation system for teeth and areas of the oral cavity.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-006",
+    "cat": "Nomenclatura",
+    "difficulty": "medio",
+    "q": "En FDI, ¿qué cuadrante corresponde al 3 en dentición permanente?",
+    "q_en": "In FDI, which quadrant is represented by 3 in permanent dentition?",
+    "a": [
+      [
+        "Inferior izquierdo",
+        40,
+        []
+      ],
+      [
+        "Mandibular izquierdo del paciente",
+        35,
+        []
+      ],
+      [
+        "Cuadrante 3 permanente",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Lower left",
+      "Patient's left mandible",
+      "Permanent quadrant 3"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 3950:2016. Dentistry — Designation system for teeth and areas of the oral cavity.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-007",
+    "cat": "Nomenclatura",
+    "difficulty": "facil",
+    "q": "En FDI, ¿qué cuadrante corresponde al 4 en dentición permanente?",
+    "q_en": "In FDI, which quadrant is represented by 4 in permanent dentition?",
+    "a": [
+      [
+        "Inferior derecho",
+        40,
+        []
+      ],
+      [
+        "Mandibular derecho del paciente",
+        35,
+        []
+      ],
+      [
+        "Cuadrante 4 permanente",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Lower right",
+      "Patient's right mandible",
+      "Permanent quadrant 4"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 3950:2016. Dentistry — Designation system for teeth and areas of the oral cavity.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-008",
+    "cat": "Nomenclatura",
+    "difficulty": "facil",
+    "q": "¿Qué número FDI identifica al incisivo central superior derecho permanente?",
+    "q_en": "Which FDI number identifies the permanent maxillary right central incisor?",
+    "a": [
+      [
+        "11",
+        40,
+        []
+      ],
+      [
+        "Uno-uno",
+        35,
+        []
+      ],
+      [
+        "Diente 11",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "11",
+      "One-one",
+      "Tooth 11"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 3950:2016. Dentistry — Designation system for teeth and areas of the oral cavity.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-009",
+    "cat": "Nomenclatura",
+    "difficulty": "facil",
+    "q": "¿Qué número FDI identifica al canino superior izquierdo permanente?",
+    "q_en": "Which FDI number identifies the permanent maxillary left canine?",
+    "a": [
+      [
+        "23",
+        40,
+        []
+      ],
+      [
+        "Dos-tres",
+        35,
+        []
+      ],
+      [
+        "Diente 23",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "23",
+      "Two-three",
+      "Tooth 23"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 3950:2016. Dentistry — Designation system for teeth and areas of the oral cavity.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-010",
+    "cat": "Nomenclatura",
+    "difficulty": "facil",
+    "q": "¿Qué número FDI identifica al primer molar inferior derecho permanente?",
+    "q_en": "Which FDI number identifies the permanent mandibular right first molar?",
+    "a": [
+      [
+        "46",
+        40,
+        []
+      ],
+      [
+        "Cuatro-seis",
+        35,
+        []
+      ],
+      [
+        "Diente 46",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "46",
+      "Four-six",
+      "Tooth 46"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 3950:2016. Dentistry — Designation system for teeth and areas of the oral cavity.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-011",
+    "cat": "Nomenclatura",
+    "difficulty": "medio",
+    "q": "¿Qué número FDI identifica al tercer molar superior izquierdo permanente?",
+    "q_en": "Which FDI number identifies the permanent maxillary left third molar?",
+    "a": [
+      [
+        "28",
+        40,
+        []
+      ],
+      [
+        "Dos-ocho",
+        35,
+        []
+      ],
+      [
+        "Diente 28",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "28",
+      "Two-eight",
+      "Tooth 28"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 3950:2016. Dentistry — Designation system for teeth and areas of the oral cavity.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-012",
+    "cat": "Nomenclatura",
+    "difficulty": "facil",
+    "q": "¿Qué cuadrante corresponde al 5 en dentición temporal según FDI?",
+    "q_en": "Which quadrant is represented by 5 in FDI primary dentition?",
+    "a": [
+      [
+        "Superior derecho temporal",
+        40,
+        []
+      ],
+      [
+        "Maxilar derecho deciduo",
+        35,
+        []
+      ],
+      [
+        "Cuadrante 5 temporal",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Upper right primary",
+      "Primary maxillary right",
+      "Primary quadrant 5"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "FDI World Dental Federation. Two-digit system for tooth designation; ISO 3950.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-013",
+    "cat": "Nomenclatura",
+    "difficulty": "facil",
+    "q": "¿Qué cuadrante corresponde al 6 en dentición temporal según FDI?",
+    "q_en": "Which quadrant is represented by 6 in FDI primary dentition?",
+    "a": [
+      [
+        "Superior izquierdo temporal",
+        40,
+        []
+      ],
+      [
+        "Maxilar izquierdo deciduo",
+        35,
+        []
+      ],
+      [
+        "Cuadrante 6 temporal",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Upper left primary",
+      "Primary maxillary left",
+      "Primary quadrant 6"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "FDI World Dental Federation. Two-digit system for tooth designation; ISO 3950.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-014",
+    "cat": "Nomenclatura",
+    "difficulty": "facil",
+    "q": "¿Qué cuadrante corresponde al 7 en dentición temporal según FDI?",
+    "q_en": "Which quadrant is represented by 7 in FDI primary dentition?",
+    "a": [
+      [
+        "Inferior izquierdo temporal",
+        40,
+        []
+      ],
+      [
+        "Mandibular izquierdo deciduo",
+        35,
+        []
+      ],
+      [
+        "Cuadrante 7 temporal",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Lower left primary",
+      "Primary mandibular left",
+      "Primary quadrant 7"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "FDI World Dental Federation. Two-digit system for tooth designation; ISO 3950.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-015",
+    "cat": "Nomenclatura",
+    "difficulty": "facil",
+    "q": "¿Qué cuadrante corresponde al 8 en dentición temporal según FDI?",
+    "q_en": "Which quadrant is represented by 8 in FDI primary dentition?",
+    "a": [
+      [
+        "Inferior derecho temporal",
+        40,
+        []
+      ],
+      [
+        "Mandibular derecho deciduo",
+        35,
+        []
+      ],
+      [
+        "Cuadrante 8 temporal",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Lower right primary",
+      "Primary mandibular right",
+      "Primary quadrant 8"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "FDI World Dental Federation. Two-digit system for tooth designation; ISO 3950.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-016",
+    "cat": "Nomenclatura",
+    "difficulty": "medio",
+    "q": "¿Qué número FDI corresponde al incisivo central superior derecho temporal?",
+    "q_en": "Which FDI number identifies the primary maxillary right central incisor?",
+    "a": [
+      [
+        "51",
+        40,
+        []
+      ],
+      [
+        "Cinco-uno",
+        35,
+        []
+      ],
+      [
+        "Diente 51",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "51",
+      "Five-one",
+      "Tooth 51"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "FDI World Dental Federation. Two-digit system for tooth designation; ISO 3950.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-017",
+    "cat": "Nomenclatura",
+    "difficulty": "facil",
+    "q": "¿Qué número FDI corresponde al segundo molar inferior izquierdo temporal?",
+    "q_en": "Which FDI number identifies the primary mandibular left second molar?",
+    "a": [
+      [
+        "75",
+        40,
+        []
+      ],
+      [
+        "Siete-cinco",
+        35,
+        []
+      ],
+      [
+        "Diente 75",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "75",
+      "Seven-five",
+      "Tooth 75"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "FDI World Dental Federation. Two-digit system for tooth designation; ISO 3950.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-018",
+    "cat": "Nomenclatura",
+    "difficulty": "facil",
+    "q": "¿Cuántos dientes comprende la dentición permanente completa, incluidos terceros molares?",
+    "q_en": "How many teeth are in the complete permanent dentition, including third molars?",
+    "a": [
+      [
+        "32",
+        40,
+        []
+      ],
+      [
+        "Treinta y dos",
+        35,
+        []
+      ],
+      [
+        "Dos arcadas de 16 dientes",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "32",
+      "Thirty-two",
+      "Two arches of 16 teeth"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "FDI World Dental Federation. Two-digit system for tooth designation; ISO 3950.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-019",
+    "cat": "Nomenclatura",
+    "difficulty": "facil",
+    "q": "¿Cuántos dientes comprende la dentición temporal completa?",
+    "q_en": "How many teeth are in the complete primary dentition?",
+    "a": [
+      [
+        "20",
+        40,
+        []
+      ],
+      [
+        "Veinte",
+        35,
+        []
+      ],
+      [
+        "Dos arcadas de 10 dientes",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "20",
+      "Twenty",
+      "Two arches of 10 teeth"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "FDI World Dental Federation. Two-digit system for tooth designation; ISO 3950.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-020",
+    "cat": "Nomenclatura",
+    "difficulty": "facil",
+    "q": "¿Cuántos dientes hay por cuadrante en la dentición permanente completa?",
+    "q_en": "How many teeth are in each quadrant of the complete permanent dentition?",
+    "a": [
+      [
+        "8",
+        40,
+        []
+      ],
+      [
+        "Ocho",
+        35,
+        []
+      ],
+      [
+        "Ocho piezas por hemiarcada",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "8",
+      "Eight",
+      "Eight teeth per quadrant"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "FDI World Dental Federation. Two-digit system for tooth designation; ISO 3950.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-021",
+    "cat": "Nomenclatura",
+    "difficulty": "medio",
+    "q": "¿Cuántos dientes hay por cuadrante en la dentición temporal?",
+    "q_en": "How many teeth are in each quadrant of the primary dentition?",
+    "a": [
+      [
+        "5",
+        40,
+        []
+      ],
+      [
+        "Cinco",
+        35,
+        []
+      ],
+      [
+        "Cinco piezas por hemiarcada",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "5",
+      "Five",
+      "Five teeth per quadrant"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "FDI World Dental Federation. Two-digit system for tooth designation; ISO 3950.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-022",
+    "cat": "Nomenclatura",
+    "difficulty": "facil",
+    "q": "En el sistema Universal, ¿qué número identifica al incisivo central superior derecho permanente?",
+    "q_en": "In the Universal system, which number identifies the permanent maxillary right central incisor?",
+    "a": [
+      [
+        "8",
+        40,
+        []
+      ],
+      [
+        "Número ocho",
+        35,
+        []
+      ],
+      [
+        "Diente 8",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "8",
+      "Number eight",
+      "Tooth 8"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "American Dental Association. Universal/National tooth designation system.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-023",
+    "cat": "Nomenclatura",
+    "difficulty": "facil",
+    "q": "En el sistema Universal, ¿qué número identifica al tercer molar superior derecho permanente?",
+    "q_en": "In the Universal system, which number identifies the permanent maxillary right third molar?",
+    "a": [
+      [
+        "1",
+        40,
+        []
+      ],
+      [
+        "Número uno",
+        35,
+        []
+      ],
+      [
+        "Diente 1",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "1",
+      "Number one",
+      "Tooth 1"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "American Dental Association. Universal/National tooth designation system.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-024",
+    "cat": "Nomenclatura",
+    "difficulty": "facil",
+    "q": "En el sistema Universal, ¿qué número identifica al tercer molar superior izquierdo permanente?",
+    "q_en": "In the Universal system, which number identifies the permanent maxillary left third molar?",
+    "a": [
+      [
+        "16",
+        40,
+        []
+      ],
+      [
+        "Dieciséis",
+        35,
+        []
+      ],
+      [
+        "Diente 16",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "16",
+      "Sixteen",
+      "Tooth 16"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "American Dental Association. Universal/National tooth designation system.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-025",
+    "cat": "Nomenclatura",
+    "difficulty": "facil",
+    "q": "En el sistema Universal, ¿qué número identifica al tercer molar inferior izquierdo permanente?",
+    "q_en": "In the Universal system, which number identifies the permanent mandibular left third molar?",
+    "a": [
+      [
+        "17",
+        40,
+        []
+      ],
+      [
+        "Diecisiete",
+        35,
+        []
+      ],
+      [
+        "Diente 17",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "17",
+      "Seventeen",
+      "Tooth 17"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "American Dental Association. Universal/National tooth designation system.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-026",
+    "cat": "Nomenclatura",
+    "difficulty": "medio",
+    "q": "En el sistema Universal, ¿qué número identifica al tercer molar inferior derecho permanente?",
+    "q_en": "In the Universal system, which number identifies the permanent mandibular right third molar?",
+    "a": [
+      [
+        "32",
+        40,
+        []
+      ],
+      [
+        "Treinta y dos",
+        35,
+        []
+      ],
+      [
+        "Diente 32",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "32",
+      "Thirty-two",
+      "Tooth 32"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "American Dental Association. Universal/National tooth designation system.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-027",
+    "cat": "Nomenclatura",
+    "difficulty": "facil",
+    "q": "¿Cómo se identifican los dientes temporales en el sistema Universal?",
+    "q_en": "How are primary teeth identified in the Universal system?",
+    "a": [
+      [
+        "Letras A a T",
+        40,
+        []
+      ],
+      [
+        "Veinte letras consecutivas",
+        35,
+        []
+      ],
+      [
+        "Notación alfabética A–T",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Letters A through T",
+      "Twenty consecutive letters",
+      "Alphabetic A–T notation"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "American Dental Association. Universal/National tooth designation system.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-028",
+    "cat": "Nomenclatura",
+    "difficulty": "facil",
+    "q": "En Palmer, ¿qué elemento diferencia los cuadrantes?",
+    "q_en": "In Palmer notation, what distinguishes the quadrants?",
+    "a": [
+      [
+        "Símbolo angular",
+        40,
+        []
+      ],
+      [
+        "Signo de cuadrante",
+        35,
+        []
+      ],
+      [
+        "Ángulo que señala la hemiarcada",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Angular bracket symbol",
+      "Quadrant sign",
+      "Angle indicating the quadrant"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "American Dental Association. Universal/National tooth designation system.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-029",
+    "cat": "Nomenclatura",
+    "difficulty": "facil",
+    "q": "En Palmer, ¿cómo se numeran los dientes permanentes?",
+    "q_en": "In Palmer notation, how are permanent teeth numbered?",
+    "a": [
+      [
+        "Del 1 al 8 desde la línea media",
+        40,
+        []
+      ],
+      [
+        "Números 1–8 por cuadrante",
+        35,
+        []
+      ],
+      [
+        "Secuencia central a distal",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "1 to 8 from the midline",
+      "Numbers 1–8 per quadrant",
+      "Central-to-distal sequence"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "American Dental Association. Universal/National tooth designation system.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-030",
+    "cat": "Nomenclatura",
+    "difficulty": "facil",
+    "q": "En Palmer, ¿cómo se identifican los dientes temporales?",
+    "q_en": "In Palmer notation, how are primary teeth identified?",
+    "a": [
+      [
+        "Letras A a E por cuadrante",
+        40,
+        []
+      ],
+      [
+        "Cinco letras desde la línea media",
+        35,
+        []
+      ],
+      [
+        "Secuencia A–E en cada cuadrante",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Letters A to E per quadrant",
+      "Five letters from the midline",
+      "A–E sequence in each quadrant"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "American Dental Association. Universal/National tooth designation system.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-031",
+    "cat": "Nomenclatura",
+    "difficulty": "medio",
+    "q": "¿Qué superficie dental mira hacia la línea media?",
+    "q_en": "Which tooth surface faces the midline?",
+    "a": [
+      [
+        "Mesial",
+        40,
+        []
+      ],
+      [
+        "Superficie mesial",
+        35,
+        []
+      ],
+      [
+        "Cara proximal hacia el centro de la arcada",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Mesial",
+      "Mesial surface",
+      "Proximal surface toward the arch center"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nelson SJ. Wheeler's Dental Anatomy, Physiology and Occlusion. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-032",
+    "cat": "Nomenclatura",
+    "difficulty": "facil",
+    "q": "¿Qué superficie dental se aleja de la línea media?",
+    "q_en": "Which tooth surface is away from the midline?",
+    "a": [
+      [
+        "Distal",
+        40,
+        []
+      ],
+      [
+        "Superficie distal",
+        35,
+        []
+      ],
+      [
+        "Cara proximal posterior",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Distal",
+      "Distal surface",
+      "Posterior proximal surface"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nelson SJ. Wheeler's Dental Anatomy, Physiology and Occlusion. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-033",
+    "cat": "Nomenclatura",
+    "difficulty": "facil",
+    "q": "¿Cómo se denomina la superficie orientada hacia labios o mejillas?",
+    "q_en": "What is the surface facing the lips or cheeks called?",
+    "a": [
+      [
+        "Vestibular",
+        40,
+        []
+      ],
+      [
+        "Bucal o labial según la región",
+        35,
+        []
+      ],
+      [
+        "Superficie externa",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Facial",
+      "Buccal or labial depending on region",
+      "Outer surface"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nelson SJ. Wheeler's Dental Anatomy, Physiology and Occlusion. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-034",
+    "cat": "Nomenclatura",
+    "difficulty": "facil",
+    "q": "¿Cómo se denomina la superficie de dientes posteriores que participa en la masticación?",
+    "q_en": "What is the surface of posterior teeth involved in chewing called?",
+    "a": [
+      [
+        "Oclusal",
+        40,
+        []
+      ],
+      [
+        "Cara masticatoria",
+        35,
+        []
+      ],
+      [
+        "Superficie oclusal",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Occlusal",
+      "Chewing surface",
+      "Occlusal surface"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nelson SJ. Wheeler's Dental Anatomy, Physiology and Occlusion. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-035",
+    "cat": "Nomenclatura",
+    "difficulty": "facil",
+    "q": "¿Cómo se denomina la superficie de incisivos y caninos que corta alimentos?",
+    "q_en": "What is the surface of incisors and canines that cuts food called?",
+    "a": [
+      [
+        "Incisal",
+        40,
+        []
+      ],
+      [
+        "Borde incisal",
+        35,
+        []
+      ],
+      [
+        "Margen cortante",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Incisal",
+      "Incisal edge",
+      "Cutting edge"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nelson SJ. Wheeler's Dental Anatomy, Physiology and Occlusion. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-036",
+    "cat": "Nomenclatura",
+    "difficulty": "medio",
+    "q": "¿Qué significa la abreviatura MOD en una restauración?",
+    "q_en": "What does the MOD abbreviation mean in a restoration?",
+    "a": [
+      [
+        "Mesio-ocluso-distal",
+        40,
+        []
+      ],
+      [
+        "Mesial, oclusal y distal",
+        35,
+        []
+      ],
+      [
+        "Tres superficies: mesial, oclusal y distal",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Mesio-occluso-distal",
+      "Mesial, occlusal, and distal",
+      "Three surfaces: mesial, occlusal, and distal"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nelson SJ. Wheeler's Dental Anatomy, Physiology and Occlusion. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-037",
+    "cat": "Nomenclatura",
+    "difficulty": "facil",
+    "q": "¿Qué significa DO en la descripción de una cavidad?",
+    "q_en": "What does DO mean in a cavity description?",
+    "a": [
+      [
+        "Disto-oclusal",
+        40,
+        []
+      ],
+      [
+        "Distal y oclusal",
+        35,
+        []
+      ],
+      [
+        "Superficies distal y oclusal",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Disto-occlusal",
+      "Distal and occlusal",
+      "Distal and occlusal surfaces"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nelson SJ. Wheeler's Dental Anatomy, Physiology and Occlusion. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-038",
+    "cat": "Nomenclatura",
+    "difficulty": "facil",
+    "q": "¿Qué significa MO en una restauración?",
+    "q_en": "What does MO mean in a restoration?",
+    "a": [
+      [
+        "Mesio-oclusal",
+        40,
+        []
+      ],
+      [
+        "Mesial y oclusal",
+        35,
+        []
+      ],
+      [
+        "Superficies mesial y oclusal",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Mesio-occlusal",
+      "Mesial and occlusal",
+      "Mesial and occlusal surfaces"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nelson SJ. Wheeler's Dental Anatomy, Physiology and Occlusion. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-039",
+    "cat": "Nomenclatura",
+    "difficulty": "facil",
+    "q": "¿Qué significa la abreviatura B en nomenclatura de superficies?",
+    "q_en": "What does the abbreviation B mean in surface notation?",
+    "a": [
+      [
+        "Bucal",
+        40,
+        []
+      ],
+      [
+        "Vestibular bucal",
+        35,
+        []
+      ],
+      [
+        "Superficie hacia la mejilla",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Buccal",
+      "Buccal facial surface",
+      "Surface facing the cheek"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nelson SJ. Wheeler's Dental Anatomy, Physiology and Occlusion. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-040",
+    "cat": "Nomenclatura",
+    "difficulty": "facil",
+    "q": "¿Qué significa L en la descripción de superficies?",
+    "q_en": "What does L mean in surface descriptions?",
+    "a": [
+      [
+        "Lingual",
+        40,
+        []
+      ],
+      [
+        "Superficie hacia la lengua",
+        35,
+        []
+      ],
+      [
+        "Cara lingual",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Lingual",
+      "Surface facing the tongue",
+      "Lingual surface"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nelson SJ. Wheeler's Dental Anatomy, Physiology and Occlusion. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-041",
+    "cat": "Nomenclatura",
+    "difficulty": "medio",
+    "q": "¿Qué significa P en la nomenclatura de superficies?",
+    "q_en": "What does P mean in surface notation?",
+    "a": [
+      [
+        "Palatina",
+        40,
+        []
+      ],
+      [
+        "Superficie hacia el paladar",
+        35,
+        []
+      ],
+      [
+        "Cara palatina",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Palatal",
+      "Surface facing the palate",
+      "Palatal surface"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nelson SJ. Wheeler's Dental Anatomy, Physiology and Occlusion. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-042",
+    "cat": "Nomenclatura",
+    "difficulty": "facil",
+    "q": "¿Qué significa la abreviatura FDI?",
+    "q_en": "What does the abbreviation FDI stand for?",
+    "a": [
+      [
+        "Federación Dental Internacional",
+        40,
+        []
+      ],
+      [
+        "Fédération Dentaire Internationale",
+        35,
+        []
+      ],
+      [
+        "World Dental Federation",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "FDI World Dental Federation",
+      "Fédération Dentaire Internationale",
+      "World Dental Federation"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "WHO. Oral Health Surveys: Basic Methods. 5th ed. World Health Organization; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-043",
+    "cat": "Nomenclatura",
+    "difficulty": "facil",
+    "q": "¿Qué norma internacional se asocia con la designación de dientes mediante dos dígitos?",
+    "q_en": "Which international standard is associated with two-digit tooth designation?",
+    "a": [
+      [
+        "ISO 3950",
+        40,
+        []
+      ],
+      [
+        "Norma ISO 3950",
+        35,
+        []
+      ],
+      [
+        "Sistema de designación dental ISO",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "ISO 3950",
+      "ISO 3950 standard",
+      "ISO tooth designation system"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "WHO. Oral Health Surveys: Basic Methods. 5th ed. World Health Organization; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-044",
+    "cat": "Nomenclatura",
+    "difficulty": "facil",
+    "q": "¿Qué término describe la ausencia congénita de uno o más dientes?",
+    "q_en": "Which term describes congenital absence of one or more teeth?",
+    "a": [
+      [
+        "Agenesia dental",
+        40,
+        []
+      ],
+      [
+        "Anodoncia parcial",
+        35,
+        []
+      ],
+      [
+        "Falta de formación dental",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Tooth agenesis",
+      "Partial anodontia",
+      "Failure of tooth development"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "WHO. Oral Health Surveys: Basic Methods. 5th ed. World Health Organization; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-045",
+    "cat": "Nomenclatura",
+    "difficulty": "facil",
+    "q": "¿Qué término describe la presencia de un número de dientes superior al normal?",
+    "q_en": "Which term describes a greater-than-normal number of teeth?",
+    "a": [
+      [
+        "Hiperdoncia",
+        40,
+        []
+      ],
+      [
+        "Dientes supernumerarios",
+        35,
+        []
+      ],
+      [
+        "Dentición supernumeraria",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Hyperdontia",
+      "Supernumerary teeth",
+      "Supernumerary dentition"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "WHO. Oral Health Surveys: Basic Methods. 5th ed. World Health Organization; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-046",
+    "cat": "Nomenclatura",
+    "difficulty": "medio",
+    "q": "¿Qué término describe la ausencia de todos los dientes?",
+    "q_en": "Which term describes the absence of all teeth?",
+    "a": [
+      [
+        "Anodoncia total",
+        40,
+        []
+      ],
+      [
+        "Edentulismo total",
+        35,
+        []
+      ],
+      [
+        "Ausencia completa de órganos dentarios",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Complete anodontia",
+      "Complete edentulism",
+      "Complete absence of teeth"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "WHO. Oral Health Surveys: Basic Methods. 5th ed. World Health Organization; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-047",
+    "cat": "Nomenclatura",
+    "difficulty": "facil",
+    "q": "¿Qué término indica que un diente no ha erupcionado y permanece dentro del hueso o tejido?",
+    "q_en": "Which term indicates a tooth that has not erupted and remains within bone or tissue?",
+    "a": [
+      [
+        "Diente incluido",
+        40,
+        []
+      ],
+      [
+        "Retención intraósea",
+        35,
+        []
+      ],
+      [
+        "Diente impactado según el contexto clínico",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Impacted tooth",
+      "Intraosseous retention",
+      "Impacted tooth depending on clinical context"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "WHO. Oral Health Surveys: Basic Methods. 5th ed. World Health Organization; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-048",
+    "cat": "Nomenclatura",
+    "difficulty": "facil",
+    "q": "¿Qué término describe la erupción de un diente en una posición anormal?",
+    "q_en": "Which term describes eruption of a tooth in an abnormal position?",
+    "a": [
+      [
+        "Ectopia dental",
+        40,
+        []
+      ],
+      [
+        "Erupción ectópica",
+        35,
+        []
+      ],
+      [
+        "Posición eruptiva anómala",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Dental ectopia",
+      "Ectopic eruption",
+      "Abnormal eruptive position"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "WHO. Oral Health Surveys: Basic Methods. 5th ed. World Health Organization; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-049",
+    "cat": "Nomenclatura",
+    "difficulty": "facil",
+    "q": "¿Qué registro gráfico se utiliza para representar el estado de los dientes y tratamientos?",
+    "q_en": "Which graphic record is used to represent tooth status and treatments?",
+    "a": [
+      [
+        "Odontograma",
+        40,
+        []
+      ],
+      [
+        "Diagrama dental",
+        35,
+        []
+      ],
+      [
+        "Carta o esquema dentario",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Dental chart",
+      "Dental diagram",
+      "Tooth chart"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Palmer notation system; standard dental charting conventions.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "NOM-050",
+    "cat": "Nomenclatura",
+    "difficulty": "facil",
+    "q": "¿Qué principio debe respetarse al registrar hallazgos en un odontograma?",
+    "q_en": "Which principle should be followed when recording findings on a dental chart?",
+    "a": [
+      [
+        "Usar simbología estandarizada y clara",
+        40,
+        []
+      ],
+      [
+        "Distinguir hallazgos existentes y tratamientos",
+        35,
+        []
+      ],
+      [
+        "Registrar de forma consistente y legible",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Use clear standardized symbols",
+      "Distinguish existing findings from treatments",
+      "Record consistently and legibly"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Palmer notation system; standard dental charting conventions.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  }
+]
