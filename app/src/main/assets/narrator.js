@@ -105,9 +105,8 @@ function narratorReadQuestion(onDone){
   if(!q){if(onDone)onDone();return;}
   stopTimer();
   const bilingual=window.DentistasBilingual;
-  if(bilingual)bilingual.translateQuestion(q);
   const english=!!(bilingual&&bilingual.isEnglish());
-  const text=english?(q.q_en||q.q):q.q;
+  const text=english?(bilingual?bilingual.question(q):(q.q_en||q.q)):q.q;
   const lang=english?'en-US':'es-MX';
   narratorReadSegments([{text,lang}],onDone);
 }
