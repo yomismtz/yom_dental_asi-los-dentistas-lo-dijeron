@@ -16,7 +16,8 @@ const BANK_FILES = [
   'cleaned_bank_10.json',
   'cleaned_bank_11.json',
   'cleaned_bank_12.json',
-  'category_01_anatomia_cabeza_cuello.json'
+  'category_01_anatomia_cabeza_cuello.json',
+  'category_02_anatomia_dental.json'
 ];
 
 let questionPool = [];
