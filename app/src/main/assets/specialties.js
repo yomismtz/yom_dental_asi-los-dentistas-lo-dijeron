@@ -120,7 +120,7 @@ function spStats(){
   const result={};
   SPECIALTY_DEFS.forEach(d=>{
     const n=spBank(d.id).length;
-    result[d.id]={count:n,ready:d.id==='general'||n>=GAME_SIZE,complete:d.id!=='general'&&n>=SPECIALTY_TARGET};
+    result[d.id]={count:n,ready:d.id==='general'||n>=GAME_SIZE,complete:d.id!=='general'&&n===SPECIALTY_TARGET};
   });
   specialtyStatsCache=result;
   return result;
