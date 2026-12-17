@@ -1,0 +1,2316 @@
+[
+  {
+    "id": "DA-001",
+    "cat": "Anatomía dental",
+    "difficulty": "facil",
+    "q": "¿Qué tejidos mineralizados y blandos constituyen el diente?",
+    "a": [
+      [
+        "Esmalte",
+        25,
+        []
+      ],
+      [
+        "Dentina",
+        25,
+        []
+      ],
+      [
+        "Cemento",
+        25,
+        []
+      ],
+      [
+        "Pulpa dental",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which mineralized and soft tissues make up a tooth?",
+    "a_en": [
+      "Enamel",
+      "Dentin",
+      "Cementum",
+      "Dental pulp"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-002",
+    "cat": "Anatomía dental",
+    "difficulty": "medio",
+    "q": "¿Qué regiones anatómicas externas se reconocen en un diente?",
+    "a": [
+      [
+        "Corona",
+        25,
+        []
+      ],
+      [
+        "Cuello o región cervical",
+        25,
+        []
+      ],
+      [
+        "Raíz",
+        25,
+        []
+      ],
+      [
+        "Unión amelocementaria",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which external anatomical regions are identified in a tooth?",
+    "a_en": [
+      "Crown",
+      "Neck or cervical region",
+      "Root",
+      "Cementoenamel junction"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-003",
+    "cat": "Anatomía dental",
+    "difficulty": "dificil",
+    "q": "¿Qué tejidos forman el periodonto de protección y soporte?",
+    "a": [
+      [
+        "Encía",
+        25,
+        []
+      ],
+      [
+        "Ligamento periodontal",
+        25,
+        []
+      ],
+      [
+        "Cemento radicular",
+        25,
+        []
+      ],
+      [
+        "Hueso alveolar",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which tissues form the protective and supporting periodontium?",
+    "a_en": [
+      "Gingiva",
+      "Periodontal ligament",
+      "Root cementum",
+      "Alveolar bone"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-004",
+    "cat": "Anatomía dental",
+    "difficulty": "facil",
+    "q": "¿Qué superficies anatómicas se describen en una corona dental?",
+    "a": [
+      [
+        "Vestibular",
+        20,
+        []
+      ],
+      [
+        "Lingual o palatina",
+        20,
+        []
+      ],
+      [
+        "Mesial",
+        20,
+        []
+      ],
+      [
+        "Distal",
+        20,
+        []
+      ],
+      [
+        "Oclusal o incisal",
+        20,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which anatomical surfaces are described on a tooth crown?",
+    "a_en": [
+      "Facial",
+      "Lingual or palatal",
+      "Mesial",
+      "Distal",
+      "Occlusal or incisal"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-005",
+    "cat": "Anatomía dental",
+    "difficulty": "medio",
+    "q": "¿Qué referencias anatómicas delimitan las caras proximales de un diente?",
+    "a": [
+      [
+        "Cara mesial",
+        25,
+        []
+      ],
+      [
+        "Cara distal",
+        25,
+        []
+      ],
+      [
+        "Área o punto de contacto",
+        25,
+        []
+      ],
+      [
+        "Espacio interproximal",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which anatomical references define the proximal surfaces of a tooth?",
+    "a_en": [
+      "Mesial surface",
+      "Distal surface",
+      "Contact area or point",
+      "Interproximal space"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-006",
+    "cat": "Anatomía dental",
+    "difficulty": "dificil",
+    "q": "¿Qué estructuras forman el relieve oclusal de los dientes posteriores?",
+    "a": [
+      [
+        "Cúspides",
+        20,
+        []
+      ],
+      [
+        "Surcos",
+        20,
+        []
+      ],
+      [
+        "Fosas",
+        20,
+        []
+      ],
+      [
+        "Rebordes marginales",
+        20,
+        []
+      ],
+      [
+        "Rebordes triangulares",
+        20,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which structures form the occlusal anatomy of posterior teeth?",
+    "a_en": [
+      "Cusps",
+      "Grooves",
+      "Fossae",
+      "Marginal ridges",
+      "Triangular ridges"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-007",
+    "cat": "Anatomía dental",
+    "difficulty": "facil",
+    "q": "¿Qué elementos anatómicos se observan en la corona de los incisivos?",
+    "a": [
+      [
+        "Borde incisal",
+        25,
+        []
+      ],
+      [
+        "Ángulo mesioincisal",
+        25,
+        []
+      ],
+      [
+        "Ángulo distoincisal",
+        25,
+        []
+      ],
+      [
+        "Mamelones en dientes recién erupcionados",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which anatomical features are seen on incisor crowns?",
+    "a_en": [
+      "Incisal edge",
+      "Mesioincisal angle",
+      "Distoincisal angle",
+      "Mamelons in newly erupted teeth"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-008",
+    "cat": "Anatomía dental",
+    "difficulty": "medio",
+    "q": "¿Qué rasgos ayudan a identificar un canino?",
+    "a": [
+      [
+        "Una cúspide",
+        20,
+        []
+      ],
+      [
+        "Cresta cuspídea mesial",
+        20,
+        []
+      ],
+      [
+        "Cresta cuspídea distal",
+        20,
+        []
+      ],
+      [
+        "Cíngulo lingual",
+        20,
+        []
+      ],
+      [
+        "Raíz generalmente larga",
+        20,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which features help identify a canine?",
+    "a_en": [
+      "A single cusp",
+      "Mesial cusp ridge",
+      "Distal cusp ridge",
+      "Lingual cingulum",
+      "Generally long root"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-009",
+    "cat": "Anatomía dental",
+    "difficulty": "dificil",
+    "q": "¿Qué características generales distinguen a los premolares?",
+    "a": [
+      [
+        "Ubicación entre caninos y molares",
+        25,
+        []
+      ],
+      [
+        "Superficie oclusal con cúspides",
+        25,
+        []
+      ],
+      [
+        "Presencia habitual de dos cúspides",
+        25,
+        []
+      ],
+      [
+        "Función de transición entre corte y trituración",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which general characteristics distinguish premolars?",
+    "a_en": [
+      "Position between canines and molars",
+      "Occlusal surface with cusps",
+      "Common presence of two cusps",
+      "Transitional cutting and grinding function"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-010",
+    "cat": "Anatomía dental",
+    "difficulty": "facil",
+    "q": "¿Qué estructuras forman la anatomía oclusal típica de un molar?",
+    "a": [
+      [
+        "Cúspides",
+        20,
+        []
+      ],
+      [
+        "Fosas",
+        20,
+        []
+      ],
+      [
+        "Surcos principales",
+        20,
+        []
+      ],
+      [
+        "Rebordes marginales",
+        20,
+        []
+      ],
+      [
+        "Rebordes triangulares",
+        20,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which structures form the typical occlusal anatomy of a molar?",
+    "a_en": [
+      "Cusps",
+      "Fossae",
+      "Primary grooves",
+      "Marginal ridges",
+      "Triangular ridges"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-011",
+    "cat": "Anatomía dental",
+    "difficulty": "medio",
+    "q": "¿Cuántos dientes componen normalmente la dentición temporal completa?",
+    "a": [
+      [
+        "20 dientes",
+        25,
+        []
+      ],
+      [
+        "10 dientes superiores",
+        25,
+        []
+      ],
+      [
+        "10 dientes inferiores",
+        25,
+        []
+      ],
+      [
+        "5 dientes por cuadrante",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "How many teeth normally make up the complete primary dentition?",
+    "a_en": [
+      "20 teeth",
+      "10 maxillary teeth",
+      "10 mandibular teeth",
+      "5 teeth per quadrant"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-012",
+    "cat": "Anatomía dental",
+    "difficulty": "dificil",
+    "q": "¿Cuántos dientes componen normalmente la dentición permanente completa, sin contar terceros molares ausentes?",
+    "a": [
+      [
+        "32 dientes",
+        25,
+        []
+      ],
+      [
+        "16 dientes superiores",
+        25,
+        []
+      ],
+      [
+        "16 dientes inferiores",
+        25,
+        []
+      ],
+      [
+        "8 dientes por cuadrante",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "How many teeth make up the complete permanent dentition when all third molars are present?",
+    "a_en": [
+      "32 teeth",
+      "16 maxillary teeth",
+      "16 mandibular teeth",
+      "8 teeth per quadrant"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-013",
+    "cat": "Anatomía dental",
+    "difficulty": "facil",
+    "q": "¿Qué grupos dentarios integran cada cuadrante de la dentición permanente?",
+    "a": [
+      [
+        "Dos incisivos",
+        25,
+        []
+      ],
+      [
+        "Un canino",
+        25,
+        []
+      ],
+      [
+        "Dos premolares",
+        25,
+        []
+      ],
+      [
+        "Tres molares",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which tooth groups make up each quadrant of the permanent dentition?",
+    "a_en": [
+      "Two incisors",
+      "One canine",
+      "Two premolars",
+      "Three molars"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-014",
+    "cat": "Anatomía dental",
+    "difficulty": "medio",
+    "q": "¿Qué grupos dentarios integran cada cuadrante de la dentición temporal?",
+    "a": [
+      [
+        "Dos incisivos",
+        25,
+        []
+      ],
+      [
+        "Un canino",
+        25,
+        []
+      ],
+      [
+        "Dos molares",
+        25,
+        []
+      ],
+      [
+        "Cinco dientes en total",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which tooth groups make up each quadrant of the primary dentition?",
+    "a_en": [
+      "Two incisors",
+      "One canine",
+      "Two molars",
+      "Five teeth in total"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-015",
+    "cat": "Anatomía dental",
+    "difficulty": "dificil",
+    "q": "¿Qué dientes permanentes sustituyen a dientes temporales?",
+    "a": [
+      [
+        "Incisivos permanentes",
+        25,
+        []
+      ],
+      [
+        "Caninos permanentes",
+        25,
+        []
+      ],
+      [
+        "Primeros premolares",
+        25,
+        []
+      ],
+      [
+        "Segundos premolares",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which permanent teeth replace primary teeth?",
+    "a_en": [
+      "Permanent incisors",
+      "Permanent canines",
+      "First premolars",
+      "Second premolars"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-016",
+    "cat": "Anatomía dental",
+    "difficulty": "facil",
+    "q": "¿Qué dientes permanentes erupcionan sin reemplazar a un diente temporal?",
+    "a": [
+      [
+        "Primeros molares",
+        25,
+        []
+      ],
+      [
+        "Segundos molares",
+        25,
+        []
+      ],
+      [
+        "Terceros molares",
+        25,
+        []
+      ],
+      [
+        "No sustituyen dientes temporales",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which permanent teeth erupt without replacing a primary tooth?",
+    "a_en": [
+      "First molars",
+      "Second molars",
+      "Third molars",
+      "They do not replace primary teeth"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-017",
+    "cat": "Anatomía dental",
+    "difficulty": "medio",
+    "q": "¿Qué rasgos morfológicos caracterizan al incisivo central superior permanente?",
+    "a": [
+      [
+        "Corona relativamente ancha mesiodistalmente",
+        25,
+        []
+      ],
+      [
+        "Ángulo mesioincisal más marcado",
+        25,
+        []
+      ],
+      [
+        "Cíngulo en la cara palatina",
+        25,
+        []
+      ],
+      [
+        "Raíz única generalmente cónica",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which morphological traits characterize the permanent maxillary central incisor?",
+    "a_en": [
+      "Relatively wide mesiodistal crown",
+      "More defined mesioincisal angle",
+      "Cingulum on the palatal surface",
+      "Usually a single conical root"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-018",
+    "cat": "Anatomía dental",
+    "difficulty": "dificil",
+    "q": "¿Qué rasgos ayudan a distinguir al incisivo lateral superior del central superior?",
+    "a": [
+      [
+        "Corona más pequeña",
+        25,
+        []
+      ],
+      [
+        "Ángulos incisales más redondeados",
+        25,
+        []
+      ],
+      [
+        "Mayor variabilidad morfológica",
+        25,
+        []
+      ],
+      [
+        "Posible surco palatorradicular",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which features help distinguish the maxillary lateral incisor from the central incisor?",
+    "a_en": [
+      "Smaller crown",
+      "More rounded incisal angles",
+      "Greater morphological variability",
+      "Possible palatogingival groove"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-019",
+    "cat": "Anatomía dental",
+    "difficulty": "facil",
+    "q": "¿Qué características son propias del canino superior permanente?",
+    "a": [
+      [
+        "Cúspide prominente",
+        20,
+        []
+      ],
+      [
+        "Cresta lingual",
+        20,
+        []
+      ],
+      [
+        "Dos fosas linguales",
+        20,
+        []
+      ],
+      [
+        "Raíz larga",
+        20,
+        []
+      ],
+      [
+        "Contorno vestibular convexo",
+        20,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which features are characteristic of the permanent maxillary canine?",
+    "a_en": [
+      "Prominent cusp",
+      "Lingual ridge",
+      "Two lingual fossae",
+      "Long root",
+      "Convex facial contour"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-020",
+    "cat": "Anatomía dental",
+    "difficulty": "medio",
+    "q": "¿Qué rasgos anatómicos caracterizan al primer premolar superior?",
+    "a": [
+      [
+        "Dos cúspides principales",
+        25,
+        []
+      ],
+      [
+        "Cúspide vestibular generalmente más alta",
+        25,
+        []
+      ],
+      [
+        "Surco marginal mesial frecuente",
+        25,
+        []
+      ],
+      [
+        "Dos raíces en una proporción importante de casos",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which anatomical features characterize the maxillary first premolar?",
+    "a_en": [
+      "Two main cusps",
+      "Usually taller buccal cusp",
+      "Frequent mesial marginal groove",
+      "Two roots in a substantial proportion of cases"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-021",
+    "cat": "Anatomía dental",
+    "difficulty": "dificil",
+    "q": "¿Qué características distinguen al segundo premolar superior?",
+    "a": [
+      [
+        "Cúspides más semejantes en altura",
+        25,
+        []
+      ],
+      [
+        "Surco central relativamente corto",
+        25,
+        []
+      ],
+      [
+        "Surcos suplementarios frecuentes",
+        25,
+        []
+      ],
+      [
+        "Raíz generalmente única",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which features distinguish the maxillary second premolar?",
+    "a_en": [
+      "Cusps more similar in height",
+      "Relatively short central groove",
+      "Frequent supplemental grooves",
+      "Usually a single root"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-022",
+    "cat": "Anatomía dental",
+    "difficulty": "facil",
+    "q": "¿Qué rasgos anatómicos caracterizan al primer molar superior?",
+    "a": [
+      [
+        "Tres raíces",
+        20,
+        []
+      ],
+      [
+        "Cúspide mesiopalatina",
+        20,
+        []
+      ],
+      [
+        "Cúspide distopalatina",
+        20,
+        []
+      ],
+      [
+        "Cresta oblicua",
+        20,
+        []
+      ],
+      [
+        "Tubérculo de Carabelli variable",
+        20,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which anatomical features characterize the maxillary first molar?",
+    "a_en": [
+      "Three roots",
+      "Mesiopalatal cusp",
+      "Distopalatal cusp",
+      "Oblique ridge",
+      "Variable cusp of Carabelli"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-023",
+    "cat": "Anatomía dental",
+    "difficulty": "medio",
+    "q": "¿Qué rasgos ayudan a reconocer al segundo molar superior?",
+    "a": [
+      [
+        "Corona generalmente menor que la del primero",
+        25,
+        []
+      ],
+      [
+        "Reducción frecuente de la cúspide distopalatina",
+        25,
+        []
+      ],
+      [
+        "Tres raíces habitualmente",
+        25,
+        []
+      ],
+      [
+        "Contorno oclusal romboidal o más reducido",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which features help identify the maxillary second molar?",
+    "a_en": [
+      "Crown generally smaller than the first molar",
+      "Frequent reduction of the distopalatal cusp",
+      "Usually three roots",
+      "Rhomboidal or more reduced occlusal outline"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-024",
+    "cat": "Anatomía dental",
+    "difficulty": "dificil",
+    "q": "¿Qué características anatómicas suelen presentar los terceros molares superiores?",
+    "a": [
+      [
+        "Morfología muy variable",
+        25,
+        []
+      ],
+      [
+        "Corona frecuentemente reducida",
+        25,
+        []
+      ],
+      [
+        "Raíces fusionadas o divergentes",
+        25,
+        []
+      ],
+      [
+        "Erupción y posición variables",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which anatomical features are commonly found in maxillary third molars?",
+    "a_en": [
+      "Highly variable morphology",
+      "Frequently reduced crown",
+      "Fused or divergent roots",
+      "Variable eruption and position"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-025",
+    "cat": "Anatomía dental",
+    "difficulty": "facil",
+    "q": "¿Qué rasgos distinguen al incisivo central inferior permanente?",
+    "a": [
+      [
+        "El más pequeño de los dientes permanentes",
+        25,
+        []
+      ],
+      [
+        "Corona estrecha mesiodistalmente",
+        25,
+        []
+      ],
+      [
+        "Simetría bilateral marcada",
+        25,
+        []
+      ],
+      [
+        "Cíngulo poco prominente",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which features distinguish the permanent mandibular central incisor?",
+    "a_en": [
+      "Smallest permanent tooth",
+      "Mesiodistally narrow crown",
+      "Marked bilateral symmetry",
+      "Small cingulum"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-026",
+    "cat": "Anatomía dental",
+    "difficulty": "medio",
+    "q": "¿Qué características ayudan a identificar al incisivo lateral inferior?",
+    "a": [
+      [
+        "Algo mayor que el central inferior",
+        25,
+        []
+      ],
+      [
+        "Borde incisal con ligera torsión distolingual",
+        25,
+        []
+      ],
+      [
+        "Corona más asimétrica",
+        25,
+        []
+      ],
+      [
+        "Raíz única",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which features help identify the mandibular lateral incisor?",
+    "a_en": [
+      "Slightly larger than the mandibular central incisor",
+      "Incisal edge with slight distolingual twist",
+      "More asymmetrical crown",
+      "Single root"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-027",
+    "cat": "Anatomía dental",
+    "difficulty": "dificil",
+    "q": "¿Qué rasgos anatómicos caracterizan al canino inferior permanente?",
+    "a": [
+      [
+        "Corona más estrecha que la del canino superior",
+        25,
+        []
+      ],
+      [
+        "Cíngulo generalmente menos desarrollado",
+        25,
+        []
+      ],
+      [
+        "Cresta lingual menos prominente",
+        25,
+        []
+      ],
+      [
+        "Raíz larga y aplanada mesiodistalmente",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which anatomical features characterize the permanent mandibular canine?",
+    "a_en": [
+      "Narrower crown than the maxillary canine",
+      "Usually less developed cingulum",
+      "Less prominent lingual ridge",
+      "Long root flattened mesiodistally"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-028",
+    "cat": "Anatomía dental",
+    "difficulty": "facil",
+    "q": "¿Qué características distinguen al primer premolar inferior?",
+    "a": [
+      [
+        "Cúspide vestibular dominante",
+        25,
+        []
+      ],
+      [
+        "Cúspide lingual pequeña",
+        25,
+        []
+      ],
+      [
+        "Reborde transverso marcado",
+        25,
+        []
+      ],
+      [
+        "Surco mesiolingual característico",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which features distinguish the mandibular first premolar?",
+    "a_en": [
+      "Dominant buccal cusp",
+      "Small lingual cusp",
+      "Prominent transverse ridge",
+      "Characteristic mesiolingual groove"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-029",
+    "cat": "Anatomía dental",
+    "difficulty": "medio",
+    "q": "¿Qué rasgos caracterizan al segundo premolar inferior?",
+    "a": [
+      [
+        "Puede presentar patrón de dos cúspides",
+        25,
+        []
+      ],
+      [
+        "Puede presentar patrón de tres cúspides",
+        25,
+        []
+      ],
+      [
+        "Cúspide lingual más desarrollada que en el primero",
+        25,
+        []
+      ],
+      [
+        "Surcos oclusales en Y, H o U según variante",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which features characterize the mandibular second premolar?",
+    "a_en": [
+      "May have a two-cusp pattern",
+      "May have a three-cusp pattern",
+      "More developed lingual cusp than the first premolar",
+      "Y, H, or U occlusal groove patterns depending on variant"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-030",
+    "cat": "Anatomía dental",
+    "difficulty": "dificil",
+    "q": "¿Qué características anatómicas presenta el primer molar inferior?",
+    "a": [
+      [
+        "Cinco cúspides con frecuencia",
+        25,
+        []
+      ],
+      [
+        "Dos raíces",
+        25,
+        []
+      ],
+      [
+        "Surco vestibular",
+        25,
+        []
+      ],
+      [
+        "Patrón oclusal en Y frecuente",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which anatomical features does the mandibular first molar have?",
+    "a_en": [
+      "Frequently five cusps",
+      "Two roots",
+      "Buccal groove",
+      "Frequent Y-shaped occlusal pattern"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-031",
+    "cat": "Anatomía dental",
+    "difficulty": "facil",
+    "q": "¿Qué rasgos ayudan a reconocer al segundo molar inferior?",
+    "a": [
+      [
+        "Cuatro cúspides de tamaño semejante con frecuencia",
+        25,
+        []
+      ],
+      [
+        "Dos raíces",
+        25,
+        []
+      ],
+      [
+        "Surcos oclusales en forma de cruz",
+        25,
+        []
+      ],
+      [
+        "Contorno oclusal rectangular",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which features help identify the mandibular second molar?",
+    "a_en": [
+      "Frequently four similarly sized cusps",
+      "Two roots",
+      "Cross-shaped occlusal grooves",
+      "Rectangular occlusal outline"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-032",
+    "cat": "Anatomía dental",
+    "difficulty": "medio",
+    "q": "¿Qué variaciones pueden observarse en los terceros molares inferiores?",
+    "a": [
+      [
+        "Número y tamaño de cúspides variables",
+        25,
+        []
+      ],
+      [
+        "Raíces fusionadas o curvas",
+        25,
+        []
+      ],
+      [
+        "Morfología radicular irregular",
+        25,
+        []
+      ],
+      [
+        "Posición de erupción variable",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which variations may be observed in mandibular third molars?",
+    "a_en": [
+      "Variable number and size of cusps",
+      "Fused or curved roots",
+      "Irregular root morphology",
+      "Variable eruption position"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-033",
+    "cat": "Anatomía dental",
+    "difficulty": "dificil",
+    "q": "¿Qué diferencias generales existen entre molares superiores e inferiores?",
+    "a": [
+      [
+        "Molares superiores suelen tener tres raíces",
+        25,
+        []
+      ],
+      [
+        "Molares inferiores suelen tener dos raíces",
+        25,
+        []
+      ],
+      [
+        "Molares superiores presentan cúspides palatinas",
+        25,
+        []
+      ],
+      [
+        "Molares inferiores presentan cúspides linguales",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "What general differences exist between maxillary and mandibular molars?",
+    "a_en": [
+      "Maxillary molars usually have three roots",
+      "Mandibular molars usually have two roots",
+      "Maxillary molars have palatal cusps",
+      "Mandibular molars have lingual cusps"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-034",
+    "cat": "Anatomía dental",
+    "difficulty": "facil",
+    "q": "¿Qué estructuras anatómicas pueden encontrarse en la superficie lingual de dientes anteriores?",
+    "a": [
+      [
+        "Cíngulo",
+        25,
+        []
+      ],
+      [
+        "Crestas marginales",
+        25,
+        []
+      ],
+      [
+        "Fosa lingual o palatina",
+        25,
+        []
+      ],
+      [
+        "Cresta lingual en caninos",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which anatomical structures may be found on the lingual surface of anterior teeth?",
+    "a_en": [
+      "Cingulum",
+      "Marginal ridges",
+      "Lingual or palatal fossa",
+      "Lingual ridge in canines"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-035",
+    "cat": "Anatomía dental",
+    "difficulty": "medio",
+    "q": "¿Qué relieves anatómicos forman las cúspides dentarias?",
+    "a": [
+      [
+        "Crestas cuspídeas",
+        25,
+        []
+      ],
+      [
+        "Vertientes internas",
+        25,
+        []
+      ],
+      [
+        "Vertientes externas",
+        25,
+        []
+      ],
+      [
+        "Vértice cuspídeo",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which anatomical ridges form the cusps of teeth?",
+    "a_en": [
+      "Cusp ridges",
+      "Inner inclines",
+      "Outer inclines",
+      "Cusp tip"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-036",
+    "cat": "Anatomía dental",
+    "difficulty": "dificil",
+    "q": "¿Qué tipos de surcos se describen en la anatomía oclusal?",
+    "a": [
+      [
+        "Surcos de desarrollo",
+        25,
+        []
+      ],
+      [
+        "Surcos suplementarios",
+        25,
+        []
+      ],
+      [
+        "Surcos principales",
+        25,
+        []
+      ],
+      [
+        "Surcos accesorios",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which types of grooves are described in occlusal anatomy?",
+    "a_en": [
+      "Developmental grooves",
+      "Supplemental grooves",
+      "Primary grooves",
+      "Accessory grooves"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-037",
+    "cat": "Anatomía dental",
+    "difficulty": "facil",
+    "q": "¿Qué tipos de fosas pueden identificarse en superficies oclusales?",
+    "a": [
+      [
+        "Fosa central",
+        25,
+        []
+      ],
+      [
+        "Fosas triangulares",
+        25,
+        []
+      ],
+      [
+        "Fosas suplementarias",
+        25,
+        []
+      ],
+      [
+        "Fosas marginales",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which types of fossae can be identified on occlusal surfaces?",
+    "a_en": [
+      "Central fossa",
+      "Triangular fossae",
+      "Supplemental fossae",
+      "Marginal fossae"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-038",
+    "cat": "Anatomía dental",
+    "difficulty": "medio",
+    "q": "¿Qué estructuras forman los rebordes marginales de una corona?",
+    "a": [
+      [
+        "Reborde marginal mesial",
+        25,
+        []
+      ],
+      [
+        "Reborde marginal distal",
+        25,
+        []
+      ],
+      [
+        "Límites proximales de la superficie oclusal posterior",
+        25,
+        []
+      ],
+      [
+        "Límites mesial y distal de la fosa lingual anterior",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which structures form the marginal ridges of a crown?",
+    "a_en": [
+      "Mesial marginal ridge",
+      "Distal marginal ridge",
+      "Proximal boundaries of the posterior occlusal surface",
+      "Mesial and distal boundaries of the anterior lingual fossa"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-039",
+    "cat": "Anatomía dental",
+    "difficulty": "dificil",
+    "q": "¿Qué componentes forman el sistema de soporte radicular del diente?",
+    "a": [
+      [
+        "Cemento radicular",
+        25,
+        []
+      ],
+      [
+        "Ligamento periodontal",
+        25,
+        []
+      ],
+      [
+        "Hueso alveolar",
+        25,
+        []
+      ],
+      [
+        "Fibras principales periodontales",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which components form the tooth's root-support system?",
+    "a_en": [
+      "Root cementum",
+      "Periodontal ligament",
+      "Alveolar bone",
+      "Principal periodontal fibers"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-040",
+    "cat": "Anatomía dental",
+    "difficulty": "facil",
+    "q": "¿Qué tipos de cemento radicular se reconocen histológicamente?",
+    "a": [
+      [
+        "Cemento acelular afibrilar",
+        25,
+        []
+      ],
+      [
+        "Cemento acelular con fibras extrínsecas",
+        25,
+        []
+      ],
+      [
+        "Cemento celular con fibras intrínsecas",
+        25,
+        []
+      ],
+      [
+        "Cemento celular mixto estratificado",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which types of root cementum are recognized histologically?",
+    "a_en": [
+      "Acellular afibrillar cementum",
+      "Acellular extrinsic fiber cementum",
+      "Cellular intrinsic fiber cementum",
+      "Mixed stratified cellular cementum"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-041",
+    "cat": "Anatomía dental",
+    "difficulty": "medio",
+    "q": "¿Qué grupos de fibras principales se describen en el ligamento periodontal?",
+    "a": [
+      [
+        "Fibras de la cresta alveolar",
+        20,
+        []
+      ],
+      [
+        "Fibras horizontales",
+        20,
+        []
+      ],
+      [
+        "Fibras oblicuas",
+        20,
+        []
+      ],
+      [
+        "Fibras apicales",
+        20,
+        []
+      ],
+      [
+        "Fibras interradiculares",
+        20,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which principal fiber groups are described in the periodontal ligament?",
+    "a_en": [
+      "Alveolar crest fibers",
+      "Horizontal fibers",
+      "Oblique fibers",
+      "Apical fibers",
+      "Interradicular fibers"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-042",
+    "cat": "Anatomía dental",
+    "difficulty": "dificil",
+    "q": "¿Qué estructuras anatómicas forman la unión amelocementaria?",
+    "a": [
+      [
+        "Esmalte cervical",
+        25,
+        []
+      ],
+      [
+        "Cemento radicular",
+        25,
+        []
+      ],
+      [
+        "Límite entre corona anatómica y raíz anatómica",
+        25,
+        []
+      ],
+      [
+        "Relación de borde a borde, solapamiento o separación",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which anatomical structures form the cemento-enamel junction?",
+    "a_en": [
+      "Cervical enamel",
+      "Root cementum",
+      "Boundary between anatomical crown and anatomical root",
+      "Butt joint, overlap, or gap relationship"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-043",
+    "cat": "Anatomía dental",
+    "difficulty": "facil",
+    "q": "¿Qué tejidos forman la dentina y qué propiedades la caracterizan?",
+    "a": [
+      [
+        "Matriz mineralizada",
+        25,
+        []
+      ],
+      [
+        "Túbulos dentinarios",
+        25,
+        []
+      ],
+      [
+        "Prolongaciones odontoblásticas",
+        25,
+        []
+      ],
+      [
+        "Dentina peritubular e intertubular",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which tissues make up dentin, and what properties characterize it?",
+    "a_en": [
+      "Mineralized matrix",
+      "Dentinal tubules",
+      "Odontoblastic processes",
+      "Peritubular and intertubular dentin"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-044",
+    "cat": "Anatomía dental",
+    "difficulty": "medio",
+    "q": "¿Qué zonas histológicas se describen en el esmalte dental?",
+    "a": [
+      [
+        "Esmalte aprismático",
+        25,
+        []
+      ],
+      [
+        "Esmalte prismático",
+        25,
+        []
+      ],
+      [
+        "Vaina de los prismas",
+        25,
+        []
+      ],
+      [
+        "Líneas incrementales de Retzius",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which histological zones are described in dental enamel?",
+    "a_en": [
+      "Aprismatic enamel",
+      "Prismatic enamel",
+      "Prism sheath",
+      "Striae of Retzius"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-045",
+    "cat": "Anatomía dental",
+    "difficulty": "dificil",
+    "q": "¿Qué estructuras forman la pulpa dental?",
+    "a": [
+      [
+        "Capa odontoblástica",
+        25,
+        []
+      ],
+      [
+        "Zona acelular de Weil",
+        25,
+        []
+      ],
+      [
+        "Zona rica en células",
+        25,
+        []
+      ],
+      [
+        "Pulpa central",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which structures make up the dental pulp?",
+    "a_en": [
+      "Odontoblast layer",
+      "Cell-free zone of Weil",
+      "Cell-rich zone",
+      "Central pulp"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-046",
+    "cat": "Anatomía dental",
+    "difficulty": "facil",
+    "q": "¿Qué componentes anatómicos se identifican en la cámara pulpar?",
+    "a": [
+      [
+        "Techo pulpar",
+        25,
+        []
+      ],
+      [
+        "Piso pulpar en dientes multirradiculares",
+        25,
+        []
+      ],
+      [
+        "Cuernos pulpares",
+        25,
+        []
+      ],
+      [
+        "Orificios de entrada a conductos",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which anatomical components are identified in the pulp chamber?",
+    "a_en": [
+      "Pulp chamber roof",
+      "Pulp chamber floor in multirooted teeth",
+      "Pulp horns",
+      "Canal orifices"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-047",
+    "cat": "Anatomía dental",
+    "difficulty": "medio",
+    "q": "¿Qué partes se distinguen en la anatomía interna de una raíz?",
+    "a": [
+      [
+        "Conducto radicular",
+        20,
+        []
+      ],
+      [
+        "Conducto principal",
+        20,
+        []
+      ],
+      [
+        "Conductos accesorios",
+        20,
+        []
+      ],
+      [
+        "Delta apical",
+        20,
+        []
+      ],
+      [
+        "Foramen apical",
+        20,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which parts are distinguished in the internal anatomy of a root?",
+    "a_en": [
+      "Root canal",
+      "Main canal",
+      "Accessory canals",
+      "Apical delta",
+      "Apical foramen"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-048",
+    "cat": "Anatomía dental",
+    "difficulty": "dificil",
+    "q": "¿Qué configuraciones anatómicas del sistema de conductos radiculares se describen en la clasificación de Vertucci?",
+    "a": [
+      [
+        "Tipo I: un conducto único",
+        20,
+        []
+      ],
+      [
+        "Tipo II: dos conductos que se unen",
+        20,
+        []
+      ],
+      [
+        "Tipo III: un conducto que se divide y reúne",
+        20,
+        []
+      ],
+      [
+        "Tipo IV: dos conductos separados",
+        20,
+        []
+      ],
+      [
+        "Tipo V: un conducto que se divide en dos",
+        20,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which anatomical configurations of the root canal system are described in Vertucci's classification?",
+    "a_en": [
+      "Type I: one single canal",
+      "Type II: two canals joining into one",
+      "Type III: one canal dividing and rejoining",
+      "Type IV: two separate canals",
+      "Type V: one canal dividing into two"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-049",
+    "cat": "Anatomía dental",
+    "difficulty": "facil",
+    "q": "¿Qué referencias anatómicas se utilizan para identificar derecha e izquierda en dientes permanentes?",
+    "a": [
+      [
+        "Ángulo mesioincisal más marcado en incisivos",
+        25,
+        []
+      ],
+      [
+        "Cresta cuspídea distal más larga en caninos",
+        25,
+        []
+      ],
+      [
+        "Cresta cervical más prominente en mesial en varios dientes",
+        25,
+        []
+      ],
+      [
+        "Curvatura de la línea cervical",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which anatomical references are used to identify right and left in permanent teeth?",
+    "a_en": [
+      "More defined mesioincisal angle in incisors",
+      "Longer distal cusp ridge in canines",
+      "More prominent mesial cervical ridge in several teeth",
+      "Cervical line curvature"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-050",
+    "cat": "Anatomía dental",
+    "difficulty": "medio",
+    "q": "¿Qué sistemas de nomenclatura se utilizan para identificar dientes?",
+    "a": [
+      [
+        "Sistema FDI de dos dígitos",
+        25,
+        []
+      ],
+      [
+        "Sistema Universal",
+        25,
+        []
+      ],
+      [
+        "Sistema Palmer",
+        25,
+        []
+      ],
+      [
+        "Nomenclatura por nombre y posición",
+        25,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which nomenclature systems are used to identify teeth?",
+    "a_en": [
+      "Two-digit FDI system",
+      "Universal system",
+      "Palmer notation",
+      "Name-and-position nomenclature"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DA-051",
+    "cat": "Anatomía dental",
+    "difficulty": "dificil",
+    "q": "¿Qué características anatómicas diferencian la dentición temporal de la permanente?",
+    "a": [
+      [
+        "Esmalte temporal relativamente más delgado",
+        20,
+        []
+      ],
+      [
+        "Dentina temporal relativamente menos gruesa",
+        20,
+        []
+      ],
+      [
+        "Cámaras pulpares proporcionalmente más amplias",
+        20,
+        []
+      ],
+      [
+        "Constricción cervical más marcada",
+        20,
+        []
+      ],
+      [
+        "Coronas de aspecto más bulboso",
+        20,
+        []
+      ]
+    ],
+    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
+    "q_en": "Which anatomical features distinguish primary from permanent dentition?",
+    "a_en": [
+      "Relatively thinner primary enamel",
+      "Relatively thinner primary dentin",
+      "Proportionally larger pulp chambers",
+      "More pronounced cervical constriction",
+      "More bulbous-looking crowns"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  }
+]
