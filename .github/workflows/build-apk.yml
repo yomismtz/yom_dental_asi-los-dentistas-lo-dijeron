@@ -341,6 +341,45 @@ jobs:
 
 # Build includes animal mascot themes, sound assets, and syntax correction.
 
+      - name: Validar los 27 bancos de especialidad — 50 preguntas cada uno
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          files = sorted(Path("app/src/main/assets").glob("category_[0-9][0-9]_*.json"))
+          assert len(files) == 27, f"Se esperaban 27 bancos; hay {len(files)}"
+          for p in files:
+              data = json.loads(p.read_text(encoding="utf-8"))
+              assert isinstance(data, list) and len(data) == 50, f"{p.name}: se esperaban 50 preguntas; hay {len(data) if isinstance(data, list) else 'formato incorrecto'}"
+              ids = [q.get("id") for q in data]
+              assert len(set(ids)) == 50 and all(ids), f"{p.name}: IDs faltantes o duplicados"
+              for q in data:
+                  assert q.get("q") and q.get("q_en"), f"{p.name}: pregunta bilingüe incompleta"
+                  assert len(q.get("a", [])) == 3 and len(q.get("a_en", [])) == 3, f"{p.name}: respuestas incompletas"
+                  assert [a[1] for a in q["a"]] == [40, 35, 25], f"{p.name}: ponderación incorrecta"
+                  assert sum(a[1] for a in q["a"]) == 100, f"{p.name}: puntos no suman 100"
+                  assert q.get("source"), f"{p.name}: falta referencia"
+          print("27 bancos encontrados; 50 preguntas bilingües por banco; IDs, respuestas y puntuaciones verificadas.")
+          PY
+
+      - name: Validar categoría 22 — ortodoncia interceptiva
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          q = json.loads(Path("app/src/main/assets/category_22_ortodoncia_interceptiva.json").read_text(encoding="utf-8"))
+          assert len(q) == 50
+          ids = [x["id"] for x in q]
+          assert len(set(ids)) == 50 and set(ids) == {f"OI-{i:03d}" for i in range(1, 51)}
+          for x in q:
+              assert x.get("cat") == "Ortodoncia interceptiva" and x.get("q") and x.get("q_en")
+              assert len(x.get("a", [])) == 3 and len(x.get("a_en", [])) == 3
+              assert [a[1] for a in x["a"]] == [40, 35, 25]
+              assert x.get("source") and x.get("translation_status") == "requires_revision"
+              assert x.get("review_status") == "requires_revision"
+          print("Categoría 22: 50 reactivos bilingües; traducción y revisión académica pendientes.")
+          PY
+
       - name: Validar categoría 20 — operatoria dental
         run: |
           python3 - <<'PY'
