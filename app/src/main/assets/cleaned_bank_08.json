@@ -2793,35 +2793,6 @@
     "source": "Complete-denture prosthodontic consensus and peer-reviewed literature on impressions, jaw relations, occlusion, retention, stability and maintenance."
   },
   {
-    "id": "ORG31-002",
-    "cat": "Prótesis total",
-    "difficulty": "facil",
-    "q": "¿Cuáles son cuatro aspectos fundamentales al evaluar el paciente edéntulo?",
-    "a": [
-      [
-        "historia clínica",
-        35,
-        []
-      ],
-      [
-        "estado de los tejidos",
-        30,
-        []
-      ],
-      [
-        "expectativas funcionales y estéticas",
-        20,
-        []
-      ],
-      [
-        "evaluación de la relación maxilomandibular",
-        15,
-        []
-      ]
-    ],
-    "source": "Complete-denture prosthodontic consensus and peer-reviewed literature on impressions, jaw relations, occlusion, retention, stability and maintenance."
-  },
-  {
     "id": "ORG31-003",
     "cat": "Prótesis total",
     "difficulty": "facil",
@@ -3622,35 +3593,6 @@
     "source": "Complete-denture prosthodontic consensus and peer-reviewed literature on impressions, jaw relations, occlusion, retention, stability and maintenance."
   },
   {
-    "id": "ORG31-062",
-    "cat": "Prótesis total",
-    "difficulty": "dificil",
-    "q": "¿Cuáles son cuatro aspectos fundamentales al evaluar prueba en cera?",
-    "a": [
-      [
-        "estética",
-        35,
-        []
-      ],
-      [
-        "fonética",
-        30,
-        []
-      ],
-      [
-        "dimensión vertical",
-        20,
-        []
-      ],
-      [
-        "relación céntrica",
-        15,
-        []
-      ]
-    ],
-    "source": "Complete-denture prosthodontic consensus and peer-reviewed literature on impressions, jaw relations, occlusion, retention, stability and maintenance."
-  },
-  {
     "id": "ORG31-063",
     "cat": "Prótesis total",
     "difficulty": "dificil",
@@ -4127,35 +4069,6 @@
       [
         "pérdida de retención",
         10,
-        []
-      ]
-    ],
-    "source": "Complete-denture prosthodontic consensus and peer-reviewed literature on impressions, jaw relations, occlusion, retention, stability and maintenance."
-  },
-  {
-    "id": "ORG31-098",
-    "cat": "Prótesis total",
-    "difficulty": "extremo",
-    "q": "¿Cuáles son cuatro aspectos fundamentales al evaluar complicaciones?",
-    "a": [
-      [
-        "dolor por sobreextensión",
-        35,
-        []
-      ],
-      [
-        "inestabilidad",
-        30,
-        []
-      ],
-      [
-        "fractura",
-        20,
-        []
-      ],
-      [
-        "estomatitis protésica",
-        15,
         []
       ]
     ],
