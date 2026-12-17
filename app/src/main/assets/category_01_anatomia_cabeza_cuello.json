@@ -11,13 +11,8 @@
         []
       ],
       [
-        "Parietales",
-        18,
-        []
-      ],
-      [
-        "Temporales",
-        17,
+        "Parietales y temporales",
+        35,
         []
       ],
       [
@@ -40,14 +35,12 @@
     "q_en": "Which bones form the neurocranium?",
     "a_en": [
       "Frontal",
-      "Parietal bones",
-      "Temporal bones",
+      "Parietal and temporal bones",
       "Occipital",
       "Sphenoid",
       "Ethmoid"
     ],
     "a_aliases_en": [
-      [],
       [],
       [],
       [],
@@ -64,13 +57,8 @@
     "q": "¿Cuáles de los siguientes son huesos pares del viscerocráneo?",
     "a": [
       [
-        "Maxilares",
-        20,
-        []
-      ],
-      [
-        "Cigomáticos",
-        20,
+        "Maxilares y cigomáticos",
+        40,
         []
       ],
       [
@@ -97,15 +85,13 @@
     "source": "StatPearls. Anatomy, Head and Neck: Skull. NCBI Bookshelf, NBK499834. https://www.ncbi.nlm.nih.gov/books/NBK499834/",
     "q_en": "Which of the following are paired bones of the viscerocranium?",
     "a_en": [
-      "Maxillae",
-      "Zygomatic bones",
+      "Maxillary and zygomatic bones",
       "Nasal bones",
       "Lacrimal bones",
       "Palatine bones",
       "Inferior nasal conchae"
     ],
     "a_aliases_en": [
-      [],
       [],
       [],
       [],
