@@ -1450,35 +1450,6 @@
     "source": "Literatura de medicina oral y manifestaciones sistémicas; revisiones clínicas indexadas y recomendaciones de atención odontológica basada en riesgo."
   },
   {
-    "id": "ORG27-1",
-    "cat": "Farmacología odontológica",
-    "difficulty": "facil",
-    "q": "¿Cuáles son cuatro aspectos que deben considerarse en los principios básicos de farmacología odontológica?",
-    "a": [
-      [
-        "farmacocinética",
-        45,
-        []
-      ],
-      [
-        "farmacodinamia",
-        30,
-        []
-      ],
-      [
-        "relación dosis-respuesta",
-        15,
-        []
-      ],
-      [
-        "efectos terapéuticos y adversos",
-        10,
-        []
-      ]
-    ],
-    "source": "ADA; FDA; guías clínicas de farmacología, analgesia y antibioticoterapia odontológica; literatura farmacológica indexada."
-  },
-  {
     "id": "ORG27-2",
     "cat": "Farmacología odontológica",
     "difficulty": "facil",
@@ -1590,30 +1561,6 @@
       [
         "eliminación",
         5,
-        []
-      ]
-    ],
-    "source": "ADA; FDA; guías clínicas de farmacología, analgesia y antibioticoterapia odontológica; literatura farmacológica indexada."
-  },
-  {
-    "id": "ORG27-5",
-    "cat": "Farmacología odontológica",
-    "difficulty": "facil",
-    "q": "¿Cuáles son tres aspectos que deben considerarse en la historia farmacológica del paciente odontológico?",
-    "a": [
-      [
-        "medicamentos actuales",
-        50,
-        []
-      ],
-      [
-        "dosis y frecuencia",
-        30,
-        []
-      ],
-      [
-        "alergias y reacciones previas",
-        20,
         []
       ]
     ],
@@ -2669,40 +2616,6 @@
     "source": "ADA; FDA; guías clínicas de farmacología, analgesia y antibioticoterapia odontológica; literatura farmacológica indexada."
   },
   {
-    "id": "ORG27-37",
-    "cat": "Farmacología odontológica",
-    "difficulty": "medio",
-    "q": "¿Cuáles son cinco aspectos que deben considerarse en las consideraciones sobre clindamicina en odontología?",
-    "a": [
-      [
-        "riesgo de infección por C. difficile",
-        40,
-        []
-      ],
-      [
-        "evaluación de alternativas",
-        25,
-        []
-      ],
-      [
-        "alergias",
-        15,
-        []
-      ],
-      [
-        "indicación específica y seguimiento",
-        12,
-        []
-      ],
-      [
-        "antecedentes gastrointestinales relevantes",
-        8,
-        []
-      ]
-    ],
-    "source": "ADA; FDA; guías clínicas de farmacología, analgesia y antibioticoterapia odontológica; literatura farmacológica indexada."
-  },
-  {
     "id": "ORG27-38",
     "cat": "Farmacología odontológica",
     "difficulty": "medio",
@@ -2804,35 +2717,6 @@
       [
         "alergias",
         20,
-        []
-      ]
-    ],
-    "source": "ADA; FDA; guías clínicas de farmacología, analgesia y antibioticoterapia odontológica; literatura farmacológica indexada."
-  },
-  {
-    "id": "ORG27-41",
-    "cat": "Farmacología odontológica",
-    "difficulty": "medio",
-    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la profilaxis antibiótica para endocarditis infecciosa?",
-    "a": [
-      [
-        "identificar pacientes con cardiopatías de alto riesgo",
-        45,
-        []
-      ],
-      [
-        "procedimiento dental indicado",
-        30,
-        []
-      ],
-      [
-        "selección del antibiótico según guía",
-        15,
-        []
-      ],
-      [
-        "momento de administración",
-        10,
         []
       ]
     ],
@@ -2950,30 +2834,6 @@
       [
         "no indicar profilaxis de rutina a pacientes sin indicación",
         5,
-        []
-      ]
-    ],
-    "source": "ADA; FDA; guías clínicas de farmacología, analgesia y antibioticoterapia odontológica; literatura farmacológica indexada."
-  },
-  {
-    "id": "ORG27-45",
-    "cat": "Farmacología odontológica",
-    "difficulty": "medio",
-    "q": "¿Cuáles son tres aspectos que deben considerarse en la combinación de AINE con anticoagulantes?",
-    "a": [
-      [
-        "aumento potencial del riesgo hemorrágico",
-        50,
-        []
-      ],
-      [
-        "revisión del anticoagulante",
-        30,
-        []
-      ],
-      [
-        "valoración de alternativas analgésicas",
-        20,
         []
       ]
     ],
@@ -3343,40 +3203,6 @@
       [
         "medidas de seguridad",
         10,
-        []
-      ]
-    ],
-    "source": "ADA; FDA; guías clínicas de farmacología, analgesia y antibioticoterapia odontológica; literatura farmacológica indexada."
-  },
-  {
-    "id": "ORG27-57",
-    "cat": "Farmacología odontológica",
-    "difficulty": "dificil",
-    "q": "¿Cuáles son cinco aspectos que deben considerarse en la evaluación de una supuesta alergia a medicamentos?",
-    "a": [
-      [
-        "fármaco implicado",
-        40,
-        []
-      ],
-      [
-        "tipo de reacción",
-        25,
-        []
-      ],
-      [
-        "tiempo desde la exposición",
-        15,
-        []
-      ],
-      [
-        "gravedad",
-        12,
-        []
-      ],
-      [
-        "diferenciación entre alergia y efecto adverso",
-        8,
         []
       ]
     ],
@@ -4029,40 +3855,6 @@
     "source": "ADA; FDA; guías clínicas de farmacología, analgesia y antibioticoterapia odontológica; literatura farmacológica indexada."
   },
   {
-    "id": "ORG27-77",
-    "cat": "Farmacología odontológica",
-    "difficulty": "extremo",
-    "q": "¿Cuáles son cinco aspectos que deben considerarse en la clorhexidina como antiséptico oral?",
-    "a": [
-      [
-        "uso indicado",
-        40,
-        []
-      ],
-      [
-        "control químico del biofilm",
-        25,
-        []
-      ],
-      [
-        "pigmentación dental posible",
-        15,
-        []
-      ],
-      [
-        "alteración del gusto",
-        12,
-        []
-      ],
-      [
-        "uso limitado según indicación",
-        8,
-        []
-      ]
-    ],
-    "source": "ADA; FDA; guías clínicas de farmacología, analgesia y antibioticoterapia odontológica; literatura farmacológica indexada."
-  },
-  {
     "id": "ORG27-78",
     "cat": "Farmacología odontológica",
     "difficulty": "extremo",
@@ -4164,35 +3956,6 @@
       [
         "pigmentación dental posible",
         20,
-        []
-      ]
-    ],
-    "source": "ADA; FDA; guías clínicas de farmacología, analgesia y antibioticoterapia odontológica; literatura farmacológica indexada."
-  },
-  {
-    "id": "ORG27-81",
-    "cat": "Farmacología odontológica",
-    "difficulty": "extremo",
-    "q": "¿Cuáles son cuatro aspectos que deben considerarse en los medicamentos y productos fluorados en prevención?",
-    "a": [
-      [
-        "riesgo de caries",
-        45,
-        []
-      ],
-      [
-        "concentración",
-        30,
-        []
-      ],
-      [
-        "edad",
-        15,
-        []
-      ],
-      [
-        "exposición total a fluoruro",
-        10,
         []
       ]
     ],
@@ -4310,30 +4073,6 @@
       [
         "adherencia a las indicaciones",
         5,
-        []
-      ]
-    ],
-    "source": "ADA; FDA; guías clínicas de farmacología, analgesia y antibioticoterapia odontológica; literatura farmacológica indexada."
-  },
-  {
-    "id": "ORG27-85",
-    "cat": "Farmacología odontológica",
-    "difficulty": "extremo",
-    "q": "¿Cuáles son tres aspectos que deben considerarse en la farmacología de anestésicos locales?",
-    "a": [
-      [
-        "bloqueo de canales de sodio",
-        50,
-        []
-      ],
-      [
-        "concentración",
-        30,
-        []
-      ],
-      [
-        "dosis máxima",
-        20,
         []
       ]
     ],
@@ -4709,40 +4448,6 @@
     "source": "ADA; FDA; guías clínicas de farmacología, analgesia y antibioticoterapia odontológica; literatura farmacológica indexada."
   },
   {
-    "id": "ORG27-97",
-    "cat": "Farmacología odontológica",
-    "difficulty": "extremo",
-    "q": "¿Cuáles son cinco aspectos que deben considerarse en la farmacoterapia odontológica en adultos mayores?",
-    "a": [
-      [
-        "polifarmacia",
-        40,
-        []
-      ],
-      [
-        "función renal y hepática",
-        25,
-        []
-      ],
-      [
-        "interacciones",
-        15,
-        []
-      ],
-      [
-        "adherencia",
-        12,
-        []
-      ],
-      [
-        "cambios farmacocinéticos y farmacodinámicos",
-        8,
-        []
-      ]
-    ],
-    "source": "ADA; FDA; guías clínicas de farmacología, analgesia y antibioticoterapia odontológica; literatura farmacológica indexada."
-  },
-  {
     "id": "ORG27-98",
     "cat": "Farmacología odontológica",
     "difficulty": "extremo",
@@ -4848,35 +4553,6 @@
       ]
     ],
     "source": "ADA; FDA; guías clínicas de farmacología, analgesia y antibioticoterapia odontológica; literatura farmacológica indexada."
-  },
-  {
-    "id": "ORG28-1",
-    "cat": "Materiales dentales",
-    "difficulty": "facil",
-    "q": "¿Cuáles son cuatro aspectos que deben considerarse en las propiedades mecánicas de los materiales dentales?",
-    "a": [
-      [
-        "resistencia",
-        45,
-        []
-      ],
-      [
-        "rigidez",
-        30,
-        []
-      ],
-      [
-        "dureza",
-        15,
-        []
-      ],
-      [
-        "tenacidad",
-        10,
-        []
-      ]
-    ],
-    "source": "ADA; ISO para materiales dentales; literatura científica indexada de biomateriales y materiales odontológicos."
   },
   {
     "id": "ORG28-2",
@@ -4990,30 +4666,6 @@
       [
         "fractura",
         5,
-        []
-      ]
-    ],
-    "source": "ADA; ISO para materiales dentales; literatura científica indexada de biomateriales y materiales odontológicos."
-  },
-  {
-    "id": "ORG28-5",
-    "cat": "Materiales dentales",
-    "difficulty": "facil",
-    "q": "¿Cuáles son tres aspectos que deben considerarse en las propiedades físicas de los materiales dentales?",
-    "a": [
-      [
-        "densidad",
-        50,
-        []
-      ],
-      [
-        "expansión térmica",
-        30,
-        []
-      ],
-      [
-        "conductividad térmica",
-        20,
         []
       ]
     ],
@@ -5155,30 +4807,6 @@
       [
         "interacción con tejidos",
         7,
-        []
-      ]
-    ],
-    "source": "ADA; ISO para materiales dentales; literatura científica indexada de biomateriales y materiales odontológicos."
-  },
-  {
-    "id": "ORG28-10",
-    "cat": "Materiales dentales",
-    "difficulty": "facil",
-    "q": "¿Cuáles son tres características fundamentales de la biocompatibilidad de los materiales dentales?",
-    "a": [
-      [
-        "respuesta tisular",
-        50,
-        []
-      ],
-      [
-        "citotoxicidad",
-        30,
-        []
-      ],
-      [
-        "irritación",
-        20,
         []
       ]
     ],
@@ -5384,40 +5012,6 @@
     "source": "ADA; ISO para materiales dentales; literatura científica indexada de biomateriales y materiales odontológicos."
   },
   {
-    "id": "ORG28-17",
-    "cat": "Materiales dentales",
-    "difficulty": "facil",
-    "q": "¿Cuáles son cinco aspectos que deben considerarse en los sistemas adhesivos dentales?",
-    "a": [
-      [
-        "preparación del sustrato",
-        40,
-        []
-      ],
-      [
-        "grabado cuando esté indicado",
-        25,
-        []
-      ],
-      [
-        "primer",
-        15,
-        []
-      ],
-      [
-        "adhesivo",
-        12,
-        []
-      ],
-      [
-        "control de humedad",
-        8,
-        []
-      ]
-    ],
-    "source": "ADA; ISO para materiales dentales; literatura científica indexada de biomateriales y materiales odontológicos."
-  },
-  {
     "id": "ORG28-18",
     "cat": "Materiales dentales",
     "difficulty": "facil",
@@ -5525,35 +5119,6 @@
     "source": "ADA; ISO para materiales dentales; literatura científica indexada de biomateriales y materiales odontológicos."
   },
   {
-    "id": "ORG28-21",
-    "cat": "Materiales dentales",
-    "difficulty": "facil",
-    "q": "¿Cuáles son cuatro aspectos que deben considerarse en el grabado ácido del esmalte y la dentina?",
-    "a": [
-      [
-        "modificación superficial del esmalte",
-        45,
-        []
-      ],
-      [
-        "remoción o modificación de barrillo dentinario según sistema",
-        30,
-        []
-      ],
-      [
-        "aumento de energía superficial",
-        15,
-        []
-      ],
-      [
-        "creación de microporosidades en esmalte",
-        10,
-        []
-      ]
-    ],
-    "source": "ADA; ISO para materiales dentales; literatura científica indexada de biomateriales y materiales odontológicos."
-  },
-  {
     "id": "ORG28-22",
     "cat": "Materiales dentales",
     "difficulty": "facil",
@@ -5621,30 +5186,6 @@
       [
         "lavado y manejo apropiado del sustrato",
         7,
-        []
-      ]
-    ],
-    "source": "ADA; ISO para materiales dentales; literatura científica indexada de biomateriales y materiales odontológicos."
-  },
-  {
-    "id": "ORG28-25",
-    "cat": "Materiales dentales",
-    "difficulty": "facil",
-    "q": "¿Cuáles son tres aspectos que deben considerarse en los cementos de ionómero de vidrio?",
-    "a": [
-      [
-        "reacción ácido-base",
-        50,
-        []
-      ],
-      [
-        "liberación de fluoruro",
-        30,
-        []
-      ],
-      [
-        "adhesión a tejidos dentales",
-        20,
         []
       ]
     ],
@@ -5976,40 +5517,6 @@
     "source": "ADA; ISO para materiales dentales; literatura científica indexada de biomateriales y materiales odontológicos."
   },
   {
-    "id": "ORG28-37",
-    "cat": "Materiales dentales",
-    "difficulty": "medio",
-    "q": "¿Cuáles son cinco aspectos que deben considerarse en los materiales basados en óxido de zinc-eugenol?",
-    "a": [
-      [
-        "efecto sedante relativo sobre dentina",
-        40,
-        []
-      ],
-      [
-        "reacción ácido-base",
-        25,
-        []
-      ],
-      [
-        "uso provisional en indicaciones apropiadas",
-        15,
-        []
-      ],
-      [
-        "interferencia potencial con ciertas resinas",
-        12,
-        []
-      ],
-      [
-        "solubilidad",
-        8,
-        []
-      ]
-    ],
-    "source": "ADA; ISO para materiales dentales; literatura científica indexada de biomateriales y materiales odontológicos."
-  },
-  {
     "id": "ORG28-38",
     "cat": "Materiales dentales",
     "difficulty": "medio",
@@ -6067,35 +5574,6 @@
       [
         "uso provisional en indicaciones apropiadas",
         20,
-        []
-      ]
-    ],
-    "source": "ADA; ISO para materiales dentales; literatura científica indexada de biomateriales y materiales odontológicos."
-  },
-  {
-    "id": "ORG28-41",
-    "cat": "Materiales dentales",
-    "difficulty": "medio",
-    "q": "¿Cuáles son cuatro aspectos que deben considerarse en los materiales de impresión de alginato?",
-    "a": [
-      [
-        "hidrocoloide irreversible",
-        45,
-        []
-      ],
-      [
-        "mezcla con agua",
-        30,
-        []
-      ],
-      [
-        "tiempo de trabajo",
-        15,
-        []
-      ],
-      [
-        "estabilidad dimensional limitada",
-        10,
         []
       ]
     ],
@@ -6169,30 +5647,6 @@
       [
         "almacenamiento apropiado",
         7,
-        []
-      ]
-    ],
-    "source": "ADA; ISO para materiales dentales; literatura científica indexada de biomateriales y materiales odontológicos."
-  },
-  {
-    "id": "ORG28-45",
-    "cat": "Materiales dentales",
-    "difficulty": "medio",
-    "q": "¿Cuáles son tres aspectos que deben considerarse en los materiales de impresión elastoméricos de silicona?",
-    "a": [
-      [
-        "estabilidad dimensional",
-        50,
-        []
-      ],
-      [
-        "elasticidad",
-        30,
-        []
-      ],
-      [
-        "reproducción de detalles",
-        20,
         []
       ]
     ],
@@ -6334,30 +5788,6 @@
       [
         "retirada cuidadosa",
         7,
-        []
-      ]
-    ],
-    "source": "ADA; ISO para materiales dentales; literatura científica indexada de biomateriales y materiales odontológicos."
-  },
-  {
-    "id": "ORG28-50",
-    "cat": "Materiales dentales",
-    "difficulty": "medio",
-    "q": "¿Cuáles son tres características fundamentales de los materiales de impresión de poliéter?",
-    "a": [
-      [
-        "precisión",
-        50,
-        []
-      ],
-      [
-        "rigidez relativa después del fraguado",
-        30,
-        []
-      ],
-      [
-        "comportamiento en presencia de humedad",
-        20,
         []
       ]
     ],
@@ -6519,40 +5949,6 @@
     "source": "ADA; ISO para materiales dentales; literatura científica indexada de biomateriales y materiales odontológicos."
   },
   {
-    "id": "ORG28-57",
-    "cat": "Materiales dentales",
-    "difficulty": "dificil",
-    "q": "¿Cuáles son cinco aspectos que deben considerarse en los materiales acrílicos para prótesis?",
-    "a": [
-      [
-        "polímero",
-        40,
-        []
-      ],
-      [
-        "monómero",
-        25,
-        []
-      ],
-      [
-        "polimerización",
-        15,
-        []
-      ],
-      [
-        "contracción",
-        12,
-        []
-      ],
-      [
-        "resistencia",
-        8,
-        []
-      ]
-    ],
-    "source": "ADA; ISO para materiales dentales; literatura científica indexada de biomateriales y materiales odontológicos."
-  },
-  {
     "id": "ORG28-58",
     "cat": "Materiales dentales",
     "difficulty": "dificil",
@@ -6654,35 +6050,6 @@
       [
         "polimerización",
         20,
-        []
-      ]
-    ],
-    "source": "ADA; ISO para materiales dentales; literatura científica indexada de biomateriales y materiales odontológicos."
-  },
-  {
-    "id": "ORG28-61",
-    "cat": "Materiales dentales",
-    "difficulty": "dificil",
-    "q": "¿Cuáles son cuatro aspectos que deben considerarse en las cerámicas dentales?",
-    "a": [
-      [
-        "estética",
-        45,
-        []
-      ],
-      [
-        "resistencia",
-        30,
-        []
-      ],
-      [
-        "translucidez",
-        15,
-        []
-      ],
-      [
-        "tipo de procesamiento",
-        10,
         []
       ]
     ],
@@ -6971,30 +6338,6 @@
     "source": "ADA; ISO para materiales dentales; literatura científica indexada de biomateriales y materiales odontológicos."
   },
   {
-    "id": "ORG28-70",
-    "cat": "Materiales dentales",
-    "difficulty": "dificil",
-    "q": "¿Cuáles son tres características fundamentales de las aleaciones metálicas dentales?",
-    "a": [
-      [
-        "composición",
-        50,
-        []
-      ],
-      [
-        "resistencia",
-        30,
-        []
-      ],
-      [
-        "corrosión",
-        20,
-        []
-      ]
-    ],
-    "source": "ADA; ISO para materiales dentales; literatura científica indexada de biomateriales y materiales odontológicos."
-  },
-  {
     "id": "ORG28-71",
     "cat": "Materiales dentales",
     "difficulty": "extremo",
@@ -7150,40 +6493,6 @@
     "source": "ADA; ISO para materiales dentales; literatura científica indexada de biomateriales y materiales odontológicos."
   },
   {
-    "id": "ORG28-77",
-    "cat": "Materiales dentales",
-    "difficulty": "extremo",
-    "q": "¿Cuáles son cinco aspectos que deben considerarse en los materiales para selladores de fosas y fisuras?",
-    "a": [
-      [
-        "retención",
-        40,
-        []
-      ],
-      [
-        "viscosidad adecuada",
-        25,
-        []
-      ],
-      [
-        "control de humedad",
-        15,
-        []
-      ],
-      [
-        "penetración en fosas",
-        12,
-        []
-      ],
-      [
-        "polimerización",
-        8,
-        []
-      ]
-    ],
-    "source": "ADA; ISO para materiales dentales; literatura científica indexada de biomateriales y materiales odontológicos."
-  },
-  {
     "id": "ORG28-78",
     "cat": "Materiales dentales",
     "difficulty": "extremo",
@@ -7241,35 +6550,6 @@
       [
         "control de humedad",
         20,
-        []
-      ]
-    ],
-    "source": "ADA; ISO para materiales dentales; literatura científica indexada de biomateriales y materiales odontológicos."
-  },
-  {
-    "id": "ORG28-81",
-    "cat": "Materiales dentales",
-    "difficulty": "extremo",
-    "q": "¿Cuáles son cuatro aspectos que deben considerarse en los materiales restauradores temporales?",
-    "a": [
-      [
-        "sellado",
-        45,
-        []
-      ],
-      [
-        "facilidad de manipulación",
-        30,
-        []
-      ],
-      [
-        "remoción",
-        15,
-        []
-      ],
-      [
-        "resistencia suficiente para el periodo previsto",
-        10,
         []
       ]
     ],
@@ -7343,30 +6623,6 @@
       [
         "protección del diente",
         7,
-        []
-      ]
-    ],
-    "source": "ADA; ISO para materiales dentales; literatura científica indexada de biomateriales y materiales odontológicos."
-  },
-  {
-    "id": "ORG28-85",
-    "cat": "Materiales dentales",
-    "difficulty": "extremo",
-    "q": "¿Cuáles son tres aspectos que deben considerarse en los materiales de base y revestimiento cavitario?",
-    "a": [
-      [
-        "protección del complejo dentinopulpar",
-        50,
-        []
-      ],
-      [
-        "espesor",
-        30,
-        []
-      ],
-      [
-        "indicación según profundidad",
-        20,
         []
       ]
     ],
@@ -7687,40 +6943,6 @@
       [
         "uso en terapia pulpar",
         10,
-        []
-      ]
-    ],
-    "source": "ADA; ISO para materiales dentales; literatura científica indexada de biomateriales y materiales odontológicos."
-  },
-  {
-    "id": "ORG28-97",
-    "cat": "Materiales dentales",
-    "difficulty": "extremo",
-    "q": "¿Cuáles son cinco aspectos que deben considerarse en la fotopolimerización de materiales dentales?",
-    "a": [
-      [
-        "intensidad de luz",
-        40,
-        []
-      ],
-      [
-        "tiempo de exposición",
-        25,
-        []
-      ],
-      [
-        "distancia a la restauración",
-        15,
-        []
-      ],
-      [
-        "longitud de onda compatible",
-        12,
-        []
-      ],
-      [
-        "espesor de incremento",
-        8,
         []
       ]
     ],

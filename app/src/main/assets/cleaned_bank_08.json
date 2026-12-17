@@ -102,30 +102,6 @@
     "source": "Literatura de prostodoncia fija; American Academy of Fixed Prosthodontics; revisiones sistemáticas de coronas, puentes, impresiones, provisionales y cementación."
   },
   {
-    "id": "ORG29-5",
-    "cat": "Prótesis fija",
-    "difficulty": "facil",
-    "q": "¿Cuáles son tres aspectos que deben considerarse en la selección de dientes pilares?",
-    "a": [
-      [
-        "soporte periodontal",
-        50,
-        []
-      ],
-      [
-        "estructura dental remanente",
-        30,
-        []
-      ],
-      [
-        "relación corona-raíz",
-        20,
-        []
-      ]
-    ],
-    "source": "Literatura de prostodoncia fija; American Academy of Fixed Prosthodontics; revisiones sistemáticas de coronas, puentes, impresiones, provisionales y cementación."
-  },
-  {
     "id": "ORG29-6",
     "cat": "Prótesis fija",
     "difficulty": "facil",
@@ -261,30 +237,6 @@
       [
         "control del eje de inserción",
         7,
-        []
-      ]
-    ],
-    "source": "Literatura de prostodoncia fija; American Academy of Fixed Prosthodontics; revisiones sistemáticas de coronas, puentes, impresiones, provisionales y cementación."
-  },
-  {
-    "id": "ORG29-10",
-    "cat": "Prótesis fija",
-    "difficulty": "facil",
-    "q": "¿Cuáles son tres principios fundamentales de los principios de preparación para una corona?",
-    "a": [
-      [
-        "conservación de estructura",
-        50,
-        []
-      ],
-      [
-        "retención",
-        30,
-        []
-      ],
-      [
-        "resistencia",
-        20,
         []
       ]
     ],
@@ -440,40 +392,6 @@
       [
         "superficie disponible",
         10,
-        []
-      ]
-    ],
-    "source": "Literatura de prostodoncia fija; American Academy of Fixed Prosthodontics; revisiones sistemáticas de coronas, puentes, impresiones, provisionales y cementación."
-  },
-  {
-    "id": "ORG29-17",
-    "cat": "Prótesis fija",
-    "difficulty": "facil",
-    "q": "¿Cuáles son cinco aspectos que deben considerarse en la forma de resistencia de una preparación?",
-    "a": [
-      [
-        "oposición a desplazamientos",
-        40,
-        []
-      ],
-      [
-        "altura y geometría",
-        25,
-        []
-      ],
-      [
-        "reducción oclusal adecuada",
-        15,
-        []
-      ],
-      [
-        "paredes axiales",
-        12,
-        []
-      ],
-      [
-        "ángulos internos controlados",
-        8,
         []
       ]
     ],
@@ -645,30 +563,6 @@
     "source": "Literatura de prostodoncia fija; American Academy of Fixed Prosthodontics; revisiones sistemáticas de coronas, puentes, impresiones, provisionales y cementación."
   },
   {
-    "id": "ORG29-25",
-    "cat": "Prótesis fija",
-    "difficulty": "facil",
-    "q": "¿Cuáles son tres aspectos que deben considerarse en la selección de la línea de terminación?",
-    "a": [
-      [
-        "material restaurador",
-        50,
-        []
-      ],
-      [
-        "espacio requerido",
-        30,
-        []
-      ],
-      [
-        "estética",
-        20,
-        []
-      ]
-    ],
-    "source": "Literatura de prostodoncia fija; American Academy of Fixed Prosthodontics; revisiones sistemáticas de coronas, puentes, impresiones, provisionales y cementación."
-  },
-  {
     "id": "ORG29-26",
     "cat": "Prótesis fija",
     "difficulty": "facil",
@@ -804,30 +698,6 @@
       [
         "evaluación de la oclusión",
         7,
-        []
-      ]
-    ],
-    "source": "Literatura de prostodoncia fija; American Academy of Fixed Prosthodontics; revisiones sistemáticas de coronas, puentes, impresiones, provisionales y cementación."
-  },
-  {
-    "id": "ORG29-30",
-    "cat": "Prótesis fija",
-    "difficulty": "facil",
-    "q": "¿Cuáles son tres principios fundamentales de la reducción oclusal para una corona?",
-    "a": [
-      [
-        "espacio suficiente para el material",
-        50,
-        []
-      ],
-      [
-        "respeto de la anatomía funcional",
-        30,
-        []
-      ],
-      [
-        "reducción uniforme cuando corresponda",
-        20,
         []
       ]
     ],
@@ -1130,35 +1000,6 @@
     "source": "Literatura de prostodoncia fija; American Academy of Fixed Prosthodontics; revisiones sistemáticas de coronas, puentes, impresiones, provisionales y cementación."
   },
   {
-    "id": "ORG29-41",
-    "cat": "Prótesis fija",
-    "difficulty": "medio",
-    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la impresión convencional para prótesis fija?",
-    "a": [
-      [
-        "reproducción de la preparación",
-        45,
-        []
-      ],
-      [
-        "control de humedad",
-        30,
-        []
-      ],
-      [
-        "reproducción de márgenes",
-        15,
-        []
-      ],
-      [
-        "estabilidad dimensional",
-        10,
-        []
-      ]
-    ],
-    "source": "Literatura de prostodoncia fija; American Academy of Fixed Prosthodontics; revisiones sistemáticas de coronas, puentes, impresiones, provisionales y cementación."
-  },
-  {
     "id": "ORG29-42",
     "cat": "Prótesis fija",
     "difficulty": "medio",
@@ -1226,30 +1067,6 @@
       [
         "desinfección compatible",
         7,
-        []
-      ]
-    ],
-    "source": "Literatura de prostodoncia fija; American Academy of Fixed Prosthodontics; revisiones sistemáticas de coronas, puentes, impresiones, provisionales y cementación."
-  },
-  {
-    "id": "ORG29-45",
-    "cat": "Prótesis fija",
-    "difficulty": "medio",
-    "q": "¿Cuáles son tres aspectos que deben considerarse en la impresión digital para prótesis fija?",
-    "a": [
-      [
-        "captura de la preparación",
-        50,
-        []
-      ],
-      [
-        "control del campo",
-        30,
-        []
-      ],
-      [
-        "escaneo completo cuando sea necesario",
-        20,
         []
       ]
     ],
@@ -1391,30 +1208,6 @@
       [
         "evitar trauma tisular",
         7,
-        []
-      ]
-    ],
-    "source": "Literatura de prostodoncia fija; American Academy of Fixed Prosthodontics; revisiones sistemáticas de coronas, puentes, impresiones, provisionales y cementación."
-  },
-  {
-    "id": "ORG29-50",
-    "cat": "Prótesis fija",
-    "difficulty": "medio",
-    "q": "¿Cuáles son tres principios fundamentales de la retracción gingival antes de una impresión?",
-    "a": [
-      [
-        "exposición del margen",
-        50,
-        []
-      ],
-      [
-        "control de humedad",
-        30,
-        []
-      ],
-      [
-        "protección periodontal",
-        20,
         []
       ]
     ],
@@ -1673,35 +1466,6 @@
     "source": "Literatura de prostodoncia fija; American Academy of Fixed Prosthodontics; revisiones sistemáticas de coronas, puentes, impresiones, provisionales y cementación."
   },
   {
-    "id": "ORG29-61",
-    "cat": "Prótesis fija",
-    "difficulty": "dificil",
-    "q": "¿Cuáles son cuatro aspectos que deben considerarse en el diseño del póntico?",
-    "a": [
-      [
-        "higiene",
-        45,
-        []
-      ],
-      [
-        "contacto con tejidos",
-        30,
-        []
-      ],
-      [
-        "estética",
-        15,
-        []
-      ],
-      [
-        "fonética cuando corresponda",
-        10,
-        []
-      ]
-    ],
-    "source": "Literatura de prostodoncia fija; American Academy of Fixed Prosthodontics; revisiones sistemáticas de coronas, puentes, impresiones, provisionales y cementación."
-  },
-  {
     "id": "ORG29-62",
     "cat": "Prótesis fija",
     "difficulty": "dificil",
@@ -1769,30 +1533,6 @@
       [
         "control de presión sobre la mucosa",
         7,
-        []
-      ]
-    ],
-    "source": "Literatura de prostodoncia fija; American Academy of Fixed Prosthodontics; revisiones sistemáticas de coronas, puentes, impresiones, provisionales y cementación."
-  },
-  {
-    "id": "ORG29-65",
-    "cat": "Prótesis fija",
-    "difficulty": "dificil",
-    "q": "¿Cuáles son tres aspectos que deben considerarse en los conectores de una prótesis fija?",
-    "a": [
-      [
-        "rigidez",
-        50,
-        []
-      ],
-      [
-        "dimensiones",
-        30,
-        []
-      ],
-      [
-        "ubicación",
-        20,
         []
       ]
     ],
@@ -1934,30 +1674,6 @@
       [
         "estética",
         7,
-        []
-      ]
-    ],
-    "source": "Literatura de prostodoncia fija; American Academy of Fixed Prosthodontics; revisiones sistemáticas de coronas, puentes, impresiones, provisionales y cementación."
-  },
-  {
-    "id": "ORG29-70",
-    "cat": "Prótesis fija",
-    "difficulty": "dificil",
-    "q": "¿Cuáles son tres principios fundamentales de la prueba clínica de una corona?",
-    "a": [
-      [
-        "asentamiento",
-        50,
-        []
-      ],
-      [
-        "adaptación marginal",
-        30,
-        []
-      ],
-      [
-        "contactos proximales",
-        20,
         []
       ]
     ],
@@ -2119,40 +1835,6 @@
     "source": "Literatura de prostodoncia fija; American Academy of Fixed Prosthodontics; revisiones sistemáticas de coronas, puentes, impresiones, provisionales y cementación."
   },
   {
-    "id": "ORG29-77",
-    "cat": "Prótesis fija",
-    "difficulty": "extremo",
-    "q": "¿Cuáles son cinco aspectos que deben considerarse en la selección del cemento para una restauración fija?",
-    "a": [
-      [
-        "tipo de restauración",
-        40,
-        []
-      ],
-      [
-        "sustrato",
-        25,
-        []
-      ],
-      [
-        "retención de la preparación",
-        15,
-        []
-      ],
-      [
-        "requisitos adhesivos",
-        12,
-        []
-      ],
-      [
-        "control de humedad",
-        8,
-        []
-      ]
-    ],
-    "source": "Literatura de prostodoncia fija; American Academy of Fixed Prosthodontics; revisiones sistemáticas de coronas, puentes, impresiones, provisionales y cementación."
-  },
-  {
     "id": "ORG29-78",
     "cat": "Prótesis fija",
     "difficulty": "extremo",
@@ -2210,35 +1892,6 @@
       [
         "retención de la preparación",
         20,
-        []
-      ]
-    ],
-    "source": "Literatura de prostodoncia fija; American Academy of Fixed Prosthodontics; revisiones sistemáticas de coronas, puentes, impresiones, provisionales y cementación."
-  },
-  {
-    "id": "ORG29-81",
-    "cat": "Prótesis fija",
-    "difficulty": "extremo",
-    "q": "¿Cuáles son cuatro aspectos que deben considerarse en las restauraciones cerámicas dentosoportadas?",
-    "a": [
-      [
-        "resistencia",
-        45,
-        []
-      ],
-      [
-        "estética",
-        30,
-        []
-      ],
-      [
-        "espesor requerido",
-        15,
-        []
-      ],
-      [
-        "tratamiento de superficie",
-        10,
         []
       ]
     ],
@@ -2312,30 +1965,6 @@
       [
         "ajuste y acabado",
         7,
-        []
-      ]
-    ],
-    "source": "Literatura de prostodoncia fija; American Academy of Fixed Prosthodontics; revisiones sistemáticas de coronas, puentes, impresiones, provisionales y cementación."
-  },
-  {
-    "id": "ORG29-85",
-    "cat": "Prótesis fija",
-    "difficulty": "extremo",
-    "q": "¿Cuáles son tres aspectos que deben considerarse en las coronas de zirconia?",
-    "a": [
-      [
-        "alta resistencia",
-        50,
-        []
-      ],
-      [
-        "tipo de zirconia",
-        30,
-        []
-      ],
-      [
-        "tratamiento de superficie según sistema",
-        20,
         []
       ]
     ],
@@ -2477,30 +2106,6 @@
       [
         "cementación",
         7,
-        []
-      ]
-    ],
-    "source": "Literatura de prostodoncia fija; American Academy of Fixed Prosthodontics; revisiones sistemáticas de coronas, puentes, impresiones, provisionales y cementación."
-  },
-  {
-    "id": "ORG29-90",
-    "cat": "Prótesis fija",
-    "difficulty": "extremo",
-    "q": "¿Cuáles son tres principios fundamentales de las restauraciones metal-cerámica?",
-    "a": [
-      [
-        "subestructura metálica",
-        50,
-        []
-      ],
-      [
-        "espacio para cerámica",
-        30,
-        []
-      ],
-      [
-        "estética",
-        20,
         []
       ]
     ],
@@ -2656,40 +2261,6 @@
       [
         "control de humedad",
         10,
-        []
-      ]
-    ],
-    "source": "Literatura de prostodoncia fija; American Academy of Fixed Prosthodontics; revisiones sistemáticas de coronas, puentes, impresiones, provisionales y cementación."
-  },
-  {
-    "id": "ORG29-97",
-    "cat": "Prótesis fija",
-    "difficulty": "extremo",
-    "q": "¿Cuáles son cinco aspectos que deben considerarse en las complicaciones de prótesis fija?",
-    "a": [
-      [
-        "caries secundaria",
-        40,
-        []
-      ],
-      [
-        "enfermedad periodontal",
-        25,
-        []
-      ],
-      [
-        "descementación",
-        15,
-        []
-      ],
-      [
-        "fractura",
-        12,
-        []
-      ],
-      [
-        "problemas oclusales",
-        8,
         []
       ]
     ],
@@ -4186,35 +3757,6 @@
     "source": "Literatura de rehabilitación oral integral, prostodoncia restauradora y consensos sobre dimensión vertical, desgaste, oclusión y planificación clínica (PMIDs 33835065, 33783090, 39404129, 39931975, 33783091)."
   },
   {
-    "id": "ORG32-005",
-    "cat": "Rehabilitación oral",
-    "difficulty": "facil",
-    "q": "¿Cuáles son 4 elementos fundamentales del análisis del desgaste dental?",
-    "a": [
-      [
-        "etiología",
-        35,
-        []
-      ],
-      [
-        "distribución del desgaste",
-        30,
-        []
-      ],
-      [
-        "actividad de la lesión",
-        20,
-        []
-      ],
-      [
-        "pérdida de estructura",
-        15,
-        []
-      ]
-    ],
-    "source": "Literatura de rehabilitación oral integral, prostodoncia restauradora y consensos sobre dimensión vertical, desgaste, oclusión y planificación clínica (PMIDs 33835065, 33783090, 39404129, 39931975, 33783091)."
-  },
-  {
     "id": "ORG32-006",
     "cat": "Rehabilitación oral",
     "difficulty": "facil",
@@ -4693,35 +4235,6 @@
     "source": "Literatura de rehabilitación oral integral, prostodoncia restauradora y consensos sobre dimensión vertical, desgaste, oclusión y planificación clínica (PMIDs 33835065, 33783090, 39404129, 39931975, 33783091)."
   },
   {
-    "id": "ORG32-033",
-    "cat": "Rehabilitación oral",
-    "difficulty": "medio",
-    "q": "¿Cuáles son 4 elementos fundamentales de la dimensión vertical de oclusión?",
-    "a": [
-      [
-        "espacio restaurador",
-        35,
-        []
-      ],
-      [
-        "estética facial",
-        30,
-        []
-      ],
-      [
-        "fonética",
-        20,
-        []
-      ],
-      [
-        "relación intermaxilar",
-        15,
-        []
-      ]
-    ],
-    "source": "Literatura de rehabilitación oral integral, prostodoncia restauradora y consensos sobre dimensión vertical, desgaste, oclusión y planificación clínica (PMIDs 33835065, 33783090, 39404129, 39931975, 33783091)."
-  },
-  {
     "id": "ORG32-034",
     "cat": "Rehabilitación oral",
     "difficulty": "medio",
@@ -4774,35 +4287,6 @@
       [
         "fonética",
         25,
-        []
-      ]
-    ],
-    "source": "Literatura de rehabilitación oral integral, prostodoncia restauradora y consensos sobre dimensión vertical, desgaste, oclusión y planificación clínica (PMIDs 33835065, 33783090, 39404129, 39931975, 33783091)."
-  },
-  {
-    "id": "ORG32-037",
-    "cat": "Rehabilitación oral",
-    "difficulty": "medio",
-    "q": "¿Cuáles son 4 elementos fundamentales de la evaluación del aumento de dimensión vertical?",
-    "a": [
-      [
-        "diagnóstico previo",
-        35,
-        []
-      ],
-      [
-        "prueba clínica cuando esté indicada",
-        30,
-        []
-      ],
-      [
-        "provisionalización",
-        20,
-        []
-      ],
-      [
-        "evaluación funcional",
-        15,
         []
       ]
     ],
@@ -5253,35 +4737,6 @@
     "source": "Literatura de rehabilitación oral integral, prostodoncia restauradora y consensos sobre dimensión vertical, desgaste, oclusión y planificación clínica (PMIDs 33835065, 33783090, 39404129, 39931975, 33783091)."
   },
   {
-    "id": "ORG32-065",
-    "cat": "Rehabilitación oral",
-    "difficulty": "dificil",
-    "q": "¿Cuáles son 4 elementos fundamentales de las restauraciones adhesivas?",
-    "a": [
-      [
-        "conservación de tejido",
-        35,
-        []
-      ],
-      [
-        "aislamiento",
-        30,
-        []
-      ],
-      [
-        "adhesión adecuada",
-        20,
-        []
-      ],
-      [
-        "diseño aditivo cuando sea posible",
-        15,
-        []
-      ]
-    ],
-    "source": "Literatura de rehabilitación oral integral, prostodoncia restauradora y consensos sobre dimensión vertical, desgaste, oclusión y planificación clínica (PMIDs 33835065, 33783090, 39404129, 39931975, 33783091)."
-  },
-  {
     "id": "ORG32-066",
     "cat": "Rehabilitación oral",
     "difficulty": "dificil",
@@ -5334,35 +4789,6 @@
       [
         "adhesión adecuada",
         25,
-        []
-      ]
-    ],
-    "source": "Literatura de rehabilitación oral integral, prostodoncia restauradora y consensos sobre dimensión vertical, desgaste, oclusión y planificación clínica (PMIDs 33835065, 33783090, 39404129, 39931975, 33783091)."
-  },
-  {
-    "id": "ORG32-069",
-    "cat": "Rehabilitación oral",
-    "difficulty": "dificil",
-    "q": "¿Cuáles son 4 elementos fundamentales de las restauraciones indirectas?",
-    "a": [
-      [
-        "preparación",
-        35,
-        []
-      ],
-      [
-        "espacio material",
-        30,
-        []
-      ],
-      [
-        "impresión o escaneo",
-        20,
-        []
-      ],
-      [
-        "prueba",
-        15,
         []
       ]
     ],
@@ -5595,35 +5021,6 @@
       [
         "acceso para higiene",
         25,
-        []
-      ]
-    ],
-    "source": "Literatura de rehabilitación oral integral, prostodoncia restauradora y consensos sobre dimensión vertical, desgaste, oclusión y planificación clínica (PMIDs 33835065, 33783090, 39404129, 39931975, 33783091)."
-  },
-  {
-    "id": "ORG32-081",
-    "cat": "Rehabilitación oral",
-    "difficulty": "extremo",
-    "q": "¿Cuáles son 4 elementos fundamentales de los dientes tratados endodónticamente?",
-    "a": [
-      [
-        "evaluación de estructura remanente",
-        35,
-        []
-      ],
-      [
-        "sellado coronal",
-        30,
-        []
-      ],
-      [
-        "ferrule cuando sea posible",
-        20,
-        []
-      ],
-      [
-        "restauración definitiva",
-        15,
         []
       ]
     ],
@@ -6315,45 +5712,6 @@
     ]
   },
   {
-    "id": "ORG30-010",
-    "question": "¿Cuáles son tres aspectos fundamentales de las reglas de Applegate?",
-    "difficulty": "facil",
-    "answers": [
-      {
-        "text": "clasificar tras las extracciones previstas",
-        "points": 45
-      },
-      {
-        "text": "la zona posterior más distal determina la clase",
-        "points": 30
-      },
-      {
-        "text": "las áreas adicionales son modificaciones",
-        "points": 25
-      }
-    ],
-    "source": "Prosthodontic literature and reviews on removable partial dentures; systematic design principles, biomechanics, clinical concepts and digital fabrication (PMIDs 12830496, 24286646, 34485518, 33581866).",
-    "q": "¿Cuáles son tres aspectos fundamentales de las reglas de Applegate?",
-    "cat": "Prótesis removible",
-    "a": [
-      [
-        "clasificar tras las extracciones previstas",
-        45,
-        []
-      ],
-      [
-        "la zona posterior más distal determina la clase",
-        30,
-        []
-      ],
-      [
-        "las áreas adicionales son modificaciones",
-        25,
-        []
-      ]
-    ]
-  },
-  {
     "id": "ORG30-013",
     "question": "¿Cuáles son tres elementos relacionados con el soporte?",
     "difficulty": "facil",
@@ -6750,45 +6108,6 @@
     ]
   },
   {
-    "id": "ORG30-030",
-    "question": "¿Cuáles son tres aspectos fundamentales de los planos guía?",
-    "difficulty": "facil",
-    "answers": [
-      {
-        "text": "controlar el trayecto de inserción",
-        "points": 45
-      },
-      {
-        "text": "favorecer estabilidad",
-        "points": 30
-      },
-      {
-        "text": "ser superficies paralelas al trayecto",
-        "points": 25
-      }
-    ],
-    "source": "Prosthodontic literature and reviews on removable partial dentures; systematic design principles, biomechanics, clinical concepts and digital fabrication (PMIDs 12830496, 24286646, 34485518, 33581866).",
-    "q": "¿Cuáles son tres aspectos fundamentales de los planos guía?",
-    "cat": "Prótesis removible",
-    "a": [
-      [
-        "controlar el trayecto de inserción",
-        45,
-        []
-      ],
-      [
-        "favorecer estabilidad",
-        30,
-        []
-      ],
-      [
-        "ser superficies paralelas al trayecto",
-        25,
-        []
-      ]
-    ]
-  },
-  {
     "id": "ORG30-033",
     "question": "¿Cuáles son tres elementos relacionados con el conector mayor?",
     "difficulty": "medio",
@@ -7180,45 +6499,6 @@
       [
         "ausencia de un socavado tisular que interfiera",
         15,
-        []
-      ]
-    ]
-  },
-  {
-    "id": "ORG30-050",
-    "question": "¿Cuáles son tres aspectos fundamentales de los retenedores en barra?",
-    "difficulty": "medio",
-    "answers": [
-      {
-        "text": "aproximación desde gingival",
-        "points": 45
-      },
-      {
-        "text": "I-bar como diseño posible",
-        "points": 30
-      },
-      {
-        "text": "vestíbulo suficiente",
-        "points": 25
-      }
-    ],
-    "source": "Prosthodontic literature and reviews on removable partial dentures; systematic design principles, biomechanics, clinical concepts and digital fabrication (PMIDs 12830496, 24286646, 34485518, 33581866).",
-    "q": "¿Cuáles son tres aspectos fundamentales de los retenedores en barra?",
-    "cat": "Prótesis removible",
-    "a": [
-      [
-        "aproximación desde gingival",
-        45,
-        []
-      ],
-      [
-        "I-bar como diseño posible",
-        30,
-        []
-      ],
-      [
-        "vestíbulo suficiente",
-        25,
         []
       ]
     ]
@@ -7789,45 +7069,6 @@
       [
         "extenderse según el soporte disponible",
         15,
-        []
-      ]
-    ]
-  },
-  {
-    "id": "ORG30-078",
-    "question": "¿Cuáles son tres aspectos fundamentales de la base y los dientes?",
-    "difficulty": "extremo",
-    "answers": [
-      {
-        "text": "reemplazar dientes ausentes",
-        "points": 45
-      },
-      {
-        "text": "apoyarse sobre el reborde cuando corresponde",
-        "points": 30
-      },
-      {
-        "text": "permitir higiene",
-        "points": 25
-      }
-    ],
-    "source": "Prosthodontic literature and reviews on removable partial dentures; systematic design principles, biomechanics, clinical concepts and digital fabrication (PMIDs 12830496, 24286646, 34485518, 33581866).",
-    "q": "¿Cuáles son tres aspectos fundamentales de la base y los dientes?",
-    "cat": "Prótesis removible",
-    "a": [
-      [
-        "reemplazar dientes ausentes",
-        45,
-        []
-      ],
-      [
-        "apoyarse sobre el reborde cuando corresponde",
-        30,
-        []
-      ],
-      [
-        "permitir higiene",
-        25,
         []
       ]
     ]
