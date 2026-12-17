@@ -1,24 +1,27 @@
-# Categoría 05 — Cardiología
+# Categoría 05 — Cariología
+
+Corrección: la categoría 05 es Cariología, no Cardiología. Se sustituyó el banco cardiovascular por 50 reactivos bilingües de cariología dental.
 
 ## Estado técnico
-- Banco creado: `app/src/main/assets/category_05_cardiologia.json`.
-- 50 reactivos bilingües, IDs CAR-001 a CAR-050.
-- 154 opciones; puntuación total de 100 por reactivo.
-- Traducciones alineadas y validación estructural inicial aprobada.
-- Integración registrada en `app/src/main/assets/app.js` y `app/src/main/assets/questions-loader.js`.
-- Estado académico: `requires_revision`.
+- 50 preguntas, IDs CAR-001 a CAR-050.
+- 150 opciones bilingües alineadas.
+- 100 puntos por reactivo.
+- JSON y unicidad de IDs validados.
+- Integración en app.js y questions-loader.js.
+- Estado académico: requires_revision.
 
 ## Cobertura
-Historia cardiovascular; hipertensión y medición de presión arterial; angina y síndrome coronario agudo; infarto; insuficiencia cardiaca; arritmias y fibrilación auricular; anticoagulantes y antiagregantes; hemostasia local; endocarditis infecciosa y profilaxis; dispositivos cardiacos implantables; cardiopatías valvulares y congénitas; riesgo vascular; accidente cerebrovascular; síncope; soporte vital básico y DEA; vasoconstrictores e interacciones; efectos orales de fármacos y planificación de atención.
+Concepto de caries, biopelícula, ecología acidogénica y acidúrica, azúcares, saliva, desmineralización, remineralización, curva de Stephan, lesiones cavitadas y no cavitadas, actividad, ICDAS, diagnóstico, radiografía, riesgo, prevención, fluoruro, selladores, infiltración, ART, remoción selectiva, caries de primera infancia y radicular, seguimiento y epidemiología.
 
-## Revisión académica pendiente
-Los reactivos son un borrador bilingüe con referencias bibliográficas generales. Antes de considerarlos clínicamente aprobados deben verificarse pregunta por pregunta, en particular: criterios vigentes de profilaxis de endocarditis, manejo perioperatorio de anticoagulantes, umbrales y conducta ante presión arterial elevada, uso de vasoconstrictores, emergencias médicas y recomendaciones de soporte vital. No utilizar este banco como protocolo clínico.
+## Bibliografía base
+- Fejerskov O, Nyvad B, Kidd E, eds. Dental Caries: The Disease and Its Clinical Management. 3rd ed. Wiley-Blackwell; 2015.
+- WHO. Global Oral Health Status Report. 2022.
+- ICDAS Foundation. International Caries Detection and Assessment System: criteria and clinical guide.
+- AAPD. Caries-risk Assessment and Management for Infants, Children, and Adolescents. Latest revision.
+- ADA. Evidence-based clinical practice guidelines on nonrestorative treatments for carious lesions. JADA. 2018;149(10):837-849.e19.
+- ADA. Evidence-based clinical practice guideline on pit-and-fissure sealants. JADA. 2016;147(8):631-645.
 
-## Bibliografía base para verificación
-- Wilson WR et al. Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement From the American Heart Association. *Circulation*. 2021.
-- American Dental Association. Oral Anticoagulant and Antiplatelet Medications and Dental Procedures; guidance vigente.
-- American Heart Association / American College of Cardiology. Guías vigentes de evaluación y manejo de enfermedad cardiovascular.
-- American Heart Association. CPR and ECC Guidelines, edición vigente.
+Las referencias son bibliografía base y no equivalen a verificación individual de cada reactivo. La correspondencia pregunta-fuente y las claves deben revisarse antes de aprobar el banco.
 
 ## Criterio de cierre
-Pendiente de revisión académica individual, validación de claves, integración comprobada, y compilación Android exitosa que incluya esta categoría.
+Pendiente de revisión académica individual y compilación Android exitosa con el contenido corregido.
