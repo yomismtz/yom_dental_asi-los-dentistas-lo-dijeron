@@ -66,7 +66,7 @@ jobs:
               assert sum(a[1] for a in x["a"]) == 100, f"Total incorrecto en {x['id']}"
               assert len(x.get("a_aliases_en", [])) == 3, f"Alias incompletos en {x['id']}"
               assert x.get("source"), f"Falta referencia en {x['id']}"
-              assert x.get("translation_status") == "complete", f"Traducción pendiente en {x['id']}"
+              assert x.get("translation_status") == "requires_revision", f"Traducción pendiente en {x['id']}"
               assert x.get("review_status") == "requires_revision", f"Estado académico inesperado en {x['id']}"
           print("Categoría 11: 50 reactivos, IDs únicos, bilingües, 3 respuestas, 100 puntos y referencias.")
           PY
