@@ -1,0 +1,58 @@
+#!/usr/bin/env python3
+"""Static regression checks for the Android WebView home screen."""
+from html.parser import HTMLParser
+from pathlib import Path
+import re
+
+ROOT = Path("app/src/main/assets")
+HTML = ROOT / "index.html"
+CSS = (ROOT / "simple-ui.css").read_text(encoding="utf-8")
+BOOT = (ROOT / "home-bootstrap.js").read_text(encoding="utf-8")
+STUDY = (ROOT / "study-mode.js").read_text(encoding="utf-8")
+BILINGUAL = (ROOT / "bilingual.js").read_text(encoding="utf-8")
+
+class HomeParser(HTMLParser):
+    VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
+    def __init__(self):
+        super().__init__()
+        self.stack = []
+        self.ids = {}
+        self.home_buttons = []
+        self.language_inside_actions = False
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        element_id = attrs.get("id")
+        if element_id:
+            self.ids[element_id] = self.ids.get(element_id, 0) + 1
+        if "homeActions" in self.stack and tag == "button":
+            self.home_buttons.append(element_id)
+        if element_id == "languageToggleHome" and "homeActions" in self.stack:
+            self.language_inside_actions = True
+        if tag not in self.VOID:
+            self.stack.append(attrs.get("id") or attrs.get("class") or tag)
+    def handle_endtag(self, tag):
+        for i in range(len(self.stack) - 1, -1, -1):
+            value = self.stack.pop()
+            if value == tag or (isinstance(value, str) and value.endswith(tag)):
+                break
+
+parser = HomeParser()
+parser.feed(HTML.read_text(encoding="utf-8"))
+for required in ("home", "homeActions", "languageToggleHome", "start", "studyStart", "help", "study", "game", "modal"):
+    assert parser.ids.get(required) == 1, f"ID {required}: se esperaba exactamente una aparición"
+assert not parser.language_inside_actions, "El botón EN no debe estar dentro de .homeActions"
+assert parser.home_buttons == ["start", "studyStart", "help"], f"Orden/estructura de botones inesperada: {parser.home_buttons}"
+
+for action in ("run('start'", "run('studyStart'", "run('help'", "run('languageToggleHome'"):
+    assert action in BOOT, f"Falta enlace explícito de acción: {action}"
+assert "window.DentistasStudy={open:openStudy,close:closeStudy,render};" in STUDY, "Modo estudio no expone acciones al controlador"
+assert "window.DentistasBilingual={" in BILINGUAL and "function toggle()" in BILINGUAL, "Selector bilingüe no expone toggle"
+assert "#home.home{position:relative!important}" in CSS, "La portada debe ser el contenedor de posicionamiento del botón EN"
+assert "#home #languageToggleHome" in CSS and "position:absolute!important" in CSS, "El botón EN debe tener posición independiente"
+
+scripts = re.findall(r'<script[^>]+src=["\']([^"\']+\.js)["\']', HTML.read_text(encoding="utf-8"))
+for required in ("app.js", "study-mode.js", "characters.js", "bilingual.js", "home-bootstrap.js"):
+    assert required in scripts, f"Falta script {required}"
+assert scripts.index("home-bootstrap.js") == len(scripts) - 1, "home-bootstrap.js debe cargar al final"
+
+print("Portada: IDs únicos, tres botones independientes, EN fuera de la fila, acciones explícitas y orden de módulos verificados.")
