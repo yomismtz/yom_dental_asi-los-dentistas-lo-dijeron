@@ -286,7 +286,9 @@
       [
         "Una cúspide",
         20,
-        []
+        [
+          "colmillo"
+        ]
       ],
       [
         "Cresta cuspídea mesial",
@@ -319,7 +321,9 @@
       "Generally long root"
     ],
     "a_aliases_en": [
-      [],
+      [
+        "canine"
+      ],
       [],
       [],
       [],
@@ -608,7 +612,9 @@
       [
         "Incisivos permanentes",
         25,
-        []
+        [
+          "diente de leche"
+        ]
       ],
       [
         "Caninos permanentes",
@@ -635,7 +641,10 @@
       "Second premolars"
     ],
     "a_aliases_en": [
-      [],
+      [
+        "baby tooth",
+        "milk tooth"
+      ],
       [],
       [],
       []
@@ -652,7 +661,9 @@
       [
         "No reemplazan dientes temporales",
         25,
-        []
+        [
+          "molar de los seis años"
+        ]
       ],
       [
         "Erupcionan distalmente a los molares temporales",
@@ -679,7 +690,9 @@
       "They develop as additional permanent teeth"
     ],
     "a_aliases_en": [
-      [],
+      [
+        "six-year molar"
+      ],
       [],
       [],
       []
@@ -784,7 +797,9 @@
       [
         "Cúspide prominente",
         20,
-        []
+        [
+          "colmillo"
+        ]
       ],
       [
         "Cresta lingual",
@@ -817,7 +832,9 @@
       "Convex facial contour"
     ],
     "a_aliases_en": [
-      [],
+      [
+        "canine"
+      ],
       [],
       [],
       [],
@@ -1018,7 +1035,9 @@
       [
         "Morfología muy variable",
         25,
-        []
+        [
+          "muela del juicio"
+        ]
       ],
       [
         "Corona frecuentemente reducida",
@@ -1045,7 +1064,9 @@
       "Variable eruption and position"
     ],
     "a_aliases_en": [
-      [],
+      [
+        "wisdom tooth"
+      ],
       [],
       [],
       []
@@ -1150,7 +1171,9 @@
       [
         "Corona más estrecha que la del canino superior",
         25,
-        []
+        [
+          "colmillo"
+        ]
       ],
       [
         "Cíngulo generalmente menos desarrollado",
@@ -1177,7 +1200,9 @@
       "Long root flattened mesiodistally"
     ],
     "a_aliases_en": [
-      [],
+      [
+        "canine"
+      ],
       [],
       [],
       []
@@ -1370,7 +1395,9 @@
       [
         "Número y tamaño de cúspides variables",
         25,
-        []
+        [
+          "muela del juicio"
+        ]
       ],
       [
         "Raíces fusionadas o curvas",
@@ -1397,7 +1424,9 @@
       "Variable eruption position"
     ],
     "a_aliases_en": [
-      [],
+      [
+        "wisdom tooth"
+      ],
       [],
       [],
       []
