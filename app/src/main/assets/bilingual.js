@@ -185,7 +185,7 @@
   // Enlazar ahora evita que los controles queden sin respuesta en Android WebView.
   ['#languageToggle','#languageToggleHome'].forEach(selector=>{
     const el=document.querySelector(selector);
-    if(el&&!el.dataset.languageBound){el.addEventListener('click',toggle);el.dataset.languageBound='1';}
+    if(el)el.onclick=function(event){event.preventDefault();toggle();};
   });
   apply();
   document.addEventListener('dentistas-language-change',apply);
