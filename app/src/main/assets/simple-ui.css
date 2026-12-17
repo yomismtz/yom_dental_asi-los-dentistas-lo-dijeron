@@ -510,3 +510,39 @@ button:focus-visible{outline:3px solid #d58ab5;outline-offset:2px}
   #home .homeSubtitle{display:none}
   #home .homeActions button{min-height:46px;padding:9px 12px}
 }
+
+
+/* Ajuste definitivo de portada: selector de idioma fuera de la fila de acciones. */
+#home #languageToggleHome{
+  position:absolute!important;
+  top:clamp(14px,2.5vh,26px)!important;
+  right:clamp(16px,3vw,42px)!important;
+  left:auto!important;
+  bottom:auto!important;
+  width:auto!important;
+  min-width:64px!important;
+  min-height:44px!important;
+  margin:0!important;
+  z-index:30!important;
+  border-radius:999px!important;
+  pointer-events:auto!important;
+}
+#home .homeActions{
+  display:grid!important;
+  grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  width:min(100%,1120px)!important;
+  gap:clamp(10px,1.3vw,18px)!important;
+  position:relative!important;
+  z-index:10!important;
+}
+#home .homeActions button{
+  position:relative!important;
+  z-index:20!important;
+  min-width:0!important;
+  width:100%!important;
+  pointer-events:auto!important;
+  touch-action:manipulation!important;
+}
+@media(max-width:760px){
+  #home .homeActions{grid-template-columns:1fr!important;max-width:520px!important}
+}
