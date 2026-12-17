@@ -3,8 +3,8 @@
     "id": "HIST-001",
     "cat": "Historia de la odontología",
     "difficulty": "facil",
-    "q": "¿Qué civilización asociada con papiros médicos dentales?",
-    "q_en": "What is the civilization associated with medical papyri on dental care?",
+    "q": "¿Qué opción corresponde a esta descripción: civilización asociada con papiros médicos dentales??",
+    "q_en": "Which option matches this description: civilization associated with medical papyri on dental care??",
     "a": [
       [
         "Egipcia",
@@ -40,8 +40,8 @@
     "id": "HIST-002",
     "cat": "Historia de la odontología",
     "difficulty": "facil",
-    "q": "¿Qué papiro egipcio con referencias a enfermedades bucales?",
-    "q_en": "What is the Egyptian papyrus referring to oral diseases?",
+    "q": "¿Qué opción corresponde a esta descripción: papiro egipcio con referencias a enfermedades bucales??",
+    "q_en": "Which option matches this description: Egyptian papyrus referring to oral diseases??",
     "a": [
       [
         "Papiro de Ebers",
@@ -77,8 +77,8 @@
     "id": "HIST-003",
     "cat": "Historia de la odontología",
     "difficulty": "facil",
-    "q": "¿Qué médico griego asociado al juramento hipocrático?",
-    "q_en": "What is the Greek physician associated with the Hippocratic Oath?",
+    "q": "¿Qué opción corresponde a esta descripción: médico griego asociado al juramento hipocrático??",
+    "q_en": "Which option matches this description: Greek physician associated with the Hippocratic Oath??",
     "a": [
       [
         "Hipócrates de Cos",
@@ -114,8 +114,8 @@
     "id": "HIST-004",
     "cat": "Historia de la odontología",
     "difficulty": "facil",
-    "q": "¿Qué autor romano de De Medicina?",
-    "q_en": "What is the Roman author of De Medicina?",
+    "q": "¿Qué opción corresponde a esta descripción: autor romano de De Medicina??",
+    "q_en": "Which option matches this description: Roman author of De Medicina??",
     "a": [
       [
         "Aulo Cornelio Celso",
@@ -151,8 +151,8 @@
     "id": "HIST-005",
     "cat": "Historia de la odontología",
     "difficulty": "facil",
-    "q": "¿Qué anatomista de Alejandría de la Antigüedad?",
-    "q_en": "What is the ancient Alexandrian anatomist?",
+    "q": "¿Qué opción corresponde a esta descripción: anatomista de Alejandría de la Antigüedad??",
+    "q_en": "Which option matches this description: ancient Alexandrian anatomist??",
     "a": [
       [
         "Herófilo",
@@ -188,8 +188,8 @@
     "id": "HIST-006",
     "cat": "Historia de la odontología",
     "difficulty": "facil",
-    "q": "¿Qué cultura mesoamericana con incrustaciones dentales?",
-    "q_en": "What is the Mesoamerican culture known for dental inlays?",
+    "q": "¿Qué opción corresponde a esta descripción: cultura mesoamericana con incrustaciones dentales??",
+    "q_en": "Which option matches this description: Mesoamerican culture known for dental inlays??",
     "a": [
       [
         "Maya",
@@ -225,8 +225,8 @@
     "id": "HIST-007",
     "cat": "Historia de la odontología",
     "difficulty": "facil",
-    "q": "¿Qué piedra ornamental usada en algunas incrustaciones dentales mayas?",
-    "q_en": "What is the ornamental stone used in some Maya dental inlays?",
+    "q": "¿Qué opción corresponde a esta descripción: piedra ornamental usada en algunas incrustaciones dentales mayas??",
+    "q_en": "Which option matches this description: ornamental stone used in some Maya dental inlays??",
     "a": [
       [
         "Jade",
@@ -262,8 +262,8 @@
     "id": "HIST-008",
     "cat": "Historia de la odontología",
     "difficulty": "facil",
-    "q": "¿Qué posible significado de modificaciones dentales prehispánicas?",
-    "q_en": "What is the possible meaning of pre-Hispanic dental modifications?",
+    "q": "¿Qué opción corresponde a esta descripción: posible significado de modificaciones dentales prehispánicas??",
+    "q_en": "Which option matches this description: possible meaning of pre-Hispanic dental modifications??",
     "a": [
       [
         "Identidad, estatus o simbolismo ritual",
@@ -299,8 +299,8 @@
     "id": "HIST-009",
     "cat": "Historia de la odontología",
     "difficulty": "facil",
-    "q": "¿Qué civilización conocida por prótesis dentales con bandas de oro?",
-    "q_en": "What is the civilization known for dental prostheses with gold bands?",
+    "q": "¿Qué opción corresponde a esta descripción: civilización conocida por prótesis dentales con bandas de oro??",
+    "q_en": "Which option matches this description: civilization known for dental prostheses with gold bands??",
     "a": [
       [
         "Etrusca",
@@ -336,8 +336,8 @@
     "id": "HIST-010",
     "cat": "Historia de la odontología",
     "difficulty": "facil",
-    "q": "¿Qué pueblo antiguo que usó ligaduras metálicas en reemplazos dentales?",
-    "q_en": "What is the ancient people who used metal ligatures in dental replacements?",
+    "q": "¿Qué opción corresponde a esta descripción: pueblo antiguo que usó ligaduras metálicas en reemplazos dentales??",
+    "q_en": "Which option matches this description: ancient people who used metal ligatures in dental replacements??",
     "a": [
       [
         "Etruscos",
@@ -373,8 +373,8 @@
     "id": "HIST-011",
     "cat": "Historia de la odontología",
     "difficulty": "facil",
-    "q": "¿Qué médico persa autor de El Canon de la Medicina?",
-    "q_en": "What is the Persian physician who wrote The Canon of Medicine?",
+    "q": "¿Qué opción corresponde a esta descripción: médico persa autor de El Canon de la Medicina??",
+    "q_en": "Which option matches this description: Persian physician who wrote The Canon of Medicine??",
     "a": [
       [
         "Avicena",
@@ -410,8 +410,8 @@
     "id": "HIST-012",
     "cat": "Historia de la odontología",
     "difficulty": "facil",
-    "q": "¿Qué cirujano medieval conocido como Abulcasis?",
-    "q_en": "What is the medieval surgeon known as Abulcasis?",
+    "q": "¿Qué opción corresponde a esta descripción: cirujano medieval conocido como Abulcasis??",
+    "q_en": "Which option matches this description: medieval surgeon known as Abulcasis??",
     "a": [
       [
         "Al-Zahrawi",
@@ -447,8 +447,8 @@
     "id": "HIST-013",
     "cat": "Historia de la odontología",
     "difficulty": "facil",
-    "q": "¿Qué obra quirúrgica asociada con Abulcasis?",
-    "q_en": "What is the surgical work associated with Abulcasis?",
+    "q": "¿Qué opción corresponde a esta descripción: obra quirúrgica asociada con Abulcasis??",
+    "q_en": "Which option matches this description: surgical work associated with Abulcasis??",
     "a": [
       [
         "Al-Tasrif",
@@ -484,8 +484,8 @@
     "id": "HIST-014",
     "cat": "Historia de la odontología",
     "difficulty": "facil",
-    "q": "¿Qué autor de The Surgeon Dentist publicado en 1728?",
-    "q_en": "What is the author of The Surgeon Dentist, published in 1728?",
+    "q": "¿Qué opción corresponde a esta descripción: autor de The Surgeon Dentist publicado en 1728??",
+    "q_en": "Which option matches this description: author of The Surgeon Dentist, published in 1728??",
     "a": [
       [
         "Pierre Fauchard",
@@ -521,8 +521,8 @@
     "id": "HIST-015",
     "cat": "Historia de la odontología",
     "difficulty": "facil",
-    "q": "¿Qué figura fundacional que sistematizó la odontología moderna?",
-    "q_en": "What is the foundational figure who systematized modern dentistry?",
+    "q": "¿Qué opción corresponde a esta descripción: figura fundacional que sistematizó la odontología moderna??",
+    "q_en": "Which option matches this description: foundational figure who systematized modern dentistry??",
     "a": [
       [
         "Pierre Fauchard",
@@ -558,8 +558,8 @@
     "id": "HIST-016",
     "cat": "Historia de la odontología",
     "difficulty": "medio",
-    "q": "¿Qué título original del tratado de Fauchard?",
-    "q_en": "What is the original title of Fauchard's treatise?",
+    "q": "¿Qué opción corresponde a esta descripción: título original del tratado de Fauchard??",
+    "q_en": "Which option matches this description: original title of Fauchard's treatise??",
     "a": [
       [
         "Le Chirurgien Dentiste",
@@ -595,8 +595,8 @@
     "id": "HIST-017",
     "cat": "Historia de la odontología",
     "difficulty": "medio",
-    "q": "¿Qué material restaurador histórico que se desarrolló en los siglos XVIII y XIX?",
-    "q_en": "What is the historical restorative material developed in the eighteenth and nineteenth centuries?",
+    "q": "¿Qué opción corresponde a esta descripción: material restaurador histórico que se desarrolló en los siglos XVIII y XIX??",
+    "q_en": "Which option matches this description: historical restorative material developed in the eighteenth and nineteenth centuries??",
     "a": [
       [
         "Amalgama dental",
@@ -632,8 +632,8 @@
     "id": "HIST-018",
     "cat": "Historia de la odontología",
     "difficulty": "medio",
-    "q": "¿Qué grupo asociado con la introducción temprana de amalgama en Estados Unidos?",
-    "q_en": "What is the group associated with early introduction of amalgam in the United States?",
+    "q": "¿Qué opción corresponde a esta descripción: grupo asociado con la introducción temprana de amalgama en Estados Unidos??",
+    "q_en": "Which option matches this description: group associated with early introduction of amalgam in the United States??",
     "a": [
       [
         "Hermanos Crawcour",
@@ -669,8 +669,8 @@
     "id": "HIST-019",
     "cat": "Historia de la odontología",
     "difficulty": "medio",
-    "q": "¿Qué metal líquido esencial en la amalgama dental tradicional?",
-    "q_en": "What is the liquid metal essential to traditional dental amalgam?",
+    "q": "¿Qué opción corresponde a esta descripción: metal líquido esencial en la amalgama dental tradicional??",
+    "q_en": "Which option matches this description: liquid metal essential to traditional dental amalgam??",
     "a": [
       [
         "Mercurio",
@@ -706,8 +706,8 @@
     "id": "HIST-020",
     "cat": "Historia de la odontología",
     "difficulty": "medio",
-    "q": "¿Qué avance que permitió reducir el dolor en tratamientos dentales?",
-    "q_en": "What is the advance that reduced pain during dental treatment?",
+    "q": "¿Qué opción corresponde a esta descripción: avance que permitió reducir el dolor en tratamientos dentales??",
+    "q_en": "Which option matches this description: advance that reduced pain during dental treatment??",
     "a": [
       [
         "Anestesia",
@@ -743,8 +743,8 @@
     "id": "HIST-021",
     "cat": "Historia de la odontología",
     "difficulty": "medio",
-    "q": "¿Qué odontólogo que realizó una demostración pública de anestesia con éter en 1846?",
-    "q_en": "What is the dentist who gave a public demonstration of ether anesthesia in 1846?",
+    "q": "¿Qué opción corresponde a esta descripción: odontólogo que realizó una demostración pública de anestesia con éter en 1846??",
+    "q_en": "Which option matches this description: dentist who gave a public demonstration of ether anesthesia in 1846??",
     "a": [
       [
         "William T. G. Morton",
@@ -780,8 +780,8 @@
     "id": "HIST-022",
     "cat": "Historia de la odontología",
     "difficulty": "medio",
-    "q": "¿Qué sustancia utilizada por Morton en su demostración anestésica?",
-    "q_en": "What is the substance used by Morton in his anesthetic demonstration?",
+    "q": "¿Qué opción corresponde a esta descripción: sustancia utilizada por Morton en su demostración anestésica??",
+    "q_en": "Which option matches this description: substance used by Morton in his anesthetic demonstration??",
     "a": [
       [
         "Éter",
@@ -817,8 +817,8 @@
     "id": "HIST-023",
     "cat": "Historia de la odontología",
     "difficulty": "medio",
-    "q": "¿Qué anestésico local natural usado clínicamente antes de los sintéticos modernos?",
-    "q_en": "What is the natural local anesthetic used clinically before modern synthetics?",
+    "q": "¿Qué opción corresponde a esta descripción: anestésico local natural usado clínicamente antes de los sintéticos modernos??",
+    "q_en": "Which option matches this description: natural local anesthetic used clinically before modern synthetics??",
     "a": [
       [
         "Cocaína",
@@ -854,8 +854,8 @@
     "id": "HIST-024",
     "cat": "Historia de la odontología",
     "difficulty": "medio",
-    "q": "¿Qué químico que introdujo la procaína en 1905?",
-    "q_en": "What is the chemist who introduced procaine in 1905?",
+    "q": "¿Qué opción corresponde a esta descripción: químico que introdujo la procaína en 1905??",
+    "q_en": "Which option matches this description: chemist who introduced procaine in 1905??",
     "a": [
       [
         "Alfred Einhorn",
@@ -891,8 +891,8 @@
     "id": "HIST-025",
     "cat": "Historia de la odontología",
     "difficulty": "medio",
-    "q": "¿Qué anestésico sintético conocido también como Novocaína?",
-    "q_en": "What is the synthetic anesthetic also known as Novocaine?",
+    "q": "¿Qué opción corresponde a esta descripción: anestésico sintético conocido también como Novocaína??",
+    "q_en": "Which option matches this description: synthetic anesthetic also known as Novocaine??",
     "a": [
       [
         "Procaína",
@@ -928,8 +928,8 @@
     "id": "HIST-026",
     "cat": "Historia de la odontología",
     "difficulty": "medio",
-    "q": "¿Qué odontólogo asociado con una radiografía dental temprana?",
-    "q_en": "What is the dentist associated with an early dental radiograph?",
+    "q": "¿Qué opción corresponde a esta descripción: odontólogo asociado con una radiografía dental temprana??",
+    "q_en": "Which option matches this description: dentist associated with an early dental radiograph??",
     "a": [
       [
         "Otto Walkhoff",
@@ -965,8 +965,8 @@
     "id": "HIST-027",
     "cat": "Historia de la odontología",
     "difficulty": "medio",
-    "q": "¿Qué físico que descubrió los rayos X en 1895?",
-    "q_en": "What is the physicist who discovered X-rays in 1895?",
+    "q": "¿Qué opción corresponde a esta descripción: físico que descubrió los rayos X en 1895??",
+    "q_en": "Which option matches this description: physicist who discovered X-rays in 1895??",
     "a": [
       [
         "Wilhelm Conrad Röntgen",
@@ -1002,8 +1002,8 @@
     "id": "HIST-028",
     "cat": "Historia de la odontología",
     "difficulty": "medio",
-    "q": "¿Qué aplicación diagnóstica que transformó la odontología tras el descubrimiento de rayos X?",
-    "q_en": "What is the diagnostic application that transformed dentistry after the discovery of X-rays?",
+    "q": "¿Qué opción corresponde a esta descripción: aplicación diagnóstica que transformó la odontología tras el descubrimiento de rayos X??",
+    "q_en": "Which option matches this description: diagnostic application that transformed dentistry after the discovery of X-rays??",
     "a": [
       [
         "Radiografías dentales",
@@ -1039,8 +1039,8 @@
     "id": "HIST-029",
     "cat": "Historia de la odontología",
     "difficulty": "medio",
-    "q": "¿Qué especialidad dedicada al diagnóstico y corrección de maloclusiones?",
-    "q_en": "What is the specialty devoted to diagnosing and correcting malocclusions?",
+    "q": "¿Qué opción corresponde a esta descripción: especialidad dedicada al diagnóstico y corrección de maloclusiones??",
+    "q_en": "Which option matches this description: specialty devoted to diagnosing and correcting malocclusions??",
     "a": [
       [
         "Ortodoncia",
@@ -1076,8 +1076,8 @@
     "id": "HIST-030",
     "cat": "Historia de la odontología",
     "difficulty": "medio",
-    "q": "¿Qué fundador de la ortodoncia moderna asociado a la clasificación de maloclusión?",
-    "q_en": "What is the founder of modern orthodontics associated with the malocclusion classification?",
+    "q": "¿Qué opción corresponde a esta descripción: fundador de la ortodoncia moderna asociado a la clasificación de maloclusión??",
+    "q_en": "Which option matches this description: founder of modern orthodontics associated with the malocclusion classification??",
     "a": [
       [
         "Edward Hartley Angle",
@@ -1113,8 +1113,8 @@
     "id": "HIST-031",
     "cat": "Historia de la odontología",
     "difficulty": "medio",
-    "q": "¿Qué clasificación de maloclusiones basada en la relación molar?",
-    "q_en": "What is the malocclusion classification based on molar relationships?",
+    "q": "¿Qué opción corresponde a esta descripción: clasificación de maloclusiones basada en la relación molar??",
+    "q_en": "Which option matches this description: malocclusion classification based on molar relationships??",
     "a": [
       [
         "Clasificación de Angle",
@@ -1150,8 +1150,8 @@
     "id": "HIST-032",
     "cat": "Historia de la odontología",
     "difficulty": "medio",
-    "q": "¿Qué primera escuela dental del mundo fundada en 1840?",
-    "q_en": "What is the world's first dental school, founded in 1840?",
+    "q": "¿Qué opción corresponde a esta descripción: primera escuela dental del mundo fundada en 1840??",
+    "q_en": "Which option matches this description: world's first dental school, founded in 1840??",
     "a": [
       [
         "Baltimore College of Dental Surgery",
@@ -1187,8 +1187,8 @@
     "id": "HIST-033",
     "cat": "Historia de la odontología",
     "difficulty": "medio",
-    "q": "¿Qué asociación odontológica estadounidense fundada en 1859?",
-    "q_en": "What is the American dental association founded in 1859?",
+    "q": "¿Qué opción corresponde a esta descripción: asociación odontológica estadounidense fundada en 1859??",
+    "q_en": "Which option matches this description: American dental association founded in 1859??",
     "a": [
       [
         "American Dental Association",
@@ -1224,8 +1224,8 @@
     "id": "HIST-034",
     "cat": "Historia de la odontología",
     "difficulty": "medio",
-    "q": "¿Qué evento que marca el inicio de la educación dental formal en Estados Unidos?",
-    "q_en": "What is the event marking the beginning of formal dental education in the United States?",
+    "q": "¿Qué opción corresponde a esta descripción: evento que marca el inicio de la educación dental formal en Estados Unidos??",
+    "q_en": "Which option matches this description: event marking the beginning of formal dental education in the United States??",
     "a": [
       [
         "Fundación de la escuela dental de Baltimore",
@@ -1261,8 +1261,8 @@
     "id": "HIST-035",
     "cat": "Historia de la odontología",
     "difficulty": "medio",
-    "q": "¿Qué dentista que promovió tempranamente el uso de hilo dental?",
-    "q_en": "What is the dentist who early promoted the use of dental floss?",
+    "q": "¿Qué opción corresponde a esta descripción: dentista que promovió tempranamente el uso de hilo dental??",
+    "q_en": "Which option matches this description: dentist who early promoted the use of dental floss??",
     "a": [
       [
         "Levi Spear Parmly",
@@ -1298,8 +1298,8 @@
     "id": "HIST-036",
     "cat": "Historia de la odontología",
     "difficulty": "medio",
-    "q": "¿Qué persona asociada con la popularización temprana del hilo dental?",
-    "q_en": "What is the person associated with the early popularization of dental floss?",
+    "q": "¿Qué opción corresponde a esta descripción: persona asociada con la popularización temprana del hilo dental??",
+    "q_en": "Which option matches this description: person associated with the early popularization of dental floss??",
     "a": [
       [
         "Levi Spear Parmly",
@@ -1335,8 +1335,8 @@
     "id": "HIST-037",
     "cat": "Historia de la odontología",
     "difficulty": "medio",
-    "q": "¿Qué fundador de un programa temprano de higiene dental preventiva en Estados Unidos?",
-    "q_en": "What is the founder of an early preventive dental hygiene program in the United States?",
+    "q": "¿Qué opción corresponde a esta descripción: fundador de un programa temprano de higiene dental preventiva en Estados Unidos??",
+    "q_en": "Which option matches this description: founder of an early preventive dental hygiene program in the United States??",
     "a": [
       [
         "Alfred C. Fones",
@@ -1372,8 +1372,8 @@
     "id": "HIST-038",
     "cat": "Historia de la odontología",
     "difficulty": "medio",
-    "q": "¿Qué figura que impulsó la formación profesional de higienistas dentales?",
-    "q_en": "What is the figure who advanced professional training of dental hygienists?",
+    "q": "¿Qué opción corresponde a esta descripción: figura que impulsó la formación profesional de higienistas dentales??",
+    "q_en": "Which option matches this description: figure who advanced professional training of dental hygienists??",
     "a": [
       [
         "Alfred C. Fones",
@@ -1409,8 +1409,8 @@
     "id": "HIST-039",
     "cat": "Historia de la odontología",
     "difficulty": "dificil",
-    "q": "¿Qué año de fundación de la Federación Dental Internacional?",
-    "q_en": "What is the year the FDI World Dental Federation was founded?",
+    "q": "¿Qué opción corresponde a esta descripción: año de fundación de la Federación Dental Internacional??",
+    "q_en": "Which option matches this description: year the FDI World Dental Federation was founded??",
     "a": [
       [
         "1900",
@@ -1446,8 +1446,8 @@
     "id": "HIST-040",
     "cat": "Historia de la odontología",
     "difficulty": "dificil",
-    "q": "¿Qué organismo internacional que agrupa asociaciones odontológicas nacionales?",
-    "q_en": "What is the international body bringing together national dental associations?",
+    "q": "¿Qué opción corresponde a esta descripción: organismo internacional que agrupa asociaciones odontológicas nacionales??",
+    "q_en": "Which option matches this description: international body bringing together national dental associations??",
     "a": [
       [
         "Federación Dental Internacional",
@@ -1483,8 +1483,8 @@
     "id": "HIST-041",
     "cat": "Historia de la odontología",
     "difficulty": "dificil",
-    "q": "¿Qué monómero desarrollado para las resinas compuestas modernas?",
-    "q_en": "What is the monomer developed for modern composite resins?",
+    "q": "¿Qué opción corresponde a esta descripción: monómero desarrollado para las resinas compuestas modernas??",
+    "q_en": "Which option matches this description: monomer developed for modern composite resins??",
     "a": [
       [
         "Bis-GMA",
@@ -1520,8 +1520,8 @@
     "id": "HIST-042",
     "cat": "Historia de la odontología",
     "difficulty": "dificil",
-    "q": "¿Qué investigador asociado con el desarrollo de Bis-GMA?",
-    "q_en": "What is the researcher associated with the development of Bis-GMA?",
+    "q": "¿Qué opción corresponde a esta descripción: investigador asociado con el desarrollo de Bis-GMA??",
+    "q_en": "Which option matches this description: researcher associated with the development of Bis-GMA??",
     "a": [
       [
         "Rafael L. Bowen",
@@ -1557,8 +1557,8 @@
     "id": "HIST-043",
     "cat": "Historia de la odontología",
     "difficulty": "dificil",
-    "q": "¿Qué técnica adhesiva que utiliza ácido para acondicionar el esmalte?",
-    "q_en": "What is the adhesive technique using acid to condition enamel?",
+    "q": "¿Qué opción corresponde a esta descripción: técnica adhesiva que utiliza ácido para acondicionar el esmalte??",
+    "q_en": "Which option matches this description: adhesive technique using acid to condition enamel??",
     "a": [
       [
         "Grabado ácido del esmalte",
@@ -1594,8 +1594,8 @@
     "id": "HIST-044",
     "cat": "Historia de la odontología",
     "difficulty": "dificil",
-    "q": "¿Qué investigador de la adhesión al esmalte mediante grabado ácido?",
-    "q_en": "What is the researcher of enamel adhesion using acid etching?",
+    "q": "¿Qué opción corresponde a esta descripción: investigador de la adhesión al esmalte mediante grabado ácido??",
+    "q_en": "Which option matches this description: researcher of enamel adhesion using acid etching??",
     "a": [
       [
         "Michael Buonocore",
@@ -1631,8 +1631,8 @@
     "id": "HIST-045",
     "cat": "Historia de la odontología",
     "difficulty": "dificil",
-    "q": "¿Qué científico reconocido por desarrollar la técnica de grabado ácido?",
-    "q_en": "What is the scientist recognized for developing the acid-etch technique?",
+    "q": "¿Qué opción corresponde a esta descripción: científico reconocido por desarrollar la técnica de grabado ácido??",
+    "q_en": "Which option matches this description: scientist recognized for developing the acid-etch technique??",
     "a": [
       [
         "Michael Buonocore",
@@ -1668,8 +1668,8 @@
     "id": "HIST-046",
     "cat": "Historia de la odontología",
     "difficulty": "dificil",
-    "q": "¿Qué fenómeno que permite la unión funcional del implante con el hueso?",
-    "q_en": "What is the phenomenon allowing functional bonding of an implant with bone?",
+    "q": "¿Qué opción corresponde a esta descripción: fenómeno que permite la unión funcional del implante con el hueso??",
+    "q_en": "Which option matches this description: phenomenon allowing functional bonding of an implant with bone??",
     "a": [
       [
         "Osteointegración",
@@ -1705,8 +1705,8 @@
     "id": "HIST-047",
     "cat": "Historia de la odontología",
     "difficulty": "dificil",
-    "q": "¿Qué investigador asociado con las bases científicas de la osteointegración?",
-    "q_en": "What is the researcher associated with the scientific basis of osseointegration?",
+    "q": "¿Qué opción corresponde a esta descripción: investigador asociado con las bases científicas de la osteointegración??",
+    "q_en": "Which option matches this description: researcher associated with the scientific basis of osseointegration??",
     "a": [
       [
         "Per-Ingvar Brånemark",
@@ -1742,8 +1742,8 @@
     "id": "HIST-048",
     "cat": "Historia de la odontología",
     "difficulty": "dificil",
-    "q": "¿Qué metal central en los implantes endoóseos modernos?",
-    "q_en": "What is the metal central to modern endosseous implants?",
+    "q": "¿Qué opción corresponde a esta descripción: metal central en los implantes endoóseos modernos??",
+    "q_en": "Which option matches this description: metal central to modern endosseous implants??",
     "a": [
       [
         "Titanio",
@@ -1779,8 +1779,8 @@
     "id": "HIST-049",
     "cat": "Historia de la odontología",
     "difficulty": "dificil",
-    "q": "¿Qué cambio que favoreció la transición de odontología extractiva a preventiva y restauradora?",
-    "q_en": "What is the change that favored the transition from extractive to preventive and restorative dentistry?",
+    "q": "¿Qué opción corresponde a esta descripción: cambio que favoreció la transición de odontología extractiva a preventiva y restauradora??",
+    "q_en": "Which option matches this description: change that favored the transition from extractive to preventive and restorative dentistry??",
     "a": [
       [
         "Avances en anestesia, diagnóstico, materiales y prevención",
@@ -1816,8 +1816,8 @@
     "id": "HIST-050",
     "cat": "Historia de la odontología",
     "difficulty": "dificil",
-    "q": "¿Qué principio de la odontología contemporánea basada en evidencia?",
-    "q_en": "What is the principle of contemporary evidence-based dentistry?",
+    "q": "¿Qué opción corresponde a esta descripción: principio de la odontología contemporánea basada en evidencia??",
+    "q_en": "Which option matches this description: principle of contemporary evidence-based dentistry??",
     "a": [
       [
         "Integrar evidencia científica, experiencia clínica y valores del paciente",
