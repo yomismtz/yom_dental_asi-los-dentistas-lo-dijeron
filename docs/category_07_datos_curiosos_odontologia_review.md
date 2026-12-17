@@ -28,3 +28,11 @@ Cobertura: esmalte, dentina, pulpa, cemento, periodonto, dentición, morfología
 3. Revisión de duplicidad con Anatomía, Fisiología y Cariología.
 4. Verificación final de fuentes y revisión por especialista.
 5. Validación técnica y compilación Android tras integrar el banco.
+
+
+## Integración técnica
+
+- Registrado en `app.js` como banco de preguntas.
+- Habilitado en `questions-loader.js` para lectura desde Android WebView.
+- Commit de integración del cargador: `4aae3de7bc51b519f1120038104cabf04e238e92`.
+- La compilación y validación automatizada del commit integrado debe completarse antes de declarar la categoría lista para distribuir.
