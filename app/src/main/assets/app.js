@@ -29,7 +29,8 @@ const BANK_FILES = [
   'category_11_farmacologia_odontologia.json',
   'category_12_fisiologia_oral.json',
   'category_13_historia_odontologia.json',
-  'category_14_laboratorio_ortodoncia_ortopedia.json'
+  'category_14_laboratorio_ortodoncia_ortopedia.json',
+  'category_15_materiales_dentales.json'
 ];
 
 let questionPool = [];
