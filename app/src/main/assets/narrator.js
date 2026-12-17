@@ -230,12 +230,33 @@ v2Settings=function(){
 };
 
 
-// Read each new round aloud in both languages before the response timer begins.
+// La pregunta se locuta automáticamente al entrar en cada ronda.
+// El cronómetro permanece detenido hasta que termina la narración.
+let narratorRoundPending=false;
+const narratorOriginalStartTimer=startTimer;
+startTimer=function(){
+  if(narratorRoundPending){
+    stopTimer();
+    updateTimerUI();
+    return;
+  }
+  return narratorOriginalStartTimer.apply(this,arguments);
+};
+
+// Read each new round aloud in the selected language before the response timer begins.
 if(typeof showRound==='function'){
   const narratorOriginalShowRound=showRound;
   showRound=function(...args){
+    narratorRoundPending=true;
+    stopTimer();
     narratorOriginalShowRound.apply(this,args);
-    if(phase==='over'||phase==='sudden'||!gameVisible())return;
-    narratorReadQuestion(()=>{if(gameVisible()&&phase!=='over'&&phase!=='sudden')startTimer();});
+    if(phase==='over'||phase==='sudden'||!gameVisible()){
+      narratorRoundPending=false;
+      return;
+    }
+    narratorReadQuestion(()=>{
+      narratorRoundPending=false;
+      if(gameVisible()&&phase!=='over'&&phase!=='sudden')startTimer();
+    });
   };
 }
