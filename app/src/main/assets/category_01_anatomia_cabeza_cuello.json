@@ -55,7 +55,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-002",
@@ -113,7 +113,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-003",
@@ -147,7 +147,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-004",
@@ -191,7 +191,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-005",
@@ -228,7 +228,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-006",
@@ -272,7 +272,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-007",
@@ -316,7 +316,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-008",
@@ -353,7 +353,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-009",
@@ -404,7 +404,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-010",
@@ -441,7 +441,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-011",
@@ -478,7 +478,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-012",
@@ -515,7 +515,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-013",
@@ -566,7 +566,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-014",
@@ -610,7 +610,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-015",
@@ -661,7 +661,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-016",
@@ -705,7 +705,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-017",
@@ -735,7 +735,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-018",
@@ -765,7 +765,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-019",
@@ -802,7 +802,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-020",
@@ -839,7 +839,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-021",
@@ -883,7 +883,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-022",
@@ -927,7 +927,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-023",
@@ -971,7 +971,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-024",
@@ -1015,7 +1015,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-025",
@@ -1059,7 +1059,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-026",
@@ -1089,7 +1089,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-027",
@@ -1126,7 +1126,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-028",
@@ -1163,7 +1163,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-029",
@@ -1207,7 +1207,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-030",
@@ -1237,7 +1237,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-031",
@@ -1288,7 +1288,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-032",
@@ -1339,7 +1339,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-033",
@@ -1376,7 +1376,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-034",
@@ -1413,7 +1413,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-035",
@@ -1450,7 +1450,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-036",
@@ -1487,7 +1487,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-037",
@@ -1524,7 +1524,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-038",
@@ -1554,7 +1554,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-039",
@@ -1591,7 +1591,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-040",
@@ -1621,7 +1621,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-041",
@@ -1658,7 +1658,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-042",
@@ -1702,7 +1702,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-043",
@@ -1739,7 +1739,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-044",
@@ -1776,7 +1776,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-045",
@@ -1813,7 +1813,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-046",
@@ -1850,7 +1850,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-047",
@@ -1891,7 +1891,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-048",
@@ -1935,7 +1935,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-049",
@@ -1979,7 +1979,7 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   },
   {
     "id": "HNC-050",
@@ -2016,6 +2016,6 @@
       []
     ],
     "translation_status": "complete",
-    "review_status": "approved"
+    "review_status": "requires_revision"
   }
 ]
