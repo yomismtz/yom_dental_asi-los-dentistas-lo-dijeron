@@ -32,8 +32,8 @@
     };
   };
   run('start',()=>{
-    if(typeof window.showCharacterSetup==='function')window.showCharacterSetup();
-    else if(typeof window.startNewGame==='function')window.startNewGame();
+    if(window.DentistasCharacterActions&&typeof window.DentistasCharacterActions.setup==='function')window.DentistasCharacterActions.setup();
+    else if(window.DentistasGameActions&&typeof window.DentistasGameActions.start==='function')window.DentistasGameActions.start();
     else throw new Error('No se encontró la función de inicio de partida.');
   });
   run('studyStart',()=>{
@@ -41,7 +41,7 @@
     else throw new Error('El modo estudio no terminó de inicializarse.');
   });
   run('help',()=>{
-    if(typeof window.showHelp==='function')window.showHelp();
+    if(window.DentistasGameActions&&typeof window.DentistasGameActions.help==='function')window.DentistasGameActions.help();
     else throw new Error('No se encontró la pantalla de instrucciones.');
   });
   run('languageToggleHome',()=>{
