@@ -385,6 +385,24 @@ jobs:
           print("Categoría 23: 50 reactivos, IDs únicos, puntuación y referencias; traducción y revisión pendientes.")
           PY
 
+      - name: Validar categoría 25 — periodoncia
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          q = json.loads(Path("app/src/main/assets/category_25_periodoncia.json").read_text(encoding="utf-8"))
+          assert len(q) == 50
+          ids = [x["id"] for x in q]
+          assert len(set(ids)) == 50 and set(ids) == {f"PER-{i:03d}" for i in range(1, 51)}
+          for x in q:
+              assert x.get("cat") == "Periodoncia" and x.get("q") and x.get("q_en")
+              assert len(x.get("a", [])) == 3 and len(x.get("a_en", [])) == 3
+              assert [a[1] for a in x["a"]] == [40, 35, 25]
+              assert x.get("source") and x.get("translation_status") == "requires_revision"
+              assert x.get("review_status") == "requires_revision"
+          print("Categoría 25: 50 reactivos; IDs, bilingüismo, puntuación y referencias verificadas.")
+          PY
+
       - name: Validar categoría 24 — patología oral
         run: |
           python3 - <<'PY'
