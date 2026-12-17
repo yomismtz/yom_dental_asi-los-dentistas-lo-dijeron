@@ -261,11 +261,13 @@ jobs:
 
       - name: Validar JavaScript del juego
         run: |
-          node --check app/src/main/assets/app.js
-          node --check app/src/main/assets/bilingual.js
-          node --check app/src/main/assets/v2.js
-          node --check app/src/main/assets/characters.js
-          node --check app/src/main/assets/narrator.js
+          for file in app/src/main/assets/*.js; do
+            node --check "$file"
+          done
+
+      - name: Regresión de controles de portada Android
+        run: |
+          python3 scripts/validate_home_controls.py
 
       - name: Set up JDK 17
         uses: actions/setup-java@v5
