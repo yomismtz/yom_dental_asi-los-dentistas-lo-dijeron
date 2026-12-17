@@ -4,7 +4,7 @@
 // dentro del WebView Android. Esto evita los bloqueos de fetch(file://...).
 (function installQuestionAssetLoader() {
   const originalFetch = typeof window.fetch === 'function' ? window.fetch.bind(window) : null;
-  const questionFile = /^(?:questions(?:_[a-z0-9_]+)?|bank44_original_\d{2}|cleaned_bank_\d{2}|primer_parcial_\d{2}|nomenclatura_etimologia_300|expediente_clinico_300|laboratorio_ortodoncia_ortopedia_300|category_01_anatomia_cabeza_cuello|category_02_anatomia_dental|category_03_anestesia_dental|category_04_aparatos_dentomaxilares|category_05_cariologia|category_06_cirugia_oral|category_07_datos_curiosos_odontologia|category_08_desarrollo_craneofacial_oclusion_embrionaria|category_09_endodoncia|category_10_enfermedades_sistemicas_odontologia|category_11_farmacologia_odontologia|category_12_fisiologia_oral|category_13_historia_odontologia)\.json$/i;
+  const questionFile = /^(?:questions(?:_[a-z0-9_]+)?|bank44_original_\d{2}|cleaned_bank_\d{2}|primer_parcial_\d{2}|nomenclatura_etimologia_300|expediente_clinico_300|laboratorio_ortodoncia_ortopedia_300|category_01_anatomia_cabeza_cuello|category_02_anatomia_dental|category_03_anestesia_dental|category_04_aparatos_dentomaxilares|category_05_cariologia|category_06_cirugia_oral|category_07_datos_curiosos_odontologia|category_08_desarrollo_craneofacial_oclusion_embrionaria|category_09_endodoncia|category_10_enfermedades_sistemicas_odontologia|category_11_farmacologia_odontologia|category_12_fisiologia_oral|category_13_historia_odontologia|category_14_laboratorio_ortodoncia_ortopedia)\.json$/i;
 
   window.fetch = function dentistasFetch(input, init) {
     const requested = typeof input === 'string' ? input : (input && input.url) || '';
