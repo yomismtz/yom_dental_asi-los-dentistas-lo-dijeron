@@ -185,50 +185,6 @@
   {
     "id": "DA-005",
     "cat": "Anatomía dental",
-    "difficulty": "medio",
-    "q": "¿Qué referencias anatómicas delimitan las caras proximales de un diente?",
-    "a": [
-      [
-        "Cara mesial",
-        25,
-        []
-      ],
-      [
-        "Cara distal",
-        25,
-        []
-      ],
-      [
-        "Área o punto de contacto",
-        25,
-        []
-      ],
-      [
-        "Espacio interproximal",
-        25,
-        []
-      ]
-    ],
-    "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
-    "q_en": "Which anatomical references define the proximal surfaces of a tooth?",
-    "a_en": [
-      "Mesial surface",
-      "Distal surface",
-      "Contact area or point",
-      "Interproximal space"
-    ],
-    "a_aliases_en": [
-      [],
-      [],
-      [],
-      []
-    ],
-    "translation_status": "complete",
-    "review_status": "requires_revision"
-  },
-  {
-    "id": "DA-006",
-    "cat": "Anatomía dental",
     "difficulty": "dificil",
     "q": "¿Qué estructuras forman el relieve oclusal de los dientes posteriores?",
     "a": [
@@ -278,7 +234,7 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-007",
+    "id": "DA-006",
     "cat": "Anatomía dental",
     "difficulty": "facil",
     "q": "¿Qué elementos anatómicos se observan en la corona de los incisivos?",
@@ -322,7 +278,7 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-008",
+    "id": "DA-007",
     "cat": "Anatomía dental",
     "difficulty": "medio",
     "q": "¿Qué rasgos ayudan a identificar un canino?",
@@ -373,7 +329,7 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-009",
+    "id": "DA-008",
     "cat": "Anatomía dental",
     "difficulty": "dificil",
     "q": "¿Qué características generales distinguen a los premolares?",
@@ -417,7 +373,7 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-010",
+    "id": "DA-009",
     "cat": "Anatomía dental",
     "difficulty": "facil",
     "q": "¿Qué estructuras forman la anatomía oclusal típica de un molar?",
@@ -468,7 +424,7 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-011",
+    "id": "DA-010",
     "cat": "Anatomía dental",
     "difficulty": "medio",
     "q": "¿Cuántos dientes componen normalmente la dentición temporal completa?",
@@ -512,10 +468,10 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-012",
+    "id": "DA-011",
     "cat": "Anatomía dental",
     "difficulty": "dificil",
-    "q": "¿Cuántos dientes componen normalmente la dentición permanente completa, sin contar terceros molares ausentes?",
+    "q": "¿Cuántos dientes comprende la dentición permanente completa cuando están presentes los terceros molares?",
     "a": [
       [
         "32 dientes",
@@ -539,7 +495,7 @@
       ]
     ],
     "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
-    "q_en": "How many teeth make up the complete permanent dentition when all third molars are present?",
+    "q_en": "How many teeth are included in the complete permanent dentition when all third molars are present?",
     "a_en": [
       "32 teeth",
       "16 maxillary teeth",
@@ -556,7 +512,7 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-013",
+    "id": "DA-012",
     "cat": "Anatomía dental",
     "difficulty": "facil",
     "q": "¿Qué grupos dentarios integran cada cuadrante de la dentición permanente?",
@@ -600,7 +556,7 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-014",
+    "id": "DA-013",
     "cat": "Anatomía dental",
     "difficulty": "medio",
     "q": "¿Qué grupos dentarios integran cada cuadrante de la dentición temporal?",
@@ -644,7 +600,7 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-015",
+    "id": "DA-014",
     "cat": "Anatomía dental",
     "difficulty": "dificil",
     "q": "¿Qué dientes permanentes sustituyen a dientes temporales?",
@@ -688,39 +644,39 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-016",
+    "id": "DA-015",
     "cat": "Anatomía dental",
     "difficulty": "facil",
-    "q": "¿Qué dientes permanentes erupcionan sin reemplazar a un diente temporal?",
+    "q": "¿Qué características comparten los molares permanentes respecto a la dentición temporal?",
     "a": [
       [
-        "Primeros molares",
+        "No reemplazan dientes temporales",
         25,
         []
       ],
       [
-        "Segundos molares",
+        "Erupcionan distalmente a los molares temporales",
         25,
         []
       ],
       [
-        "Terceros molares",
+        "El primer molar permanente suele erupcionar alrededor de los seis años",
         25,
         []
       ],
       [
-        "No sustituyen dientes temporales",
+        "Se desarrollan como dientes permanentes adicionales",
         25,
         []
       ]
     ],
     "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
-    "q_en": "Which permanent teeth erupt without replacing a primary tooth?",
+    "q_en": "What features do permanent molars share in relation to the primary dentition?",
     "a_en": [
-      "First molars",
-      "Second molars",
-      "Third molars",
-      "They do not replace primary teeth"
+      "They do not replace primary teeth",
+      "They erupt distal to the primary molars",
+      "The first permanent molar usually erupts around age six",
+      "They develop as additional permanent teeth"
     ],
     "a_aliases_en": [
       [],
@@ -732,7 +688,7 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-017",
+    "id": "DA-016",
     "cat": "Anatomía dental",
     "difficulty": "medio",
     "q": "¿Qué rasgos morfológicos caracterizan al incisivo central superior permanente?",
@@ -776,7 +732,7 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-018",
+    "id": "DA-017",
     "cat": "Anatomía dental",
     "difficulty": "dificil",
     "q": "¿Qué rasgos ayudan a distinguir al incisivo lateral superior del central superior?",
@@ -820,7 +776,7 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-019",
+    "id": "DA-018",
     "cat": "Anatomía dental",
     "difficulty": "facil",
     "q": "¿Qué características son propias del canino superior permanente?",
@@ -871,7 +827,7 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-020",
+    "id": "DA-019",
     "cat": "Anatomía dental",
     "difficulty": "medio",
     "q": "¿Qué rasgos anatómicos caracterizan al primer premolar superior?",
@@ -915,7 +871,7 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-021",
+    "id": "DA-020",
     "cat": "Anatomía dental",
     "difficulty": "dificil",
     "q": "¿Qué características distinguen al segundo premolar superior?",
@@ -959,7 +915,7 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-022",
+    "id": "DA-021",
     "cat": "Anatomía dental",
     "difficulty": "facil",
     "q": "¿Qué rasgos anatómicos caracterizan al primer molar superior?",
@@ -1010,7 +966,7 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-023",
+    "id": "DA-022",
     "cat": "Anatomía dental",
     "difficulty": "medio",
     "q": "¿Qué rasgos ayudan a reconocer al segundo molar superior?",
@@ -1054,7 +1010,7 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-024",
+    "id": "DA-023",
     "cat": "Anatomía dental",
     "difficulty": "dificil",
     "q": "¿Qué características anatómicas suelen presentar los terceros molares superiores?",
@@ -1098,7 +1054,7 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-025",
+    "id": "DA-024",
     "cat": "Anatomía dental",
     "difficulty": "facil",
     "q": "¿Qué rasgos distinguen al incisivo central inferior permanente?",
@@ -1142,7 +1098,7 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-026",
+    "id": "DA-025",
     "cat": "Anatomía dental",
     "difficulty": "medio",
     "q": "¿Qué características ayudan a identificar al incisivo lateral inferior?",
@@ -1186,7 +1142,7 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-027",
+    "id": "DA-026",
     "cat": "Anatomía dental",
     "difficulty": "dificil",
     "q": "¿Qué rasgos anatómicos caracterizan al canino inferior permanente?",
@@ -1230,7 +1186,7 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-028",
+    "id": "DA-027",
     "cat": "Anatomía dental",
     "difficulty": "facil",
     "q": "¿Qué características distinguen al primer premolar inferior?",
@@ -1274,7 +1230,7 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-029",
+    "id": "DA-028",
     "cat": "Anatomía dental",
     "difficulty": "medio",
     "q": "¿Qué rasgos caracterizan al segundo premolar inferior?",
@@ -1318,7 +1274,7 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-030",
+    "id": "DA-029",
     "cat": "Anatomía dental",
     "difficulty": "dificil",
     "q": "¿Qué características anatómicas presenta el primer molar inferior?",
@@ -1362,7 +1318,7 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-031",
+    "id": "DA-030",
     "cat": "Anatomía dental",
     "difficulty": "facil",
     "q": "¿Qué rasgos ayudan a reconocer al segundo molar inferior?",
@@ -1406,7 +1362,7 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-032",
+    "id": "DA-031",
     "cat": "Anatomía dental",
     "difficulty": "medio",
     "q": "¿Qué variaciones pueden observarse en los terceros molares inferiores?",
@@ -1450,7 +1406,7 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-033",
+    "id": "DA-032",
     "cat": "Anatomía dental",
     "difficulty": "dificil",
     "q": "¿Qué diferencias generales existen entre molares superiores e inferiores?",
@@ -1494,7 +1450,7 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-034",
+    "id": "DA-033",
     "cat": "Anatomía dental",
     "difficulty": "facil",
     "q": "¿Qué estructuras anatómicas pueden encontrarse en la superficie lingual de dientes anteriores?",
@@ -1538,7 +1494,7 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-035",
+    "id": "DA-034",
     "cat": "Anatomía dental",
     "difficulty": "medio",
     "q": "¿Qué relieves anatómicos forman las cúspides dentarias?",
@@ -1582,7 +1538,7 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-036",
+    "id": "DA-035",
     "cat": "Anatomía dental",
     "difficulty": "dificil",
     "q": "¿Qué tipos de surcos se describen en la anatomía oclusal?",
@@ -1626,7 +1582,7 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-037",
+    "id": "DA-036",
     "cat": "Anatomía dental",
     "difficulty": "facil",
     "q": "¿Qué tipos de fosas pueden identificarse en superficies oclusales?",
@@ -1670,7 +1626,7 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-038",
+    "id": "DA-037",
     "cat": "Anatomía dental",
     "difficulty": "medio",
     "q": "¿Qué estructuras forman los rebordes marginales de una corona?",
@@ -1714,10 +1670,10 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-039",
+    "id": "DA-038",
     "cat": "Anatomía dental",
     "difficulty": "dificil",
-    "q": "¿Qué componentes forman el sistema de soporte radicular del diente?",
+    "q": "¿Qué estructuras participan directamente en la inserción de la raíz dental al alvéolo?",
     "a": [
       [
         "Cemento radicular",
@@ -1730,23 +1686,23 @@
         []
       ],
       [
-        "Hueso alveolar",
+        "Hueso alveolar propio",
         25,
         []
       ],
       [
-        "Fibras principales periodontales",
+        "Fibras perforantes o de Sharpey",
         25,
         []
       ]
     ],
     "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
-    "q_en": "Which components form the tooth's root-support system?",
+    "q_en": "Which structures directly participate in anchoring the tooth root to the alveolus?",
     "a_en": [
       "Root cementum",
       "Periodontal ligament",
-      "Alveolar bone",
-      "Principal periodontal fibers"
+      "Alveolar bone proper",
+      "Perforating or Sharpey's fibers"
     ],
     "a_aliases_en": [
       [],
@@ -1758,7 +1714,7 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-040",
+    "id": "DA-039",
     "cat": "Anatomía dental",
     "difficulty": "facil",
     "q": "¿Qué tipos de cemento radicular se reconocen histológicamente?",
@@ -1802,7 +1758,7 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-041",
+    "id": "DA-040",
     "cat": "Anatomía dental",
     "difficulty": "medio",
     "q": "¿Qué grupos de fibras principales se describen en el ligamento periodontal?",
@@ -1853,7 +1809,7 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-042",
+    "id": "DA-041",
     "cat": "Anatomía dental",
     "difficulty": "dificil",
     "q": "¿Qué estructuras anatómicas forman la unión amelocementaria?",
@@ -1897,10 +1853,10 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-043",
+    "id": "DA-042",
     "cat": "Anatomía dental",
     "difficulty": "facil",
-    "q": "¿Qué tejidos forman la dentina y qué propiedades la caracterizan?",
+    "q": "¿Qué elementos estructurales caracterizan a la dentina?",
     "a": [
       [
         "Matriz mineralizada",
@@ -1924,7 +1880,7 @@
       ]
     ],
     "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
-    "q_en": "Which tissues make up dentin, and what properties characterize it?",
+    "q_en": "Which structural features characterize dentin?",
     "a_en": [
       "Mineralized matrix",
       "Dentinal tubules",
@@ -1941,10 +1897,10 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-044",
+    "id": "DA-043",
     "cat": "Anatomía dental",
     "difficulty": "medio",
-    "q": "¿Qué zonas histológicas se describen en el esmalte dental?",
+    "q": "¿Qué estructuras y patrones histológicos se reconocen en el esmalte dental?",
     "a": [
       [
         "Esmalte aprismático",
@@ -1968,7 +1924,7 @@
       ]
     ],
     "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
-    "q_en": "Which histological zones are described in dental enamel?",
+    "q_en": "Which structures and histological patterns are recognized in dental enamel?",
     "a_en": [
       "Aprismatic enamel",
       "Prismatic enamel",
@@ -1985,10 +1941,10 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-045",
+    "id": "DA-044",
     "cat": "Anatomía dental",
     "difficulty": "dificil",
-    "q": "¿Qué estructuras forman la pulpa dental?",
+    "q": "¿Qué zonas histológicas se reconocen en la pulpa dental?",
     "a": [
       [
         "Capa odontoblástica",
@@ -2012,7 +1968,7 @@
       ]
     ],
     "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
-    "q_en": "Which structures make up the dental pulp?",
+    "q_en": "Which histological zones are recognized in the dental pulp?",
     "a_en": [
       "Odontoblast layer",
       "Cell-free zone of Weil",
@@ -2029,7 +1985,7 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-046",
+    "id": "DA-045",
     "cat": "Anatomía dental",
     "difficulty": "facil",
     "q": "¿Qué componentes anatómicos se identifican en la cámara pulpar?",
@@ -2073,7 +2029,7 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-047",
+    "id": "DA-046",
     "cat": "Anatomía dental",
     "difficulty": "medio",
     "q": "¿Qué partes se distinguen en la anatomía interna de una raíz?",
@@ -2124,10 +2080,10 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-048",
+    "id": "DA-047",
     "cat": "Anatomía dental",
     "difficulty": "dificil",
-    "q": "¿Qué configuraciones anatómicas del sistema de conductos radiculares se describen en la clasificación de Vertucci?",
+    "q": "¿Qué configuraciones corresponden a los tipos I a V de la clasificación de Vertucci?",
     "a": [
       [
         "Tipo I: un conducto único",
@@ -2156,7 +2112,7 @@
       ]
     ],
     "source": "Wheeler's Dental Anatomy, Physiology and Occlusion, 11th ed., Elsevier; Woelfel's Dental Anatomy, 9th ed. (consultar capítulo específico para cotejo).",
-    "q_en": "Which anatomical configurations of the root canal system are described in Vertucci's classification?",
+    "q_en": "Which configurations correspond to types I through V of Vertucci's classification?",
     "a_en": [
       "Type I: one single canal",
       "Type II: two canals joining into one",
@@ -2175,7 +2131,7 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-049",
+    "id": "DA-048",
     "cat": "Anatomía dental",
     "difficulty": "facil",
     "q": "¿Qué referencias anatómicas se utilizan para identificar derecha e izquierda en dientes permanentes?",
@@ -2219,29 +2175,24 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-050",
+    "id": "DA-049",
     "cat": "Anatomía dental",
     "difficulty": "medio",
     "q": "¿Qué sistemas de nomenclatura se utilizan para identificar dientes?",
     "a": [
       [
         "Sistema FDI de dos dígitos",
-        25,
+        33,
         []
       ],
       [
         "Sistema Universal",
-        25,
+        33,
         []
       ],
       [
         "Sistema Palmer",
-        25,
-        []
-      ],
-      [
-        "Nomenclatura por nombre y posición",
-        25,
+        34,
         []
       ]
     ],
@@ -2250,11 +2201,9 @@
     "a_en": [
       "Two-digit FDI system",
       "Universal system",
-      "Palmer notation",
-      "Name-and-position nomenclature"
+      "Palmer notation"
     ],
     "a_aliases_en": [
-      [],
       [],
       [],
       []
@@ -2263,7 +2212,7 @@
     "review_status": "requires_revision"
   },
   {
-    "id": "DA-051",
+    "id": "DA-050",
     "cat": "Anatomía dental",
     "difficulty": "dificil",
     "q": "¿Qué características anatómicas diferencian la dentición temporal de la permanente?",
