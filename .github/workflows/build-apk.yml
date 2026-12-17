@@ -2,7 +2,7 @@ name: Build Android Release
 
 on:
   push:
-    branches: [ main ]
+    branches: [ main, ui/simple-functional-interface ]
   pull_request:
     branches: [ main ]
   workflow_dispatch:
@@ -28,6 +28,24 @@ jobs:
         run: |
           python3 scripts/validate_main_question_bank.py
 
+
+      - name: Validar categoría 10 — enfermedades sistémicas
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          p = Path("app/src/main/assets/category_10_enfermedades_sistemicas_odontologia.json")
+          q = json.loads(p.read_text(encoding="utf-8"))
+          assert len(q) == 50, f"Se esperaban 50 preguntas; hay {len(q)}"
+          ids = [x["id"] for x in q]
+          assert len(set(ids)) == 50, "Hay identificadores duplicados"
+          for x in q:
+              assert x.get("q") and x.get("q_en"), f"Falta traducción en {x.get('id')}"
+              assert len(x.get("a", [])) == 3 and len(x.get("a_en", [])) == 3, f"Opciones incompletas en {x.get('id')}"
+              assert sum(a[1] for a in x["a"]) == 100, f"Puntuación incorrecta en {x['id']}"
+              assert x.get("review_status") == "requires_revision", f"Estado inesperado en {x['id']}"
+          print("Categoría 10: 50 preguntas, IDs únicos, bilingüe, 3 opciones y 100 puntos.")
+          PY
 
       - name: Auditar traducción inglesa 1-45
         run: |
