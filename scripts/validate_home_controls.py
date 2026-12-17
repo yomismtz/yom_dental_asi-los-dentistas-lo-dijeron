@@ -50,6 +50,8 @@ assert parser.home_buttons == ["start", "studyStart", "help"], f"Orden/estructur
 for action in ("run('start'", "run('studyStart'", "run('help'", "run('languageToggleHome'"):
     assert action in BOOT, f"Falta enlace explícito de acción: {action}"
 assert "window.DentistasStudy={open:openStudy,close:closeStudy,render};" in STUDY, "Modo estudio no expone acciones al controlador"
+assert "window.DentistasGameActions = { start: startNewGame, help: showHelp };" in (ROOT / "app.js").read_text(encoding="utf-8"), "Acciones del juego no están expuestas"
+assert "window.DentistasCharacterActions = { setup: showCharacterSetup };" in (ROOT / "characters.js").read_text(encoding="utf-8"), "Configuración de equipos no está expuesta"
 assert "window.DentistasBilingual={" in BILINGUAL and "function toggle()" in BILINGUAL, "Selector bilingüe no expone toggle"
 assert "#home.home{position:relative!important}" in CSS, "La portada debe ser el contenedor de posicionamiento del botón EN"
 assert "#home #languageToggleHome" in CSS and "position:absolute!important" in CSS, "El botón EN debe tener posición independiente"
