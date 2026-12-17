@@ -22,3 +22,11 @@ Cobertura: desarrollo facial y faríngeo, palatogénesis, lengua, maxila y mand�
 3. Comprobar equivalencia técnica español-inglés.
 4. Revisar precisión de la relación entre desarrollo embrionario y establecimiento posterior de la oclusión.
 5. Ejecutar auditorías del repositorio y compilación Android antes de distribuir.
+
+
+## Integración técnica
+
+- Registrado en `app.js` como banco de preguntas.
+- Habilitado en `questions-loader.js` para lectura desde Android WebView.
+- Commit del cargador Android: `e2a46d288a0f244152f231f843802d47290341af`.
+- La compilación correspondiente al commit integrado debe concluir satisfactoriamente antes de distribuir la categoría.
