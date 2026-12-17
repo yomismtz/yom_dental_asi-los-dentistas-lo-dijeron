@@ -6220,7 +6220,7 @@
     "type": "Aplicación clínica de nomenclatura",
     "category": "Nomenclatura y etimología médica",
     "subdomain": "Microbiología e infección",
-    "q": "En el modo de estudio, ¿cuál es la respuesta principal para esta consigna: “Menciona un término relacionado con microorganismos o agentes infecciosos.”?",
+    "q": "Menciona un término relacionado con microorganismos o agentes infecciosos.",
     "options": [
       "bacteri/o",
       "prognatismo",
@@ -6293,7 +6293,7 @@
     "category": "Laboratorio de ortodoncia y ortopedia",
     "subdomain": "Toma de impresión",
     "open_q": "Menciona una verificación importante al seleccionar una cubeta de impresión.",
-    "q": "En el modo de estudio, ¿cuál es la respuesta principal del juego para esta consigna: “Menciona una verificación importante al seleccionar una cubeta de impresión.”?",
+    "q": "Menciona una verificación importante al seleccionar una cubeta de impresión.",
     "options": [
       "probar tamaño de cubeta",
       "silicona de registro",
@@ -6363,7 +6363,7 @@
     "category": "Laboratorio de ortodoncia y ortopedia",
     "subdomain": "Toma de impresión",
     "open_q": "Menciona un paso correcto durante la manipulación y carga del alginato siguiendo las instrucciones del fabricante.",
-    "q": "En el modo de estudio, ¿cuál es la respuesta principal del juego para esta consigna: “Menciona un paso correcto durante la manipulación y carga del alginato siguiendo las instrucciones del fabricante.”?",
+    "q": "Menciona un paso correcto durante la manipulación y carga del alginato siguiendo las instrucciones del fabricante.",
     "options": [
       "medir agua",
       "análisis de espacio disponible/requerido",
@@ -6433,7 +6433,7 @@
     "category": "Laboratorio de ortodoncia y ortopedia",
     "subdomain": "Toma de impresión",
     "open_q": "Indica un paso correcto durante la manipulación y carga del alginato.",
-    "q": "En el modo de estudio, ¿cuál es la respuesta principal del juego para esta consigna: “Indica un paso correcto durante la manipulación y carga del alginato.”?",
+    "q": "Indica un paso correcto durante la manipulación y carga del alginato.",
     "options": [
       "medir agua",
       "análisis de espacio disponible/requerido",
@@ -6503,7 +6503,7 @@
     "category": "Laboratorio de ortodoncia y ortopedia",
     "subdomain": "Toma de impresión",
     "open_q": "Menciona una medida correcta de desinfección y manejo de una impresión.",
-    "q": "En el modo de estudio, ¿cuál es la respuesta principal del juego para esta consigna: “Menciona una medida correcta de desinfección y manejo de una impresión.”?",
+    "q": "Menciona una medida correcta de desinfección y manejo de una impresión.",
     "options": [
       "enjuague inicial",
       "fotografía frontal",
@@ -6573,7 +6573,7 @@
     "category": "Laboratorio de ortodoncia y ortopedia",
     "subdomain": "Toma de impresión",
     "open_q": "Menciona un tipo de registro intermaxilar o de mordida que pueda usarse en ortodoncia.",
-    "q": "En el modo de estudio, ¿cuál es la respuesta principal del juego para esta consigna: “Menciona un tipo de registro intermaxilar o de mordida que pueda usarse en ortodoncia.”?",
+    "q": "Menciona un tipo de registro intermaxilar o de mordida que pueda usarse en ortodoncia.",
     "options": [
       "cera de mordida",
       "botón de Nance",
@@ -6643,7 +6643,7 @@
     "category": "Laboratorio de ortodoncia y ortopedia",
     "subdomain": "Análisis y diagnóstico",
     "open_q": "Menciona un análisis útil para valorar espacio disponible o requerido en dentición mixta.",
-    "q": "En el modo de estudio, ¿cuál es la respuesta principal del juego para esta consigna: “Menciona un análisis útil para valorar espacio disponible o requerido en dentición mixta.”?",
+    "q": "Menciona un análisis útil para valorar espacio disponible o requerido en dentición mixta.",
     "options": [
       "Moyers",
       "erupción tardía del sucesor",
@@ -6713,7 +6713,7 @@
     "category": "Laboratorio de ortodoncia y ortopedia",
     "subdomain": "Análisis y diagnóstico",
     "open_q": "Menciona un método útil para predecir el tamaño de dientes no erupcionados o valorar discrepancia de espacio.",
-    "q": "En el modo de estudio, ¿cuál es la respuesta principal del juego para esta consigna: “Menciona un método útil para predecir el tamaño de dientes no erupcionados o valorar discrepancia de espacio.”?",
+    "q": "Menciona un método útil para predecir el tamaño de dientes no erupcionados o valorar discrepancia de espacio.",
     "options": [
       "Tanaka-Johnston",
       "tornillo sagital",
@@ -6783,7 +6783,7 @@
     "category": "Laboratorio de ortodoncia y ortopedia",
     "subdomain": "Análisis y diagnóstico",
     "open_q": "Menciona una medición o análisis útil para valorar proporciones de tamaño dentario entre arcadas.",
-    "q": "En el modo de estudio, ¿cuál es la respuesta principal del juego para esta consigna: “Menciona una medición o análisis útil para valorar proporciones de tamaño dentario entre arcadas.”?",
+    "q": "Menciona una medición o análisis útil para valorar proporciones de tamaño dentario entre arcadas.",
     "options": [
       "Bolton total",
       "activación controlada",
@@ -6853,7 +6853,7 @@
     "category": "Laboratorio de ortodoncia y ortopedia",
     "subdomain": "Análisis y diagnóstico",
     "open_q": "Menciona un estudio radiográfico que pueda formar parte del diagnóstico ortodóncico según la indicación.",
-    "q": "En el modo de estudio, ¿cuál es la respuesta principal del juego para esta consigna: “Menciona un estudio radiográfico que pueda formar parte del diagnóstico ortodóncico según la indicación.”?",
+    "q": "Menciona un estudio radiográfico que pueda formar parte del diagnóstico ortodóncico según la indicación.",
     "options": [
       "panorámica",
       "gancho Adams",
@@ -6923,7 +6923,7 @@
     "category": "Laboratorio de ortodoncia y ortopedia",
     "subdomain": "Mantenedores de espacio",
     "open_q": "Menciona un mantenedor de espacio unilateral que pueda indicarse según el diente perdido y la etapa de erupción.",
-    "q": "En el modo de estudio, ¿cuál es la respuesta principal del juego para esta consigna: “Menciona un mantenedor de espacio unilateral que pueda indicarse según el diente perdido y la etapa de erupción.”?",
+    "q": "Menciona un mantenedor de espacio unilateral que pueda indicarse según el diente perdido y la etapa de erupción.",
     "options": [
       "corona y asa",
       "omega loop",
@@ -6993,7 +6993,7 @@
     "category": "Laboratorio de ortodoncia y ortopedia",
     "subdomain": "Mantenedores de espacio",
     "open_q": "Menciona un aparato superior que pueda ayudar a conservar espacio o controlar molares.",
-    "q": "En el modo de estudio, ¿cuál es la respuesta principal del juego para esta consigna: “Menciona un aparato superior que pueda ayudar a conservar espacio o controlar molares.”?",
+    "q": "Menciona un aparato superior que pueda ayudar a conservar espacio o controlar molares.",
     "options": [
       "botón de Nance",
       "step-down",
@@ -7063,7 +7063,7 @@
     "category": "Laboratorio de ortodoncia y ortopedia",
     "subdomain": "Mantenedores de espacio",
     "open_q": "Indica un aparato superior que pueda ayudar a conservar espacio o controlar molares.",
-    "q": "En el modo de estudio, ¿cuál es la respuesta principal del juego para esta consigna: “Indica un aparato superior que pueda ayudar a conservar espacio o controlar molares.”?",
+    "q": "Indica un aparato superior que pueda ayudar a conservar espacio o controlar molares.",
     "options": [
       "botón de Nance",
       "step-down",
@@ -7133,7 +7133,7 @@
     "category": "Laboratorio de ortodoncia y ortopedia",
     "subdomain": "Mantenedores de espacio",
     "open_q": "¿Qué mantenedor está específicamente indicado cuando se pierde prematuramente el segundo molar temporal antes de la erupción del primer molar permanente?",
-    "q": "En el modo de estudio, ¿cuál es la respuesta principal del juego para esta consigna: “¿Qué mantenedor está específicamente indicado cuando se pierde prematuramente el segundo molar temporal antes de la erupción del primer molar permanente?”?",
+    "q": "¿Qué mantenedor está específicamente indicado cuando se pierde prematuramente el segundo molar temporal antes de la erupción del primer molar permanente?",
     "options": [
       "zapato distal",
       "quad-helix",
@@ -7203,7 +7203,7 @@
     "category": "Laboratorio de ortodoncia y ortopedia",
     "subdomain": "Mantenedores de espacio",
     "open_q": "Menciona una modalidad de mantenedor removible de espacio.",
-    "q": "En el modo de estudio, ¿cuál es la respuesta principal del juego para esta consigna: “Menciona una modalidad de mantenedor removible de espacio.”?",
+    "q": "Menciona una modalidad de mantenedor removible de espacio.",
     "options": [
       "placa acrílica",
       "placa con tornillo sagital",
@@ -7273,7 +7273,7 @@
     "category": "Laboratorio de ortodoncia y ortopedia",
     "subdomain": "Mantenedores de espacio",
     "open_q": "Menciona una situación clínica que puede justificar conservar longitud o espacio de arco.",
-    "q": "En el modo de estudio, ¿cuál es la respuesta principal del juego para esta consigna: “Menciona una situación clínica que puede justificar conservar longitud o espacio de arco.”?",
+    "q": "Menciona una situación clínica que puede justificar conservar longitud o espacio de arco.",
     "options": [
       "pérdida prematura de temporal",
       "compuesto termoplástico",
@@ -7343,7 +7343,7 @@
     "category": "Laboratorio de ortodoncia y ortopedia",
     "subdomain": "Recuperadores de espacio",
     "open_q": "Menciona un diseño de placa activa que pueda emplearse para recuperar o redistribuir espacio.",
-    "q": "En el modo de estudio, ¿cuál es la respuesta principal del juego para esta consigna: “Menciona un diseño de placa activa que pueda emplearse para recuperar o redistribuir espacio.”?",
+    "q": "Menciona un diseño de placa activa que pueda emplearse para recuperar o redistribuir espacio.",
     "options": [
       "placa con tornillo",
       "proporción interarcada",
@@ -7413,7 +7413,7 @@
     "category": "Laboratorio de ortodoncia y ortopedia",
     "subdomain": "Recuperadores de espacio",
     "open_q": "Menciona una estrategia para mejorar el anclaje y reducir movimientos no deseados en un aparato removible.",
-    "q": "En el modo de estudio, ¿cuál es la respuesta principal del juego para esta consigna: “Menciona una estrategia para mejorar el anclaje y reducir movimientos no deseados en un aparato removible.”?",
+    "q": "Menciona una estrategia para mejorar el anclaje y reducir movimientos no deseados en un aparato removible.",
     "options": [
       "mayor superficie acrílica",
       "arco lingual",
@@ -7483,7 +7483,7 @@
     "category": "Laboratorio de ortodoncia y ortopedia",
     "subdomain": "Expansores",
     "open_q": "Menciona un tipo de placa removible utilizada para expansión dentoalveolar.",
-    "q": "En el modo de estudio, ¿cuál es la respuesta principal del juego para esta consigna: “Menciona un tipo de placa removible utilizada para expansión dentoalveolar.”?",
+    "q": "Menciona un tipo de placa removible utilizada para expansión dentoalveolar.",
     "options": [
       "placa Schwarz",
       "placa con diente protésico",
@@ -7553,7 +7553,7 @@
     "category": "Laboratorio de ortodoncia y ortopedia",
     "subdomain": "Selección de aparato",
     "open_q": "Menciona una opción de mantenedor bilateral superior según la dentición y el diagnóstico.",
-    "q": "En el modo de estudio, ¿cuál es la respuesta principal del juego para esta consigna: “Menciona una opción de mantenedor bilateral superior según la dentición y el diagnóstico.”?",
+    "q": "Menciona una opción de mantenedor bilateral superior según la dentición y el diagnóstico.",
     "options": [
       "botón de Nance",
       "placa palatina",
@@ -7623,7 +7623,7 @@
     "category": "Laboratorio de ortodoncia y ortopedia",
     "subdomain": "Selección de aparato",
     "open_q": "Menciona un aparato o elemento activo que pueda emplearse en una mordida cruzada anterior de origen dentoalveolar según el caso.",
-    "q": "En el modo de estudio, ¿cuál es la respuesta principal del juego para esta consigna: “Menciona un aparato o elemento activo que pueda emplearse en una mordida cruzada anterior de origen dentoalveolar según el caso.”?",
+    "q": "Menciona un aparato o elemento activo que pueda emplearse en una mordida cruzada anterior de origen dentoalveolar según el caso.",
     "options": [
       "placa con resorte en Z",
       "disyuntor tipo Haas",
