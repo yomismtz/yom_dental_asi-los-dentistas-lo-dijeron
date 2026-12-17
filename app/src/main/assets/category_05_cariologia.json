@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "CAR-001",
+    "cat": "Cariología",
+    "difficulty": "facil",
+    "q": "¿Qué estudia la cariología?",
+    "a": [
+      [
+        "Proceso salud-enfermedad de caries",
+        34,
+        []
+      ],
+      [
+        "Factores biológicos, conductuales y sociales",
+        33,
+        []
+      ],
+      [
+        "Prevención, detección y manejo",
+        33,
+        []
+      ]
+    ],
+    "source": "Fejerskov O, Nyvad B, Kidd E, eds. Dental Caries: The Disease and Its Clinical Management. 3rd ed. Wiley-Blackwell; 2015.",
+    "q_en": "What does cariology study?",
+    "a_en": [
+      "Caries health-disease process",
+      "Biological, behavioral, and social factors",
+      "Prevention, detection, and management"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-002",
+    "cat": "Cariología",
+    "difficulty": "medio",
+    "q": "¿Cómo se define la caries dental?",
+    "a": [
+      [
+        "Proceso salud-enfermedad de caries",
+        34,
+        []
+      ],
+      [
+        "Factores biológicos, conductuales y sociales",
+        33,
+        []
+      ],
+      [
+        "Prevención, detección y manejo",
+        33,
+        []
+      ]
+    ],
+    "source": "WHO. Global Oral Health Status Report. 2022.",
+    "q_en": "How is dental caries defined?",
+    "a_en": [
+      "Caries health-disease process",
+      "Biological, behavioral, and social factors",
+      "Prevention, detection, and management"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-003",
+    "cat": "Cariología",
+    "difficulty": "dificil",
+    "q": "¿Qué factores intervienen en el proceso de caries?",
+    "a": [
+      [
+        "Proceso salud-enfermedad de caries",
+        34,
+        []
+      ],
+      [
+        "Factores biológicos, conductuales y sociales",
+        33,
+        []
+      ],
+      [
+        "Prevención, detección y manejo",
+        33,
+        []
+      ]
+    ],
+    "source": "ICDAS Foundation. International Caries Detection and Assessment System: criteria and clinical guide.",
+    "q_en": "Which factors contribute to the caries process?",
+    "a_en": [
+      "Caries health-disease process",
+      "Biological, behavioral, and social factors",
+      "Prevention, detection, and management"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-004",
+    "cat": "Cariología",
+    "difficulty": "facil",
+    "q": "¿Qué papel tiene la biopelícula dental?",
+    "a": [
+      [
+        "Biopelícula dental",
+        34,
+        []
+      ],
+      [
+        "Azúcares fermentables frecuentes",
+        33,
+        []
+      ],
+      [
+        "Susceptibilidad del huésped y tiempo",
+        33,
+        []
+      ]
+    ],
+    "source": "AAPD. Caries-risk Assessment and Management for Infants, Children, and Adolescents. Latest revision.",
+    "q_en": "What role does dental biofilm play?",
+    "a_en": [
+      "Dental biofilm",
+      "Frequent fermentable sugars",
+      "Host susceptibility and time"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-005",
+    "cat": "Cariología",
+    "difficulty": "medio",
+    "q": "¿Qué caracteriza a una biopelícula cariogénica?",
+    "a": [
+      [
+        "Biopelícula dental",
+        34,
+        []
+      ],
+      [
+        "Azúcares fermentables frecuentes",
+        33,
+        []
+      ],
+      [
+        "Susceptibilidad del huésped y tiempo",
+        33,
+        []
+      ]
+    ],
+    "source": "ADA. Evidence-based clinical practice guidelines on nonrestorative treatments for carious lesions. JADA. 2018;149(10):837-849.e19.",
+    "q_en": "What characterizes cariogenic biofilm?",
+    "a_en": [
+      "Dental biofilm",
+      "Frequent fermentable sugars",
+      "Host susceptibility and time"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-006",
+    "cat": "Cariología",
+    "difficulty": "dificil",
+    "q": "¿Qué significa que una bacteria sea acidogénica?",
+    "a": [
+      [
+        "Biopelícula dental",
+        34,
+        []
+      ],
+      [
+        "Azúcares fermentables frecuentes",
+        33,
+        []
+      ],
+      [
+        "Susceptibilidad del huésped y tiempo",
+        33,
+        []
+      ]
+    ],
+    "source": "ADA. Evidence-based clinical practice guideline on pit-and-fissure sealants. JADA. 2016;147(8):631-645.",
+    "q_en": "What does acidogenic mean?",
+    "a_en": [
+      "Dental biofilm",
+      "Frequent fermentable sugars",
+      "Host susceptibility and time"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-007",
+    "cat": "Cariología",
+    "difficulty": "facil",
+    "q": "¿Qué significa que una bacteria sea acidúrica?",
+    "a": [
+      [
+        "Producción de ácidos",
+        34,
+        []
+      ],
+      [
+        "Tolerancia a pH bajo",
+        33,
+        []
+      ],
+      [
+        "Cambio ecológico por exposiciones repetidas",
+        33,
+        []
+      ]
+    ],
+    "source": "Fejerskov O, Nyvad B, Kidd E, eds. Dental Caries: The Disease and Its Clinical Management. 3rd ed. Wiley-Blackwell; 2015.",
+    "q_en": "What does aciduric mean?",
+    "a_en": [
+      "Acid production",
+      "Tolerance to low pH",
+      "Ecological shift from repeated exposures"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-008",
+    "cat": "Cariología",
+    "difficulty": "medio",
+    "q": "¿Qué microorganismos se asocian con caries?",
+    "a": [
+      [
+        "Producción de ácidos",
+        34,
+        []
+      ],
+      [
+        "Tolerancia a pH bajo",
+        33,
+        []
+      ],
+      [
+        "Cambio ecológico por exposiciones repetidas",
+        33,
+        []
+      ]
+    ],
+    "source": "WHO. Global Oral Health Status Report. 2022.",
+    "q_en": "Which microorganisms are associated with caries?",
+    "a_en": [
+      "Acid production",
+      "Tolerance to low pH",
+      "Ecological shift from repeated exposures"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-009",
+    "cat": "Cariología",
+    "difficulty": "dificil",
+    "q": "¿Cómo influyen los azúcares libres?",
+    "a": [
+      [
+        "Producción de ácidos",
+        34,
+        []
+      ],
+      [
+        "Tolerancia a pH bajo",
+        33,
+        []
+      ],
+      [
+        "Cambio ecológico por exposiciones repetidas",
+        33,
+        []
+      ]
+    ],
+    "source": "ICDAS Foundation. International Caries Detection and Assessment System: criteria and clinical guide.",
+    "q_en": "How do free sugars influence caries?",
+    "a_en": [
+      "Acid production",
+      "Tolerance to low pH",
+      "Ecological shift from repeated exposures"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-010",
+    "cat": "Cariología",
+    "difficulty": "facil",
+    "q": "¿Por qué importa la frecuencia de consumo de azúcar?",
+    "a": [
+      [
+        "Caída y recuperación del pH",
+        34,
+        []
+      ],
+      [
+        "Balance mineral del esmalte",
+        33,
+        []
+      ],
+      [
+        "Efecto de exposiciones dietéticas",
+        33,
+        []
+      ]
+    ],
+    "source": "AAPD. Caries-risk Assessment and Management for Infants, Children, and Adolescents. Latest revision.",
+    "q_en": "Why does sugar-consumption frequency matter?",
+    "a_en": [
+      "pH drop and recovery",
+      "Enamel mineral balance",
+      "Effect of dietary exposures"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-011",
+    "cat": "Cariología",
+    "difficulty": "medio",
+    "q": "¿Qué funciones protectoras tiene la saliva?",
+    "a": [
+      [
+        "Caída y recuperación del pH",
+        34,
+        []
+      ],
+      [
+        "Balance mineral del esmalte",
+        33,
+        []
+      ],
+      [
+        "Efecto de exposiciones dietéticas",
+        33,
+        []
+      ]
+    ],
+    "source": "ADA. Evidence-based clinical practice guidelines on nonrestorative treatments for carious lesions. JADA. 2018;149(10):837-849.e19.",
+    "q_en": "What protective functions does saliva have?",
+    "a_en": [
+      "pH drop and recovery",
+      "Enamel mineral balance",
+      "Effect of dietary exposures"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-012",
+    "cat": "Cariología",
+    "difficulty": "dificil",
+    "q": "¿Qué factores reducen el flujo salival?",
+    "a": [
+      [
+        "Caída y recuperación del pH",
+        34,
+        []
+      ],
+      [
+        "Balance mineral del esmalte",
+        33,
+        []
+      ],
+      [
+        "Efecto de exposiciones dietéticas",
+        33,
+        []
+      ]
+    ],
+    "source": "ADA. Evidence-based clinical practice guideline on pit-and-fissure sealants. JADA. 2016;147(8):631-645.",
+    "q_en": "Which factors reduce salivary flow?",
+    "a_en": [
+      "pH drop and recovery",
+      "Enamel mineral balance",
+      "Effect of dietary exposures"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-013",
+    "cat": "Cariología",
+    "difficulty": "facil",
+    "q": "¿Qué consecuencias tiene la hiposalivación?",
+    "a": [
+      [
+        "Capacidad amortiguadora",
+        34,
+        []
+      ],
+      [
+        "Aclaramiento de azúcares y ácidos",
+        33,
+        []
+      ],
+      [
+        "Aporte de calcio y fosfato",
+        33,
+        []
+      ]
+    ],
+    "source": "Fejerskov O, Nyvad B, Kidd E, eds. Dental Caries: The Disease and Its Clinical Management. 3rd ed. Wiley-Blackwell; 2015.",
+    "q_en": "What are the consequences of hyposalivation?",
+    "a_en": [
+      "Buffering capacity",
+      "Clearance of sugars and acids",
+      "Supply of calcium and phosphate"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-014",
+    "cat": "Cariología",
+    "difficulty": "medio",
+    "q": "¿Qué es la desmineralización?",
+    "a": [
+      [
+        "Capacidad amortiguadora",
+        34,
+        []
+      ],
+      [
+        "Aclaramiento de azúcares y ácidos",
+        33,
+        []
+      ],
+      [
+        "Aporte de calcio y fosfato",
+        33,
+        []
+      ]
+    ],
+    "source": "WHO. Global Oral Health Status Report. 2022.",
+    "q_en": "What is demineralization?",
+    "a_en": [
+      "Buffering capacity",
+      "Clearance of sugars and acids",
+      "Supply of calcium and phosphate"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-015",
+    "cat": "Cariología",
+    "difficulty": "dificil",
+    "q": "¿Qué es la remineralización?",
+    "a": [
+      [
+        "Capacidad amortiguadora",
+        34,
+        []
+      ],
+      [
+        "Aclaramiento de azúcares y ácidos",
+        33,
+        []
+      ],
+      [
+        "Aporte de calcio y fosfato",
+        33,
+        []
+      ]
+    ],
+    "source": "ICDAS Foundation. International Caries Detection and Assessment System: criteria and clinical guide.",
+    "q_en": "What is remineralization?",
+    "a_en": [
+      "Buffering capacity",
+      "Clearance of sugars and acids",
+      "Supply of calcium and phosphate"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-016",
+    "cat": "Cariología",
+    "difficulty": "facil",
+    "q": "¿Qué describe la curva de Stephan?",
+    "a": [
+      [
+        "Pérdida neta de mineral",
+        34,
+        []
+      ],
+      [
+        "Cambios visuales de esmalte",
+        33,
+        []
+      ],
+      [
+        "Posibilidad de progresión o detención",
+        33,
+        []
+      ]
+    ],
+    "source": "AAPD. Caries-risk Assessment and Management for Infants, Children, and Adolescents. Latest revision.",
+    "q_en": "What does the Stephan curve describe?",
+    "a_en": [
+      "Net mineral loss",
+      "Visual enamel changes",
+      "Potential progression or arrest"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-017",
+    "cat": "Cariología",
+    "difficulty": "medio",
+    "q": "¿Qué caracteriza una lesión no cavitada?",
+    "a": [
+      [
+        "Pérdida neta de mineral",
+        34,
+        []
+      ],
+      [
+        "Cambios visuales de esmalte",
+        33,
+        []
+      ],
+      [
+        "Posibilidad de progresión o detención",
+        33,
+        []
+      ]
+    ],
+    "source": "ADA. Evidence-based clinical practice guidelines on nonrestorative treatments for carious lesions. JADA. 2018;149(10):837-849.e19.",
+    "q_en": "What characterizes a noncavitated lesion?",
+    "a_en": [
+      "Net mineral loss",
+      "Visual enamel changes",
+      "Potential progression or arrest"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-018",
+    "cat": "Cariología",
+    "difficulty": "dificil",
+    "q": "¿Qué caracteriza una lesión cavitada?",
+    "a": [
+      [
+        "Pérdida neta de mineral",
+        34,
+        []
+      ],
+      [
+        "Cambios visuales de esmalte",
+        33,
+        []
+      ],
+      [
+        "Posibilidad de progresión o detención",
+        33,
+        []
+      ]
+    ],
+    "source": "ADA. Evidence-based clinical practice guideline on pit-and-fissure sealants. JADA. 2016;147(8):631-645.",
+    "q_en": "What characterizes a cavitated lesion?",
+    "a_en": [
+      "Net mineral loss",
+      "Visual enamel changes",
+      "Potential progression or arrest"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-019",
+    "cat": "Cariología",
+    "difficulty": "facil",
+    "q": "¿Qué hallazgos sugieren actividad de caries?",
+    "a": [
+      [
+        "Códigos visuales estandarizados",
+        34,
+        []
+      ],
+      [
+        "Superficie limpia e iluminada",
+        33,
+        []
+      ],
+      [
+        "Secado controlado y examen sistemático",
+        33,
+        []
+      ]
+    ],
+    "source": "Fejerskov O, Nyvad B, Kidd E, eds. Dental Caries: The Disease and Its Clinical Management. 3rd ed. Wiley-Blackwell; 2015.",
+    "q_en": "Which findings suggest caries activity?",
+    "a_en": [
+      "Standardized visual codes",
+      "Clean, illuminated surface",
+      "Controlled drying and systematic examination"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-020",
+    "cat": "Cariología",
+    "difficulty": "medio",
+    "q": "¿Qué hallazgos sugieren una lesión detenida?",
+    "a": [
+      [
+        "Códigos visuales estandarizados",
+        34,
+        []
+      ],
+      [
+        "Superficie limpia e iluminada",
+        33,
+        []
+      ],
+      [
+        "Secado controlado y examen sistemático",
+        33,
+        []
+      ]
+    ],
+    "source": "WHO. Global Oral Health Status Report. 2022.",
+    "q_en": "Which findings suggest an arrested lesion?",
+    "a_en": [
+      "Standardized visual codes",
+      "Clean, illuminated surface",
+      "Controlled drying and systematic examination"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-021",
+    "cat": "Cariología",
+    "difficulty": "dificil",
+    "q": "¿Qué evalúa el sistema ICDAS?",
+    "a": [
+      [
+        "Códigos visuales estandarizados",
+        34,
+        []
+      ],
+      [
+        "Superficie limpia e iluminada",
+        33,
+        []
+      ],
+      [
+        "Secado controlado y examen sistemático",
+        33,
+        []
+      ]
+    ],
+    "source": "ICDAS Foundation. International Caries Detection and Assessment System: criteria and clinical guide.",
+    "q_en": "What does ICDAS assess?",
+    "a_en": [
+      "Standardized visual codes",
+      "Clean, illuminated surface",
+      "Controlled drying and systematic examination"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-022",
+    "cat": "Cariología",
+    "difficulty": "facil",
+    "q": "¿Qué mejora el examen visual ICDAS?",
+    "a": [
+      [
+        "Información complementaria a la clínica",
+        34,
+        []
+      ],
+      [
+        "Detección de lesiones proximales",
+        33,
+        []
+      ],
+      [
+        "No determina por sí sola actividad",
+        33,
+        []
+      ]
+    ],
+    "source": "AAPD. Caries-risk Assessment and Management for Infants, Children, and Adolescents. Latest revision.",
+    "q_en": "What improves ICDAS visual examination?",
+    "a_en": [
+      "Information complementary to clinical examination",
+      "Detection of proximal lesions",
+      "It does not independently determine activity"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-023",
+    "cat": "Cariología",
+    "difficulty": "medio",
+    "q": "¿Qué diferencia detección y diagnóstico?",
+    "a": [
+      [
+        "Información complementaria a la clínica",
+        34,
+        []
+      ],
+      [
+        "Detección de lesiones proximales",
+        33,
+        []
+      ],
+      [
+        "No determina por sí sola actividad",
+        33,
+        []
+      ]
+    ],
+    "source": "ADA. Evidence-based clinical practice guidelines on nonrestorative treatments for carious lesions. JADA. 2018;149(10):837-849.e19.",
+    "q_en": "What is the difference between detection and diagnosis?",
+    "a_en": [
+      "Information complementary to clinical examination",
+      "Detection of proximal lesions",
+      "It does not independently determine activity"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-024",
+    "cat": "Cariología",
+    "difficulty": "dificil",
+    "q": "¿Qué aporta la radiografía en caries?",
+    "a": [
+      [
+        "Información complementaria a la clínica",
+        34,
+        []
+      ],
+      [
+        "Detección de lesiones proximales",
+        33,
+        []
+      ],
+      [
+        "No determina por sí sola actividad",
+        33,
+        []
+      ]
+    ],
+    "source": "ADA. Evidence-based clinical practice guideline on pit-and-fissure sealants. JADA. 2016;147(8):631-645.",
+    "q_en": "What does radiography contribute to caries assessment?",
+    "a_en": [
+      "Information complementary to clinical examination",
+      "Detection of proximal lesions",
+      "It does not independently determine activity"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-025",
+    "cat": "Cariología",
+    "difficulty": "facil",
+    "q": "¿Qué limitaciones tiene la radiografía?",
+    "a": [
+      [
+        "Integración de factores de riesgo",
+        34,
+        []
+      ],
+      [
+        "Consideración de factores protectores",
+        33,
+        []
+      ],
+      [
+        "Reevaluación periódica",
+        33,
+        []
+      ]
+    ],
+    "source": "Fejerskov O, Nyvad B, Kidd E, eds. Dental Caries: The Disease and Its Clinical Management. 3rd ed. Wiley-Blackwell; 2015.",
+    "q_en": "What are the limitations of radiography?",
+    "a_en": [
+      "Integration of risk factors",
+      "Consideration of protective factors",
+      "Periodic reassessment"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-026",
+    "cat": "Cariología",
+    "difficulty": "medio",
+    "q": "¿Qué significa evaluar riesgo de caries?",
+    "a": [
+      [
+        "Integración de factores de riesgo",
+        34,
+        []
+      ],
+      [
+        "Consideración de factores protectores",
+        33,
+        []
+      ],
+      [
+        "Reevaluación periódica",
+        33,
+        []
+      ]
+    ],
+    "source": "WHO. Global Oral Health Status Report. 2022.",
+    "q_en": "What does caries risk assessment mean?",
+    "a_en": [
+      "Integration of risk factors",
+      "Consideration of protective factors",
+      "Periodic reassessment"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-027",
+    "cat": "Cariología",
+    "difficulty": "dificil",
+    "q": "¿Qué factores aumentan el riesgo de caries?",
+    "a": [
+      [
+        "Integración de factores de riesgo",
+        34,
+        []
+      ],
+      [
+        "Consideración de factores protectores",
+        33,
+        []
+      ],
+      [
+        "Reevaluación periódica",
+        33,
+        []
+      ]
+    ],
+    "source": "ICDAS Foundation. International Caries Detection and Assessment System: criteria and clinical guide.",
+    "q_en": "Which factors increase caries risk?",
+    "a_en": [
+      "Integration of risk factors",
+      "Consideration of protective factors",
+      "Periodic reassessment"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-028",
+    "cat": "Cariología",
+    "difficulty": "facil",
+    "q": "¿Qué factores protegen frente a caries?",
+    "a": [
+      [
+        "Dentífrico fluorado",
+        34,
+        []
+      ],
+      [
+        "Control de azúcares",
+        33,
+        []
+      ],
+      [
+        "Higiene y control de biopelícula",
+        33,
+        []
+      ]
+    ],
+    "source": "AAPD. Caries-risk Assessment and Management for Infants, Children, and Adolescents. Latest revision.",
+    "q_en": "Which factors protect against caries?",
+    "a_en": [
+      "Fluoride toothpaste",
+      "Sugar control",
+      "Hygiene and biofilm control"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-029",
+    "cat": "Cariología",
+    "difficulty": "medio",
+    "q": "¿Cuál es el objetivo del manejo no operatorio?",
+    "a": [
+      [
+        "Dentífrico fluorado",
+        34,
+        []
+      ],
+      [
+        "Control de azúcares",
+        33,
+        []
+      ],
+      [
+        "Higiene y control de biopelícula",
+        33,
+        []
+      ]
+    ],
+    "source": "ADA. Evidence-based clinical practice guidelines on nonrestorative treatments for carious lesions. JADA. 2018;149(10):837-849.e19.",
+    "q_en": "What is the goal of nonoperative management?",
+    "a_en": [
+      "Fluoride toothpaste",
+      "Sugar control",
+      "Hygiene and biofilm control"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-030",
+    "cat": "Cariología",
+    "difficulty": "dificil",
+    "q": "¿Qué medidas integran el manejo no operatorio?",
+    "a": [
+      [
+        "Dentífrico fluorado",
+        34,
+        []
+      ],
+      [
+        "Control de azúcares",
+        33,
+        []
+      ],
+      [
+        "Higiene y control de biopelícula",
+        33,
+        []
+      ]
+    ],
+    "source": "ADA. Evidence-based clinical practice guideline on pit-and-fissure sealants. JADA. 2016;147(8):631-645.",
+    "q_en": "Which measures are part of nonoperative management?",
+    "a_en": [
+      "Fluoride toothpaste",
+      "Sugar control",
+      "Hygiene and biofilm control"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-031",
+    "cat": "Cariología",
+    "difficulty": "facil",
+    "q": "¿Cómo actúa el fluoruro?",
+    "a": [
+      [
+        "Reduce desmineralización",
+        34,
+        []
+      ],
+      [
+        "Favorece remineralización",
+        33,
+        []
+      ],
+      [
+        "Disminuye pérdida mineral ante ácidos",
+        33,
+        []
+      ]
+    ],
+    "source": "Fejerskov O, Nyvad B, Kidd E, eds. Dental Caries: The Disease and Its Clinical Management. 3rd ed. Wiley-Blackwell; 2015.",
+    "q_en": "How does fluoride work?",
+    "a_en": [
+      "Reduces demineralization",
+      "Promotes remineralization",
+      "Reduces mineral loss during acid attacks"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-032",
+    "cat": "Cariología",
+    "difficulty": "medio",
+    "q": "¿Qué considerar al indicar dentífrico fluorado a niños?",
+    "a": [
+      [
+        "Reduce desmineralización",
+        34,
+        []
+      ],
+      [
+        "Favorece remineralización",
+        33,
+        []
+      ],
+      [
+        "Disminuye pérdida mineral ante ácidos",
+        33,
+        []
+      ]
+    ],
+    "source": "WHO. Global Oral Health Status Report. 2022.",
+    "q_en": "What should be considered when recommending fluoride toothpaste to children?",
+    "a_en": [
+      "Reduces demineralization",
+      "Promotes remineralization",
+      "Reduces mineral loss during acid attacks"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-033",
+    "cat": "Cariología",
+    "difficulty": "dificil",
+    "q": "¿Qué es el barniz de fluoruro?",
+    "a": [
+      [
+        "Reduce desmineralización",
+        34,
+        []
+      ],
+      [
+        "Favorece remineralización",
+        33,
+        []
+      ],
+      [
+        "Disminuye pérdida mineral ante ácidos",
+        33,
+        []
+      ]
+    ],
+    "source": "ICDAS Foundation. International Caries Detection and Assessment System: criteria and clinical guide.",
+    "q_en": "What is fluoride varnish?",
+    "a_en": [
+      "Reduces demineralization",
+      "Promotes remineralization",
+      "Reduces mineral loss during acid attacks"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-034",
+    "cat": "Cariología",
+    "difficulty": "facil",
+    "q": "¿Qué es un sellador de fosas y fisuras?",
+    "a": [
+      [
+        "Edad y riesgo del niño",
+        34,
+        []
+      ],
+      [
+        "Cantidad y concentración apropiadas",
+        33,
+        []
+      ],
+      [
+        "Supervisión para evitar deglución",
+        33,
+        []
+      ]
+    ],
+    "source": "AAPD. Caries-risk Assessment and Management for Infants, Children, and Adolescents. Latest revision.",
+    "q_en": "What is a pit-and-fissure sealant?",
+    "a_en": [
+      "Child's age and risk",
+      "Appropriate amount and concentration",
+      "Supervision to prevent swallowing"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-035",
+    "cat": "Cariología",
+    "difficulty": "medio",
+    "q": "¿En qué dientes se consideran selladores?",
+    "a": [
+      [
+        "Edad y riesgo del niño",
+        34,
+        []
+      ],
+      [
+        "Cantidad y concentración apropiadas",
+        33,
+        []
+      ],
+      [
+        "Supervisión para evitar deglución",
+        33,
+        []
+      ]
+    ],
+    "source": "ADA. Evidence-based clinical practice guidelines on nonrestorative treatments for carious lesions. JADA. 2018;149(10):837-849.e19.",
+    "q_en": "On which teeth are sealants considered?",
+    "a_en": [
+      "Child's age and risk",
+      "Appropriate amount and concentration",
+      "Supervision to prevent swallowing"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-036",
+    "cat": "Cariología",
+    "difficulty": "dificil",
+    "q": "¿Qué revisar tras colocar un sellador?",
+    "a": [
+      [
+        "Edad y riesgo del niño",
+        34,
+        []
+      ],
+      [
+        "Cantidad y concentración apropiadas",
+        33,
+        []
+      ],
+      [
+        "Supervisión para evitar deglución",
+        33,
+        []
+      ]
+    ],
+    "source": "ADA. Evidence-based clinical practice guideline on pit-and-fissure sealants. JADA. 2016;147(8):631-645.",
+    "q_en": "What should be checked after sealant placement?",
+    "a_en": [
+      "Child's age and risk",
+      "Appropriate amount and concentration",
+      "Supervision to prevent swallowing"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-037",
+    "cat": "Cariología",
+    "difficulty": "facil",
+    "q": "¿Qué es la infiltración resinosa?",
+    "a": [
+      [
+        "Barrera física en fosas y fisuras",
+        34,
+        []
+      ],
+      [
+        "Menor retención de biopelícula",
+        33,
+        []
+      ],
+      [
+        "Revisión de integridad y retención",
+        33,
+        []
+      ]
+    ],
+    "source": "Fejerskov O, Nyvad B, Kidd E, eds. Dental Caries: The Disease and Its Clinical Management. 3rd ed. Wiley-Blackwell; 2015.",
+    "q_en": "What is resin infiltration?",
+    "a_en": [
+      "Physical barrier in pits and fissures",
+      "Less biofilm retention",
+      "Review of integrity and retention"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-038",
+    "cat": "Cariología",
+    "difficulty": "medio",
+    "q": "¿Qué caracteriza al tratamiento restaurador atraumático?",
+    "a": [
+      [
+        "Barrera física en fosas y fisuras",
+        34,
+        []
+      ],
+      [
+        "Menor retención de biopelícula",
+        33,
+        []
+      ],
+      [
+        "Revisión de integridad y retención",
+        33,
+        []
+      ]
+    ],
+    "source": "WHO. Global Oral Health Status Report. 2022.",
+    "q_en": "What characterizes atraumatic restorative treatment?",
+    "a_en": [
+      "Physical barrier in pits and fissures",
+      "Less biofilm retention",
+      "Review of integrity and retention"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-039",
+    "cat": "Cariología",
+    "difficulty": "dificil",
+    "q": "¿Qué principio guía la remoción en lesiones profundas?",
+    "a": [
+      [
+        "Barrera física en fosas y fisuras",
+        34,
+        []
+      ],
+      [
+        "Menor retención de biopelícula",
+        33,
+        []
+      ],
+      [
+        "Revisión de integridad y retención",
+        33,
+        []
+      ]
+    ],
+    "source": "ICDAS Foundation. International Caries Detection and Assessment System: criteria and clinical guide.",
+    "q_en": "Which principle guides removal in deep lesions?",
+    "a_en": [
+      "Physical barrier in pits and fissures",
+      "Less biofilm retention",
+      "Review of integrity and retention"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-040",
+    "cat": "Cariología",
+    "difficulty": "facil",
+    "q": "¿Qué significa odontología mínimamente invasiva?",
+    "a": [
+      [
+        "Técnica microinvasiva",
+        34,
+        []
+      ],
+      [
+        "Infiltración de porosidad",
+        33,
+        []
+      ],
+      [
+        "Puede limitar progresión proximal",
+        33,
+        []
+      ]
+    ],
+    "source": "AAPD. Caries-risk Assessment and Management for Infants, Children, and Adolescents. Latest revision.",
+    "q_en": "What does minimally invasive dentistry mean?",
+    "a_en": [
+      "Microinvasive technique",
+      "Infiltration of lesion porosity",
+      "May limit proximal progression"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-041",
+    "cat": "Cariología",
+    "difficulty": "medio",
+    "q": "¿Qué diferencia lesión de caries y cavidad?",
+    "a": [
+      [
+        "Técnica microinvasiva",
+        34,
+        []
+      ],
+      [
+        "Infiltración de porosidad",
+        33,
+        []
+      ],
+      [
+        "Puede limitar progresión proximal",
+        33,
+        []
+      ]
+    ],
+    "source": "ADA. Evidence-based clinical practice guidelines on nonrestorative treatments for carious lesions. JADA. 2018;149(10):837-849.e19.",
+    "q_en": "What is the difference between a caries lesion and a cavity?",
+    "a_en": [
+      "Microinvasive technique",
+      "Infiltration of lesion porosity",
+      "May limit proximal progression"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-042",
+    "cat": "Cariología",
+    "difficulty": "dificil",
+    "q": "¿Qué define la caries de primera infancia?",
+    "a": [
+      [
+        "Técnica microinvasiva",
+        34,
+        []
+      ],
+      [
+        "Infiltración de porosidad",
+        33,
+        []
+      ],
+      [
+        "Puede limitar progresión proximal",
+        33,
+        []
+      ]
+    ],
+    "source": "ADA. Evidence-based clinical practice guideline on pit-and-fissure sealants. JADA. 2016;147(8):631-645.",
+    "q_en": "What defines early childhood caries?",
+    "a_en": [
+      "Microinvasive technique",
+      "Infiltration of lesion porosity",
+      "May limit proximal progression"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-043",
+    "cat": "Cariología",
+    "difficulty": "facil",
+    "q": "¿Qué prácticas elevan el riesgo de caries temprana?",
+    "a": [
+      [
+        "Remoción selectiva de tejido afectado",
+        34,
+        []
+      ],
+      [
+        "Menor riesgo de exposición pulpar",
+        33,
+        []
+      ],
+      [
+        "Preservación de tejido sano",
+        33,
+        []
+      ]
+    ],
+    "source": "Fejerskov O, Nyvad B, Kidd E, eds. Dental Caries: The Disease and Its Clinical Management. 3rd ed. Wiley-Blackwell; 2015.",
+    "q_en": "Which practices increase early caries risk?",
+    "a_en": [
+      "Selective removal of affected tissue",
+      "Lower risk of pulp exposure",
+      "Preservation of sound tissue"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-044",
+    "cat": "Cariología",
+    "difficulty": "medio",
+    "q": "¿Qué medidas previenen caries de primera infancia?",
+    "a": [
+      [
+        "Remoción selectiva de tejido afectado",
+        34,
+        []
+      ],
+      [
+        "Menor riesgo de exposición pulpar",
+        33,
+        []
+      ],
+      [
+        "Preservación de tejido sano",
+        33,
+        []
+      ]
+    ],
+    "source": "WHO. Global Oral Health Status Report. 2022.",
+    "q_en": "Which measures prevent early childhood caries?",
+    "a_en": [
+      "Selective removal of affected tissue",
+      "Lower risk of pulp exposure",
+      "Preservation of sound tissue"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-045",
+    "cat": "Cariología",
+    "difficulty": "dificil",
+    "q": "¿Qué caracteriza la caries radicular?",
+    "a": [
+      [
+        "Remoción selectiva de tejido afectado",
+        34,
+        []
+      ],
+      [
+        "Menor riesgo de exposición pulpar",
+        33,
+        []
+      ],
+      [
+        "Preservación de tejido sano",
+        33,
+        []
+      ]
+    ],
+    "source": "ICDAS Foundation. International Caries Detection and Assessment System: criteria and clinical guide.",
+    "q_en": "What characterizes root caries?",
+    "a_en": [
+      "Selective removal of affected tissue",
+      "Lower risk of pulp exposure",
+      "Preservation of sound tissue"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-046",
+    "cat": "Cariología",
+    "difficulty": "facil",
+    "q": "¿Qué factores favorecen la caries radicular?",
+    "a": [
+      [
+        "Lesiones en dentición temporal antes de seis años",
+        34,
+        []
+      ],
+      [
+        "Exposición frecuente a azúcares",
+        33,
+        []
+      ],
+      [
+        "Prevención desde el primer diente",
+        33,
+        []
+      ]
+    ],
+    "source": "AAPD. Caries-risk Assessment and Management for Infants, Children, and Adolescents. Latest revision.",
+    "q_en": "Which factors favor root caries?",
+    "a_en": [
+      "Lesions in primary dentition before age six",
+      "Frequent sugar exposure",
+      "Prevention from the first tooth"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-047",
+    "cat": "Cariología",
+    "difficulty": "medio",
+    "q": "¿Por qué realizar seguimiento longitudinal?",
+    "a": [
+      [
+        "Lesiones en dentición temporal antes de seis años",
+        34,
+        []
+      ],
+      [
+        "Exposición frecuente a azúcares",
+        33,
+        []
+      ],
+      [
+        "Prevención desde el primer diente",
+        33,
+        []
+      ]
+    ],
+    "source": "ADA. Evidence-based clinical practice guidelines on nonrestorative treatments for carious lesions. JADA. 2018;149(10):837-849.e19.",
+    "q_en": "Why perform longitudinal follow-up?",
+    "a_en": [
+      "Lesions in primary dentition before age six",
+      "Frequent sugar exposure",
+      "Prevention from the first tooth"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-048",
+    "cat": "Cariología",
+    "difficulty": "dificil",
+    "q": "¿Qué incluye un plan individualizado de caries?",
+    "a": [
+      [
+        "Lesiones en dentición temporal antes de seis años",
+        34,
+        []
+      ],
+      [
+        "Exposición frecuente a azúcares",
+        33,
+        []
+      ],
+      [
+        "Prevención desde el primer diente",
+        33,
+        []
+      ]
+    ],
+    "source": "ADA. Evidence-based clinical practice guideline on pit-and-fissure sealants. JADA. 2016;147(8):631-645.",
+    "q_en": "What does an individualized caries plan include?",
+    "a_en": [
+      "Lesions in primary dentition before age six",
+      "Frequent sugar exposure",
+      "Prevention from the first tooth"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-049",
+    "cat": "Cariología",
+    "difficulty": "facil",
+    "q": "¿Qué papel tiene la educación del paciente?",
+    "a": [
+      [
+        "Superficies radiculares expuestas",
+        34,
+        []
+      ],
+      [
+        "Recesión gingival e hiposalivación",
+        33,
+        []
+      ],
+      [
+        "Control de placa y fluoruro",
+        33,
+        []
+      ]
+    ],
+    "source": "Fejerskov O, Nyvad B, Kidd E, eds. Dental Caries: The Disease and Its Clinical Management. 3rd ed. Wiley-Blackwell; 2015.",
+    "q_en": "What role does patient education play?",
+    "a_en": [
+      "Exposed root surfaces",
+      "Gingival recession and hyposalivation",
+      "Plaque control and fluoride"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CAR-050",
+    "cat": "Cariología",
+    "difficulty": "medio",
+    "q": "¿Qué índices miden experiencia de caries?",
+    "a": [
+      [
+        "Superficies radiculares expuestas",
+        34,
+        []
+      ],
+      [
+        "Recesión gingival e hiposalivación",
+        33,
+        []
+      ],
+      [
+        "Control de placa y fluoruro",
+        33,
+        []
+      ]
+    ],
+    "source": "WHO. Global Oral Health Status Report. 2022.",
+    "q_en": "Which indices measure caries experience?",
+    "a_en": [
+      "Exposed root surfaces",
+      "Gingival recession and hyposalivation",
+      "Plaque control and fluoride"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  }
+]
