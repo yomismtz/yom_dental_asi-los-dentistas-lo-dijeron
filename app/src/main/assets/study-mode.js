@@ -41,16 +41,19 @@
   }
   function closeStudy(){ $('#study').classList.add('hidden'); $('#home').classList.remove('hidden'); }
   document.addEventListener('dentistas-language-change',render);
-  document.addEventListener('DOMContentLoaded',()=>{
-    $('#studyStart').addEventListener('click',openStudy);
-    $('#studyBack').addEventListener('click',closeStudy);
-    $('#studySearch').addEventListener('input',render);
-    $('#studyCategory').addEventListener('change',render);
-    $('#studyDifficulty').addEventListener('change',render);
-    $('#studyExpand').addEventListener('click',()=>{
-      expandedAll=!expandedAll;
-      $('#studyExpand').textContent=expandedAll?(window.DentistasBilingual?.isEnglish()?'Collapse all answers':'Contraer todas las respuestas'):(window.DentistasBilingual?.isEnglish()?'Show all answers':'Mostrar todas las respuestas');
-      render();
-    });
+  // study-mode.js se incluye al final de index.html; no esperar a DOMContentLoaded.
+  const bind=(selector,event,handler)=>{
+    const el=$(selector);
+    if(el&&!el.dataset.studyBound){el.addEventListener(event,handler);el.dataset.studyBound='1';}
+  };
+  bind('#studyStart','click',openStudy);
+  bind('#studyBack','click',closeStudy);
+  bind('#studySearch','input',render);
+  bind('#studyCategory','change',render);
+  bind('#studyDifficulty','change',render);
+  bind('#studyExpand','click',()=>{
+    expandedAll=!expandedAll;
+    $('#studyExpand').textContent=expandedAll?(window.DentistasBilingual?.isEnglish()?'Collapse all answers':'Contraer todas las respuestas'):(window.DentistasBilingual?.isEnglish()?'Show all answers':'Mostrar todas las respuestas');
+    render();
   });
 })();
