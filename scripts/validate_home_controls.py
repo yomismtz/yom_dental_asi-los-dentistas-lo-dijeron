@@ -17,6 +17,7 @@ class HomeParser(HTMLParser):
         super().__init__()
         self.stack = []
         self.ids = {}
+        self.classes = set()
         self.home_buttons = []
         self.language_inside_actions = False
     def handle_starttag(self, tag, attrs):
@@ -24,6 +25,7 @@ class HomeParser(HTMLParser):
         element_id = attrs.get("id")
         if element_id:
             self.ids[element_id] = self.ids.get(element_id, 0) + 1
+        self.classes.update((attrs.get("class") or "").split())
         inside_actions = any(
             opened_id == "homeActions" or "homeActions" in (classes or "").split()
             for _, opened_id, classes in self.stack
@@ -42,8 +44,9 @@ class HomeParser(HTMLParser):
 
 parser = HomeParser()
 parser.feed(HTML.read_text(encoding="utf-8"))
-for required in ("home", "homeActions", "languageToggleHome", "start", "studyStart", "help", "study", "game", "modal"):
+for required in ("home", "languageToggleHome", "start", "studyStart", "help", "study", "game", "modal"):
     assert parser.ids.get(required) == 1, f"ID {required}: se esperaba exactamente una aparición"
+assert "homeActions" in parser.classes, "Falta la clase .homeActions"
 assert not parser.language_inside_actions, "El botón EN no debe estar dentro de .homeActions"
 assert parser.home_buttons == ["start", "studyStart", "help"], f"Orden/estructura de botones inesperada: {parser.home_buttons}"
 
