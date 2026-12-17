@@ -8,27 +8,54 @@
       [
         "Frontal",
         18,
-        []
+        [
+          "hueso frontal",
+          "frontal del cráneo",
+          "hueso de la frente",
+          "os frontale",
+          "frontal"
+        ]
       ],
       [
         "Parietales y temporales",
         35,
-        []
+        [
+          "Parietales y temporales",
+          "Parietales y temporales"
+        ]
       ],
       [
         "Occipital",
         17,
-        []
+        [
+          "hueso occipital",
+          "occipital del cráneo",
+          "hueso posterior del cráneo",
+          "os occipitale",
+          "occipital"
+        ]
       ],
       [
         "Esfenoides",
         15,
-        []
+        [
+          "hueso esfenoides",
+          "esfenoides craneal",
+          "hueso central de la base craneal",
+          "os sphenoidale",
+          "esfenoides"
+        ]
       ],
       [
         "Etmoides",
         15,
-        []
+        [
+          "hueso etmoides",
+          "etmoides craneal",
+          "hueso de la región etmoidal",
+          "os ethmoidale",
+          "etmoides"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Skull. NCBI Bookshelf, NBK499834. https://www.ncbi.nlm.nih.gov/books/NBK499834/",
@@ -41,11 +68,38 @@
       "Ethmoid"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      [],
-      [],
-      []
+      [
+        "frontal bone",
+        "frontal part of the skull",
+        "forehead bone",
+        "os frontale",
+        "frontal"
+      ],
+      [
+        "Parietal and temporal bones",
+        "Parietal and temporal bones"
+      ],
+      [
+        "occipital bone",
+        "occipital part of the skull",
+        "posterior cranial bone",
+        "os occipitale",
+        "occipital"
+      ],
+      [
+        "sphenoid bone",
+        "cranial sphenoid",
+        "central bone of the cranial base",
+        "os sphenoidale",
+        "sphenoid"
+      ],
+      [
+        "ethmoid bone",
+        "cranial ethmoid",
+        "ethmoidal bone",
+        "os ethmoidale",
+        "ethmoid"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -59,27 +113,42 @@
       [
         "Maxilares y cigomáticos",
         40,
-        []
+        [
+          "Maxilares y cigomáticos",
+          "Maxilares y cigomáticos"
+        ]
       ],
       [
         "Nasales",
         15,
-        []
+        [
+          "Nasales",
+          "Nasales"
+        ]
       ],
       [
         "Lagrimales",
         15,
-        []
+        [
+          "Lagrimales",
+          "Lagrimales"
+        ]
       ],
       [
         "Palatinos",
         15,
-        []
+        [
+          "Palatinos",
+          "Palatinos"
+        ]
       ],
       [
         "Cornetes nasales inferiores",
         15,
-        []
+        [
+          "Cornetes nasales inferiores",
+          "Cornetes nasales inferiores"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Skull. NCBI Bookshelf, NBK499834. https://www.ncbi.nlm.nih.gov/books/NBK499834/",
@@ -92,11 +161,26 @@
       "Inferior nasal conchae"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      [],
-      [],
-      []
+      [
+        "Maxillary and zygomatic bones",
+        "Maxillary and zygomatic bones"
+      ],
+      [
+        "Nasal bones",
+        "Nasal bones"
+      ],
+      [
+        "Lacrimal bones",
+        "Lacrimal bones"
+      ],
+      [
+        "Palatine bones",
+        "Palatine bones"
+      ],
+      [
+        "Inferior nasal conchae",
+        "Inferior nasal conchae"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -111,13 +195,23 @@
         "Mandíbula",
         50,
         [
-          "maxilar inferior"
+          "hueso mandibular",
+          "maxilar inferior (término tradicional)",
+          "hueso de la quijada",
+          "mandíbula ósea",
+          "mandíbula"
         ]
       ],
       [
         "Vómer",
         50,
-        []
+        [
+          "hueso vómer",
+          "vómer nasal",
+          "lámina ósea del tabique nasal",
+          "vómer del viscerocráneo",
+          "vómer"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Skull. NCBI Bookshelf, NBK499834. https://www.ncbi.nlm.nih.gov/books/NBK499834/",
@@ -128,9 +222,19 @@
     ],
     "a_aliases_en": [
       [
-        "lower jaw"
+        "mandibular bone",
+        "lower jaw",
+        "jawbone",
+        "mandibular skeleton",
+        "mandible"
       ],
-      []
+      [
+        "vomer bone",
+        "nasal vomer",
+        "bony plate of the nasal septum",
+        "vomer of the viscerocranium",
+        "vomer"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -144,22 +248,34 @@
       [
         "Coronal",
         25,
-        []
+        [
+          "Coronal",
+          "Coronal"
+        ]
       ],
       [
         "Sagital",
         25,
-        []
+        [
+          "Sagital",
+          "Sagital"
+        ]
       ],
       [
         "Lambdoidea",
         25,
-        []
+        [
+          "Lambdoidea",
+          "Lambdoidea"
+        ]
       ],
       [
         "Escamosa",
         25,
-        []
+        [
+          "Escamosa",
+          "Escamosa"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Skull. NCBI Bookshelf, NBK499834. https://www.ncbi.nlm.nih.gov/books/NBK499834/",
@@ -171,10 +287,22 @@
       "Squamous"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      [],
-      []
+      [
+        "Coronal",
+        "Coronal"
+      ],
+      [
+        "Sagittal",
+        "Sagittal"
+      ],
+      [
+        "Lambdoid",
+        "Lambdoid"
+      ],
+      [
+        "Squamous",
+        "Squamous"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -188,17 +316,26 @@
       [
         "Fosa craneal anterior",
         34,
-        []
+        [
+          "Fosa craneal anterior",
+          "Fosa craneal anterior"
+        ]
       ],
       [
         "Fosa craneal media",
         33,
-        []
+        [
+          "Fosa craneal media",
+          "Fosa craneal media"
+        ]
       ],
       [
         "Fosa craneal posterior",
         33,
-        []
+        [
+          "Fosa craneal posterior",
+          "Fosa craneal posterior"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Skull. NCBI Bookshelf, NBK499834. https://www.ncbi.nlm.nih.gov/books/NBK499834/",
@@ -209,9 +346,18 @@
       "Posterior cranial fossa"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      []
+      [
+        "Anterior cranial fossa",
+        "Anterior cranial fossa"
+      ],
+      [
+        "Middle cranial fossa",
+        "Middle cranial fossa"
+      ],
+      [
+        "Posterior cranial fossa",
+        "Posterior cranial fossa"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -225,22 +371,34 @@
       [
         "Unión bulbomedular y médula espinal",
         30,
-        []
+        [
+          "Unión bulbomedular y médula espinal",
+          "Unión bulbomedular y médula espinal"
+        ]
       ],
       [
         "Arterias vertebrales",
         25,
-        []
+        [
+          "Arterias vertebrales",
+          "Arterias vertebrales"
+        ]
       ],
       [
         "Arterias espinales anterior y posteriores",
         25,
-        []
+        [
+          "Arterias espinales anterior y posteriores",
+          "Arterias espinales anterior y posteriores"
+        ]
       ],
       [
         "Raíces espinales del nervio accesorio",
         20,
-        []
+        [
+          "Raíces espinales del nervio accesorio",
+          "Raíces espinales del nervio accesorio"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Skull Foramen. NCBI Bookshelf, NBK546621. https://www.ncbi.nlm.nih.gov/books/NBK546621/",
@@ -252,10 +410,22 @@
       "Spinal roots of the accessory nerve"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      [],
-      []
+      [
+        "Medullary-spinal cord junction",
+        "Medullary-spinal cord junction"
+      ],
+      [
+        "Vertebral arteries",
+        "Vertebral arteries"
+      ],
+      [
+        "Anterior and posterior spinal arteries",
+        "Anterior and posterior spinal arteries"
+      ],
+      [
+        "Spinal roots of the accessory nerve",
+        "Spinal roots of the accessory nerve"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -269,22 +439,46 @@
       [
         "Nervio mandibular (V3)",
         40,
-        []
+        [
+          "mandibular (V3)",
+          "mandibular (V3)",
+          "estructura anatómica: Nervio mandibular (V3)",
+          "estructura de mandibular (V3)",
+          "Nervio mandibular (V3)"
+        ]
       ],
       [
         "Nervio petroso menor",
         25,
-        []
+        [
+          "petroso menor",
+          "petroso menor",
+          "estructura anatómica: Nervio petroso menor",
+          "estructura de petroso menor",
+          "Nervio petroso menor"
+        ]
       ],
       [
         "Arteria meníngea accesoria",
         20,
-        []
+        [
+          "meníngea accesoria",
+          "meníngea accesoria",
+          "estructura anatómica: Arteria meníngea accesoria",
+          "estructura de meníngea accesoria",
+          "Arteria meníngea accesoria"
+        ]
       ],
       [
         "Vena emisaria",
         15,
-        []
+        [
+          "emisaria",
+          "emisaria",
+          "estructura anatómica: Vena emisaria",
+          "estructura de emisaria",
+          "Vena emisaria"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Skull Foramen. NCBI Bookshelf, NBK546621. https://www.ncbi.nlm.nih.gov/books/NBK546621/",
@@ -296,10 +490,22 @@
       "Emissary vein"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      [],
-      []
+      [
+        "Mandibular nerve (V3)",
+        "Mandibular nerve (V3)"
+      ],
+      [
+        "Lesser petrosal nerve",
+        "Lesser petrosal nerve"
+      ],
+      [
+        "Accessory meningeal artery",
+        "Accessory meningeal artery"
+      ],
+      [
+        "Emissary vein",
+        "Emissary vein"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -313,17 +519,26 @@
       [
         "V1, nervio oftálmico, por la fisura orbitaria superior",
         34,
-        []
+        [
+          "V1, nervio oftálmico, por la fisura orbitaria superior",
+          "V1, nervio oftálmico, por la fisura orbitaria superior"
+        ]
       ],
       [
         "V2, nervio maxilar, por el foramen redondo",
         33,
-        []
+        [
+          "V2, nervio maxilar, por el foramen redondo",
+          "V2, nervio maxilar, por el foramen redondo"
+        ]
       ],
       [
         "V3, nervio mandibular, por el foramen oval",
         33,
-        []
+        [
+          "V3, nervio mandibular, por el foramen oval",
+          "V3, nervio mandibular, por el foramen oval"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Skull Foramen. NCBI Bookshelf, NBK546621. https://www.ncbi.nlm.nih.gov/books/NBK546621/",
@@ -334,9 +549,18 @@
       "V3, mandibular nerve, through the foramen ovale"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      []
+      [
+        "V1, ophthalmic nerve, through the superior orbital fissure",
+        "V1, ophthalmic nerve, through the superior orbital fissure"
+      ],
+      [
+        "V2, maxillary nerve, through the foramen rotundum",
+        "V2, maxillary nerve, through the foramen rotundum"
+      ],
+      [
+        "V3, mandibular nerve, through the foramen ovale",
+        "V3, mandibular nerve, through the foramen ovale"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -350,27 +574,57 @@
       [
         "Nervio oculomotor (III)",
         22,
-        []
+        [
+          "oculomotor (III)",
+          "oculomotor (III)",
+          "estructura anatómica: Nervio oculomotor (III)",
+          "estructura de oculomotor (III)",
+          "Nervio oculomotor (III)"
+        ]
       ],
       [
         "Nervio troclear (IV)",
         18,
-        []
+        [
+          "troclear (IV)",
+          "troclear (IV)",
+          "estructura anatómica: Nervio troclear (IV)",
+          "estructura de troclear (IV)",
+          "Nervio troclear (IV)"
+        ]
       ],
       [
         "Nervio oftálmico (V1)",
         22,
-        []
+        [
+          "oftálmico (V1)",
+          "oftálmico (V1)",
+          "estructura anatómica: Nervio oftálmico (V1)",
+          "estructura de oftálmico (V1)",
+          "Nervio oftálmico (V1)"
+        ]
       ],
       [
         "Nervio abducens (VI)",
         18,
-        []
+        [
+          "abducens (VI)",
+          "abducens (VI)",
+          "estructura anatómica: Nervio abducens (VI)",
+          "estructura de abducens (VI)",
+          "Nervio abducens (VI)"
+        ]
       ],
       [
         "Vena oftálmica superior",
         20,
-        []
+        [
+          "oftálmica superior",
+          "oftálmica superior",
+          "estructura anatómica: Vena oftálmica superior",
+          "estructura de oftálmica superior",
+          "Vena oftálmica superior"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Skull Foramen. NCBI Bookshelf, NBK546621. https://www.ncbi.nlm.nih.gov/books/NBK546621/",
@@ -383,11 +637,26 @@
       "Superior ophthalmic vein"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      [],
-      [],
-      []
+      [
+        "Oculomotor nerve (III)",
+        "Oculomotor nerve (III)"
+      ],
+      [
+        "Trochlear nerve (IV)",
+        "Trochlear nerve (IV)"
+      ],
+      [
+        "Ophthalmic nerve (V1)",
+        "Ophthalmic nerve (V1)"
+      ],
+      [
+        "Abducens nerve (VI)",
+        "Abducens nerve (VI)"
+      ],
+      [
+        "Superior ophthalmic vein",
+        "Superior ophthalmic vein"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -401,17 +670,26 @@
       [
         "Oftálmica (V1)",
         34,
-        []
+        [
+          "Oftálmica (V1)",
+          "Oftálmica (V1)"
+        ]
       ],
       [
         "Maxilar (V2)",
         33,
-        []
+        [
+          "Maxilar (V2)",
+          "Maxilar (V2)"
+        ]
       ],
       [
         "Mandibular (V3)",
         33,
-        []
+        [
+          "Mandibular (V3)",
+          "Mandibular (V3)"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Face. NCBI Bookshelf, NBK551530. https://www.ncbi.nlm.nih.gov/books/NBK551530/",
@@ -422,9 +700,18 @@
       "Mandibular (V3)"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      []
+      [
+        "Ophthalmic (V1)",
+        "Ophthalmic (V1)"
+      ],
+      [
+        "Maxillary (V2)",
+        "Maxillary (V2)"
+      ],
+      [
+        "Mandibular (V3)",
+        "Mandibular (V3)"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -438,17 +725,26 @@
       [
         "V1: frente y región orbitaria superior",
         34,
-        []
+        [
+          "V1: frente y región orbitaria superior",
+          "V1: frente y región orbitaria superior"
+        ]
       ],
       [
         "V2: región media de la cara",
         33,
-        []
+        [
+          "V2: región media de la cara",
+          "V2: región media de la cara"
+        ]
       ],
       [
         "V3: región inferior de la cara",
         33,
-        []
+        [
+          "V3: región inferior de la cara",
+          "V3: región inferior de la cara"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Face. NCBI Bookshelf, NBK551530. https://www.ncbi.nlm.nih.gov/books/NBK551530/",
@@ -459,9 +755,18 @@
       "V3: lower facial region"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      []
+      [
+        "V1: forehead and upper orbital region",
+        "V1: forehead and upper orbital region"
+      ],
+      [
+        "V2: midfacial region",
+        "V2: midfacial region"
+      ],
+      [
+        "V3: lower facial region",
+        "V3: lower facial region"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -475,17 +780,26 @@
       [
         "Inervación motora de los músculos de la expresión facial",
         40,
-        []
+        [
+          "Inervación motora de los músculos de la expresión facial",
+          "Inervación motora de los músculos de la expresión facial"
+        ]
       ],
       [
         "Gusto de los dos tercios anteriores de la lengua mediante la cuerda del tímpano",
         30,
-        []
+        [
+          "Gusto de los dos tercios anteriores de la lengua mediante la cuerda del tímpano",
+          "Gusto de los dos tercios anteriores de la lengua mediante la cuerda del tímpano"
+        ]
       ],
       [
         "Fibras parasimpáticas para glándulas lagrimal, submandibular y sublingual",
         30,
-        []
+        [
+          "Fibras parasimpáticas para glándulas lagrimal, submandibular y sublingual",
+          "Fibras parasimpáticas para glándulas lagrimal, submandibular y sublingual"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Face. NCBI Bookshelf, NBK551530. https://www.ncbi.nlm.nih.gov/books/NBK551530/",
@@ -496,9 +810,18 @@
       "Parasympathetic fibers to the lacrimal, submandibular, and sublingual glands"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      []
+      [
+        "Motor innervation to the muscles of facial expression",
+        "Motor innervation to the muscles of facial expression"
+      ],
+      [
+        "Taste from the anterior two-thirds of the tongue via the chorda tympani",
+        "Taste from the anterior two-thirds of the tongue via the chorda tympani"
+      ],
+      [
+        "Parasympathetic fibers to the lacrimal, submandibular, and sublingual glands",
+        "Parasympathetic fibers to the lacrimal, submandibular, and sublingual glands"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -512,27 +835,45 @@
       [
         "Temporal",
         20,
-        []
+        [
+          "músculo temporal",
+          "temporal mandibular",
+          "músculo de la fosa temporal",
+          "músculo elevador mandibular",
+          "temporal"
+        ]
       ],
       [
         "Cigomática",
         20,
-        []
+        [
+          "Cigomática",
+          "Cigomática"
+        ]
       ],
       [
         "Bucal",
         20,
-        []
+        [
+          "Bucal",
+          "Bucal"
+        ]
       ],
       [
         "Marginal mandibular",
         20,
-        []
+        [
+          "Marginal mandibular",
+          "Marginal mandibular"
+        ]
       ],
       [
         "Cervical",
         20,
-        []
+        [
+          "Cervical",
+          "Cervical"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Face. NCBI Bookshelf, NBK551530. https://www.ncbi.nlm.nih.gov/books/NBK551530/",
@@ -545,11 +886,26 @@
       "Cervical"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      [],
-      [],
-      []
+      [
+        "Temporal",
+        "Temporal"
+      ],
+      [
+        "Zygomatic",
+        "Zygomatic"
+      ],
+      [
+        "Buccal",
+        "Buccal"
+      ],
+      [
+        "Marginal mandibular",
+        "Marginal mandibular"
+      ],
+      [
+        "Cervical",
+        "Cervical"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -563,22 +919,37 @@
       [
         "Frontal",
         30,
-        []
+        [
+          "hueso frontal",
+          "frontal del cráneo",
+          "hueso de la frente",
+          "os frontale",
+          "frontal"
+        ]
       ],
       [
         "Orbicular del ojo",
         30,
-        []
+        [
+          "Orbicular del ojo",
+          "Orbicular del ojo"
+        ]
       ],
       [
         "Corrugador superciliar",
         20,
-        []
+        [
+          "Corrugador superciliar",
+          "Corrugador superciliar"
+        ]
       ],
       [
         "Prócer",
         20,
-        []
+        [
+          "Prócer",
+          "Prócer"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Facial Muscles. NCBI Bookshelf, NBK493209. https://www.ncbi.nlm.nih.gov/books/NBK493209/",
@@ -590,10 +961,22 @@
       "Procerus"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      [],
-      []
+      [
+        "Frontalis",
+        "Frontalis"
+      ],
+      [
+        "Orbicularis oculi",
+        "Orbicularis oculi"
+      ],
+      [
+        "Corrugator supercilii",
+        "Corrugator supercilii"
+      ],
+      [
+        "Procerus",
+        "Procerus"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -607,27 +990,45 @@
       [
         "Orbicular de la boca",
         25,
-        []
+        [
+          "Orbicular de la boca",
+          "Orbicular de la boca"
+        ]
       ],
       [
         "Buccinador",
         25,
-        []
+        [
+          "músculo buccinador",
+          "buccinador de la mejilla",
+          "músculo compresor de la mejilla",
+          "músculo de la pared lateral oral",
+          "buccinador"
+        ]
       ],
       [
         "Cigomático mayor",
         20,
-        []
+        [
+          "Cigomático mayor",
+          "Cigomático mayor"
+        ]
       ],
       [
         "Cigomático menor",
         15,
-        []
+        [
+          "Cigomático menor",
+          "Cigomático menor"
+        ]
       ],
       [
         "Risorio",
         15,
-        []
+        [
+          "Risorio",
+          "Risorio"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Facial Muscles. NCBI Bookshelf, NBK493209. https://www.ncbi.nlm.nih.gov/books/NBK493209/",
@@ -640,11 +1041,29 @@
       "Risorius"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      [],
-      [],
-      []
+      [
+        "Orbicularis oris",
+        "Orbicularis oris"
+      ],
+      [
+        "buccinator muscle",
+        "cheek buccinator",
+        "cheek-compressing muscle",
+        "muscle of the lateral oral wall",
+        "buccinator"
+      ],
+      [
+        "Zygomaticus major",
+        "Zygomaticus major"
+      ],
+      [
+        "Zygomaticus minor",
+        "Zygomaticus minor"
+      ],
+      [
+        "Risorius",
+        "Risorius"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -658,22 +1077,40 @@
       [
         "Masetero",
         25,
-        []
+        [
+          "músculo masetero",
+          "masetero mandibular",
+          "músculo elevador de la mandíbula",
+          "músculo de la masticación superficial",
+          "masetero"
+        ]
       ],
       [
         "Temporal",
         25,
-        []
+        [
+          "músculo temporal",
+          "temporal mandibular",
+          "músculo de la fosa temporal",
+          "músculo elevador mandibular",
+          "temporal"
+        ]
       ],
       [
         "Pterigoideo medial",
         25,
-        []
+        [
+          "Pterigoideo medial",
+          "Pterigoideo medial"
+        ]
       ],
       [
         "Pterigoideo lateral",
         25,
-        []
+        [
+          "Pterigoideo lateral",
+          "Pterigoideo lateral"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Mastication Muscles. NCBI Bookshelf, NBK541027. https://www.ncbi.nlm.nih.gov/books/NBK541027/",
@@ -685,10 +1122,28 @@
       "Lateral pterygoid"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      [],
-      []
+      [
+        "masseter muscle",
+        "mandibular masseter",
+        "superficial jaw-closing muscle",
+        "superficial muscle of mastication",
+        "masseter"
+      ],
+      [
+        "temporalis muscle",
+        "temporal muscle of mastication",
+        "muscle of the temporal fossa",
+        "jaw elevator muscle",
+        "temporalis"
+      ],
+      [
+        "Medial pterygoid",
+        "Medial pterygoid"
+      ],
+      [
+        "Lateral pterygoid",
+        "Lateral pterygoid"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -702,12 +1157,18 @@
       [
         "Arco cigomático como origen",
         50,
-        []
+        [
+          "Arco cigomático como origen",
+          "Arco cigomático como origen"
+        ]
       ],
       [
         "Cara lateral de la rama y ángulo mandibular como inserción",
         50,
-        []
+        [
+          "Cara lateral de la rama y ángulo mandibular como inserción",
+          "Cara lateral de la rama y ángulo mandibular como inserción"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Mastication Muscles. NCBI Bookshelf, NBK541027. https://www.ncbi.nlm.nih.gov/books/NBK541027/",
@@ -717,8 +1178,14 @@
       "Lateral surface of the mandibular ramus and angle as its insertion"
     ],
     "a_aliases_en": [
-      [],
-      []
+      [
+        "Zygomatic arch as its origin",
+        "Zygomatic arch as its origin"
+      ],
+      [
+        "Lateral surface of the mandibular ramus and angle as its insertion",
+        "Lateral surface of the mandibular ramus and angle as its insertion"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -732,12 +1199,18 @@
       [
         "Fosa temporal y fascia temporal",
         50,
-        []
+        [
+          "Fosa temporal y fascia temporal",
+          "Fosa temporal y fascia temporal"
+        ]
       ],
       [
         "Apófisis coronoides y borde anterior de la rama mandibular",
         50,
-        []
+        [
+          "Apófisis coronoides y borde anterior de la rama mandibular",
+          "Apófisis coronoides y borde anterior de la rama mandibular"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Mastication Muscles. NCBI Bookshelf, NBK541027. https://www.ncbi.nlm.nih.gov/books/NBK541027/",
@@ -747,8 +1220,14 @@
       "Coronoid process and anterior border of the mandibular ramus"
     ],
     "a_aliases_en": [
-      [],
-      []
+      [
+        "Temporal fossa and temporal fascia",
+        "Temporal fossa and temporal fascia"
+      ],
+      [
+        "Coronoid process and anterior border of the mandibular ramus",
+        "Coronoid process and anterior border of the mandibular ramus"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -762,17 +1241,27 @@
       [
         "Elevación mandibular",
         40,
-        []
+        [
+          "Elevación mandibular",
+          "Elevación mandibular"
+        ]
       ],
       [
         "Protrusión mandibular",
         30,
-        []
+        [
+          "Protrusión mandibular",
+          "Protrusión mandibular"
+        ]
       ],
       [
         "Contribución a los movimientos de lateralidad",
         30,
-        []
+        [
+          "Contribución a los movimientos de lateralidad",
+          "Participación en los movimientos de lateralidad",
+          "Contribución a los movimientos de lateralidad"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Mastication Muscles. NCBI Bookshelf, NBK541027. https://www.ncbi.nlm.nih.gov/books/NBK541027/",
@@ -783,9 +1272,18 @@
       "Contribution to lateral excursion"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      []
+      [
+        "Mandibular elevation",
+        "Mandibular elevation"
+      ],
+      [
+        "Mandibular protrusion",
+        "Mandibular protrusion"
+      ],
+      [
+        "Contribution to lateral excursion",
+        "Contribution to lateral excursion"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -799,17 +1297,26 @@
       [
         "Protrusión mandibular",
         40,
-        []
+        [
+          "Protrusión mandibular",
+          "Protrusión mandibular"
+        ]
       ],
       [
         "Asistencia en la apertura mandibular",
         30,
-        []
+        [
+          "Asistencia en la apertura mandibular",
+          "Asistencia en la apertura mandibular"
+        ]
       ],
       [
         "Desplazamiento contralateral durante la excursión lateral",
         30,
-        []
+        [
+          "Desplazamiento contralateral durante la excursión lateral",
+          "Desplazamiento contralateral durante la excursión lateral"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Mastication Muscles. NCBI Bookshelf, NBK541027. https://www.ncbi.nlm.nih.gov/books/NBK541027/",
@@ -820,9 +1327,18 @@
       "Contralateral movement during lateral excursion"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      []
+      [
+        "Mandibular protrusion",
+        "Mandibular protrusion"
+      ],
+      [
+        "Assistance with mandibular opening",
+        "Assistance with mandibular opening"
+      ],
+      [
+        "Contralateral movement during lateral excursion",
+        "Contralateral movement during lateral excursion"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -836,22 +1352,34 @@
       [
         "Milohioideo",
         25,
-        []
+        [
+          "Milohioideo",
+          "Milohioideo"
+        ]
       ],
       [
         "Vientre anterior del digástrico",
         25,
-        []
+        [
+          "Vientre anterior del digástrico",
+          "Vientre anterior del digástrico"
+        ]
       ],
       [
         "Tensor del velo del paladar",
         25,
-        []
+        [
+          "Tensor del velo del paladar",
+          "Tensor del velo del paladar"
+        ]
       ],
       [
         "Tensor del tímpano",
         25,
-        []
+        [
+          "Tensor del tímpano",
+          "Tensor del tímpano"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Mastication Muscles. NCBI Bookshelf, NBK541027. https://www.ncbi.nlm.nih.gov/books/NBK541027/",
@@ -863,10 +1391,22 @@
       "Tensor tympani"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      [],
-      []
+      [
+        "Mylohyoid",
+        "Mylohyoid"
+      ],
+      [
+        "Anterior belly of the digastric",
+        "Anterior belly of the digastric"
+      ],
+      [
+        "Tensor veli palatini",
+        "Tensor veli palatini"
+      ],
+      [
+        "Tensor tympani",
+        "Tensor tympani"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -880,22 +1420,34 @@
       [
         "Digástrico",
         25,
-        []
+        [
+          "Digástrico",
+          "Digástrico"
+        ]
       ],
       [
         "Estilohioideo",
         25,
-        []
+        [
+          "Estilohioideo",
+          "Estilohioideo"
+        ]
       ],
       [
         "Milohioideo",
         25,
-        []
+        [
+          "Milohioideo",
+          "Milohioideo"
+        ]
       ],
       [
         "Genihioideo",
         25,
-        []
+        [
+          "Genihioideo",
+          "Genihioideo"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Suprahyoid Muscle. NCBI Bookshelf, NBK546710. https://www.ncbi.nlm.nih.gov/books/NBK546710/",
@@ -907,10 +1459,22 @@
       "Geniohyoid"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      [],
-      []
+      [
+        "Digastric",
+        "Digastric"
+      ],
+      [
+        "Stylohyoid",
+        "Stylohyoid"
+      ],
+      [
+        "Mylohyoid",
+        "Mylohyoid"
+      ],
+      [
+        "Geniohyoid",
+        "Geniohyoid"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -924,22 +1488,34 @@
       [
         "Esternohioideo",
         25,
-        []
+        [
+          "Esternohioideo",
+          "Esternohioideo"
+        ]
       ],
       [
         "Omohioideo",
         25,
-        []
+        [
+          "Omohioideo",
+          "Omohioideo"
+        ]
       ],
       [
         "Esternotiroideo",
         25,
-        []
+        [
+          "Esternotiroideo",
+          "Esternotiroideo"
+        ]
       ],
       [
         "Tirohioideo",
         25,
-        []
+        [
+          "Tirohioideo",
+          "Tirohioideo"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Anterior Cervical Region. NCBI Bookshelf, NBK557475. https://www.ncbi.nlm.nih.gov/books/NBK557475/",
@@ -951,10 +1527,22 @@
       "Thyrohyoid"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      [],
-      []
+      [
+        "Sternohyoid",
+        "Sternohyoid"
+      ],
+      [
+        "Omohyoid",
+        "Omohyoid"
+      ],
+      [
+        "Sternothyroid",
+        "Sternothyroid"
+      ],
+      [
+        "Thyrohyoid",
+        "Thyrohyoid"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -968,22 +1556,34 @@
       [
         "Longitudinal superior",
         25,
-        []
+        [
+          "Longitudinal superior",
+          "Longitudinal superior"
+        ]
       ],
       [
         "Longitudinal inferior",
         25,
-        []
+        [
+          "Longitudinal inferior",
+          "Longitudinal inferior"
+        ]
       ],
       [
         "Transverso",
         25,
-        []
+        [
+          "Transverso",
+          "Transverso"
+        ]
       ],
       [
         "Vertical",
         25,
-        []
+        [
+          "Vertical",
+          "Vertical"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Tongue. NCBI Bookshelf, NBK507782. https://www.ncbi.nlm.nih.gov/books/NBK507782/",
@@ -995,10 +1595,22 @@
       "Vertical"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      [],
-      []
+      [
+        "Superior longitudinal",
+        "Superior longitudinal"
+      ],
+      [
+        "Inferior longitudinal",
+        "Inferior longitudinal"
+      ],
+      [
+        "Transverse",
+        "Transverse"
+      ],
+      [
+        "Vertical",
+        "Vertical"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -1012,22 +1624,34 @@
       [
         "Geniogloso",
         25,
-        []
+        [
+          "Geniogloso",
+          "Geniogloso"
+        ]
       ],
       [
         "Hiogloso",
         25,
-        []
+        [
+          "Hiogloso",
+          "Hiogloso"
+        ]
       ],
       [
         "Estilogloso",
         25,
-        []
+        [
+          "Estilogloso",
+          "Estilogloso"
+        ]
       ],
       [
         "Palatogloso",
         25,
-        []
+        [
+          "Palatogloso",
+          "Palatogloso"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Tongue. NCBI Bookshelf, NBK507782. https://www.ncbi.nlm.nih.gov/books/NBK507782/",
@@ -1039,10 +1663,22 @@
       "Palatoglossus"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      [],
-      []
+      [
+        "Genioglossus",
+        "Genioglossus"
+      ],
+      [
+        "Hyoglossus",
+        "Hyoglossus"
+      ],
+      [
+        "Styloglossus",
+        "Styloglossus"
+      ],
+      [
+        "Palatoglossus",
+        "Palatoglossus"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -1056,12 +1692,18 @@
       [
         "Hipogloso (XII) para la mayoría de los músculos",
         60,
-        []
+        [
+          "Hipogloso (XII) para la mayoría de los músculos",
+          "Hipogloso (XII) para la mayoría de los músculos"
+        ]
       ],
       [
         "Vago (X) para el palatogloso",
         40,
-        []
+        [
+          "Vago (X) para el palatogloso",
+          "Vago (X) para el palatogloso"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Tongue. NCBI Bookshelf, NBK507782. https://www.ncbi.nlm.nih.gov/books/NBK507782/",
@@ -1071,8 +1713,14 @@
       "Vagus nerve (X) for the palatoglossus"
     ],
     "a_aliases_en": [
-      [],
-      []
+      [
+        "Hypoglossal nerve (XII) for most muscles",
+        "Hypoglossal nerve (XII) for most muscles"
+      ],
+      [
+        "Vagus nerve (X) for the palatoglossus",
+        "Vagus nerve (X) for the palatoglossus"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -1086,17 +1734,26 @@
       [
         "Facial (VII), mediante la cuerda del tímpano, para los dos tercios anteriores",
         40,
-        []
+        [
+          "Facial (VII), mediante la cuerda del tímpano, para los dos tercios anteriores",
+          "Facial (VII), mediante la cuerda del tímpano, para los dos tercios anteriores"
+        ]
       ],
       [
         "Glosofaríngeo (IX) para el tercio posterior",
         40,
-        []
+        [
+          "Glosofaríngeo (IX) para el tercio posterior",
+          "Glosofaríngeo (IX) para el tercio posterior"
+        ]
       ],
       [
         "Vago (X) para la región epiglótica",
         20,
-        []
+        [
+          "Vago (X) para la región epiglótica",
+          "Vago (X) para la región epiglótica"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Tongue. NCBI Bookshelf, NBK507782. https://www.ncbi.nlm.nih.gov/books/NBK507782/",
@@ -1107,9 +1764,18 @@
       "Vagus nerve (X) for the epiglottic region"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      []
+      [
+        "Facial nerve (VII), via the chorda tympani, for the anterior two-thirds",
+        "Facial nerve (VII), via the chorda tympani, for the anterior two-thirds"
+      ],
+      [
+        "Glossopharyngeal nerve (IX) for the posterior third",
+        "Glossopharyngeal nerve (IX) for the posterior third"
+      ],
+      [
+        "Vagus nerve (X) for the epiglottic region",
+        "Vagus nerve (X) for the epiglottic region"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -1123,17 +1789,29 @@
       [
         "Nervio lingual (V3) para los dos tercios anteriores",
         50,
-        []
+        [
+          "lingual (V3) para los dos tercios anteriores",
+          "lingual (V3) para los dos tercios anteriores",
+          "estructura anatómica: Nervio lingual (V3) para los dos tercios anteriores",
+          "estructura de lingual (V3) para los dos tercios anteriores",
+          "Nervio lingual (V3) para los dos tercios anteriores"
+        ]
       ],
       [
         "Glosofaríngeo (IX) para el tercio posterior",
         40,
-        []
+        [
+          "Glosofaríngeo (IX) para el tercio posterior",
+          "Glosofaríngeo (IX) para el tercio posterior"
+        ]
       ],
       [
         "Vago (X) para la región epiglótica",
         10,
-        []
+        [
+          "Vago (X) para la región epiglótica",
+          "Vago (X) para la región epiglótica"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Tongue. NCBI Bookshelf, NBK507782. https://www.ncbi.nlm.nih.gov/books/NBK507782/",
@@ -1144,9 +1822,18 @@
       "Vagus nerve (X) for the epiglottic region"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      []
+      [
+        "Lingual nerve (V3) for the anterior two-thirds",
+        "Lingual nerve (V3) for the anterior two-thirds"
+      ],
+      [
+        "Glossopharyngeal nerve (IX) for the posterior third",
+        "Glossopharyngeal nerve (IX) for the posterior third"
+      ],
+      [
+        "Vagus nerve (X) for the epiglottic region",
+        "Vagus nerve (X) for the epiglottic region"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -1160,22 +1847,34 @@
       [
         "Paladar como techo",
         25,
-        []
+        [
+          "Paladar como techo",
+          "Paladar como techo"
+        ]
       ],
       [
         "Piso muscular oral como límite inferior",
         25,
-        []
+        [
+          "Piso muscular oral como límite inferior",
+          "Piso muscular oral como límite inferior"
+        ]
       ],
       [
         "Carrillos como límites laterales",
         25,
-        []
+        [
+          "Carrillos como límites laterales",
+          "Carrillos como límites laterales"
+        ]
       ],
       [
         "Istmo de las fauces como comunicación posterior",
         25,
-        []
+        [
+          "Istmo de las fauces como comunicación posterior",
+          "Istmo de las fauces como comunicación posterior"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Oral Cavity. NCBI Bookshelf, NBK545271. https://www.ncbi.nlm.nih.gov/books/NBK545271/",
@@ -1187,10 +1886,22 @@
       "Oropharyngeal isthmus as the posterior opening"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      [],
-      []
+      [
+        "Palate as the roof",
+        "Palate as the roof"
+      ],
+      [
+        "Muscular floor of the mouth as the inferior boundary",
+        "Muscular floor of the mouth as the inferior boundary"
+      ],
+      [
+        "Cheeks as the lateral boundaries",
+        "Cheeks as the lateral boundaries"
+      ],
+      [
+        "Oropharyngeal isthmus as the posterior opening",
+        "Oropharyngeal isthmus as the posterior opening"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -1204,12 +1915,18 @@
       [
         "Procesos palatinos de los maxilares",
         60,
-        []
+        [
+          "Procesos palatinos de los maxilares",
+          "Procesos palatinos de los maxilares"
+        ]
       ],
       [
         "Láminas horizontales de los huesos palatinos",
         40,
-        []
+        [
+          "Láminas horizontales de los huesos palatinos",
+          "Láminas horizontales de los huesos palatinos"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Oral Cavity. NCBI Bookshelf, NBK545271. https://www.ncbi.nlm.nih.gov/books/NBK545271/",
@@ -1219,8 +1936,14 @@
       "Horizontal plates of the palatine bones"
     ],
     "a_aliases_en": [
-      [],
-      []
+      [
+        "Palatine processes of the maxillae",
+        "Palatine processes of the maxillae"
+      ],
+      [
+        "Horizontal plates of the palatine bones",
+        "Horizontal plates of the palatine bones"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -1234,27 +1957,45 @@
       [
         "Tensor del velo del paladar",
         20,
-        []
+        [
+          "Tensor del velo del paladar",
+          "Tensor del velo del paladar"
+        ]
       ],
       [
         "Elevador del velo del paladar",
         20,
-        []
+        [
+          "Elevador del velo del paladar",
+          "Elevador del velo del paladar"
+        ]
       ],
       [
         "Palatogloso",
         20,
-        []
+        [
+          "Palatogloso",
+          "Palatogloso"
+        ]
       ],
       [
         "Palatofaríngeo",
         20,
-        []
+        [
+          "Palatofaríngeo",
+          "Palatofaríngeo"
+        ]
       ],
       [
         "Músculo de la úvula",
         20,
-        []
+        [
+          "de la úvula",
+          "de la úvula",
+          "estructura anatómica: Músculo de la úvula",
+          "estructura de de la úvula",
+          "Músculo de la úvula"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Oral Cavity. NCBI Bookshelf, NBK545271. https://www.ncbi.nlm.nih.gov/books/NBK545271/",
@@ -1267,11 +2008,26 @@
       "Musculus uvulae"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      [],
-      [],
-      []
+      [
+        "Tensor veli palatini",
+        "Tensor veli palatini"
+      ],
+      [
+        "Levator veli palatini",
+        "Levator veli palatini"
+      ],
+      [
+        "Palatoglossus",
+        "Palatoglossus"
+      ],
+      [
+        "Palatopharyngeus",
+        "Palatopharyngeus"
+      ],
+      [
+        "Musculus uvulae",
+        "Musculus uvulae"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -1285,27 +2041,54 @@
       [
         "Músculo milohioideo",
         25,
-        []
+        [
+          "milohioideo",
+          "milohioideo",
+          "estructura anatómica: Músculo milohioideo",
+          "estructura de milohioideo",
+          "Músculo milohioideo"
+        ]
       ],
       [
         "Músculo genihioideo",
         20,
-        []
+        [
+          "genihioideo",
+          "genihioideo",
+          "estructura anatómica: Músculo genihioideo",
+          "estructura de genihioideo",
+          "Músculo genihioideo"
+        ]
       ],
       [
         "Glándula sublingual",
         20,
-        []
+        [
+          "sublingual",
+          "sublingual",
+          "estructura anatómica: Glándula sublingual",
+          "estructura de sublingual",
+          "Glándula sublingual"
+        ]
       ],
       [
         "Conducto submandibular",
         20,
-        []
+        [
+          "Conducto submandibular",
+          "Conducto submandibular"
+        ]
       ],
       [
         "Nervio lingual",
         15,
-        []
+        [
+          "lingual",
+          "lingual",
+          "estructura anatómica: Nervio lingual",
+          "estructura de lingual",
+          "Nervio lingual"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Oral Cavity. NCBI Bookshelf, NBK545271. https://www.ncbi.nlm.nih.gov/books/NBK545271/",
@@ -1318,11 +2101,26 @@
       "Lingual nerve"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      [],
-      [],
-      []
+      [
+        "Mylohyoid muscle",
+        "Mylohyoid muscle"
+      ],
+      [
+        "Geniohyoid muscle",
+        "Geniohyoid muscle"
+      ],
+      [
+        "Sublingual gland",
+        "Sublingual gland"
+      ],
+      [
+        "Submandibular duct",
+        "Submandibular duct"
+      ],
+      [
+        "Lingual nerve",
+        "Lingual nerve"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -1336,17 +2134,35 @@
       [
         "Parótidas",
         34,
-        []
+        [
+          "glándulas parótidas",
+          "parótidas salivales",
+          "glándulas salivales preauriculares",
+          "glándulas de la región parotídea",
+          "parótidas"
+        ]
       ],
       [
         "Submandibulares",
         33,
-        []
+        [
+          "glándulas submandibulares",
+          "glándulas salivales submandibulares",
+          "glándulas bajo la mandíbula",
+          "glándulas mandibulares",
+          "submandibulares"
+        ]
       ],
       [
         "Sublinguales",
         33,
-        []
+        [
+          "glándulas sublinguales",
+          "glándulas salivales sublinguales",
+          "glándulas bajo la lengua",
+          "glándulas del piso oral",
+          "sublinguales"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Salivary Glands. NCBI Bookshelf, NBK538325. https://www.ncbi.nlm.nih.gov/books/NBK538325/",
@@ -1357,9 +2173,27 @@
       "Sublingual glands"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      []
+      [
+        "parotid salivary glands",
+        "preauricular salivary glands",
+        "glands of the parotid region",
+        "major salivary parotids",
+        "parotid glands"
+      ],
+      [
+        "submandibular salivary glands",
+        "glands beneath the mandible",
+        "mandibular salivary glands",
+        "major submandibular glands",
+        "submandibular glands"
+      ],
+      [
+        "sublingual salivary glands",
+        "glands beneath the tongue",
+        "salivary glands of the floor of mouth",
+        "major sublingual glands",
+        "sublingual glands"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -1373,17 +2207,29 @@
       [
         "Cruza superficialmente el músculo masetero",
         35,
-        []
+        [
+          "Cruza superficialmente el músculo masetero",
+          "Pasa por superficialmente el músculo masetero",
+          "Cruza superficialmente el músculo masetero"
+        ]
       ],
       [
         "Perfora el músculo buccinador",
         35,
-        []
+        [
+          "Perfora el músculo buccinador",
+          "Atraviesa el músculo buccinador",
+          "Perfora el músculo buccinador"
+        ]
       ],
       [
         "Desemboca en la papila parotídea frente al segundo molar superior",
         30,
-        []
+        [
+          "Desemboca en la papila parotídea frente al segundo molar superior",
+          "Se abre en la papila parotídea frente al segundo molar superior",
+          "Desemboca en la papila parotídea frente al segundo molar superior"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Salivary Glands. NCBI Bookshelf, NBK538325. https://www.ncbi.nlm.nih.gov/books/NBK538325/",
@@ -1394,9 +2240,21 @@
       "Opens at the parotid papilla opposite the maxillary second molar"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      []
+      [
+        "Crosses superficially over the masseter muscle",
+        "Passes over superficially over the masseter muscle",
+        "Crosses superficially over the masseter muscle"
+      ],
+      [
+        "Pierces the buccinator muscle",
+        "Traverses the buccinator muscle",
+        "Pierces the buccinator muscle"
+      ],
+      [
+        "Opens at the parotid papilla opposite the maxillary second molar",
+        "Empties at the parotid papilla opposite the maxillary second molar",
+        "Opens at the parotid papilla opposite the maxillary second molar"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -1410,17 +2268,28 @@
       [
         "Se dirige anteriormente desde la glándula submandibular",
         30,
-        []
+        [
+          "Se dirige anteriormente desde la glándula submandibular",
+          "dirige anteriormente desde la glándula submandibular",
+          "Se dirige anteriormente desde la glándula submandibular"
+        ]
       ],
       [
         "Se abre en la carúncula sublingual",
         40,
-        []
+        [
+          "Se abre en la carúncula sublingual",
+          "abre en la carúncula sublingual",
+          "Se abre en la carúncula sublingual"
+        ]
       ],
       [
         "La carúncula se encuentra junto al frenillo lingual",
         30,
-        []
+        [
+          "La carúncula se encuentra junto al frenillo lingual",
+          "La carúncula se encuentra junto al frenillo lingual"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Salivary Glands. NCBI Bookshelf, NBK538325. https://www.ncbi.nlm.nih.gov/books/NBK538325/",
@@ -1431,9 +2300,20 @@
       "The caruncle lies beside the lingual frenulum"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      []
+      [
+        "Runs anteriorly from the submandibular gland",
+        "Courses anteriorly from the submandibular gland",
+        "Runs anteriorly from the submandibular gland"
+      ],
+      [
+        "Opens at the sublingual caruncle",
+        "Empties at the sublingual caruncle",
+        "Opens at the sublingual caruncle"
+      ],
+      [
+        "The caruncle lies beside the lingual frenulum",
+        "The caruncle lies beside the lingual frenulum"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -1447,17 +2327,29 @@
       [
         "Se localiza en el piso de la boca, bajo la mucosa",
         35,
-        []
+        [
+          "Se localiza en el piso de la boca, bajo la mucosa",
+          "localiza en el piso de la boca, bajo la mucosa",
+          "Se localiza en el piso de la boca, bajo la mucosa"
+        ]
       ],
       [
         "Se sitúa superior al músculo milohioideo",
         35,
-        []
+        [
+          "Se sitúa superior al músculo milohioideo",
+          "sitúa superior al músculo milohioideo",
+          "Se sitúa superior al músculo milohioideo"
+        ]
       ],
       [
         "Presenta múltiples conductos pequeños de Rivinus",
         30,
-        []
+        [
+          "Presenta múltiples conductos pequeños de Rivinus",
+          "Tiene múltiples conductos pequeños de Rivinus",
+          "Presenta múltiples conductos pequeños de Rivinus"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Salivary Glands. NCBI Bookshelf, NBK538325. https://www.ncbi.nlm.nih.gov/books/NBK538325/",
@@ -1468,9 +2360,20 @@
       "It has multiple small ducts of Rivinus"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      []
+      [
+        "It is located in the floor of the mouth beneath the mucosa",
+        "Located located in the floor of the mouth beneath the mucosa",
+        "It is located in the floor of the mouth beneath the mucosa"
+      ],
+      [
+        "It lies superior to the mylohyoid muscle",
+        "Situated superior to the mylohyoid muscle",
+        "It lies superior to the mylohyoid muscle"
+      ],
+      [
+        "It has multiple small ducts of Rivinus",
+        "It has multiple small ducts of Rivinus"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -1484,17 +2387,27 @@
       [
         "Cruza el borde inferior de la mandíbula cerca del borde anterior del masetero",
         40,
-        []
+        [
+          "Cruza el borde inferior de la mandíbula cerca del borde anterior del masetero",
+          "Pasa por el borde inferior de la mandíbula cerca del borde anterior del masetero",
+          "Cruza el borde inferior de la mandíbula cerca del borde anterior del masetero"
+        ]
       ],
       [
         "Asciende de forma tortuosa hacia la comisura oral",
         30,
-        []
+        [
+          "Asciende de forma tortuosa hacia la comisura oral",
+          "Asciende de forma tortuosa hacia la comisura oral"
+        ]
       ],
       [
         "Continúa hacia la región angular junto a la nariz",
         30,
-        []
+        [
+          "Continúa hacia la región angular junto a la nariz",
+          "Continúa hacia la región angular junto a la nariz"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Face. NCBI Bookshelf, NBK551530. https://www.ncbi.nlm.nih.gov/books/NBK551530/",
@@ -1505,9 +2418,19 @@
       "Continues toward the angular region beside the nose"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      []
+      [
+        "Crosses the inferior border of the mandible near the anterior border of the masseter",
+        "Passes over the inferior border of the mandible near the anterior border of the masseter",
+        "Crosses the inferior border of the mandible near the anterior border of the masseter"
+      ],
+      [
+        "Ascends tortuously toward the oral commissure",
+        "Ascends tortuously toward the oral commissure"
+      ],
+      [
+        "Continues toward the angular region beside the nose",
+        "Continues toward the angular region beside the nose"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -1521,12 +2444,24 @@
       [
         "Arteria maxilar",
         50,
-        []
+        [
+          "maxilar",
+          "maxilar",
+          "estructura anatómica: Arteria maxilar",
+          "estructura de maxilar",
+          "Arteria maxilar"
+        ]
       ],
       [
         "Arteria temporal superficial",
         50,
-        []
+        [
+          "temporal superficial",
+          "temporal superficial",
+          "estructura anatómica: Arteria temporal superficial",
+          "estructura de temporal superficial",
+          "Arteria temporal superficial"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Face. NCBI Bookshelf, NBK551530. https://www.ncbi.nlm.nih.gov/books/NBK551530/",
@@ -1536,8 +2471,14 @@
       "Superficial temporal artery"
     ],
     "a_aliases_en": [
-      [],
-      []
+      [
+        "Maxillary artery",
+        "Maxillary artery"
+      ],
+      [
+        "Superficial temporal artery",
+        "Superficial temporal artery"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -1551,17 +2492,26 @@
       [
         "Tiroidea superior",
         34,
-        []
+        [
+          "Tiroidea superior",
+          "Tiroidea superior"
+        ]
       ],
       [
         "Lingual",
         33,
-        []
+        [
+          "Lingual",
+          "Lingual"
+        ]
       ],
       [
         "Facial",
         33,
-        []
+        [
+          "Facial",
+          "Facial"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Face. NCBI Bookshelf, NBK551530. https://www.ncbi.nlm.nih.gov/books/NBK551530/",
@@ -1572,9 +2522,18 @@
       "Facial"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      []
+      [
+        "Superior thyroid",
+        "Superior thyroid"
+      ],
+      [
+        "Lingual",
+        "Lingual"
+      ],
+      [
+        "Facial",
+        "Facial"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -1588,12 +2547,21 @@
       [
         "Occipital",
         50,
-        []
+        [
+          "hueso occipital",
+          "occipital del cráneo",
+          "hueso posterior del cráneo",
+          "os occipitale",
+          "occipital"
+        ]
       ],
       [
         "Auricular posterior",
         50,
-        []
+        [
+          "Auricular posterior",
+          "Auricular posterior"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Face. NCBI Bookshelf, NBK551530. https://www.ncbi.nlm.nih.gov/books/NBK551530/",
@@ -1603,8 +2571,17 @@
       "Posterior auricular"
     ],
     "a_aliases_en": [
-      [],
-      []
+      [
+        "occipital bone",
+        "occipital part of the skull",
+        "posterior cranial bone",
+        "os occipitale",
+        "occipital"
+      ],
+      [
+        "Posterior auricular",
+        "Posterior auricular"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -1618,17 +2595,35 @@
       [
         "Arteria carótida común o interna",
         34,
-        []
+        [
+          "carótida común o interna",
+          "carótida común o interna",
+          "estructura anatómica: Arteria carótida común o interna",
+          "estructura de carótida común o interna",
+          "Arteria carótida común o interna"
+        ]
       ],
       [
         "Vena yugular interna",
         33,
-        []
+        [
+          "yugular interna",
+          "yugular interna",
+          "estructura anatómica: Vena yugular interna",
+          "estructura de yugular interna",
+          "Vena yugular interna"
+        ]
       ],
       [
         "Nervio vago (X)",
         33,
-        []
+        [
+          "vago (X)",
+          "vago (X)",
+          "estructura anatómica: Nervio vago (X)",
+          "estructura de vago (X)",
+          "Nervio vago (X)"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Anterior Cervical Region. NCBI Bookshelf, NBK557475. https://www.ncbi.nlm.nih.gov/books/NBK557475/",
@@ -1639,9 +2634,18 @@
       "Vagus nerve (X)"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      []
+      [
+        "Common or internal carotid artery",
+        "Common or internal carotid artery"
+      ],
+      [
+        "Internal jugular vein",
+        "Internal jugular vein"
+      ],
+      [
+        "Vagus nerve (X)",
+        "Vagus nerve (X)"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -1655,22 +2659,43 @@
       [
         "Nervio occipital menor",
         25,
-        []
+        [
+          "occipital menor",
+          "occipital menor",
+          "estructura anatómica: Nervio occipital menor",
+          "estructura de occipital menor",
+          "Nervio occipital menor"
+        ]
       ],
       [
         "Nervio auricular mayor",
         25,
-        []
+        [
+          "auricular mayor",
+          "auricular mayor",
+          "estructura anatómica: Nervio auricular mayor",
+          "estructura de auricular mayor",
+          "Nervio auricular mayor"
+        ]
       ],
       [
         "Nervio cervical transverso",
         25,
-        []
+        [
+          "cervical transverso",
+          "cervical transverso",
+          "estructura anatómica: Nervio cervical transverso",
+          "estructura de cervical transverso",
+          "Nervio cervical transverso"
+        ]
       ],
       [
         "Nervios supraclaviculares",
         25,
-        []
+        [
+          "Nervios supraclaviculares",
+          "Nervios supraclaviculares"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Posterior Cervical Region. NCBI Bookshelf, NBK551521. https://www.ncbi.nlm.nih.gov/books/NBK551521/",
@@ -1682,10 +2707,22 @@
       "Supraclavicular nerves"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      [],
-      []
+      [
+        "Lesser occipital nerve",
+        "Lesser occipital nerve"
+      ],
+      [
+        "Great auricular nerve",
+        "Great auricular nerve"
+      ],
+      [
+        "Transverse cervical nerve",
+        "Transverse cervical nerve"
+      ],
+      [
+        "Supraclavicular nerves",
+        "Supraclavicular nerves"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -1699,17 +2736,26 @@
       [
         "Esternohioideo",
         34,
-        []
+        [
+          "Esternohioideo",
+          "Esternohioideo"
+        ]
       ],
       [
         "Esternotiroideo",
         33,
-        []
+        [
+          "Esternotiroideo",
+          "Esternotiroideo"
+        ]
       ],
       [
         "Omohioideo",
         33,
-        []
+        [
+          "Omohioideo",
+          "Omohioideo"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Anterior Cervical Region. NCBI Bookshelf, NBK557475. https://www.ncbi.nlm.nih.gov/books/NBK557475/",
@@ -1720,9 +2766,18 @@
       "Omohyoid"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      []
+      [
+        "Sternohyoid",
+        "Sternohyoid"
+      ],
+      [
+        "Sternothyroid",
+        "Sternothyroid"
+      ],
+      [
+        "Omohyoid",
+        "Omohyoid"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -1736,17 +2791,26 @@
       [
         "Línea media del cuello",
         34,
-        []
+        [
+          "Línea media del cuello",
+          "Línea media del cuello"
+        ]
       ],
       [
         "Borde anterior del esternocleidomastoideo",
         33,
-        []
+        [
+          "Borde anterior del esternocleidomastoideo",
+          "Borde anterior del esternocleidomastoideo"
+        ]
       ],
       [
         "Borde inferior de la mandíbula",
         33,
-        []
+        [
+          "Borde inferior de la mandíbula",
+          "Borde inferior de la mandíbula"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Anterior Cervical Region. NCBI Bookshelf, NBK557475. https://www.ncbi.nlm.nih.gov/books/NBK557475/",
@@ -1757,9 +2821,18 @@
       "Inferior border of the mandible"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      []
+      [
+        "Midline of the neck",
+        "Midline of the neck"
+      ],
+      [
+        "Anterior border of the sternocleidomastoid",
+        "Anterior border of the sternocleidomastoid"
+      ],
+      [
+        "Inferior border of the mandible",
+        "Inferior border of the mandible"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -1773,17 +2846,26 @@
       [
         "Borde posterior del esternocleidomastoideo",
         34,
-        []
+        [
+          "Borde posterior del esternocleidomastoideo",
+          "Borde posterior del esternocleidomastoideo"
+        ]
       ],
       [
         "Borde anterior del trapecio",
         33,
-        []
+        [
+          "Borde anterior del trapecio",
+          "Borde anterior del trapecio"
+        ]
       ],
       [
         "Tercio medio de la clavícula",
         33,
-        []
+        [
+          "Tercio medio de la clavícula",
+          "Tercio medio de la clavícula"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Posterior Cervical Region. NCBI Bookshelf, NBK551521. https://www.ncbi.nlm.nih.gov/books/NBK551521/",
@@ -1794,9 +2876,18 @@
       "Middle third of the clavicle"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      []
+      [
+        "Posterior border of the sternocleidomastoid",
+        "Posterior border of the sternocleidomastoid"
+      ],
+      [
+        "Anterior border of the trapezius",
+        "Anterior border of the trapezius"
+      ],
+      [
+        "Middle third of the clavicle",
+        "Middle third of the clavicle"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -1810,17 +2901,28 @@
       [
         "Carece de cuerpo vertebral típico",
         40,
-        []
+        [
+          "Carece de cuerpo vertebral típico",
+          "Carece de cuerpo vertebral típico"
+        ]
       ],
       [
         "Presenta arcos anterior y posterior",
         30,
-        []
+        [
+          "Presenta arcos anterior y posterior",
+          "Tiene arcos anterior y posterior",
+          "Presenta arcos anterior y posterior"
+        ]
       ],
       [
         "Posee masas laterales que soportan los cóndilos occipitales",
         30,
-        []
+        [
+          "Posee masas laterales que soportan los cóndilos occipitales",
+          "Tiene masas laterales que soportan los cóndilos occipitales",
+          "Posee masas laterales que soportan los cóndilos occipitales"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Posterior Cervical Region. NCBI Bookshelf, NBK551521. https://www.ncbi.nlm.nih.gov/books/NBK551521/",
@@ -1831,9 +2933,20 @@
       "Has lateral masses that support the occipital condyles"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      []
+      [
+        "Lacks a typical vertebral body",
+        "Lacks a typical vertebral body"
+      ],
+      [
+        "Has anterior and posterior arches",
+        "Contains anterior and posterior arches",
+        "Has anterior and posterior arches"
+      ],
+      [
+        "Has lateral masses that support the occipital condyles",
+        "Contains lateral masses that support the occipital condyles",
+        "Has lateral masses that support the occipital condyles"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -1848,18 +2961,27 @@
         "Presenta el diente o apófisis odontoides",
         40,
         [
-          "apófisis odontoides"
+          "Presenta el diente o apófisis odontoides",
+          "Tiene el diente o apófisis odontoides",
+          "Presenta el diente o apófisis odontoides"
         ]
       ],
       [
         "El diente articula con el arco anterior del atlas",
         30,
-        []
+        [
+          "El diente articula con el arco anterior del atlas",
+          "El diente articula con el arco anterior del atlas"
+        ]
       ],
       [
         "Permite la rotación atlantoaxial de la cabeza",
         30,
-        []
+        [
+          "Permite la rotación atlantoaxial de la cabeza",
+          "Hace posible la rotación atlantoaxial de la cabeza",
+          "Permite la rotación atlantoaxial de la cabeza"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Posterior Cervical Region. NCBI Bookshelf, NBK551521. https://www.ncbi.nlm.nih.gov/books/NBK551521/",
@@ -1871,10 +2993,19 @@
     ],
     "a_aliases_en": [
       [
-        "odontoid process"
+        "Has the dens or odontoid process",
+        "Contains the dens or odontoid process",
+        "Has the dens or odontoid process"
       ],
-      [],
-      []
+      [
+        "The dens articulates with the anterior arch of the atlas",
+        "The dens articulates with the anterior arch of the atlas"
+      ],
+      [
+        "Allows atlanto-axial rotation of the head",
+        "Enables atlanto-axial rotation of the head",
+        "Allows atlanto-axial rotation of the head"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -1888,22 +3019,34 @@
       [
         "Maxilares",
         25,
-        []
+        [
+          "Maxilares",
+          "Maxilares"
+        ]
       ],
       [
         "Frontales",
         25,
-        []
+        [
+          "Frontales",
+          "Frontales"
+        ]
       ],
       [
         "Etmoidales",
         25,
-        []
+        [
+          "Etmoidales",
+          "Etmoidales"
+        ]
       ],
       [
         "Esfenoidales",
         25,
-        []
+        [
+          "Esfenoidales",
+          "Esfenoidales"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Skull. NCBI Bookshelf, NBK499834. https://www.ncbi.nlm.nih.gov/books/NBK499834/",
@@ -1915,10 +3058,25 @@
       "Sphenoidal"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      [],
-      []
+      [
+        "Maxillary",
+        "Maxillary"
+      ],
+      [
+        "frontal bone",
+        "frontal part of the skull",
+        "forehead bone",
+        "os frontale",
+        "frontal"
+      ],
+      [
+        "Ethmoidal",
+        "Ethmoidal"
+      ],
+      [
+        "Sphenoidal",
+        "Sphenoidal"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -1932,22 +3090,40 @@
       [
         "Etmoides",
         30,
-        []
+        [
+          "hueso etmoides",
+          "etmoides craneal",
+          "hueso de la región etmoidal",
+          "os ethmoidale",
+          "etmoides"
+        ]
       ],
       [
         "Lagrimal",
         25,
-        []
+        [
+          "Lagrimal",
+          "Lagrimal"
+        ]
       ],
       [
         "Maxilar",
         25,
-        []
+        [
+          "Maxilar",
+          "Maxilar"
+        ]
       ],
       [
         "Esfenoides",
         20,
-        []
+        [
+          "hueso esfenoides",
+          "esfenoides craneal",
+          "hueso central de la base craneal",
+          "os sphenoidale",
+          "esfenoides"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Skull. NCBI Bookshelf, NBK499834. https://www.ncbi.nlm.nih.gov/books/NBK499834/",
@@ -1959,10 +3135,28 @@
       "Sphenoid"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      [],
-      []
+      [
+        "ethmoid bone",
+        "cranial ethmoid",
+        "ethmoidal bone",
+        "os ethmoidale",
+        "ethmoid"
+      ],
+      [
+        "Lacrimal",
+        "Lacrimal"
+      ],
+      [
+        "Maxilla",
+        "Maxilla"
+      ],
+      [
+        "sphenoid bone",
+        "cranial sphenoid",
+        "central bone of the cranial base",
+        "os sphenoidale",
+        "sphenoid"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
@@ -1976,17 +3170,26 @@
       [
         "Cabeza o cóndilo de la mandíbula",
         40,
-        []
+        [
+          "Cabeza o cóndilo de la mandíbula",
+          "Cabeza o cóndilo de la mandíbula"
+        ]
       ],
       [
         "Fosa mandibular del temporal",
         30,
-        []
+        [
+          "Fosa mandibular del temporal",
+          "Fosa mandibular del temporal"
+        ]
       ],
       [
         "Eminencia articular del temporal",
         30,
-        []
+        [
+          "Eminencia articular del temporal",
+          "Eminencia articular del temporal"
+        ]
       ]
     ],
     "source": "StatPearls. Anatomy, Head and Neck: Skull. NCBI Bookshelf, NBK499834. https://www.ncbi.nlm.nih.gov/books/NBK499834/",
@@ -1997,9 +3200,18 @@
       "Articular eminence of the temporal bone"
     ],
     "a_aliases_en": [
-      [],
-      [],
-      []
+      [
+        "Head or condyle of the mandible",
+        "Head or condyle of the mandible"
+      ],
+      [
+        "Mandibular fossa of the temporal bone",
+        "Mandibular fossa of the temporal bone"
+      ],
+      [
+        "Articular eminence of the temporal bone",
+        "Articular eminence of the temporal bone"
+      ]
     ],
     "translation_status": "complete",
     "review_status": "requires_revision"
