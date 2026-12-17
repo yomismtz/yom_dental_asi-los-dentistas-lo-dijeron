@@ -18,7 +18,8 @@ const BANK_FILES = [
   'cleaned_bank_12.json',
   'category_01_anatomia_cabeza_cuello.json',
   'category_02_anatomia_dental.json',
-  'category_03_anestesia_dental.json'
+  'category_03_anestesia_dental.json',
+  'category_04_aparatos_dentomaxilares.json'
 ];
 
 let questionPool = [];
