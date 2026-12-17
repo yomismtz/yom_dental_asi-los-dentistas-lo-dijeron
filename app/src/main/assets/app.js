@@ -40,7 +40,8 @@ const BANK_FILES = [
   'category_23_ortodoncia_preventiva.json',
   'category_24_patologia_oral.json',
   'category_25_periodoncia.json',
-  'category_26_protesis_dental.json'
+  'category_26_protesis_dental.json',
+  'category_27_urgencias_odontologicas.json'
 ];
 
 let questionPool = [];
