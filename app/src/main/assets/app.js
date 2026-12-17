@@ -25,7 +25,8 @@ const BANK_FILES = [
   'category_07_datos_curiosos_odontologia.json',
   'category_08_desarrollo_craneofacial_oclusion_embrionaria.json',
   'category_09_endodoncia.json',
-  'category_10_enfermedades_sistemicas_odontologia.json'
+  'category_10_enfermedades_sistemicas_odontologia.json',
+  'category_11_farmacologia_odontologia.json'
 ];
 
 let questionPool = [];
