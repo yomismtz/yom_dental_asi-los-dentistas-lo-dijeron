@@ -584,3 +584,7 @@ document.addEventListener('dentistas-language-change',function(){
   }
   updateTurnUI();
 });
+
+
+// Public API consumed by the Android home-screen controller.
+window.DentistasGameActions = { start: startNewGame, help: showHelp };
