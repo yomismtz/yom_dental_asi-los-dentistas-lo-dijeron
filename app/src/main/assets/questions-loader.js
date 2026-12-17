@@ -4,7 +4,7 @@
 // dentro del WebView Android. Esto evita los bloqueos de fetch(file://...).
 (function installQuestionAssetLoader() {
   const originalFetch = typeof window.fetch === 'function' ? window.fetch.bind(window) : null;
-  const questionFile = /^(?:questions(?:_[a-z0-9_]+)?|bank44_original_\d{2}|primer_parcial_\d{2}|nomenclatura_etimologia_300|expediente_clinico_300|laboratorio_ortodoncia_ortopedia_300)\.json$/i;
+  const questionFile = /^(?:questions(?:_[a-z0-9_]+)?|bank44_original_\d{2}|cleaned_bank_\d{2}|primer_parcial_\d{2}|nomenclatura_etimologia_300|expediente_clinico_300|laboratorio_ortodoncia_ortopedia_300)\.json$/i;
 
   window.fetch = function dentistasFetch(input, init) {
     const requested = typeof input === 'string' ? input : (input && input.url) || '';
