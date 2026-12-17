@@ -15,7 +15,8 @@ const BANK_FILES = [
   'cleaned_bank_09.json',
   'cleaned_bank_10.json',
   'cleaned_bank_11.json',
-  'cleaned_bank_12.json'
+  'cleaned_bank_12.json',
+  'category_01_anatomia_cabeza_cuello.json'
 ];
 
 let questionPool = [];
@@ -505,7 +506,7 @@ async function loadQuestionPool() {
       if (accepted.length < 3 || accepted.length > 7 || weights.length !== accepted.length ||
           weights.some(v => !Number.isFinite(v) || v <= 0) || weights.reduce((a,b)=>a+b,0) !== 100) return null;
       return {...q, q:q.open_q || q.q, a:accepted.map((answer,i)=>[answer,weights[i]])};
-    }).filter(q => q && q.q && Array.isArray(q.a) && q.a.length >= 3 && q.a.length <= 7);
+    }).filter(q => q && q.q && Array.isArray(q.a) && q.a.length >= 2 && q.a.length <= 5);
     const seen = new Set();
     questionPool = combined.filter(q => {
       const key = String(q.q || '').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\s+/g,' ').trim();
