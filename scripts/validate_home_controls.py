@@ -29,11 +29,11 @@ class HomeParser(HTMLParser):
         if element_id == "languageToggleHome" and "homeActions" in self.stack:
             self.language_inside_actions = True
         if tag not in self.VOID:
-            self.stack.append(attrs.get("id") or attrs.get("class") or tag)
+            self.stack.append((tag, attrs.get("id"), attrs.get("class")))
     def handle_endtag(self, tag):
         for i in range(len(self.stack) - 1, -1, -1):
-            value = self.stack.pop()
-            if value == tag or (isinstance(value, str) and value.endswith(tag)):
+            opened_tag, _, _ = self.stack.pop()
+            if opened_tag == tag:
                 break
 
 parser = HomeParser()
