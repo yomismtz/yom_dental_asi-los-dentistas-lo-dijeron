@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "ESOD-001",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "facil",
+    "q": "¿Cómo influye la diabetes mal controlada en el periodonto?",
+    "q_en": "How does poorly controlled diabetes affect the periodontium?",
+    "a": [
+      [
+        "Mayor riesgo de periodontitis",
+        40,
+        []
+      ],
+      [
+        "Mayor gravedad periodontal",
+        35,
+        []
+      ],
+      [
+        "Peor control inflamatorio",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Higher risk of periodontitis",
+      "Greater periodontal severity",
+      "Poorer inflammatory control"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Preshaw et al. J Clin Periodontol. 2012;39 Suppl 12:178–190.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-002",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "facil",
+    "q": "¿Qué debe valorarse antes de atender a una persona con diabetes?",
+    "q_en": "What should be assessed before treating a person with diabetes?",
+    "a": [
+      [
+        "Mayor riesgo de periodontitis",
+        40,
+        []
+      ],
+      [
+        "Mayor gravedad periodontal",
+        35,
+        []
+      ],
+      [
+        "Peor control inflamatorio",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Higher risk of periodontitis",
+      "Greater periodontal severity",
+      "Poorer inflammatory control"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Preshaw et al. J Clin Periodontol. 2012;39 Suppl 12:178–190.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-003",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "facil",
+    "q": "¿Cómo afecta la hiperglucemia a la cicatrización?",
+    "q_en": "How does hyperglycemia affect wound healing?",
+    "a": [
+      [
+        "Retraso de cicatrización",
+        40,
+        []
+      ],
+      [
+        "Reparación tisular lenta",
+        35,
+        []
+      ],
+      [
+        "Mayor susceptibilidad a infección",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Delayed healing",
+      "Slow tissue repair",
+      "Greater susceptibility to infection"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ADA. Standards of Care in Diabetes; 2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-004",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "facil",
+    "q": "¿Qué riesgo metabólico debe anticiparse en consulta?",
+    "q_en": "What metabolic risk should be anticipated during a visit?",
+    "a": [
+      [
+        "Retraso de cicatrización",
+        40,
+        []
+      ],
+      [
+        "Reparación tisular lenta",
+        35,
+        []
+      ],
+      [
+        "Mayor susceptibilidad a infección",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Delayed healing",
+      "Slow tissue repair",
+      "Greater susceptibility to infection"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ADA. Standards of Care in Diabetes; 2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-005",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "facil",
+    "q": "¿Qué alteración salival se asocia con diabetes?",
+    "q_en": "Which salivary change is associated with diabetes?",
+    "a": [
+      [
+        "Xerostomía",
+        40,
+        []
+      ],
+      [
+        "Sequedad bucal",
+        35,
+        []
+      ],
+      [
+        "Disminución de saliva",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Xerostomia",
+      "Dry mouth",
+      "Reduced saliva"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Ship. J Am Dent Assoc. 2003;134 Spec No:4S–10S.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-006",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "facil",
+    "q": "¿Qué síntoma oral debe investigarse en estos pacientes?",
+    "q_en": "Which oral symptom should be investigated in these patients?",
+    "a": [
+      [
+        "Xerostomía",
+        40,
+        []
+      ],
+      [
+        "Sequedad bucal",
+        35,
+        []
+      ],
+      [
+        "Disminución de saliva",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Xerostomia",
+      "Dry mouth",
+      "Reduced saliva"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Ship. J Am Dent Assoc. 2003;134 Spec No:4S–10S.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-007",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "facil",
+    "q": "¿Qué medición es relevante en hipertensión?",
+    "q_en": "Which measurement is relevant in hypertension?",
+    "a": [
+      [
+        "Presión arterial",
+        40,
+        []
+      ],
+      [
+        "Cifras tensionales",
+        35,
+        []
+      ],
+      [
+        "Control hemodinámico",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Blood pressure",
+      "Blood pressure readings",
+      "Hemodynamic control"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Little et al. Dental Management of the Medically Compromised Patient. 9th ed.; 2018.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-008",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "facil",
+    "q": "¿Qué comprobar antes de un procedimiento electivo?",
+    "q_en": "What should be checked before elective treatment?",
+    "a": [
+      [
+        "Presión arterial",
+        40,
+        []
+      ],
+      [
+        "Cifras tensionales",
+        35,
+        []
+      ],
+      [
+        "Control hemodinámico",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Blood pressure",
+      "Blood pressure readings",
+      "Hemodynamic control"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Little et al. Dental Management of the Medically Compromised Patient. 9th ed.; 2018.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-009",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "facil",
+    "q": "¿Qué efecto oral causan algunos antihipertensivos?",
+    "q_en": "What oral effect can some antihypertensives cause?",
+    "a": [
+      [
+        "Xerostomía",
+        40,
+        []
+      ],
+      [
+        "Sequedad bucal",
+        35,
+        []
+      ],
+      [
+        "Hiposalivación",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Xerostomia",
+      "Dry mouth",
+      "Hyposalivation"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Scully. Oral Dis. 2003;9:165–176.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-010",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "facil",
+    "q": "¿Qué síntoma puede afectar la comodidad oral?",
+    "q_en": "Which symptom may affect oral comfort?",
+    "a": [
+      [
+        "Xerostomía",
+        40,
+        []
+      ],
+      [
+        "Sequedad bucal",
+        35,
+        []
+      ],
+      [
+        "Hiposalivación",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Xerostomia",
+      "Dry mouth",
+      "Hyposalivation"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Scully. Oral Dis. 2003;9:165–176.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-011",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "facil",
+    "q": "¿Qué riesgo implica la angina inestable durante atención dental?",
+    "q_en": "What risk does unstable angina pose during dental care?",
+    "a": [
+      [
+        "Evento cardiovascular agudo",
+        40,
+        []
+      ],
+      [
+        "Isquemia miocárdica",
+        35,
+        []
+      ],
+      [
+        "Descompensación cardíaca",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Acute cardiovascular event",
+      "Myocardial ischemia",
+      "Cardiac decompensation"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Little et al. Dental Management of the Medically Compromised Patient. 9th ed.; 2018.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-012",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "facil",
+    "q": "¿Qué hacer ante dolor torácico sugestivo de síndrome coronario?",
+    "q_en": "What should be done for chest pain suggestive of acute coronary syndrome?",
+    "a": [
+      [
+        "Evento cardiovascular agudo",
+        40,
+        []
+      ],
+      [
+        "Isquemia miocárdica",
+        35,
+        []
+      ],
+      [
+        "Descompensación cardíaca",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Acute cardiovascular event",
+      "Myocardial ischemia",
+      "Cardiac decompensation"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Little et al. Dental Management of the Medically Compromised Patient. 9th ed.; 2018.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-013",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "facil",
+    "q": "¿Qué revisar en pacientes anticoagulados?",
+    "q_en": "What should be reviewed in anticoagulated patients?",
+    "a": [
+      [
+        "Fármaco e indicación",
+        40,
+        []
+      ],
+      [
+        "Riesgo hemorrágico",
+        35,
+        []
+      ],
+      [
+        "Plan hemostático",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Drug and indication",
+      "Bleeding risk",
+      "Hemostatic plan"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "SDCEP. Management of Dental Patients Taking Anticoagulants or Antiplatelet Drugs; 2022.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-014",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "facil",
+    "q": "¿Se suspende automáticamente warfarina estable para una extracción simple?",
+    "q_en": "Should stable warfarin automatically be stopped for a simple extraction?",
+    "a": [
+      [
+        "Fármaco e indicación",
+        40,
+        []
+      ],
+      [
+        "Riesgo hemorrágico",
+        35,
+        []
+      ],
+      [
+        "Plan hemostático",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Drug and indication",
+      "Bleeding risk",
+      "Hemostatic plan"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "SDCEP. Management of Dental Patients Taking Anticoagulants or Antiplatelet Drugs; 2022.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-015",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "facil",
+    "q": "¿Qué manifestación oral se asocia con Sjögren?",
+    "q_en": "Which oral manifestation is associated with Sjögren syndrome?",
+    "a": [
+      [
+        "Xerostomía intensa",
+        40,
+        []
+      ],
+      [
+        "Sequedad bucal marcada",
+        35,
+        []
+      ],
+      [
+        "Flujo salival reducido",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Severe xerostomia",
+      "Marked dry mouth",
+      "Reduced salivary flow"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Ramos-Casals et al. Ann Rheum Dis. 2020;79:3–18; Villa et al. Oral Dis. 2016;22:365–382.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-016",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "medio",
+    "q": "¿Qué consecuencia favorece la hiposalivación crónica?",
+    "q_en": "What consequence can chronic hyposalivation promote?",
+    "a": [
+      [
+        "Xerostomía intensa",
+        40,
+        []
+      ],
+      [
+        "Sequedad bucal marcada",
+        35,
+        []
+      ],
+      [
+        "Flujo salival reducido",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Severe xerostomia",
+      "Marked dry mouth",
+      "Reduced salivary flow"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Ramos-Casals et al. Ann Rheum Dis. 2020;79:3–18; Villa et al. Oral Dis. 2016;22:365–382.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-017",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "medio",
+    "q": "¿Qué revisar en enfermedad renal crónica?",
+    "q_en": "What should be reviewed in chronic kidney disease?",
+    "a": [
+      [
+        "Estadio renal y diálisis",
+        40,
+        []
+      ],
+      [
+        "Función renal",
+        35,
+        []
+      ],
+      [
+        "Ajuste de dosis",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Renal stage and dialysis",
+      "Renal function",
+      "Dose adjustment"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Little et al. Dental Management of the Medically Compromised Patient. 9th ed.; 2018.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-018",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "medio",
+    "q": "¿Qué ajuste puede requerir la prescripción en insuficiencia renal?",
+    "q_en": "What adjustment may prescriptions require in renal impairment?",
+    "a": [
+      [
+        "Estadio renal y diálisis",
+        40,
+        []
+      ],
+      [
+        "Función renal",
+        35,
+        []
+      ],
+      [
+        "Ajuste de dosis",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Renal stage and dialysis",
+      "Renal function",
+      "Dose adjustment"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Little et al. Dental Management of the Medically Compromised Patient. 9th ed.; 2018.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-019",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "medio",
+    "q": "¿Qué alteración puede asociarse a hepatopatía crónica?",
+    "q_en": "Which change may be associated with chronic liver disease?",
+    "a": [
+      [
+        "Tendencia al sangrado",
+        40,
+        []
+      ],
+      [
+        "Coagulopatía",
+        35,
+        []
+      ],
+      [
+        "Metabolismo hepático",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Bleeding tendency",
+      "Coagulopathy",
+      "Hepatic metabolism"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Golla et al. J Am Dent Assoc. 2004;135:1538–1544.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-020",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "medio",
+    "q": "¿Qué considerar al prescribir en enfermedad hepática?",
+    "q_en": "What should be considered when prescribing in liver disease?",
+    "a": [
+      [
+        "Tendencia al sangrado",
+        40,
+        []
+      ],
+      [
+        "Coagulopatía",
+        35,
+        []
+      ],
+      [
+        "Metabolismo hepático",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Bleeding tendency",
+      "Coagulopathy",
+      "Hepatic metabolism"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Golla et al. J Am Dent Assoc. 2004;135:1538–1544.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-021",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "medio",
+    "q": "¿Qué riesgo oral aumenta con inmunosupresión?",
+    "q_en": "Which oral risk increases with immunosuppression?",
+    "a": [
+      [
+        "Infecciones oportunistas",
+        40,
+        []
+      ],
+      [
+        "Candidiasis oral",
+        35,
+        []
+      ],
+      [
+        "Reactivación de infecciones",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Opportunistic infections",
+      "Oral candidiasis",
+      "Reactivation of infections"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Greenberg et al. Burket's Oral Medicine. 13th ed.; 2021.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-022",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "medio",
+    "q": "¿Qué infección oportunista puede aparecer?",
+    "q_en": "Which opportunistic infection may occur?",
+    "a": [
+      [
+        "Infecciones oportunistas",
+        40,
+        []
+      ],
+      [
+        "Candidiasis oral",
+        35,
+        []
+      ],
+      [
+        "Reactivación de infecciones",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Opportunistic infections",
+      "Oral candidiasis",
+      "Reactivation of infections"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Greenberg et al. Burket's Oral Medicine. 13th ed.; 2021.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-023",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "medio",
+    "q": "¿Qué lesión oral puede presentarse en personas con VIH?",
+    "q_en": "Which oral lesion may occur in people with HIV?",
+    "a": [
+      [
+        "Candidiasis oral",
+        40,
+        []
+      ],
+      [
+        "Leucoplasia vellosa",
+        35,
+        []
+      ],
+      [
+        "Precauciones estándar",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Oral candidiasis",
+      "Hairy leukoplakia",
+      "Standard precautions"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Patton. Dent Clin North Am. 2013;57:565–584; CDC Dental Infection Prevention; 2016.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-024",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "medio",
+    "q": "¿Qué principio de bioseguridad se aplica?",
+    "q_en": "Which infection-control principle applies?",
+    "a": [
+      [
+        "Candidiasis oral",
+        40,
+        []
+      ],
+      [
+        "Leucoplasia vellosa",
+        35,
+        []
+      ],
+      [
+        "Precauciones estándar",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Oral candidiasis",
+      "Hairy leukoplakia",
+      "Standard precautions"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Patton. Dent Clin North Am. 2013;57:565–584; CDC Dental Infection Prevention; 2016.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-025",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "medio",
+    "q": "¿Qué identificar en pacientes con asma?",
+    "q_en": "What should be identified in patients with asthma?",
+    "a": [
+      [
+        "Desencadenantes y control",
+        40,
+        []
+      ],
+      [
+        "Frecuencia de síntomas",
+        35,
+        []
+      ],
+      [
+        "Estrés o irritantes",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Triggers and control",
+      "Symptom frequency",
+      "Stress or irritants"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "GINA. Global Strategy for Asthma Management and Prevention; 2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-026",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "medio",
+    "q": "¿Qué puede precipitar una crisis asmática en consulta?",
+    "q_en": "What can precipitate an asthma attack during a visit?",
+    "a": [
+      [
+        "Desencadenantes y control",
+        40,
+        []
+      ],
+      [
+        "Frecuencia de síntomas",
+        35,
+        []
+      ],
+      [
+        "Estrés o irritantes",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Triggers and control",
+      "Symptom frequency",
+      "Stress or irritants"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "GINA. Global Strategy for Asthma Management and Prevention; 2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-027",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "medio",
+    "q": "¿Qué antecedente importa en epilepsia?",
+    "q_en": "What history matters in epilepsy?",
+    "a": [
+      [
+        "Frecuencia de crisis",
+        40,
+        []
+      ],
+      [
+        "Tratamiento actual",
+        35,
+        []
+      ],
+      [
+        "Hiperplasia gingival",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Seizure frequency",
+      "Current treatment",
+      "Gingival overgrowth"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Little et al. Dental Management of the Medically Compromised Patient. 9th ed.; 2018; Dongari-Bagtzoglou. J Periodontol. 2004;75:1424–1431.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-028",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "medio",
+    "q": "¿Qué efecto oral se asocia con fenitoína?",
+    "q_en": "Which oral effect is associated with phenytoin?",
+    "a": [
+      [
+        "Frecuencia de crisis",
+        40,
+        []
+      ],
+      [
+        "Tratamiento actual",
+        35,
+        []
+      ],
+      [
+        "Hiperplasia gingival",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Seizure frequency",
+      "Current treatment",
+      "Gingival overgrowth"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Little et al. Dental Management of the Medically Compromised Patient. 9th ed.; 2018; Dongari-Bagtzoglou. J Periodontol. 2004;75:1424–1431.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-029",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "medio",
+    "q": "¿Qué riesgo implica hipertiroidismo no controlado?",
+    "q_en": "What risk does uncontrolled hyperthyroidism involve?",
+    "a": [
+      [
+        "Taquicardia ante estrés",
+        40,
+        []
+      ],
+      [
+        "Descompensación cardiovascular",
+        35,
+        []
+      ],
+      [
+        "Glositis atrófica",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Stress-related tachycardia",
+      "Cardiovascular decompensation",
+      "Atrophic glossitis"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Little et al. Dental Management of the Medically Compromised Patient. 9th ed.; 2018; Greenberg et al. Burket's Oral Medicine. 13th ed.; 2021.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-030",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "medio",
+    "q": "¿Qué manifestación oral puede relacionarse con anemia ferropénica?",
+    "q_en": "Which oral manifestation may be related to iron-deficiency anemia?",
+    "a": [
+      [
+        "Taquicardia ante estrés",
+        40,
+        []
+      ],
+      [
+        "Descompensación cardiovascular",
+        35,
+        []
+      ],
+      [
+        "Glositis atrófica",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Stress-related tachycardia",
+      "Cardiovascular decompensation",
+      "Atrophic glossitis"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Little et al. Dental Management of the Medically Compromised Patient. 9th ed.; 2018; Greenberg et al. Burket's Oral Medicine. 13th ed.; 2021.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-031",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "medio",
+    "q": "¿Qué hallazgo oral puede alertar sobre leucemia?",
+    "q_en": "Which oral finding may raise concern for leukemia?",
+    "a": [
+      [
+        "Sangrado gingival y petequias",
+        40,
+        []
+      ],
+      [
+        "Aumento gingival inexplicado",
+        35,
+        []
+      ],
+      [
+        "Coordinar atención según recuentos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Gingival bleeding and petechiae",
+      "Unexplained gingival enlargement",
+      "Coordinate care according to blood counts"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Greenberg et al. Burket's Oral Medicine. 13th ed.; 2021; NCI Oral Complications of Cancer Therapies; 2024.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-032",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "medio",
+    "q": "¿Qué precaución requiere neutropenia durante quimioterapia?",
+    "q_en": "What precaution is needed with neutropenia during chemotherapy?",
+    "a": [
+      [
+        "Sangrado gingival y petequias",
+        40,
+        []
+      ],
+      [
+        "Aumento gingival inexplicado",
+        35,
+        []
+      ],
+      [
+        "Coordinar atención según recuentos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Gingival bleeding and petechiae",
+      "Unexplained gingival enlargement",
+      "Coordinate care according to blood counts"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Greenberg et al. Burket's Oral Medicine. 13th ed.; 2021; NCI Oral Complications of Cancer Therapies; 2024.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-033",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "medio",
+    "q": "¿Qué complicación oral es frecuente en radioterapia de cabeza y cuello?",
+    "q_en": "Which oral complication is common during head and neck radiotherapy?",
+    "a": [
+      [
+        "Mucositis oral",
+        40,
+        []
+      ],
+      [
+        "Inflamación mucosa",
+        35,
+        []
+      ],
+      [
+        "Hiposalivación persistente",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Oral mucositis",
+      "Mucosal inflammation",
+      "Persistent hyposalivation"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "NCI. Oral Complications of Cancer Therapies; 2024.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-034",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "medio",
+    "q": "¿Qué efecto tardío de radioterapia aumenta caries?",
+    "q_en": "Which late effect of radiotherapy increases caries?",
+    "a": [
+      [
+        "Mucositis oral",
+        40,
+        []
+      ],
+      [
+        "Inflamación mucosa",
+        35,
+        []
+      ],
+      [
+        "Hiposalivación persistente",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Oral mucositis",
+      "Mucosal inflammation",
+      "Persistent hyposalivation"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "NCI. Oral Complications of Cancer Therapies; 2024.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-035",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "medio",
+    "q": "¿Qué caracteriza la osteonecrosis maxilar por medicamentos?",
+    "q_en": "What characterizes medication-related osteonecrosis of the jaw?",
+    "a": [
+      [
+        "Hueso expuesto persistente bajo criterios definidos",
+        40,
+        []
+      ],
+      [
+        "Necrosis ósea asociada a fármacos",
+        35,
+        []
+      ],
+      [
+        "Coordinar con prescriptor",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Persistent exposed bone under defined criteria",
+      "Drug-associated bone necrosis",
+      "Coordinate with prescriber"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAOMS. Position Paper on MRONJ; 2022.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-036",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "medio",
+    "q": "¿Qué hacer antes de modificar un antiresortivo por extracción?",
+    "q_en": "What should be done before modifying antiresorptive therapy for extraction?",
+    "a": [
+      [
+        "Hueso expuesto persistente bajo criterios definidos",
+        40,
+        []
+      ],
+      [
+        "Necrosis ósea asociada a fármacos",
+        35,
+        []
+      ],
+      [
+        "Coordinar con prescriptor",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Persistent exposed bone under defined criteria",
+      "Drug-associated bone necrosis",
+      "Coordinate with prescriber"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAOMS. Position Paper on MRONJ; 2022.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-037",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "medio",
+    "q": "¿En quién puede indicarse profilaxis para endocarditis infecciosa?",
+    "q_en": "Who may require prophylaxis for infective endocarditis?",
+    "a": [
+      [
+        "Pacientes cardíacos de máximo riesgo",
+        40,
+        []
+      ],
+      [
+        "Condiciones cardíacas específicas",
+        35,
+        []
+      ],
+      [
+        "No; depende del diagnóstico",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Highest-risk cardiac patients",
+      "Specific cardiac conditions",
+      "No; it depends on diagnosis"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AHA. Prevention of Viridans Group Streptococcal Infective Endocarditis; 2021.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-038",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "medio",
+    "q": "¿Un soplo aislado indica profilaxis antibiótica?",
+    "q_en": "Does an isolated murmur indicate antibiotic prophylaxis?",
+    "a": [
+      [
+        "Pacientes cardíacos de máximo riesgo",
+        40,
+        []
+      ],
+      [
+        "Condiciones cardíacas específicas",
+        35,
+        []
+      ],
+      [
+        "No; depende del diagnóstico",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Highest-risk cardiac patients",
+      "Specific cardiac conditions",
+      "No; it depends on diagnosis"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AHA. Prevention of Viridans Group Streptococcal Infective Endocarditis; 2021.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-039",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué puede causar el reflujo gastroesofágico crónico?",
+    "q_en": "What can chronic gastroesophageal reflux cause?",
+    "a": [
+      [
+        "Erosión dental",
+        40,
+        []
+      ],
+      [
+        "Pérdida química de esmalte",
+        35,
+        []
+      ],
+      [
+        "Erosión palatina superior",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Dental erosion",
+      "Chemical enamel loss",
+      "Upper palatal erosion"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Bartlett et al. J Dent. 2001;29:423–430; Schlueter et al. Clin Oral Investig. 2012;16 Suppl 1:S1–S6.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-040",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué patrón puede asociarse a vómitos recurrentes?",
+    "q_en": "Which pattern may be associated with recurrent vomiting?",
+    "a": [
+      [
+        "Erosión dental",
+        40,
+        []
+      ],
+      [
+        "Pérdida química de esmalte",
+        35,
+        []
+      ],
+      [
+        "Erosión palatina superior",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Dental erosion",
+      "Chemical enamel loss",
+      "Upper palatal erosion"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Bartlett et al. J Dent. 2001;29:423–430; Schlueter et al. Clin Oral Investig. 2012;16 Suppl 1:S1–S6.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-041",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "dificil",
+    "q": "¿Debe retrasarse atención dental necesaria por embarazo?",
+    "q_en": "Should necessary dental care be delayed because of pregnancy?",
+    "a": [
+      [
+        "No; adaptar atención a condición obstétrica",
+        40,
+        []
+      ],
+      [
+        "Atención necesaria puede proporcionarse",
+        35,
+        []
+      ],
+      [
+        "Si son necesarias y se optimiza dosis",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "No; adapt care to obstetric status",
+      "Necessary care may be provided",
+      "If necessary with dose optimization"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ACOG Oral Health Care During Pregnancy; ADA Pregnancy and Dental Radiography; 2024.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-042",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "dificil",
+    "q": "¿Cuándo se justifican radiografías durante embarazo?",
+    "q_en": "When are radiographs justified during pregnancy?",
+    "a": [
+      [
+        "No; adaptar atención a condición obstétrica",
+        40,
+        []
+      ],
+      [
+        "Atención necesaria puede proporcionarse",
+        35,
+        []
+      ],
+      [
+        "Si son necesarias y se optimiza dosis",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "No; adapt care to obstetric status",
+      "Necessary care may be provided",
+      "If necessary with dose optimization"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ACOG Oral Health Care During Pregnancy; ADA Pregnancy and Dental Radiography; 2024.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-043",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué cambio gingival puede observarse durante embarazo?",
+    "q_en": "Which gingival change may occur during pregnancy?",
+    "a": [
+      [
+        "Respuesta inflamatoria aumentada ante biofilm",
+        40,
+        []
+      ],
+      [
+        "Gingivitis asociada al embarazo",
+        35,
+        []
+      ],
+      [
+        "Tratamiento antiresortivo y riesgo MRONJ",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Increased inflammatory response to biofilm",
+      "Pregnancy-associated gingivitis",
+      "Antiresorptive treatment and MRONJ risk"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Wu et al. Front Cell Infect Microbiol. 2015;5:97; AAOMS MRONJ; 2022.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-044",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué revisar en pacientes con osteoporosis?",
+    "q_en": "What should be reviewed in patients with osteoporosis?",
+    "a": [
+      [
+        "Respuesta inflamatoria aumentada ante biofilm",
+        40,
+        []
+      ],
+      [
+        "Gingivitis asociada al embarazo",
+        35,
+        []
+      ],
+      [
+        "Tratamiento antiresortivo y riesgo MRONJ",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Increased inflammatory response to biofilm",
+      "Pregnancy-associated gingivitis",
+      "Antiresorptive treatment and MRONJ risk"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Wu et al. Front Cell Infect Microbiol. 2015;5:97; AAOMS MRONJ; 2022.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-045",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué puede indicar una petequia oral?",
+    "q_en": "What may an oral petechia indicate?",
+    "a": [
+      [
+        "Alteración plaquetaria o vascular",
+        40,
+        []
+      ],
+      [
+        "Posible trastorno hemostático",
+        35,
+        []
+      ],
+      [
+        "Plan coordinado con hematología",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Platelet or vascular abnormality",
+      "Possible hemostatic disorder",
+      "Plan coordinated with hematology"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Greenberg et al. Burket's Oral Medicine. 13th ed.; 2021; WFH Guidelines for Hemophilia; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-046",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué considerar en trastornos hemorrágicos hereditarios?",
+    "q_en": "What should be considered in inherited bleeding disorders?",
+    "a": [
+      [
+        "Alteración plaquetaria o vascular",
+        40,
+        []
+      ],
+      [
+        "Posible trastorno hemostático",
+        35,
+        []
+      ],
+      [
+        "Plan coordinado con hematología",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Platelet or vascular abnormality",
+      "Possible hemostatic disorder",
+      "Plan coordinated with hematology"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Greenberg et al. Burket's Oral Medicine. 13th ed.; 2021; WFH Guidelines for Hemophilia; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-047",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué guía atención de pacientes con múltiples enfermedades sistémicas?",
+    "q_en": "What guides care for patients with multiple systemic diseases?",
+    "a": [
+      [
+        "Evaluación integral individualizada",
+        40,
+        []
+      ],
+      [
+        "Revisión de comorbilidades y fármacos",
+        35,
+        []
+      ],
+      [
+        "Diagnósticos, medicamentos y alergias",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Comprehensive individualized assessment",
+      "Review of comorbidities and medications",
+      "Diagnoses, medications, and allergies"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Little et al. Dental Management of the Medically Compromised Patient. 9th ed.; 2018.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-048",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué debe incluir la historia clínica médica odontológica?",
+    "q_en": "What should a dental medical history include?",
+    "a": [
+      [
+        "Evaluación integral individualizada",
+        40,
+        []
+      ],
+      [
+        "Revisión de comorbilidades y fármacos",
+        35,
+        []
+      ],
+      [
+        "Diagnósticos, medicamentos y alergias",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Comprehensive individualized assessment",
+      "Review of comorbidities and medications",
+      "Diagnoses, medications, and allergies"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Little et al. Dental Management of the Medically Compromised Patient. 9th ed.; 2018.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-049",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "dificil",
+    "q": "¿Por qué identificar interacciones farmacológicas antes de prescribir?",
+    "q_en": "Why identify drug interactions before prescribing?",
+    "a": [
+      [
+        "Prevenir toxicidad o pérdida de eficacia",
+        40,
+        []
+      ],
+      [
+        "Evitar interacciones relevantes",
+        35,
+        []
+      ],
+      [
+        "Defectos del esmalte y aftas recurrentes",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Prevent toxicity or loss of efficacy",
+      "Avoid relevant interactions",
+      "Enamel defects and recurrent aphthous ulcers"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "FDA Drug Interactions; 2023; Lahteenoja et al. Oral Surg Oral Med Oral Pathol Oral Radiol Endod. 2000;90:323–334.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ESOD-050",
+    "cat": "Enfermedades sistémicas y su relación con odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué manifestación oral puede relacionarse con enfermedad celíaca?",
+    "q_en": "Which oral manifestation may be related to celiac disease?",
+    "a": [
+      [
+        "Prevenir toxicidad o pérdida de eficacia",
+        40,
+        []
+      ],
+      [
+        "Evitar interacciones relevantes",
+        35,
+        []
+      ],
+      [
+        "Defectos del esmalte y aftas recurrentes",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Prevent toxicity or loss of efficacy",
+      "Avoid relevant interactions",
+      "Enamel defects and recurrent aphthous ulcers"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "FDA Drug Interactions; 2023; Lahteenoja et al. Oral Surg Oral Med Oral Pathol Oral Radiol Endod. 2000;90:323–334.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  }
+]
