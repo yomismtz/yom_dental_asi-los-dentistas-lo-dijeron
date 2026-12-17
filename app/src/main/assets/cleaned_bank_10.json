@@ -1,45 +1,5 @@
 [
   {
-    "id": "ORG37-001",
-    "category": "Infecciones odontogénicas",
-    "difficulty": "facil",
-    "question": "¿Cuáles son 3 elementos que caracterizan el origen de las infecciones odontogénicas?",
-    "answers": [
-      {
-        "text": "caries dental",
-        "points": 45
-      },
-      {
-        "text": "infección pulpar",
-        "points": 30
-      },
-      {
-        "text": "periodontitis",
-        "points": 25
-      }
-    ],
-    "source": "ADA antibiotic guideline; contemporary systematic reviews and clinical reviews of odontogenic infections (PMIDs 37926767, 39966906, 38968489, 40708609).",
-    "q": "¿Cuáles son 3 elementos que caracterizan el origen de las infecciones odontogénicas?",
-    "cat": "Infecciones odontogénicas",
-    "a": [
-      [
-        "caries dental",
-        45,
-        []
-      ],
-      [
-        "infección pulpar",
-        30,
-        []
-      ],
-      [
-        "periodontitis",
-        25,
-        []
-      ]
-    ]
-  },
-  {
     "id": "ORG37-002",
     "category": "Infecciones odontogénicas",
     "difficulty": "facil",
@@ -200,46 +160,6 @@
       [
         "anaerobios gramnegativos",
         10,
-        []
-      ]
-    ]
-  },
-  {
-    "id": "ORG37-006",
-    "category": "Infecciones odontogénicas",
-    "difficulty": "facil",
-    "question": "¿Qué 3 aspectos fundamentales deben considerarse en la microbiología de las infecciones odontogénicas?",
-    "answers": [
-      {
-        "text": "infección polimicrobiana",
-        "points": 45
-      },
-      {
-        "text": "bacterias aerobias",
-        "points": 30
-      },
-      {
-        "text": "bacterias anaerobias",
-        "points": 25
-      }
-    ],
-    "source": "ADA antibiotic guideline; contemporary systematic reviews and clinical reviews of odontogenic infections (PMIDs 37926767, 39966906, 38968489, 40708609).",
-    "q": "¿Qué 3 aspectos fundamentales deben considerarse en la microbiología de las infecciones odontogénicas?",
-    "cat": "Infecciones odontogénicas",
-    "a": [
-      [
-        "infección polimicrobiana",
-        45,
-        []
-      ],
-      [
-        "bacterias aerobias",
-        30,
-        []
-      ],
-      [
-        "bacterias anaerobias",
-        25,
         []
       ]
     ]
@@ -6184,46 +6104,6 @@
     ]
   },
   {
-    "id": "ORG38-046",
-    "category": "Urgencias médicas en odontología",
-    "difficulty": "medio",
-    "question": "¿Qué 3 aspectos fundamentales deben considerarse en la toxicidad sistémica por anestésicos locales?",
-    "answers": [
-      {
-        "text": "síntomas neurológicos iniciales",
-        "points": 45
-      },
-      {
-        "text": "parestesias periorales",
-        "points": 30
-      },
-      {
-        "text": "tinnitus",
-        "points": 25
-      }
-    ],
-    "source": "American Dental Association medical emergencies guidance; AHA/Red Cross first aid guidance; contemporary dental emergency reviews (PMIDs 36710159, 39540278, 41640727, 34479666).",
-    "q": "¿Qué 3 aspectos fundamentales deben considerarse en la toxicidad sistémica por anestésicos locales?",
-    "cat": "Urgencias médicas en odontología",
-    "a": [
-      [
-        "síntomas neurológicos iniciales",
-        45,
-        []
-      ],
-      [
-        "parestesias periorales",
-        30,
-        []
-      ],
-      [
-        "tinnitus",
-        25,
-        []
-      ]
-    ]
-  },
-  {
     "id": "ORG38-047",
     "category": "Urgencias médicas en odontología",
     "difficulty": "medio",
@@ -7339,46 +7219,6 @@
       [
         "reevaluación",
         8,
-        []
-      ]
-    ]
-  },
-  {
-    "id": "ORG38-066",
-    "category": "Urgencias médicas en odontología",
-    "difficulty": "dificil",
-    "question": "¿Qué 3 aspectos fundamentales deben considerarse en la obstrucción de la vía aérea por cuerpo extraño?",
-    "answers": [
-      {
-        "text": "tos efectiva",
-        "points": 45
-      },
-      {
-        "text": "tos inefectiva",
-        "points": 30
-      },
-      {
-        "text": "incapacidad para hablar",
-        "points": 25
-      }
-    ],
-    "source": "American Dental Association medical emergencies guidance; AHA/Red Cross first aid guidance; contemporary dental emergency reviews (PMIDs 36710159, 39540278, 41640727, 34479666).",
-    "q": "¿Qué 3 aspectos fundamentales deben considerarse en la obstrucción de la vía aérea por cuerpo extraño?",
-    "cat": "Urgencias médicas en odontología",
-    "a": [
-      [
-        "tos efectiva",
-        45,
-        []
-      ],
-      [
-        "tos inefectiva",
-        30,
-        []
-      ],
-      [
-        "incapacidad para hablar",
-        25,
         []
       ]
     ]
@@ -9369,46 +9209,6 @@
       [
         "registro clínico",
         8,
-        []
-      ]
-    ]
-  },
-  {
-    "id": "ORG39-001",
-    "category": "Traumatología dental",
-    "difficulty": "facil",
-    "question": "¿Cuáles son 3 elementos que caracterizan evaluación inicial del trauma?",
-    "answers": [
-      {
-        "text": "historia del accidente",
-        "points": 45
-      },
-      {
-        "text": "exploración extraoral",
-        "points": 30
-      },
-      {
-        "text": "exploración intraoral",
-        "points": 25
-      }
-    ],
-    "source": "IADT Guidelines for traumatic dental injuries: fractures/luxations, avulsion of permanent teeth and primary dentition (PMIDs 32475015, 32460393, 32458553); IADT/ASD prevention guidance (PMID 38363701).",
-    "q": "¿Cuáles son 3 elementos que caracterizan evaluación inicial del trauma?",
-    "cat": "Traumatología dental",
-    "a": [
-      [
-        "historia del accidente",
-        45,
-        []
-      ],
-      [
-        "exploración extraoral",
-        30,
-        []
-      ],
-      [
-        "exploración intraoral",
-        25,
         []
       ]
     ]
@@ -12966,64 +12766,6 @@
       [
         "seguimiento",
         15,
-        []
-      ]
-    ]
-  },
-  {
-    "id": "ORG39-093",
-    "category": "Traumatología dental",
-    "difficulty": "extremo",
-    "question": "¿Cuáles son 5 elementos que caracterizan prevención del trauma dental?",
-    "answers": [
-      {
-        "text": "protectores bucales",
-        "points": 30
-      },
-      {
-        "text": "seguridad deportiva",
-        "points": 25
-      },
-      {
-        "text": "prevención de caídas",
-        "points": 20
-      },
-      {
-        "text": "educación",
-        "points": 15
-      },
-      {
-        "text": "evaluación de factores de riesgo",
-        "points": 10
-      }
-    ],
-    "source": "IADT Guidelines for traumatic dental injuries: fractures/luxations, avulsion of permanent teeth and primary dentition (PMIDs 32475015, 32460393, 32458553); IADT/ASD prevention guidance (PMID 38363701).",
-    "q": "¿Cuáles son 5 elementos que caracterizan prevención del trauma dental?",
-    "cat": "Traumatología dental",
-    "a": [
-      [
-        "protectores bucales",
-        30,
-        []
-      ],
-      [
-        "seguridad deportiva",
-        25,
-        []
-      ],
-      [
-        "prevención de caídas",
-        20,
-        []
-      ],
-      [
-        "educación",
-        15,
-        []
-      ],
-      [
-        "evaluación de factores de riesgo",
-        10,
         []
       ]
     ]

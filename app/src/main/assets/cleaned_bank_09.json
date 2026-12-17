@@ -4725,55 +4725,6 @@
     ]
   },
   {
-    "id": "ORG34-057",
-    "category": "Odontología estética",
-    "difficulty": "dificil",
-    "question": "¿Cuáles son 4 elementos que caracterizan la restauración estética directa anterior?",
-    "answers": [
-      {
-        "text": "selección de color",
-        "points": 35
-      },
-      {
-        "text": "aislamiento",
-        "points": 30
-      },
-      {
-        "text": "estratificación",
-        "points": 20
-      },
-      {
-        "text": "anatomía",
-        "points": 15
-      }
-    ],
-    "source": "Literatura contemporánea de odontología estética, restauradora adhesiva y prostodoncia estética; evidencia sobre blanqueamiento, color y carillas (PMIDs 17877628, 15000900, 38604905, 39523553, 42607000).",
-    "q": "¿Cuáles son 4 elementos que caracterizan la restauración estética directa anterior?",
-    "cat": "Odontología estética",
-    "a": [
-      [
-        "selección de color",
-        35,
-        []
-      ],
-      [
-        "aislamiento",
-        30,
-        []
-      ],
-      [
-        "estratificación",
-        20,
-        []
-      ],
-      [
-        "anatomía",
-        15,
-        []
-      ]
-    ]
-  },
-  {
     "id": "ORG34-058",
     "category": "Odontología estética",
     "difficulty": "dificil",
@@ -5260,46 +5211,6 @@
       [
         "expectativas realistas",
         8,
-        []
-      ]
-    ]
-  },
-  {
-    "id": "ORG34-066",
-    "category": "Odontología estética",
-    "difficulty": "dificil",
-    "question": "¿Qué 3 aspectos fundamentales deben considerarse en las carillas de mínima preparación?",
-    "answers": [
-      {
-        "text": "conservación de esmalte",
-        "points": 45
-      },
-      {
-        "text": "indicación según espacio y posición dental",
-        "points": 30
-      },
-      {
-        "text": "evaluación del perfil de emergencia",
-        "points": 25
-      }
-    ],
-    "source": "Literatura contemporánea de odontología estética, restauradora adhesiva y prostodoncia estética; evidencia sobre blanqueamiento, color y carillas (PMIDs 17877628, 15000900, 38604905, 39523553, 42607000).",
-    "q": "¿Qué 3 aspectos fundamentales deben considerarse en las carillas de mínima preparación?",
-    "cat": "Odontología estética",
-    "a": [
-      [
-        "conservación de esmalte",
-        45,
-        []
-      ],
-      [
-        "indicación según espacio y posición dental",
-        30,
-        []
-      ],
-      [
-        "evaluación del perfil de emergencia",
-        25,
         []
       ]
     ]
@@ -6425,46 +6336,6 @@
     ]
   },
   {
-    "id": "ORG34-086",
-    "category": "Odontología estética",
-    "difficulty": "extremo",
-    "question": "¿Qué 3 aspectos fundamentales deben considerarse en la asimetría del margen gingival?",
-    "answers": [
-      {
-        "text": "evaluación periodontal",
-        "points": 45
-      },
-      {
-        "text": "posición del cenit",
-        "points": 30
-      },
-      {
-        "text": "longitud clínica de corona",
-        "points": 25
-      }
-    ],
-    "source": "Literatura contemporánea de odontología estética, restauradora adhesiva y prostodoncia estética; evidencia sobre blanqueamiento, color y carillas (PMIDs 17877628, 15000900, 38604905, 39523553, 42607000).",
-    "q": "¿Qué 3 aspectos fundamentales deben considerarse en la asimetría del margen gingival?",
-    "cat": "Odontología estética",
-    "a": [
-      [
-        "evaluación periodontal",
-        45,
-        []
-      ],
-      [
-        "posición del cenit",
-        30,
-        []
-      ],
-      [
-        "longitud clínica de corona",
-        25,
-        []
-      ]
-    ]
-  },
-  {
     "id": "ORG34-087",
     "category": "Odontología estética",
     "difficulty": "extremo",
@@ -6566,73 +6437,6 @@
       ],
       [
         "diagnóstico etiológico",
-        10,
-        []
-      ]
-    ]
-  },
-  {
-    "id": "ORG34-089",
-    "category": "Odontología estética",
-    "difficulty": "extremo",
-    "question": "¿Cuáles son 6 elementos que caracterizan los diastemas y el cierre estético?",
-    "answers": [
-      {
-        "text": "etiología del espacio",
-        "points": 25
-      },
-      {
-        "text": "frenillo cuando sea relevante",
-        "points": 20
-      },
-      {
-        "text": "proporciones dentales",
-        "points": 18
-      },
-      {
-        "text": "ortodoncia cuando esté indicada",
-        "points": 15
-      },
-      {
-        "text": "restauración adhesiva",
-        "points": 12
-      },
-      {
-        "text": "carillas en casos seleccionados",
-        "points": 10
-      }
-    ],
-    "source": "Literatura contemporánea de odontología estética, restauradora adhesiva y prostodoncia estética; evidencia sobre blanqueamiento, color y carillas (PMIDs 17877628, 15000900, 38604905, 39523553, 42607000).",
-    "q": "¿Cuáles son 6 elementos que caracterizan los diastemas y el cierre estético?",
-    "cat": "Odontología estética",
-    "a": [
-      [
-        "etiología del espacio",
-        25,
-        []
-      ],
-      [
-        "frenillo cuando sea relevante",
-        20,
-        []
-      ],
-      [
-        "proporciones dentales",
-        18,
-        []
-      ],
-      [
-        "ortodoncia cuando esté indicada",
-        15,
-        []
-      ],
-      [
-        "restauración adhesiva",
-        12,
-        []
-      ],
-      [
-        "carillas en casos seleccionados",
         10,
         []
       ]
@@ -9365,55 +9169,6 @@
     ]
   },
   {
-    "id": "ORG35-037",
-    "category": "Salud pública y odontología comunitaria",
-    "difficulty": "medio",
-    "question": "¿Cuáles son 4 elementos que caracterizan los determinantes sociales de la salud oral?",
-    "answers": [
-      {
-        "text": "ingreso",
-        "points": 35
-      },
-      {
-        "text": "educación",
-        "points": 30
-      },
-      {
-        "text": "condiciones de vivienda",
-        "points": 20
-      },
-      {
-        "text": "acceso a servicios",
-        "points": 15
-      }
-    ],
-    "source": "OMS Oral Health Surveys: Basic Methods, 5th ed.; WHO Global Oral Health Action Plan 2023-2030; CDC oral health surveillance and community water fluoridation resources.",
-    "q": "¿Cuáles son 4 elementos que caracterizan los determinantes sociales de la salud oral?",
-    "cat": "Salud pública y odontología comunitaria",
-    "a": [
-      [
-        "ingreso",
-        35,
-        []
-      ],
-      [
-        "educación",
-        30,
-        []
-      ],
-      [
-        "condiciones de vivienda",
-        20,
-        []
-      ],
-      [
-        "acceso a servicios",
-        15,
-        []
-      ]
-    ]
-  },
-  {
     "id": "ORG35-038",
     "category": "Salud pública y odontología comunitaria",
     "difficulty": "medio",
@@ -10284,64 +10039,6 @@
     ]
   },
   {
-    "id": "ORG35-053",
-    "category": "Salud pública y odontología comunitaria",
-    "difficulty": "dificil",
-    "question": "¿Cuáles son 5 elementos que caracterizan los programas escolares de salud oral?",
-    "answers": [
-      {
-        "text": "población infantil",
-        "points": 30
-      },
-      {
-        "text": "educación sanitaria",
-        "points": 25
-      },
-      {
-        "text": "detección",
-        "points": 20
-      },
-      {
-        "text": "prevención",
-        "points": 15
-      },
-      {
-        "text": "referencia de casos",
-        "points": 10
-      }
-    ],
-    "source": "OMS Oral Health Surveys: Basic Methods, 5th ed.; WHO Global Oral Health Action Plan 2023-2030; CDC oral health surveillance and community water fluoridation resources.",
-    "q": "¿Cuáles son 5 elementos que caracterizan los programas escolares de salud oral?",
-    "cat": "Salud pública y odontología comunitaria",
-    "a": [
-      [
-        "población infantil",
-        30,
-        []
-      ],
-      [
-        "educación sanitaria",
-        25,
-        []
-      ],
-      [
-        "detección",
-        20,
-        []
-      ],
-      [
-        "prevención",
-        15,
-        []
-      ],
-      [
-        "referencia de casos",
-        10,
-        []
-      ]
-    ]
-  },
-  {
     "id": "ORG35-054",
     "category": "Salud pública y odontología comunitaria",
     "difficulty": "dificil",
@@ -10520,55 +10217,6 @@
       [
         "detección",
         25,
-        []
-      ]
-    ]
-  },
-  {
-    "id": "ORG35-057",
-    "category": "Salud pública y odontología comunitaria",
-    "difficulty": "dificil",
-    "question": "¿Cuáles son 4 elementos que caracterizan la fluoruración comunitaria del agua?",
-    "answers": [
-      {
-        "text": "intervención poblacional",
-        "points": 35
-      },
-      {
-        "text": "exposición al fluoruro",
-        "points": 30
-      },
-      {
-        "text": "vigilancia de concentración",
-        "points": 20
-      },
-      {
-        "text": "prevención de caries",
-        "points": 15
-      }
-    ],
-    "source": "OMS Oral Health Surveys: Basic Methods, 5th ed.; WHO Global Oral Health Action Plan 2023-2030; CDC oral health surveillance and community water fluoridation resources.",
-    "q": "¿Cuáles son 4 elementos que caracterizan la fluoruración comunitaria del agua?",
-    "cat": "Salud pública y odontología comunitaria",
-    "a": [
-      [
-        "intervención poblacional",
-        35,
-        []
-      ],
-      [
-        "exposición al fluoruro",
-        30,
-        []
-      ],
-      [
-        "vigilancia de concentración",
-        20,
-        []
-      ],
-      [
-        "prevención de caries",
-        15,
         []
       ]
     ]
@@ -11060,46 +10708,6 @@
       [
         "análisis de resultados",
         8,
-        []
-      ]
-    ]
-  },
-  {
-    "id": "ORG35-066",
-    "category": "Salud pública y odontología comunitaria",
-    "difficulty": "dificil",
-    "question": "¿Qué 3 aspectos fundamentales deben considerarse en las encuestas de salud oral?",
-    "answers": [
-      {
-        "text": "población definida",
-        "points": 45
-      },
-      {
-        "text": "muestra",
-        "points": 30
-      },
-      {
-        "text": "examen clínico",
-        "points": 25
-      }
-    ],
-    "source": "OMS Oral Health Surveys: Basic Methods, 5th ed.; WHO Global Oral Health Action Plan 2023-2030; CDC oral health surveillance and community water fluoridation resources.",
-    "q": "¿Qué 3 aspectos fundamentales deben considerarse en las encuestas de salud oral?",
-    "cat": "Salud pública y odontología comunitaria",
-    "a": [
-      [
-        "población definida",
-        45,
-        []
-      ],
-      [
-        "muestra",
-        30,
-        []
-      ],
-      [
-        "examen clínico",
-        25,
         []
       ]
     ]
@@ -12372,73 +11980,6 @@
     ]
   },
   {
-    "id": "ORG35-089",
-    "category": "Salud pública y odontología comunitaria",
-    "difficulty": "extremo",
-    "question": "¿Cuáles son 6 elementos que caracterizan los recursos y la economía sanitaria?",
-    "answers": [
-      {
-        "text": "costos",
-        "points": 25
-      },
-      {
-        "text": "recursos disponibles",
-        "points": 20
-      },
-      {
-        "text": "costo-efectividad",
-        "points": 18
-      },
-      {
-        "text": "prioridades",
-        "points": 15
-      },
-      {
-        "text": "cobertura",
-        "points": 12
-      },
-      {
-        "text": "sostenibilidad",
-        "points": 10
-      }
-    ],
-    "source": "OMS Oral Health Surveys: Basic Methods, 5th ed.; WHO Global Oral Health Action Plan 2023-2030; CDC oral health surveillance and community water fluoridation resources.",
-    "q": "¿Cuáles son 6 elementos que caracterizan los recursos y la economía sanitaria?",
-    "cat": "Salud pública y odontología comunitaria",
-    "a": [
-      [
-        "costos",
-        25,
-        []
-      ],
-      [
-        "recursos disponibles",
-        20,
-        []
-      ],
-      [
-        "costo-efectividad",
-        18,
-        []
-      ],
-      [
-        "prioridades",
-        15,
-        []
-      ],
-      [
-        "cobertura",
-        12,
-        []
-      ],
-      [
-        "sostenibilidad",
-        10,
-        []
-      ]
-    ]
-  },
-  {
     "id": "ORG35-090",
     "category": "Salud pública y odontología comunitaria",
     "difficulty": "extremo",
@@ -12599,64 +12140,6 @@
       [
         "prioridades",
         15,
-        []
-      ]
-    ]
-  },
-  {
-    "id": "ORG35-093",
-    "category": "Salud pública y odontología comunitaria",
-    "difficulty": "extremo",
-    "question": "¿Cuáles son 5 elementos que caracterizan la calidad de los servicios odontológicos?",
-    "answers": [
-      {
-        "text": "seguridad",
-        "points": 30
-      },
-      {
-        "text": "efectividad",
-        "points": 25
-      },
-      {
-        "text": "oportunidad",
-        "points": 20
-      },
-      {
-        "text": "atención centrada en personas",
-        "points": 15
-      },
-      {
-        "text": "equidad",
-        "points": 10
-      }
-    ],
-    "source": "OMS Oral Health Surveys: Basic Methods, 5th ed.; WHO Global Oral Health Action Plan 2023-2030; CDC oral health surveillance and community water fluoridation resources.",
-    "q": "¿Cuáles son 5 elementos que caracterizan la calidad de los servicios odontológicos?",
-    "cat": "Salud pública y odontología comunitaria",
-    "a": [
-      [
-        "seguridad",
-        30,
-        []
-      ],
-      [
-        "efectividad",
-        25,
-        []
-      ],
-      [
-        "oportunidad",
-        20,
-        []
-      ],
-      [
-        "atención centrada en personas",
-        15,
-        []
-      ],
-      [
-        "equidad",
-        10,
         []
       ]
     ]
