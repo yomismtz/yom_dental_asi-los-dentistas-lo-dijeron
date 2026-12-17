@@ -36,7 +36,8 @@ const BANK_FILES = [
   'category_18_oclusion.json',
   'category_19_odontopediatria.json',
   'category_20_operatoria_dental.json',
-  'category_21_ortodoncia_correctiva.json'
+  'category_21_ortodoncia_correctiva.json',
+  'category_23_ortodoncia_preventiva.json'
 ];
 
 let questionPool = [];
