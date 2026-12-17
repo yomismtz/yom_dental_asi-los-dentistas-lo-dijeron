@@ -30,7 +30,7 @@ const BANK_FILES = [
   'category_24_patologia_oral.json',
   'category_25_periodoncia.json',
   'category_26_protesis_dental.json',
-  'category_27_urgencias_odontologicas.json',,
+  'category_27_urgencias_odontologicas.json',
   'cleaned_bank_01.json',
   'cleaned_bank_02.json',
   'cleaned_bank_03.json',
@@ -43,7 +43,7 @@ const BANK_FILES = [
   'cleaned_bank_10.json',
   'cleaned_bank_11.json',
   'cleaned_bank_12.json'
-]
+];
 
 let questionPool = [];
 let questions = [];
