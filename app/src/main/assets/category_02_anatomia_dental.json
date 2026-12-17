@@ -612,9 +612,7 @@
       [
         "Incisivos permanentes",
         25,
-        [
-          "diente de leche"
-        ]
+        []
       ],
       [
         "Caninos permanentes",
@@ -641,10 +639,7 @@
       "Second premolars"
     ],
     "a_aliases_en": [
-      [
-        "baby tooth",
-        "milk tooth"
-      ],
+      [],
       [],
       [],
       []
@@ -661,9 +656,7 @@
       [
         "No reemplazan dientes temporales",
         25,
-        [
-          "molar de los seis años"
-        ]
+        []
       ],
       [
         "Erupcionan distalmente a los molares temporales",
@@ -673,7 +666,9 @@
       [
         "El primer molar permanente suele erupcionar alrededor de los seis años",
         25,
-        []
+        [
+          "molar de los seis años"
+        ]
       ],
       [
         "Se desarrollan como dientes permanentes adicionales",
@@ -690,11 +685,11 @@
       "They develop as additional permanent teeth"
     ],
     "a_aliases_en": [
+      [],
+      [],
       [
         "six-year molar"
       ],
-      [],
-      [],
       []
     ],
     "translation_status": "complete",
