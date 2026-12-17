@@ -1,7 +1,7 @@
 'use strict';
 
 // Narrador y efectos globales · v2.6
-const NARRATOR_VERSION = '2.6-narrator-beta';
+const NARRATOR_VERSION = '2.6.1-single-round-reader';
 const NARRATOR_SETTINGS_KEY = 'dentistas-narrator-settings-v1';
 let narratorEnabled = true;
 let narratorCurrentId = '';
@@ -242,8 +242,11 @@ startTimer=function(){
   return narratorOriginalStartTimer.apply(this,arguments);
 };
 
-// Read each new round aloud in the selected language before the response timer begins.
-if(typeof showRound==='function'){
+// Read each new round aloud only when no dedicated faceoff flow owns the
+// question presentation. careo.js already calls narratorReadQuestion() and
+// advances to the buzzers from its completion callback. Wrapping showRound
+// here as well caused two overlapping readings and competing round callbacks.
+if(typeof showRound==='function' && typeof careoQuestionScreen!=='function'){
   const narratorOriginalShowRound=showRound;
   showRound=function(...args){
     narratorRoundPending=true;
