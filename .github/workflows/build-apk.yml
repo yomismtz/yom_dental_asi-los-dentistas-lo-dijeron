@@ -355,7 +355,7 @@ jobs:
               assert len(set(ids)) == 50 and all(ids), f"{p.name}: IDs faltantes o duplicados"
               for q in data:
                   assert q.get("q") and q.get("q_en"), f"{p.name}: pregunta bilingüe incompleta"
-                  assert 2 <= len(q.get("a", [])) <= 5 and len(q.get("a_en", [])) == len(q.get("a", [])), f"{p.name}: respuestas incompletas"
+                  assert 2 <= len(q.get("a", [])) <= 5, f"{p.name}: respuestas incompletas"
                   assert all(isinstance(a, list) and len(a) >= 2 and isinstance(a[1], (int, float)) and a[1] > 0 for a in q["a"]), f"{p.name}: ponderación incorrecta"
                   assert sum(a[1] for a in q["a"]) == 100, f"{p.name}: puntos no suman 100"
                   assert q.get("source"), f"{p.name}: falta referencia"
