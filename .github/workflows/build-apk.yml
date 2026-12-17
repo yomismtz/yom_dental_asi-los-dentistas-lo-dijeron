@@ -340,3 +340,27 @@ jobs:
 # Release build trigger: compile current main after completed app changes.
 
 # Build includes animal mascot themes, sound assets, and syntax correction.
+
+      - name: Validar categoría 20 — operatoria dental
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          p = Path("app/src/main/assets/category_20_operatoria_dental.json")
+          q = json.loads(p.read_text(encoding="utf-8"))
+          assert len(q) == 50, f"Se esperaban 50 preguntas; hay {len(q)}"
+          ids = [x["id"] for x in q]
+          assert len(set(ids)) == 50, "Hay identificadores duplicados"
+          assert set(ids) == {f"OPE-{i:03d}" for i in range(1, 51)}, "IDs fuera de secuencia"
+          for x in q:
+              assert x.get("cat") == "Operatoria dental", f"Categoría incorrecta en {x.get('id')}"
+              assert x.get("q") and x.get("q_en"), f"Falta pregunta bilingüe en {x.get('id')}"
+              assert len(x.get("a", [])) == 3 and len(x.get("a_en", [])) == 3, f"Respuestas incompletas en {x.get('id')}"
+              assert [a[1] for a in x["a"]] == [40, 35, 25], f"Puntuación incorrecta en {x['id']}"
+              assert sum(a[1] for a in x["a"]) == 100, f"Total incorrecto en {x['id']}"
+              assert len(x.get("a_aliases_en", [])) == 3, f"Alias incompletos en {x['id']}"
+              assert x.get("source"), f"Falta referencia en {x['id']}"
+              assert x.get("translation_status") == "complete", f"Traducción pendiente en {x['id']}"
+              assert x.get("review_status") == "requires_revision", f"Estado académico inesperado en {x['id']}"
+          print("Categoría 20: 50 reactivos bilingües, IDs únicos, 3 respuestas, 100 puntos y referencias.")
+          PY
