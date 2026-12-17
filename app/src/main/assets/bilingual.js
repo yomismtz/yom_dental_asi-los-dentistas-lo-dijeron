@@ -181,11 +181,12 @@
     get language(){return language;},isEnglish,voiceLocale,question,answer,translateQuestion,
     preparePool,setLanguage,toggle,apply,escapeHtml
   };
-  document.addEventListener('DOMContentLoaded',function(){
-    ['#languageToggle','#languageToggleHome'].forEach(selector=>{
-      const el=document.querySelector(selector);if(el)el.addEventListener('click',toggle);
-    });
-    apply();
+  // El script se carga al final del documento: DOMContentLoaded ya pudo ocurrir.
+  // Enlazar ahora evita que los controles queden sin respuesta en Android WebView.
+  ['#languageToggle','#languageToggleHome'].forEach(selector=>{
+    const el=document.querySelector(selector);
+    if(el&&!el.dataset.languageBound){el.addEventListener('click',toggle);el.dataset.languageBound='1';}
   });
+  apply();
   document.addEventListener('dentistas-language-change',apply);
 })();
