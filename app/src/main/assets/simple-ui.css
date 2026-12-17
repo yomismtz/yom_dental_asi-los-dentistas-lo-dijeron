@@ -546,3 +546,20 @@ button:focus-visible{outline:3px solid #d58ab5;outline-offset:2px}
 @media(max-width:760px){
   #home .homeActions{grid-template-columns:1fr!important;max-width:520px!important}
 }
+
+
+/* El botón de idioma es hermano de .homeActions, no hijo: ya no puede
+   quedar posicionado encima del botón de ayuda. */
+#home.home{position:relative!important}
+#home #languageToggleHome{
+  position:absolute!important;
+  top:clamp(14px,2.5vh,26px)!important;
+  right:clamp(16px,3vw,42px)!important;
+  left:auto!important;
+  bottom:auto!important;
+  width:auto!important;
+  min-width:64px!important;
+  min-height:44px!important;
+  z-index:30!important;
+}
+#home .homeActions{position:relative!important;z-index:10!important}
