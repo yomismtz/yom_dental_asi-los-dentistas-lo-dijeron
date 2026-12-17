@@ -3,6 +3,23 @@
   'use strict';
   const STORAGE_KEY='dentistas-language';
   let language='es';
+  // Cache de traducciones fuera del objeto de pregunta: algunos bancos exponen q_en
+  // mediante un getter de solo lectura y no deben mutarse durante la partida.
+  const translationCache = new WeakMap();
+  function safeWrite(target,key,value){
+    try{
+      let owner=target, descriptor;
+      while(owner&&!descriptor){descriptor=Object.getOwnPropertyDescriptor(owner,key);owner=Object.getPrototypeOf(owner);}
+      if(descriptor&&!Object.prototype.hasOwnProperty.call(descriptor,'value')&&typeof descriptor.set!=='function')return false;
+      target[key]=value;
+      return true;
+    }catch(_){return false;}
+  }
+  function cachedValue(q,key){
+    const cached=q&&typeof q==='object'?translationCache.get(q):null;
+    if(cached&&cached[key]!==undefined)return cached[key];
+    try{return q&&q[key];}catch(_){return undefined;}
+  }
   try {
     const saved=localStorage.getItem(STORAGE_KEY);
     if(saved==='en'||saved==='es') language=saved;
@@ -67,26 +84,33 @@
       }
     }
     if(translatedQuestion&&translatedAnswers.length===q.a.length&&translatedAnswers.every(Boolean)){
-      q.q_en=translatedQuestion;
-      q.a_en=translatedAnswers;
-      q.a_aliases_en=q.a.map(answer=>{
+      const aliasesEn=q.a.map(answer=>{
         const aliases=Array.isArray(answer&&answer[2])?answer[2]:[];
         const translator=category>=1&&category<=6?null:(translatorFor(category)||supplementalTranslator(q));
         if(category>=1&&category<=6)return [];
         return aliases.map(alias=>postprocess(translator&&translator.translate?translator.translate(String(alias)):alias)).filter(Boolean);
       });
-      q.translation_status='complete';
+      const cached={q_en:translatedQuestion,a_en:translatedAnswers,a_aliases_en:aliasesEn,translation_status:'complete'};
+      translationCache.set(q,cached);
+      safeWrite(q,'q_en',translatedQuestion);
+      safeWrite(q,'a_en',translatedAnswers);
+      safeWrite(q,'a_aliases_en',aliasesEn);
+      safeWrite(q,'translation_status','complete');
     } else {
-      q.translation_status='missing';
-      q.q_en=q.q_en||'';
-      q.a_en=Array.isArray(q.a_en)?q.a_en:[];
-      q.a_aliases_en=Array.isArray(q.a_aliases_en)?q.a_aliases_en:[];
+      const existingQuestion=cachedValue(q,'q_en')||'';
+      const existingAnswers=Array.isArray(cachedValue(q,'a_en'))?cachedValue(q,'a_en'):[];
+      const existingAliases=Array.isArray(cachedValue(q,'a_aliases_en'))?cachedValue(q,'a_aliases_en'):[];
+      translationCache.set(q,{q_en:existingQuestion,a_en:existingAnswers,a_aliases_en:existingAliases,translation_status:'missing'});
+      safeWrite(q,'translation_status','missing');
+      safeWrite(q,'q_en',existingQuestion);
+      safeWrite(q,'a_en',existingAnswers);
+      safeWrite(q,'a_aliases_en',existingAliases);
     }
     return q;
   }
   function isEnglish(){return language==='en';}
-  function question(q){translateQuestion(q);return isEnglish()?(q.q_en||q.q):q.q;}
-  function answer(q,index){translateQuestion(q);const item=q.a[index];return isEnglish()?(q.a_en[index]||item[0]):item[0];}
+  function question(q){translateQuestion(q);return isEnglish()?(cachedValue(q,'q_en')||q.q):q.q;}
+  function answer(q,index){translateQuestion(q);const item=q.a[index];const translated=cachedValue(q,'a_en');return isEnglish()?((Array.isArray(translated)&&translated[index])||item[0]):item[0];}
   function voiceLocale(){return isEnglish()?'en-US':'es-MX';}
   function escapeHtml(value){
     return String(value==null?'':value).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
