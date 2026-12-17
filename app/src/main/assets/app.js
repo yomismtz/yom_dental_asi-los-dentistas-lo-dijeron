@@ -22,7 +22,8 @@ const BANK_FILES = [
   'category_04_aparatos_dentomaxilares.json',
   'category_05_cariologia.json',
   'category_06_cirugia_oral.json',
-  'category_07_datos_curiosos_odontologia.json'
+  'category_07_datos_curiosos_odontologia.json',
+  'category_08_desarrollo_craneofacial_oclusion_embrionaria.json'
 ];
 
 let questionPool = [];
