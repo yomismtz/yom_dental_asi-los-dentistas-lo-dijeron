@@ -30,7 +30,7 @@ expected=["start","cpuStartHome","studyStart","settingsHome"]
 assert p.buttons==expected,f"Home buttons incorrect: {p.buttons}"
 assert all(p.ids.get(x)==1 for x in ["home","languageToggleHome","start","cpuStartHome","studyStart","settingsHome","study","game","modal"])
 duplicates={k:v for k,v in p.ids.items() if v>1};assert not duplicates,f"Duplicate IDs: {duplicates}"
-for action in ["run('start'","run('cpuStartHome'","run('studyStart'","run('settingsHome'"):assert action in BOOT,f"Missing handler {action}"
+for action in ["run('start'", "run('cpuStartHome'", "run('studyStart'", "run('settingsHome'")]: assert action in BOOT, f"Missing handler {action}"
 assert "await action();" in BOOT and "reportError(id,err)" in BOOT
 assert "async function cpuSetup()" in CPU and "window.DentistasCPU={open:cpuSetup};" in CPU
 assert "window.DentistasSettings={open,apply" in SETTINGS
@@ -39,7 +39,7 @@ assert "async function openStudy()" in STUDY and "await window.DentistasQuestion
 assert "window.DentistasStudy={open:openStudy,close:closeStudy,render};" in STUDY
 assert "window.DentistasQuestionsReady = questionPoolPromise;" in APP and "async function startNewGame()" in APP
 assert "window.DentistasBilingual={" in BILINGUAL
-scripts=re.findall(r"<script[^>]+src=['\"]([^'\"]+\\.js)['\"]",HTML)
+scripts=re.findall(r"<script[^>]+src=['\"]([^'\"]+\.js)['\"]",HTML)
 for required in ["app.js","study-mode.js","characters.js","bilingual.js","cpu-opponent.js","settings.js","home-bootstrap.js"]:assert required in scripts,f"Missing script {required}"
 assert scripts[-1]=="home-bootstrap.js"
 assert "#home .homeActions" in CSS and "grid-template-columns:repeat(2" in CSS
