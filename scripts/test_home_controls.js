@@ -38,6 +38,6 @@ function element(id) {
     assert.equal(calls.at(-1),expected,`Button ${id} did not invoke its real action`);
     assert.equal(buttons[id].attributes['aria-busy'],undefined);
   }
-  assert.equal(window.DentistasHomeControls.lastAction,'language');
+  assert.equal(window.DentistasHomeControls.lastAction,'languageToggleHome');
   console.log('PASS: all four home controls invoke their actual actions; async action completes; busy state clears.');
 })().catch(error=>{console.error(error);process.exitCode=1;});
