@@ -349,14 +349,17 @@ showRound=function(reset=true){
 };
 
 const spOrigStartNew=startNewGame;
-startNewGame=function(){
+startNewGame=async function(){
+  // La selección de especialidad puede ejecutarse mientras el banco termina de hidratarse.
+  // Esperar aquí evita interpretar una carga pendiente como una especialidad sin preguntas.
+  if(!questionPoolReady&&questionPoolPromise) await questionPoolPromise;
   const pool=spFilteredBank(specialtySelected);
   if(pool.length<GAME_SIZE){
     openModal(`<h2>BANCO EN CONSTRUCCIÓN</h2><p><b>${spSpecialtyName()}</b> tiene ${pool.length} preguntas verificadas disponibles con este filtro.</p><p>Se necesitan al menos <b>8</b> para jugar y la meta es <b>100</b>.</p><button id="backSpecialties" class="setupStart">ELEGIR OTRA ESPECIALIDAD</button>`);
     $('#backSpecialties').onclick=spShowSpecialties;
     return;
   }
-  spOrigStartNew();
+  await spOrigStartNew();
 };
 
 function spResetHistory(id=specialtySelected){
