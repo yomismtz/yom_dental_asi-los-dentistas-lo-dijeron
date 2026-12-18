@@ -170,7 +170,9 @@ if(cpuNormalStart){
   cpuNormalStart.onclick=()=>{cpuDeactivate();if(typeof spShowTeamSetup==='function')spShowTeamSetup();else if(typeof oldNormal==='function')oldNormal();};
 }
 
-function cpuSetup(){
+async function cpuSetup(){
+  if(window.DentistasQuestionsReady) await window.DentistasQuestionsReady;
+  if(window.DentistasQuestionsError) throw new Error(window.DentistasQuestionsError);
   cpuDeactivate();
   if(typeof teamCharacters!=='undefined'){
     if(teamCharacters[0]===7)teamCharacters[1]=6;else teamCharacters[1]=7;
@@ -361,3 +363,5 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden)cpuClear();
     const quick=$('#quickStreakBtn');h.insertBefore(b,quick||$('#help'));
   }
 })();
+
+window.DentistasCPU={open:cpuSetup};
