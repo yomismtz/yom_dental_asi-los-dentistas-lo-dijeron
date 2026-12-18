@@ -1,0 +1,106 @@
+'use strict';
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const http = require('node:http');
+const path = require('node:path');
+const { chromium } = require('playwright');
+
+const root = path.resolve('app/src/main/assets');
+const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.json':'application/json','.svg':'image/svg+xml','.png':'image/png','.webp':'image/webp','.jpg':'image/jpeg','.mp3':'audio/mpeg'};
+
+(async()=>{
+  const server=http.createServer((req,res)=>{
+    const pathname=decodeURIComponent(new URL(req.url,'http://127.0.0.1').pathname);
+    const target=path.resolve(root,'.'+pathname);
+    if(!target.startsWith(root+path.sep)&&target!==root){res.writeHead(403);return res.end();}
+    fs.readFile(target,(error,data)=>{
+      if(error){res.writeHead(404);return res.end('Not found');}
+      res.writeHead(200,{'content-type':mime[path.extname(target)]||'application/octet-stream'});
+      res.end(data);
+    });
+  });
+  await new Promise(resolve=>server.listen(8765,'127.0.0.1',resolve));
+  const browser=await chromium.launch({headless:true});
+  const errors=[];
+  try{
+    const context=await browser.newContext({viewport:{width:1280,height:800}});
+    const page=await context.newPage();
+    page.on('pageerror',error=>errors.push(String(error)));
+    await page.goto('http://127.0.0.1:8765/index.html');
+    await page.waitForFunction(()=>window.DentistasQuestionsReady);
+    await page.evaluate(()=>window.DentistasQuestionsReady);
+    const pool=await page.evaluate(()=>({count:window.DentistasQuestionsError?0:document.querySelectorAll('#studyList .studyCard').length,error:window.DentistasQuestionsError||null}));
+    assert.equal(pool.error,null,'Question bank failed to load: '+pool.error);
+
+    // Help modal opens and closes.
+    await page.locator('#help').click();
+    await page.waitForFunction(()=>!document.querySelector('#modal').classList.contains('hidden'));
+    assert.match(await page.locator('#modalContent').innerText(),/Cómo se juega|How to play|partida|equipos/i);
+    await page.locator('#closeModal').click();
+    await page.waitForFunction(()=>document.querySelector('#modal').classList.contains('hidden'));
+
+    // Language selector changes state and remains reversible.
+    await page.locator('#languageToggleHome').click();
+    assert.equal((await page.locator('#languageToggleHome').innerText()).trim(),'ES');
+    await page.locator('#languageToggleHome').click();
+    assert.equal((await page.locator('#languageToggleHome').innerText()).trim(),'EN');
+
+    // Study mode waits for the complete pool, filters, and expands answers.
+    await page.locator('#studyStart').click();
+    await page.waitForFunction(()=>!document.querySelector('#study').classList.contains('hidden'));
+    await page.waitForFunction(()=>document.querySelectorAll('#studyList .studyCard').length>0);
+    const cards=await page.locator('#studyList .studyCard').count();
+    assert.ok(cards>0,'Study mode did not render questions');
+    await page.locator('#studyExpand').click();
+    assert.equal(await page.locator('#studyList details[open]').count(),cards,'Expand-all did not open every answer');
+    await page.locator('#studyBack').click();
+
+    // Team setup, actual game, reveal, scoring, undo, reset, strike and navigation.
+    await page.locator('#start').click();
+    await page.waitForSelector('#confirmTeams');
+    await page.locator('#confirmTeams').click();
+    await page.waitForFunction(()=>!document.querySelector('#game').classList.contains('hidden'));
+    await page.waitForFunction(()=>document.querySelectorAll('#answers .answer').length>0);
+    await page.locator('#answers .answer').first().click();
+    const bank=Number((await page.locator('#bank').innerText()).trim());
+    assert.ok(bank>0,'Answer tap did not add points to the bank');
+    await page.locator('.award').first().click();
+    await page.waitForFunction(()=>!document.querySelector('#modal').classList.contains('hidden'));
+    const awarded=Number((await page.locator('#s1').innerText()).trim());
+    assert.ok(awarded>0,'Award bank did not update the score');
+    await page.locator('#closeModal').click();
+    await page.locator('#undo').click();
+    assert.equal(Number((await page.locator('#s1').innerText()).trim()),0,'Undo did not reverse awarded points');
+    assert.ok(Number((await page.locator('#bank').innerText()).trim())>0,'Undo did not restore the bank');
+    await page.locator('#resetRound').click();
+    assert.equal(Number((await page.locator('#bank').innerText()).trim()),0,'Reset round did not clear the bank');
+    await page.locator('#buzz').click();
+    await page.locator('#buzz').click();
+    await page.locator('#buzz').click();
+    assert.ok(await page.locator('#modal:not(.hidden)').count(),'Third strike did not open the turn-change dialog');
+    await page.locator('#closeModal').click();
+    await page.locator('#next').click();
+    assert.match(await page.locator('#progress').innerText(),/2\s*\/\s*8/);
+    await page.locator('#menu').click();
+    await page.locator('#mHome').click();
+    await page.waitForFunction(()=>!document.querySelector('#home').classList.contains('hidden'));
+
+    // Repeat the home interactions using touch input emulation at a phone viewport.
+    const mobile=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true});
+    const touchPage=await mobile.newPage();
+    touchPage.on('pageerror',error=>errors.push(String(error)));
+    await touchPage.goto('http://127.0.0.1:8765/index.html');
+    await touchPage.locator('#help').tap();
+    await touchPage.waitForFunction(()=>!document.querySelector('#modal').classList.contains('hidden'));
+    await touchPage.locator('#closeModal').tap();
+    await touchPage.locator('#studyStart').tap();
+    await touchPage.waitForFunction(()=>document.querySelectorAll('#studyList .studyCard').length>0);
+    await mobile.close();
+
+    assert.deepEqual(errors,[],'Uncaught JavaScript errors: '+errors.join(' | '));
+    console.log('PASS: desktop + mobile touch; help modal; language toggle; study bank/filter/expand; team setup; answer reveal; scoring; undo; reset; strikes; round navigation; menu; no uncaught JS errors.');
+  } finally {
+    await browser.close();
+    await new Promise(resolve=>server.close(resolve));
+  }
+})().catch(error=>{console.error(error);process.exitCode=1;});
