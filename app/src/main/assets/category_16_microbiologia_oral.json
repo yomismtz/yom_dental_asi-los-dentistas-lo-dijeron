@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "MIO-001",
+    "cat": "Microbiología oral",
+    "difficulty": "medio",
+    "q": "¿Qué es la microbiota oral residente?",
+    "q_en": "What is the resident oral microbiota?",
+    "a": [
+      [
+        "Microorganismos habituales de la boca",
+        40,
+        []
+      ],
+      [
+        "Comunidad microbiana oral estable",
+        35,
+        []
+      ],
+      [
+        "Microorganismos comensales orales",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Usual microorganisms of the mouth",
+      "Stable oral microbial community",
+      "Oral commensal microorganisms"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Marsh PD, Lewis MAO, Rogers H, Williams DW, Wilson M. Marsh and Martin's Oral Microbiology. 6th ed. Elsevier; 2016.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-002",
+    "cat": "Microbiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué factores determinan la composición de la microbiota oral?",
+    "q_en": "What determines the composition of the oral microbiota?",
+    "a": [
+      [
+        "pH",
+        40,
+        []
+      ],
+      [
+        "Nutrientes y oxígeno",
+        35,
+        []
+      ],
+      [
+        "Factores del huésped",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "pH",
+      "Nutrients and oxygen",
+      "Host factors"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Marsh PD, Lewis MAO, Rogers H, Williams DW, Wilson M. Marsh and Martin's Oral Microbiology. 6th ed. Elsevier; 2016.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-003",
+    "cat": "Microbiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué caracteriza a un microorganismo comensal?",
+    "q_en": "What characterizes a commensal microorganism?",
+    "a": [
+      [
+        "Convive sin causar daño en condiciones habituales",
+        40,
+        []
+      ],
+      [
+        "Forma parte de la microbiota residente",
+        35,
+        []
+      ],
+      [
+        "Mantiene una relación generalmente no perjudicial",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Coexists without causing harm under usual conditions",
+      "Forms part of the resident microbiota",
+      "Maintains a generally non-harmful relationship"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Marsh PD, Lewis MAO, Rogers H, Williams DW, Wilson M. Marsh and Martin's Oral Microbiology. 6th ed. Elsevier; 2016.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-004",
+    "cat": "Microbiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué es la disbiosis oral?",
+    "q_en": "What is oral dysbiosis?",
+    "a": [
+      [
+        "Alteración del equilibrio de la comunidad microbiana",
+        40,
+        []
+      ],
+      [
+        "Cambio desfavorable en la composición o función microbiana",
+        35,
+        []
+      ],
+      [
+        "Desequilibrio ecológico asociado con enfermedad",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Disruption of the microbial community balance",
+      "Unfavorable change in microbial composition or function",
+      "Ecological imbalance associated with disease"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Marsh PD, Lewis MAO, Rogers H, Williams DW, Wilson M. Marsh and Martin's Oral Microbiology. 6th ed. Elsevier; 2016.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-005",
+    "cat": "Microbiología oral",
+    "difficulty": "medio",
+    "q": "¿Qué superficies favorecen la colonización microbiana persistente en boca?",
+    "q_en": "Which surfaces favor persistent microbial colonization in the mouth?",
+    "a": [
+      [
+        "Dientes",
+        40,
+        []
+      ],
+      [
+        "Prótesis y aparatos",
+        35,
+        []
+      ],
+      [
+        "Superficies de mucosa retentivas",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Teeth",
+      "Prostheses and appliances",
+      "Retentive mucosal surfaces"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Marsh PD, Lewis MAO, Rogers H, Williams DW, Wilson M. Marsh and Martin's Oral Microbiology. 6th ed. Elsevier; 2016.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-006",
+    "cat": "Microbiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué es la película adquirida del esmalte?",
+    "q_en": "What is the acquired enamel pellicle?",
+    "a": [
+      [
+        "Capa acelular de proteínas y glicoproteínas salivales",
+        40,
+        []
+      ],
+      [
+        "Película orgánica adsorbida sobre el esmalte",
+        35,
+        []
+      ],
+      [
+        "Interfaz salival que recubre el diente",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Acellular layer of salivary proteins and glycoproteins",
+      "Organic film adsorbed onto enamel",
+      "Salivary interface covering the tooth"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Marsh PD, Lewis MAO, Rogers H, Williams DW, Wilson M. Marsh and Martin's Oral Microbiology. 6th ed. Elsevier; 2016.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-007",
+    "cat": "Microbiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué microorganismos suelen colonizar primero la película adquirida?",
+    "q_en": "Which microorganisms commonly colonize the acquired pellicle first?",
+    "a": [
+      [
+        "Streptococcus sanguinis",
+        40,
+        []
+      ],
+      [
+        "Streptococcus oralis",
+        35,
+        []
+      ],
+      [
+        "Estreptococos del grupo mitis",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Streptococcus sanguinis",
+      "Streptococcus oralis",
+      "Mitis-group streptococci"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Marsh PD, Lewis MAO, Rogers H, Williams DW, Wilson M. Marsh and Martin's Oral Microbiology. 6th ed. Elsevier; 2016.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-008",
+    "cat": "Microbiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué significa coadhesión en el biofilm oral?",
+    "q_en": "What does coadhesion mean in the oral biofilm?",
+    "a": [
+      [
+        "Unión de bacterias a otras bacterias adheridas",
+        40,
+        []
+      ],
+      [
+        "Adhesión célula-célula entre especies",
+        35,
+        []
+      ],
+      [
+        "Interacción adhesiva entre microorganismos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Binding of bacteria to other attached bacteria",
+      "Cell-to-cell adhesion between species",
+      "Adhesive interaction between microorganisms"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Marsh PD, Lewis MAO, Rogers H, Williams DW, Wilson M. Marsh and Martin's Oral Microbiology. 6th ed. Elsevier; 2016.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-009",
+    "cat": "Microbiología oral",
+    "difficulty": "medio",
+    "q": "¿Qué ocurre durante la maduración del biofilm dental?",
+    "q_en": "What occurs during dental biofilm maturation?",
+    "a": [
+      [
+        "Aumenta la diversidad microbiana",
+        40,
+        []
+      ],
+      [
+        "Se desarrolla una arquitectura tridimensional",
+        35,
+        []
+      ],
+      [
+        "Se establecen interacciones metabólicas entre especies",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Microbial diversity increases",
+      "A three-dimensional architecture develops",
+      "Metabolic interactions form between species"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Marsh PD, Lewis MAO, Rogers H, Williams DW, Wilson M. Marsh and Martin's Oral Microbiology. 6th ed. Elsevier; 2016.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-010",
+    "cat": "Microbiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué función cumple la matriz extracelular del biofilm?",
+    "q_en": "What is the function of the biofilm extracellular matrix?",
+    "a": [
+      [
+        "Protege a la comunidad microbiana",
+        40,
+        []
+      ],
+      [
+        "Favorece adhesión y cohesión",
+        35,
+        []
+      ],
+      [
+        "Retiene agua y nutrientes",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Protects the microbial community",
+      "Promotes adhesion and cohesion",
+      "Retains water and nutrients"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Marsh PD, Lewis MAO, Rogers H, Williams DW, Wilson M. Marsh and Martin's Oral Microbiology. 6th ed. Elsevier; 2016.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-011",
+    "cat": "Microbiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué bacteria se asocia clásicamente con el inicio de caries?",
+    "q_en": "Which bacterium is classically associated with caries initiation?",
+    "a": [
+      [
+        "Streptococcus mutans",
+        40,
+        []
+      ],
+      [
+        "S. mutans",
+        35,
+        []
+      ],
+      [
+        "Estreptococo mutans",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Streptococcus mutans",
+      "S. mutans",
+      "Mutans streptococcus"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Lamont RJ, Hajishengallis GN, Koo H, Jenkinson HF. Oral Microbiology and Immunology. 3rd ed. ASM Press; 2022.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-012",
+    "cat": "Microbiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué significa que una bacteria sea acidogénica?",
+    "q_en": "What does it mean for a bacterium to be acidogenic?",
+    "a": [
+      [
+        "Produce ácidos a partir de carbohidratos",
+        40,
+        []
+      ],
+      [
+        "Genera productos ácidos por fermentación",
+        35,
+        []
+      ],
+      [
+        "Reduce el pH mediante metabolismo de azúcares",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Produces acids from carbohydrates",
+      "Generates acidic products through fermentation",
+      "Lowers pH through sugar metabolism"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Lamont RJ, Hajishengallis GN, Koo H, Jenkinson HF. Oral Microbiology and Immunology. 3rd ed. ASM Press; 2022.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-013",
+    "cat": "Microbiología oral",
+    "difficulty": "medio",
+    "q": "¿Qué significa que una bacteria sea acidúrica?",
+    "q_en": "What does it mean for a bacterium to be aciduric?",
+    "a": [
+      [
+        "Tolera pH bajo",
+        40,
+        []
+      ],
+      [
+        "Sobrevive en ambientes ácidos",
+        35,
+        []
+      ],
+      [
+        "Mantiene actividad en condiciones ácidas",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Tolerates low pH",
+      "Survives in acidic environments",
+      "Remains active under acidic conditions"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Lamont RJ, Hajishengallis GN, Koo H, Jenkinson HF. Oral Microbiology and Immunology. 3rd ed. ASM Press; 2022.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-014",
+    "cat": "Microbiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué efecto tiene la sacarosa sobre el biofilm cariogénico?",
+    "q_en": "What effect does sucrose have on cariogenic biofilm?",
+    "a": [
+      [
+        "Favorece glucanos extracelulares",
+        40,
+        []
+      ],
+      [
+        "Aumenta la adhesión del biofilm",
+        35,
+        []
+      ],
+      [
+        "Aporta sustrato para polisacáridos bacterianos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Promotes extracellular glucans",
+      "Increases biofilm adhesion",
+      "Provides substrate for bacterial polysaccharides"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Lamont RJ, Hajishengallis GN, Koo H, Jenkinson HF. Oral Microbiology and Immunology. 3rd ed. ASM Press; 2022.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-015",
+    "cat": "Microbiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué bacterias se encuentran con frecuencia en lesiones de caries avanzadas?",
+    "q_en": "Which bacteria are often found in advanced carious lesions?",
+    "a": [
+      [
+        "Lactobacillus spp.",
+        40,
+        []
+      ],
+      [
+        "Bifidobacterium spp.",
+        35,
+        []
+      ],
+      [
+        "Scardovia wiggsiae",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Lactobacillus spp.",
+      "Bifidobacterium spp.",
+      "Scardovia wiggsiae"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Lamont RJ, Hajishengallis GN, Koo H, Jenkinson HF. Oral Microbiology and Immunology. 3rd ed. ASM Press; 2022.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-016",
+    "cat": "Microbiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué microorganismo se vincula con frecuencia a caries de la primera infancia?",
+    "q_en": "Which microorganism is often linked to early childhood caries?",
+    "a": [
+      [
+        "Streptococcus mutans",
+        40,
+        []
+      ],
+      [
+        "Streptococcus sobrinus",
+        35,
+        []
+      ],
+      [
+        "S. mutans",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Streptococcus mutans",
+      "Streptococcus sobrinus",
+      "S. mutans"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Lamont RJ, Hajishengallis GN, Koo H, Jenkinson HF. Oral Microbiology and Immunology. 3rd ed. ASM Press; 2022.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-017",
+    "cat": "Microbiología oral",
+    "difficulty": "medio",
+    "q": "¿Qué proceso causa la desmineralización del esmalte durante la caries?",
+    "q_en": "What process causes enamel demineralization during caries?",
+    "a": [
+      [
+        "Descenso del pH por producción de ácidos",
+        40,
+        []
+      ],
+      [
+        "Disolución mineral por ácidos del biofilm",
+        35,
+        []
+      ],
+      [
+        "Pérdida de calcio y fosfato ante un medio ácido",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "pH decrease due to acid production",
+      "Mineral dissolution by biofilm acids",
+      "Loss of calcium and phosphate in an acidic environment"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Lamont RJ, Hajishengallis GN, Koo H, Jenkinson HF. Oral Microbiology and Immunology. 3rd ed. ASM Press; 2022.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-018",
+    "cat": "Microbiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué es la hipótesis ecológica de la placa?",
+    "q_en": "What is the ecological plaque hypothesis?",
+    "a": [
+      [
+        "El ambiente selecciona una microbiota asociada con enfermedad",
+        40,
+        []
+      ],
+      [
+        "Cambios ambientales favorecen especies acidogénicas o periodontopatógenas",
+        35,
+        []
+      ],
+      [
+        "La enfermedad surge por alteración del equilibrio ecológico",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "The environment selects a disease-associated microbiota",
+      "Environmental changes favor acidogenic or periodontopathogenic species",
+      "Disease arises from disruption of ecological balance"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Lamont RJ, Hajishengallis GN, Koo H, Jenkinson HF. Oral Microbiology and Immunology. 3rd ed. ASM Press; 2022.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-019",
+    "cat": "Microbiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué grupo bacteriano se asocia al complejo rojo periodontal?",
+    "q_en": "Which bacterial group is associated with the periodontal red complex?",
+    "a": [
+      [
+        "Porphyromonas gingivalis",
+        40,
+        []
+      ],
+      [
+        "Tannerella forsythia",
+        35,
+        []
+      ],
+      [
+        "Treponema denticola",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Porphyromonas gingivalis",
+      "Tannerella forsythia",
+      "Treponema denticola"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman MG, Takei HH, Klokkevold PR, Carranza FA. Newman and Carranza's Clinical Periodontology. 13th ed. Elsevier; 2019.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-020",
+    "cat": "Microbiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué microorganismo se asocia con periodontitis de progresión rápida en pacientes jóvenes?",
+    "q_en": "Which microorganism is associated with rapidly progressing periodontitis in young patients?",
+    "a": [
+      [
+        "Aggregatibacter actinomycetemcomitans",
+        40,
+        []
+      ],
+      [
+        "A. actinomycetemcomitans",
+        35,
+        []
+      ],
+      [
+        "Aggregatibacter actinomycetemcomitans serotipo b",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Aggregatibacter actinomycetemcomitans",
+      "A. actinomycetemcomitans",
+      "Aggregatibacter actinomycetemcomitans serotype b"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman MG, Takei HH, Klokkevold PR, Carranza FA. Newman and Carranza's Clinical Periodontology. 13th ed. Elsevier; 2019.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-021",
+    "cat": "Microbiología oral",
+    "difficulty": "medio",
+    "q": "¿Qué condición favorece el crecimiento de bacterias subgingivales anaerobias?",
+    "q_en": "Which condition favors growth of subgingival anaerobic bacteria?",
+    "a": [
+      [
+        "Bajo potencial de óxido-reducción",
+        40,
+        []
+      ],
+      [
+        "Ambiente con poco oxígeno",
+        35,
+        []
+      ],
+      [
+        "Surco periodontal profundo",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Low oxidation-reduction potential",
+      "Low-oxygen environment",
+      "Deep periodontal pocket"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman MG, Takei HH, Klokkevold PR, Carranza FA. Newman and Carranza's Clinical Periodontology. 13th ed. Elsevier; 2019.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-022",
+    "cat": "Microbiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué enzimas bacterianas pueden degradar tejidos periodontales?",
+    "q_en": "Which bacterial enzymes can degrade periodontal tissues?",
+    "a": [
+      [
+        "Proteasas",
+        40,
+        []
+      ],
+      [
+        "Colagenasas",
+        35,
+        []
+      ],
+      [
+        "Enzimas que degradan matriz extracelular",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Proteases",
+      "Collagenases",
+      "Extracellular matrix-degrading enzymes"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman MG, Takei HH, Klokkevold PR, Carranza FA. Newman and Carranza's Clinical Periodontology. 13th ed. Elsevier; 2019.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-023",
+    "cat": "Microbiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué papel se atribuye a Porphyromonas gingivalis en la disbiosis periodontal?",
+    "q_en": "What role is attributed to Porphyromonas gingivalis in periodontal dysbiosis?",
+    "a": [
+      [
+        "Patógeno clave modulador",
+        40,
+        []
+      ],
+      [
+        "Alteración de la respuesta inmunitaria del huésped",
+        35,
+        []
+      ],
+      [
+        "Promoción de comunidad disbiótica",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Keystone pathogen",
+      "Modulation of the host immune response",
+      "Promotion of a dysbiotic community"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman MG, Takei HH, Klokkevold PR, Carranza FA. Newman and Carranza's Clinical Periodontology. 13th ed. Elsevier; 2019.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-024",
+    "cat": "Microbiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué género bacteriano se asocia con gingivitis y placa supragingival?",
+    "q_en": "Which bacterial genus is associated with gingivitis and supragingival plaque?",
+    "a": [
+      [
+        "Actinomyces",
+        40,
+        []
+      ],
+      [
+        "Streptococcus",
+        35,
+        []
+      ],
+      [
+        "Veillonella",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Actinomyces",
+      "Streptococcus",
+      "Veillonella"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman MG, Takei HH, Klokkevold PR, Carranza FA. Newman and Carranza's Clinical Periodontology. 13th ed. Elsevier; 2019.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-025",
+    "cat": "Microbiología oral",
+    "difficulty": "medio",
+    "q": "¿Qué microorganismo puede persistir en conductos radiculares tratados?",
+    "q_en": "Which microorganism can persist in treated root canals?",
+    "a": [
+      [
+        "Enterococcus faecalis",
+        40,
+        []
+      ],
+      [
+        "E. faecalis",
+        35,
+        []
+      ],
+      [
+        "Enterococo faecalis",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Enterococcus faecalis",
+      "E. faecalis",
+      "Faecalis enterococcus"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman MG, Takei HH, Klokkevold PR, Carranza FA. Newman and Carranza's Clinical Periodontology. 13th ed. Elsevier; 2019.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-026",
+    "cat": "Microbiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué estructura permite a bacterias persistir en conductos radiculares?",
+    "q_en": "Which structure allows bacteria to persist in root canals?",
+    "a": [
+      [
+        "Biofilm",
+        40,
+        []
+      ],
+      [
+        "Comunidad microbiana adherida",
+        35,
+        []
+      ],
+      [
+        "Biopelícula intrarradicular",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Biofilm",
+      "Attached microbial community",
+      "Intracanal biofilm"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman MG, Takei HH, Klokkevold PR, Carranza FA. Newman and Carranza's Clinical Periodontology. 13th ed. Elsevier; 2019.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-027",
+    "cat": "Microbiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué microorganismo fúngico se ha identificado en algunas infecciones endodónticas persistentes?",
+    "q_en": "Which fungal microorganism has been identified in some persistent endodontic infections?",
+    "a": [
+      [
+        "Candida albicans",
+        40,
+        []
+      ],
+      [
+        "C. albicans",
+        35,
+        []
+      ],
+      [
+        "Candida",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Candida albicans",
+      "C. albicans",
+      "Candida"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman MG, Takei HH, Klokkevold PR, Carranza FA. Newman and Carranza's Clinical Periodontology. 13th ed. Elsevier; 2019.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-028",
+    "cat": "Microbiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué bacterias participan con frecuencia en infecciones odontogénicas polimicrobianas?",
+    "q_en": "Which bacteria often participate in polymicrobial odontogenic infections?",
+    "a": [
+      [
+        "Streptococcus del grupo anginosus",
+        40,
+        []
+      ],
+      [
+        "Prevotella spp.",
+        35,
+        []
+      ],
+      [
+        "Fusobacterium nucleatum",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Streptococcus anginosus group",
+      "Prevotella spp.",
+      "Fusobacterium nucleatum"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman MG, Takei HH, Klokkevold PR, Carranza FA. Newman and Carranza's Clinical Periodontology. 13th ed. Elsevier; 2019.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-029",
+    "cat": "Microbiología oral",
+    "difficulty": "medio",
+    "q": "¿Qué microorganismo se relaciona con la formación de abscesos odontogénicos?",
+    "q_en": "Which microorganism is associated with odontogenic abscess formation?",
+    "a": [
+      [
+        "Streptococcus anginosus group",
+        40,
+        []
+      ],
+      [
+        "Prevotella spp.",
+        35,
+        []
+      ],
+      [
+        "Fusobacterium spp.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Streptococcus anginosus group",
+      "Prevotella spp.",
+      "Fusobacterium spp."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman MG, Takei HH, Klokkevold PR, Carranza FA. Newman and Carranza's Clinical Periodontology. 13th ed. Elsevier; 2019.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-030",
+    "cat": "Microbiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué levadura causa la mayoría de los casos de candidiasis oral?",
+    "q_en": "Which yeast causes most cases of oral candidiasis?",
+    "a": [
+      [
+        "Candida albicans",
+        40,
+        []
+      ],
+      [
+        "C. albicans",
+        35,
+        []
+      ],
+      [
+        "Candida",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Candida albicans",
+      "C. albicans",
+      "Candida"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Samaranayake L. Essential Microbiology for Dentistry. 5th ed. Elsevier; 2018.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-031",
+    "cat": "Microbiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué factor predisponente se relaciona con candidiasis oral?",
+    "q_en": "Which predisposing factor is associated with oral candidiasis?",
+    "a": [
+      [
+        "Inmunosupresión",
+        40,
+        []
+      ],
+      [
+        "Uso prolongado de antibióticos",
+        35,
+        []
+      ],
+      [
+        "Hiposalivación",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Immunosuppression",
+      "Prolonged antibiotic use",
+      "Hyposalivation"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Samaranayake L. Essential Microbiology for Dentistry. 5th ed. Elsevier; 2018.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-032",
+    "cat": "Microbiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué forma de Candida albicans se asocia con invasión tisular?",
+    "q_en": "Which form of Candida albicans is associated with tissue invasion?",
+    "a": [
+      [
+        "Hifas",
+        40,
+        []
+      ],
+      [
+        "Pseudohifas",
+        35,
+        []
+      ],
+      [
+        "Forma filamentosa",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Hyphae",
+      "Pseudohyphae",
+      "Filamentous form"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Samaranayake L. Essential Microbiology for Dentistry. 5th ed. Elsevier; 2018.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-033",
+    "cat": "Microbiología oral",
+    "difficulty": "medio",
+    "q": "¿Qué virus se asocia con herpes labial recurrente?",
+    "q_en": "Which virus is associated with recurrent herpes labialis?",
+    "a": [
+      [
+        "Virus herpes simple tipo 1",
+        40,
+        []
+      ],
+      [
+        "VHS-1",
+        35,
+        []
+      ],
+      [
+        "Herpes simplex virus 1",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Herpes simplex virus type 1",
+      "HSV-1",
+      "Herpes simplex virus 1"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Samaranayake L. Essential Microbiology for Dentistry. 5th ed. Elsevier; 2018.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-034",
+    "cat": "Microbiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué virus se relaciona con papilomas orales?",
+    "q_en": "Which virus is associated with oral papillomas?",
+    "a": [
+      [
+        "Virus del papiloma humano",
+        40,
+        []
+      ],
+      [
+        "VPH",
+        35,
+        []
+      ],
+      [
+        "Papilomavirus humano",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Human papillomavirus",
+      "HPV",
+      "Human papillomavirus"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Samaranayake L. Essential Microbiology for Dentistry. 5th ed. Elsevier; 2018.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-035",
+    "cat": "Microbiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué virus causa mononucleosis infecciosa y puede producir manifestaciones orales?",
+    "q_en": "Which virus causes infectious mononucleosis and may produce oral manifestations?",
+    "a": [
+      [
+        "Virus de Epstein-Barr",
+        40,
+        []
+      ],
+      [
+        "VEB",
+        35,
+        []
+      ],
+      [
+        "Epstein-Barr virus",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Epstein-Barr virus",
+      "EBV",
+      "Epstein-Barr virus"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Samaranayake L. Essential Microbiology for Dentistry. 5th ed. Elsevier; 2018.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-036",
+    "cat": "Microbiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué virus se asocia con lesiones orales en la infección primaria herpética?",
+    "q_en": "Which virus is associated with oral lesions in primary herpetic infection?",
+    "a": [
+      [
+        "Virus herpes simple tipo 1",
+        40,
+        []
+      ],
+      [
+        "VHS-1",
+        35,
+        []
+      ],
+      [
+        "HSV-1",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Herpes simplex virus type 1",
+      "HSV-1",
+      "HSV-1"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Samaranayake L. Essential Microbiology for Dentistry. 5th ed. Elsevier; 2018.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-037",
+    "cat": "Microbiología oral",
+    "difficulty": "medio",
+    "q": "¿Qué prueba molecular detecta ADN o ARN microbiano en muestras orales?",
+    "q_en": "Which molecular test detects microbial DNA or RNA in oral samples?",
+    "a": [
+      [
+        "PCR",
+        40,
+        []
+      ],
+      [
+        "Reacción en cadena de la polimerasa",
+        35,
+        []
+      ],
+      [
+        "Amplificación de ácidos nucleicos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "PCR",
+      "Polymerase chain reaction",
+      "Nucleic acid amplification"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Junqueira LC, Carneiro J. Basic Histology: Text & Atlas. 15th ed. McGraw-Hill; 2018.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-038",
+    "cat": "Microbiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué técnica permite observar bacterias en un frotis teñido?",
+    "q_en": "Which technique allows bacteria to be observed in a stained smear?",
+    "a": [
+      [
+        "Microscopía óptica",
+        40,
+        []
+      ],
+      [
+        "Microscopía de campo claro",
+        35,
+        []
+      ],
+      [
+        "Observación microscópica directa",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Light microscopy",
+      "Bright-field microscopy",
+      "Direct microscopic examination"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Junqueira LC, Carneiro J. Basic Histology: Text & Atlas. 15th ed. McGraw-Hill; 2018.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-039",
+    "cat": "Microbiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué medio se utiliza habitualmente para cultivar hongos?",
+    "q_en": "Which medium is commonly used to culture fungi?",
+    "a": [
+      [
+        "Agar Sabouraud",
+        40,
+        []
+      ],
+      [
+        "Agar dextrosa Sabouraud",
+        35,
+        []
+      ],
+      [
+        "Medio Sabouraud",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Sabouraud agar",
+      "Sabouraud dextrose agar",
+      "Sabouraud medium"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Junqueira LC, Carneiro J. Basic Histology: Text & Atlas. 15th ed. McGraw-Hill; 2018.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-040",
+    "cat": "Microbiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué representa una unidad formadora de colonias?",
+    "q_en": "What does a colony-forming unit represent?",
+    "a": [
+      [
+        "Unidad viable capaz de originar una colonia",
+        40,
+        []
+      ],
+      [
+        "UFC",
+        35,
+        []
+      ],
+      [
+        "Estimación de microorganismos viables cultivables",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Viable unit capable of producing a colony",
+      "CFU",
+      "Estimate of viable culturable microorganisms"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Junqueira LC, Carneiro J. Basic Histology: Text & Atlas. 15th ed. McGraw-Hill; 2018.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-041",
+    "cat": "Microbiología oral",
+    "difficulty": "medio",
+    "q": "¿Qué técnica permite identificar bacterias por su perfil proteico?",
+    "q_en": "Which technique identifies bacteria by their protein profile?",
+    "a": [
+      [
+        "MALDI-TOF",
+        40,
+        []
+      ],
+      [
+        "Espectrometría de masas MALDI-TOF",
+        35,
+        []
+      ],
+      [
+        "Desorción/ionización láser asistida por matriz con TOF",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "MALDI-TOF",
+      "MALDI-TOF mass spectrometry",
+      "Matrix-assisted laser desorption/ionization time-of-flight"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Junqueira LC, Carneiro J. Basic Histology: Text & Atlas. 15th ed. McGraw-Hill; 2018.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-042",
+    "cat": "Microbiología oral",
+    "difficulty": "facil",
+    "q": "¿Cuál es la diferencia entre esterilización y desinfección?",
+    "q_en": "What is the difference between sterilization and disinfection?",
+    "a": [
+      [
+        "La esterilización elimina todas las formas de vida microbiana incluidas esporas",
+        40,
+        []
+      ],
+      [
+        "La desinfección elimina muchos patógenos, pero no necesariamente esporas",
+        35,
+        []
+      ],
+      [
+        "La esterilización alcanza un nivel microbiológico superior",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Sterilization eliminates all forms of microbial life including spores",
+      "Disinfection eliminates many pathogens but not necessarily spores",
+      "Sterilization achieves a higher microbiological level"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "CDC. Summary of Infection Prevention Practices in Dental Settings: Basic Expectations for Safe Care. 2016.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-043",
+    "cat": "Microbiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué método se usa para esterilizar instrumental odontológico resistente al calor?",
+    "q_en": "Which method is used to sterilize heat-resistant dental instruments?",
+    "a": [
+      [
+        "Vapor a presión en autoclave",
+        40,
+        []
+      ],
+      [
+        "Calor húmedo bajo presión",
+        35,
+        []
+      ],
+      [
+        "Esterilización por vapor",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Pressurized steam in an autoclave",
+      "Moist heat under pressure",
+      "Steam sterilization"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "CDC. Summary of Infection Prevention Practices in Dental Settings: Basic Expectations for Safe Care. 2016.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-044",
+    "cat": "Microbiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué microorganismo funciona como indicador biológico para ciclos de vapor?",
+    "q_en": "Which microorganism serves as a biological indicator for steam cycles?",
+    "a": [
+      [
+        "Geobacillus stearothermophilus",
+        40,
+        []
+      ],
+      [
+        "Esporas de G. stearothermophilus",
+        35,
+        []
+      ],
+      [
+        "G. stearothermophilus",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Geobacillus stearothermophilus",
+      "G. stearothermophilus spores",
+      "G. stearothermophilus"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "CDC. Summary of Infection Prevention Practices in Dental Settings: Basic Expectations for Safe Care. 2016.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-045",
+    "cat": "Microbiología oral",
+    "difficulty": "medio",
+    "q": "¿Qué indicador biológico se usa para esterilización por calor seco?",
+    "q_en": "Which biological indicator is used for dry-heat sterilization?",
+    "a": [
+      [
+        "Bacillus atrophaeus",
+        40,
+        []
+      ],
+      [
+        "Esporas de B. atrophaeus",
+        35,
+        []
+      ],
+      [
+        "B. atrophaeus",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Bacillus atrophaeus",
+      "B. atrophaeus spores",
+      "B. atrophaeus"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "CDC. Summary of Infection Prevention Practices in Dental Settings: Basic Expectations for Safe Care. 2016.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-046",
+    "cat": "Microbiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué significa resistencia antimicrobiana?",
+    "q_en": "What does antimicrobial resistance mean?",
+    "a": [
+      [
+        "Capacidad microbiana de sobrevivir ante un antimicrobiano",
+        40,
+        []
+      ],
+      [
+        "Disminución de susceptibilidad a un fármaco",
+        35,
+        []
+      ],
+      [
+        "Mecanismos que reducen la eficacia del antimicrobiano",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Microbial ability to survive an antimicrobial",
+      "Reduced susceptibility to a drug",
+      "Mechanisms that reduce antimicrobial effectiveness"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "CDC. Summary of Infection Prevention Practices in Dental Settings: Basic Expectations for Safe Care. 2016.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-047",
+    "cat": "Microbiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué mecanismo puede conferir resistencia bacteriana a betalactámicos?",
+    "q_en": "Which mechanism can confer bacterial resistance to beta-lactams?",
+    "a": [
+      [
+        "Producción de betalactamasas",
+        40,
+        []
+      ],
+      [
+        "Modificación de proteínas fijadoras de penicilina",
+        35,
+        []
+      ],
+      [
+        "Disminución de permeabilidad bacteriana",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Beta-lactamase production",
+      "Modification of penicillin-binding proteins",
+      "Reduced bacterial permeability"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "CDC. Summary of Infection Prevention Practices in Dental Settings: Basic Expectations for Safe Care. 2016.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-048",
+    "cat": "Microbiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué es la transmisión cruzada en el consultorio dental?",
+    "q_en": "What is cross-transmission in the dental office?",
+    "a": [
+      [
+        "Transferencia de microorganismos entre pacientes y personal",
+        40,
+        []
+      ],
+      [
+        "Diseminación mediante manos o instrumental contaminado",
+        35,
+        []
+      ],
+      [
+        "Paso indirecto de agentes infecciosos entre huéspedes",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Transfer of microorganisms between patients and staff",
+      "Spread through contaminated hands or instruments",
+      "Indirect transfer of infectious agents between hosts"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "CDC. Summary of Infection Prevention Practices in Dental Settings: Basic Expectations for Safe Care. 2016.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-049",
+    "cat": "Microbiología oral",
+    "difficulty": "medio",
+    "q": "¿Qué práctica reduce microorganismos en las manos del personal?",
+    "q_en": "Which practice reduces microorganisms on staff hands?",
+    "a": [
+      [
+        "Higiene de manos",
+        40,
+        []
+      ],
+      [
+        "Lavado con agua y jabón cuando está indicado",
+        35,
+        []
+      ],
+      [
+        "Fricción con solución hidroalcohólica cuando corresponde",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Hand hygiene",
+      "Washing with soap and water when indicated",
+      "Alcohol-based hand rub when appropriate"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "CDC. Summary of Infection Prevention Practices in Dental Settings: Basic Expectations for Safe Care. 2016.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MIO-050",
+    "cat": "Microbiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué microorganismos se usan para evaluar la eficacia de desinfectantes de alto nivel?",
+    "q_en": "Which microorganisms are used to evaluate high-level disinfectant efficacy?",
+    "a": [
+      [
+        "Micobacterias",
+        40,
+        []
+      ],
+      [
+        "Mycobacterium spp.",
+        35,
+        []
+      ],
+      [
+        "Micobacterias no tuberculosas",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Mycobacteria",
+      "Mycobacterium spp.",
+      "Nontuberculous mycobacteria"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "CDC. Summary of Infection Prevention Practices in Dental Settings: Basic Expectations for Safe Care. 2016.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  }
+]

@@ -1,0 +1,190 @@
+'use strict';
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const http = require('node:http');
+const path = require('node:path');
+const { chromium } = require('playwright');
+
+const root = path.resolve('app/src/main/assets');
+const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.json':'application/json','.svg':'image/svg+xml','.png':'image/png','.webp':'image/webp','.jpg':'image/jpeg','.mp3':'audio/mpeg'};
+
+(async()=>{
+  const server=http.createServer((req,res)=>{
+    const pathname=decodeURIComponent(new URL(req.url,'http://127.0.0.1').pathname);
+    const target=path.resolve(root,'.'+pathname);
+    if(!target.startsWith(root+path.sep)&&target!==root){res.writeHead(403);return res.end();}
+    fs.readFile(target,(error,data)=>{
+      if(error){res.writeHead(404);return res.end('Not found');}
+      res.writeHead(200,{'content-type':mime[path.extname(target)]||'application/octet-stream'});
+      res.end(data);
+    });
+  });
+  await new Promise(resolve=>server.listen(8765,'127.0.0.1',resolve));
+  const browser=await chromium.launch({headless:true});
+  const errors=[];
+  try{
+    const context=await browser.newContext({viewport:{width:1280,height:800}});
+    const page=await context.newPage();
+    page.on('pageerror',error=>errors.push(String(error)));
+    await page.goto('http://127.0.0.1:8765/index.html');
+    await page.waitForFunction(()=>window.DentistasQuestionsReady);
+    await page.evaluate(()=>window.DentistasQuestionsReady);
+    const pool=await page.evaluate(()=>({count:window.DentistasQuestionsError?0:document.querySelectorAll('#studyList .studyCard').length,error:window.DentistasQuestionsError||null}));
+    assert.equal(pool.error,null,'Question bank failed to load: '+pool.error);
+
+    // Four home destinations and settings controls.
+    const homeIds=await page.locator('#home .homeActions button').evaluateAll(xs=>xs.map(x=>x.id));
+    for(const id of ['start','cpuStartHome','studyStart','settingsHome']) assert.ok(homeIds.includes(id),`Missing home destination: ${id}`);
+    await page.locator('#settingsHome').click();
+    await page.waitForSelector('#settingsLanguage');
+    assert.ok(await page.locator('#settingsFontSize option').count()>=4);
+    assert.ok(await page.locator('#settingsFontFamily option').count()>=6);
+    await page.locator('#settingsFontSize').selectOption('1.15');
+    await page.locator('#settingsFontFamily').selectOption({label:'Georgia'});
+    await page.locator('#settingsLanguage').selectOption('en');
+    await page.locator('#settingsTimer').selectOption('20');
+    await page.locator('#settingsSave').click();
+    assert.equal(await page.locator('html').getAttribute('lang'),'en');
+    assert.equal(await page.locator('html').evaluate(el=>el.style.getPropertyValue('--app-font-scale')),'1.15');
+    await page.locator('#settingsHome').click();
+    await page.locator('#settingsLanguage').selectOption('es');
+    await page.locator('#settingsSave').click();
+    assert.equal(await page.locator('html').getAttribute('lang'),'es');
+    await page.locator('#cpuStartHome').click();
+    await page.waitForSelector('#cpuStart');
+    assert.ok(await page.locator('[data-cpu-level]').count()>=4);
+    await page.locator('#closeModal').click();
+
+    // Study mode waits for the complete pool, filters, and expands answers.
+    await page.locator('#studyStart').click();
+    await page.waitForFunction(()=>!document.querySelector('#study').classList.contains('hidden'));
+    await page.waitForFunction(()=>document.querySelectorAll('#studyList .studyCard').length>0);
+    assert.equal(await page.locator('#studyCategory option').count(),28,'Study mode should expose exactly 27 categories plus All');
+    const allStudyCards=await page.locator('#studyList .studyCard').count();
+    await page.locator('#studyCategory').selectOption({index:1});
+    await page.waitForFunction(()=>document.querySelectorAll('#studyList .studyCard').length>0);
+    const firstQuestion=(await page.locator('#studyList .studyCard h3').first().innerText()).trim();
+    await page.locator('#studySearch').fill(firstQuestion.slice(0,Math.min(18,firstQuestion.length)));
+    await page.waitForFunction(()=>document.querySelectorAll('#studyList .studyCard').length>0);
+    await page.locator('#studySearch').fill('');
+    const cards=await page.locator('#studyList .studyCard').count();
+    assert.ok(cards>0 && cards<allStudyCards,'Category filter did not narrow the study bank');
+    await page.locator('#studyExpand').click();
+    assert.equal(await page.locator('#studyList details[open]').count(),cards,'Expand-all did not open every answer');
+    await page.locator('#studyBack').click();
+
+    // Team setup, specialty selection, actual game, reveal, scoring, undo, reset, strike and navigation.
+    await page.locator('#start').click();
+    await page.waitForSelector('#spNextSpecialty');
+    await page.locator('#spNextSpecialty').click();
+    await page.waitForSelector('#spStartGame');
+    const availableSpecialties=await page.locator('.specialtyCard:not(.disabled)').count();
+    assert.ok(availableSpecialties>0,'No hay especialidades disponibles para iniciar una partida');
+    await page.locator('.specialtyCard[data-specialty="general"]:not(.disabled)').click();
+    await page.locator('#spDifficulty').selectOption('mix');
+    await page.locator('#spStartGame').click();
+    // En navegador sin audio habilitado se presenta una confirmación de audio
+    // antes de continuar; aceptarla reproduce el flujo real de primera ejecución.
+    const audioContinue=page.locator('#modalContent button').filter({hasText:/SE ESCUCHA.*COMENZAR/i});
+    if(await audioContinue.count() && await audioContinue.first().isVisible()){
+      await audioContinue.first().click();
+    }
+    try {
+      await page.waitForFunction(()=>!document.querySelector('#game').classList.contains('hidden'),{timeout:45000});
+    } catch (error) {
+      const diagnostic=await page.evaluate(()=>({
+        gameClass:document.querySelector('#game')?.className,
+        homeClass:document.querySelector('#home')?.className,
+        modalClass:document.querySelector('#modal')?.className,
+        modalText:document.querySelector('#modalContent')?.innerText,
+        specialty:typeof specialtySelected!=='undefined'?specialtySelected:null,
+        difficulty:typeof specialtyDifficulty!=='undefined'?specialtyDifficulty:null,
+        ready:typeof questionPoolReady!=='undefined'?questionPoolReady:null,
+        poolSize:typeof questionPool!=='undefined'?questionPool.length:null,
+        filteredSize:typeof spFilteredBank==='function'?spFilteredBank(specialtySelected).length:null,
+        selectedQuestions:typeof questions!=='undefined'?questions.length:null,
+        phase:typeof phase!=='undefined'?phase:null,
+        lastHomeAction:window.DentistasHomeControls?.lastAction
+      }));
+      console.error('GAME START DIAGNOSTICS:',JSON.stringify(diagnostic));
+      console.error('PAGE ERRORS BEFORE GAME START:',JSON.stringify(errors));
+      throw error;
+    }
+    await page.waitForFunction(()=>document.querySelectorAll('#answers .answer').length>0);
+    // El modo Careo bloquea intencionalmente el tablero hasta que un equipo
+    // pulsa primero y resuelve la pregunta oral. Completar ese flujo real.
+    const careoBuzzer=page.locator('#careoBuzz1');
+    if(await careoBuzzer.count() && await careoBuzzer.first().isVisible()){
+      await careoBuzzer.first().click();
+      await page.waitForSelector('#careoInput',{timeout:10000});
+      const careoAnswer=await page.evaluate(()=>{
+        const q=questions?.[roundIndex];
+        return q?.a?.[0]?.[0] || '';
+      });
+      assert.ok(careoAnswer,'Careo no tiene una respuesta de referencia para la prueba');
+      await page.locator('#careoInput').fill(String(careoAnswer));
+      await page.locator('#careoSubmit').click();
+      await page.waitForFunction(()=>!document.querySelector('#game').classList.contains('careoLocked'),{timeout:10000});
+    }
+    await page.locator('#answers .answer').first().click({timeout:10000});
+    try {
+      // El tablero debe estar visible después de resolver el careo.
+      await page.waitForFunction(()=>getComputedStyle(document.querySelector('.board')).visibility==='visible');
+    } catch (error) {
+      const diagnostic=await page.evaluate(()=>{
+        const nodes=['#game','.board','#answers','#answers .answer','.topbar','.scorebar','#modal','#strikeFlash'];
+        const describe=selector=>{
+          const el=document.querySelector(selector);if(!el)return null;
+          const cs=getComputedStyle(el),r=el.getBoundingClientRect();
+          return {selector,tag:el.tagName,className:el.className,display:cs.display,visibility:cs.visibility,opacity:cs.opacity,position:cs.position,width:r.width,height:r.height,top:r.top,left:r.left,overflow:cs.overflow};
+        };
+        const chain=[];let el=document.querySelector('#answers .answer');
+        while(el&&chain.length<8){const cs=getComputedStyle(el),r=el.getBoundingClientRect();chain.push({tag:el.tagName,id:el.id,className:el.className,display:cs.display,visibility:cs.visibility,opacity:cs.opacity,width:r.width,height:r.height,top:r.top,left:r.left});el=el.parentElement;}
+        return {viewport:{width:innerWidth,height:innerHeight},nodes:nodes.map(describe),chain,answers:document.querySelectorAll('#answers .answer').length,modalText:document.querySelector('#modalContent')?.innerText,bodyClass:document.body.className};
+      });
+      console.error('ANSWER VISIBILITY DIAGNOSTICS:',JSON.stringify(diagnostic));
+      console.error('PAGE ERRORS BEFORE ANSWER TAP:',JSON.stringify(errors));
+      throw error;
+    }
+    const bank=Number((await page.locator('#bank').innerText()).trim());
+    assert.ok(bank>0,'Answer tap did not add points to the bank');
+    await page.locator('.award').first().click();
+    await page.waitForFunction(()=>!document.querySelector('#modal').classList.contains('hidden'));
+    const awarded=Number((await page.locator('#s1').innerText()).trim());
+    assert.ok(awarded>0,'Award bank did not update the score');
+    await page.locator('#closeModal').click();
+    await page.locator('#undo').click();
+    assert.equal(Number((await page.locator('#s1').innerText()).trim()),0,'Undo did not reverse awarded points');
+    assert.ok(Number((await page.locator('#bank').innerText()).trim())>0,'Undo did not restore the bank');
+    await page.locator('#resetRound').click();
+    assert.equal(Number((await page.locator('#bank').innerText()).trim()),0,'Reset round did not clear the bank');
+    await page.locator('#buzz').click();
+    await page.locator('#buzz').click();
+    await page.locator('#buzz').click();
+    assert.ok(await page.locator('#modal:not(.hidden)').count(),'Third strike did not open the turn-change dialog');
+    await page.locator('#closeModal').click();
+    await page.locator('#next').click();
+    assert.match(await page.locator('#progress').innerText(),/2\s*\/\s*8/);
+    await page.locator('#menu').click();
+    await page.locator('#mHome').click();
+    await page.waitForFunction(()=>!document.querySelector('#home').classList.contains('hidden'));
+
+    // Repeat the home interactions using touch input emulation at a phone viewport.
+    const mobile=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true});
+    const touchPage=await mobile.newPage();
+    touchPage.on('pageerror',error=>errors.push(String(error)));
+    await touchPage.goto('http://127.0.0.1:8765/index.html');
+    await touchPage.locator('#settingsHome').tap();
+    await touchPage.waitForSelector('#settingsLanguage');
+    await touchPage.locator('#settingsCancel').tap();
+    await touchPage.locator('#studyStart').tap();
+    await touchPage.waitForFunction(()=>document.querySelectorAll('#studyList .studyCard').length>0);
+    await mobile.close();
+
+    assert.deepEqual(errors,[],'Uncaught JavaScript errors: '+errors.join(' | '));
+    console.log('PASS: desktop + mobile touch; four home options; settings language/font/size/timer; CPU setup; 27 study categories; 1 vs 1 game; scoring; undo; reset; strikes; round navigation; no uncaught JS errors.');
+  } finally {
+    await browser.close();
+    await new Promise(resolve=>server.close(resolve));
+  }
+})().catch(error=>{console.error(error);process.exitCode=1;});

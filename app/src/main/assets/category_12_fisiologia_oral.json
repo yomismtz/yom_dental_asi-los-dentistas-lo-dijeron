@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "FISO-001",
+    "cat": "Fisiología oral",
+    "difficulty": "facil",
+    "q": "¿Cuál es una función principal de la saliva?",
+    "q_en": "What is a major function of saliva?",
+    "a": [
+      [
+        "Lubricar y proteger tejidos orales",
+        40,
+        []
+      ],
+      [
+        "Facilitar masticación, deglución y habla",
+        35,
+        []
+      ],
+      [
+        "Contribuir a limpieza y homeostasis oral",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Lubricate and protect oral tissues",
+      "Facilitate chewing, swallowing, and speech",
+      "Contribute to oral clearance and homeostasis"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Humphrey SP, Williamson RT. A review of saliva: normal composition, flow, and function. J Prosthet Dent. 2001;85(2):162-169. Dawes C et al. The functions of human saliva: a review. Arch Oral Biol. 2015;60(6):863-874.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-002",
+    "cat": "Fisiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué glándulas aportan la mayor parte de la saliva no estimulada?",
+    "q_en": "Which glands provide most unstimulated saliva?",
+    "a": [
+      [
+        "Glándulas submandibulares",
+        40,
+        []
+      ],
+      [
+        "Principalmente las submandibulares en reposo",
+        35,
+        []
+      ],
+      [
+        "El aporte basal predominante procede de submandibulares",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Submandibular glands",
+      "Mainly the submandibular glands at rest",
+      "The predominant basal contribution comes from submandibular glands"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Humphrey SP, Williamson RT. A review of saliva: normal composition, flow, and function. J Prosthet Dent. 2001;85(2):162-169. Dawes C et al. The functions of human saliva: a review. Arch Oral Biol. 2015;60(6):863-874.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-003",
+    "cat": "Fisiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué glándula produce saliva predominantemente serosa?",
+    "q_en": "Which gland produces predominantly serous saliva?",
+    "a": [
+      [
+        "Parótida",
+        40,
+        []
+      ],
+      [
+        "La glándula parótida",
+        35,
+        []
+      ],
+      [
+        "El tejido secretor seroso parotídeo",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Parotid gland",
+      "The parotid gland",
+      "The serous secretory tissue of the parotid"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Humphrey SP, Williamson RT. A review of saliva: normal composition, flow, and function. J Prosthet Dent. 2001;85(2):162-169. Dawes C et al. The functions of human saliva: a review. Arch Oral Biol. 2015;60(6):863-874.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-004",
+    "cat": "Fisiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué componente salival inicia la digestión del almidón?",
+    "q_en": "Which salivary component initiates starch digestion?",
+    "a": [
+      [
+        "Alfa-amilasa salival",
+        40,
+        []
+      ],
+      [
+        "Ptialina",
+        35,
+        []
+      ],
+      [
+        "La enzima amilasa de las glándulas salivales",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Salivary alpha-amylase",
+      "Ptyalin",
+      "The amylase enzyme from salivary glands"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Humphrey SP, Williamson RT. A review of saliva: normal composition, flow, and function. J Prosthet Dent. 2001;85(2):162-169. Dawes C et al. The functions of human saliva: a review. Arch Oral Biol. 2015;60(6):863-874.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-005",
+    "cat": "Fisiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué función tienen las mucinas salivales?",
+    "q_en": "What is the function of salivary mucins?",
+    "a": [
+      [
+        "Lubricar y formar una barrera protectora",
+        40,
+        []
+      ],
+      [
+        "Contribuir a la viscoelasticidad salival",
+        35,
+        []
+      ],
+      [
+        "Proteger superficies y facilitar el desplazamiento del bolo",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Lubricate and form a protective barrier",
+      "Contribute to salivary viscoelasticity",
+      "Protect surfaces and facilitate bolus movement"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Humphrey SP, Williamson RT. A review of saliva: normal composition, flow, and function. J Prosthet Dent. 2001;85(2):162-169. Dawes C et al. The functions of human saliva: a review. Arch Oral Biol. 2015;60(6):863-874.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-006",
+    "cat": "Fisiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué inmunoglobulina predomina en la defensa inmunitaria salival?",
+    "q_en": "Which immunoglobulin predominates in salivary immune defense?",
+    "a": [
+      [
+        "Inmunoglobulina A secretora",
+        40,
+        []
+      ],
+      [
+        "IgA secretora",
+        35,
+        []
+      ],
+      [
+        "La forma secretora de la IgA",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Secretory immunoglobulin A",
+      "Secretory IgA",
+      "The secretory form of IgA"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Humphrey SP, Williamson RT. A review of saliva: normal composition, flow, and function. J Prosthet Dent. 2001;85(2):162-169. Dawes C et al. The functions of human saliva: a review. Arch Oral Biol. 2015;60(6):863-874.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-007",
+    "cat": "Fisiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué papel desempeña el bicarbonato en la saliva?",
+    "q_en": "What role does bicarbonate play in saliva?",
+    "a": [
+      [
+        "Amortiguar ácidos y regular el pH",
+        40,
+        []
+      ],
+      [
+        "Constituir un sistema tampón salival",
+        35,
+        []
+      ],
+      [
+        "Neutralizar parte de la carga ácida oral",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Buffer acids and regulate pH",
+      "Act as a salivary buffer system",
+      "Neutralize part of the oral acid load"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Humphrey SP, Williamson RT. A review of saliva: normal composition, flow, and function. J Prosthet Dent. 2001;85(2):162-169. Dawes C et al. The functions of human saliva: a review. Arch Oral Biol. 2015;60(6):863-874.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-008",
+    "cat": "Fisiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué ocurre con el flujo salival durante la estimulación?",
+    "q_en": "What happens to salivary flow during stimulation?",
+    "a": [
+      [
+        "Aumenta el flujo y suele elevarse el bicarbonato",
+        40,
+        []
+      ],
+      [
+        "Se incrementa la secreción acuosa",
+        35,
+        []
+      ],
+      [
+        "La saliva estimulada tiene mayor flujo y composición modificada",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Flow increases and bicarbonate usually rises",
+      "Watery secretion increases",
+      "Stimulated saliva has higher flow and altered composition"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Humphrey SP, Williamson RT. A review of saliva: normal composition, flow, and function. J Prosthet Dent. 2001;85(2):162-169. Dawes C et al. The functions of human saliva: a review. Arch Oral Biol. 2015;60(6):863-874.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-009",
+    "cat": "Fisiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué estímulo activa de forma importante la secreción salival?",
+    "q_en": "Which stimulus importantly activates salivary secretion?",
+    "a": [
+      [
+        "La masticación y los estímulos gustativos",
+        40,
+        []
+      ],
+      [
+        "La presencia y el sabor de los alimentos",
+        35,
+        []
+      ],
+      [
+        "La estimulación sensorial oral durante la alimentación",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Chewing and gustatory stimuli",
+      "The presence and taste of food",
+      "Oral sensory stimulation during eating"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Humphrey SP, Williamson RT. A review of saliva: normal composition, flow, and function. J Prosthet Dent. 2001;85(2):162-169. Dawes C et al. The functions of human saliva: a review. Arch Oral Biol. 2015;60(6):863-874.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-010",
+    "cat": "Fisiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué efecto tiene la activación parasimpática en glándulas salivales?",
+    "q_en": "What effect does parasympathetic activation have on salivary glands?",
+    "a": [
+      [
+        "Favorece secreción abundante y acuosa",
+        40,
+        []
+      ],
+      [
+        "Aumenta el flujo salival",
+        35,
+        []
+      ],
+      [
+        "Estimula secreción rica en agua y electrolitos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Promotes abundant watery secretion",
+      "Increases salivary flow",
+      "Stimulates secretion rich in water and electrolytes"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Humphrey SP, Williamson RT. A review of saliva: normal composition, flow, and function. J Prosthet Dent. 2001;85(2):162-169. Dawes C et al. The functions of human saliva: a review. Arch Oral Biol. 2015;60(6):863-874.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-011",
+    "cat": "Fisiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué efecto puede producir la activación simpática en la secreción salival?",
+    "q_en": "What effect can sympathetic activation produce on salivary secretion?",
+    "a": [
+      [
+        "Favorecer secreción relativamente rica en proteínas",
+        40,
+        []
+      ],
+      [
+        "Modificar la composición salival",
+        35,
+        []
+      ],
+      [
+        "Estimular componentes proteicos de la secreción",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Favor a relatively protein-rich secretion",
+      "Alter salivary composition",
+      "Stimulate protein components of secretion"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Humphrey SP, Williamson RT. A review of saliva: normal composition, flow, and function. J Prosthet Dent. 2001;85(2):162-169. Dawes C et al. The functions of human saliva: a review. Arch Oral Biol. 2015;60(6):863-874.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-012",
+    "cat": "Fisiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué es la xerostomía?",
+    "q_en": "What is xerostomia?",
+    "a": [
+      [
+        "Sensación subjetiva de boca seca",
+        40,
+        []
+      ],
+      [
+        "Percepción de sequedad oral",
+        35,
+        []
+      ],
+      [
+        "Síntoma que puede existir sin hiposalivación objetiva",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Subjective sensation of dry mouth",
+      "Perception of oral dryness",
+      "A symptom that may occur without objective hyposalivation"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Humphrey SP, Williamson RT. A review of saliva: normal composition, flow, and function. J Prosthet Dent. 2001;85(2):162-169. Dawes C et al. The functions of human saliva: a review. Arch Oral Biol. 2015;60(6):863-874.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-013",
+    "cat": "Fisiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué diferencia existe entre xerostomía e hiposalivación?",
+    "q_en": "What is the difference between xerostomia and hyposalivation?",
+    "a": [
+      [
+        "Xerostomía es sensación; hiposalivación es reducción medible del flujo",
+        40,
+        []
+      ],
+      [
+        "Una es subjetiva y la otra objetiva",
+        35,
+        []
+      ],
+      [
+        "Puede percibirse sequedad sin reducción demostrada del flujo",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Xerostomia is a sensation; hyposalivation is a measurable flow reduction",
+      "One is subjective and the other objective",
+      "Dryness may be perceived without demonstrated flow reduction"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Humphrey SP, Williamson RT. A review of saliva: normal composition, flow, and function. J Prosthet Dent. 2001;85(2):162-169. Dawes C et al. The functions of human saliva: a review. Arch Oral Biol. 2015;60(6):863-874.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-014",
+    "cat": "Fisiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué función cumple la película adquirida del esmalte?",
+    "q_en": "What is the function of the acquired enamel pellicle?",
+    "a": [
+      [
+        "Forma una capa proteica protectora",
+        40,
+        []
+      ],
+      [
+        "Actúa como interfaz entre esmalte y ambiente oral",
+        35,
+        []
+      ],
+      [
+        "Puede limitar desgaste y participar en adhesión bacteriana inicial",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "It forms a protective protein layer",
+      "It acts as an interface between enamel and the oral environment",
+      "It can limit wear and participate in initial bacterial adhesion"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Dawes C et al. The functions of human saliva: a review. Arch Oral Biol. 2015;60(6):863-874. Fejerskov O, Nyvad B, Kidd E. Dental Caries: The Disease and Its Clinical Management. 3rd ed. Wiley Blackwell; 2015.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-015",
+    "cat": "Fisiología oral",
+    "difficulty": "facil",
+    "q": "¿Qué representa el pH crítico del esmalte en el proceso de caries?",
+    "q_en": "What does critical enamel pH represent in the caries process?",
+    "a": [
+      [
+        "Un valor orientativo cercano a 5.5, variable según el medio",
+        40,
+        []
+      ],
+      [
+        "Un nivel en que puede favorecerse desmineralización neta",
+        35,
+        []
+      ],
+      [
+        "Umbral que depende de calcio, fosfato y fluoruro",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "A guide value near 5.5, varying with the environment",
+      "A level at which net demineralization may be favored",
+      "A threshold depending on calcium, phosphate, and fluoride"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Dawes C et al. The functions of human saliva: a review. Arch Oral Biol. 2015;60(6):863-874. Fejerskov O, Nyvad B, Kidd E. Dental Caries: The Disease and Its Clinical Management. 3rd ed. Wiley Blackwell; 2015.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-016",
+    "cat": "Fisiología oral",
+    "difficulty": "medio",
+    "q": "¿Qué proceso ayuda a neutralizar los ácidos de la placa?",
+    "q_en": "What process helps neutralize plaque acids?",
+    "a": [
+      [
+        "La capacidad amortiguadora salival",
+        40,
+        []
+      ],
+      [
+        "La acción del bicarbonato y otros tampones",
+        35,
+        []
+      ],
+      [
+        "La depuración y neutralización salival de ácidos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Salivary buffering capacity",
+      "The action of bicarbonate and other buffers",
+      "Salivary clearance and neutralization of acids"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Dawes C et al. The functions of human saliva: a review. Arch Oral Biol. 2015;60(6):863-874. Fejerskov O, Nyvad B, Kidd E. Dental Caries: The Disease and Its Clinical Management. 3rd ed. Wiley Blackwell; 2015.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-017",
+    "cat": "Fisiología oral",
+    "difficulty": "medio",
+    "q": "¿Qué describe la capacidad tampón de la saliva?",
+    "q_en": "What does salivary buffering capacity describe?",
+    "a": [
+      [
+        "Capacidad para resistir cambios de pH",
+        40,
+        []
+      ],
+      [
+        "Neutralización de ácidos o bases añadidos",
+        35,
+        []
+      ],
+      [
+        "Estabilidad relativa del pH ante cargas ácidas",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Ability to resist changes in pH",
+      "Neutralization of added acids or bases",
+      "Relative pH stability against acid loads"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Dawes C et al. The functions of human saliva: a review. Arch Oral Biol. 2015;60(6):863-874. Fejerskov O, Nyvad B, Kidd E. Dental Caries: The Disease and Its Clinical Management. 3rd ed. Wiley Blackwell; 2015.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-018",
+    "cat": "Fisiología oral",
+    "difficulty": "medio",
+    "q": "¿Qué proceso participa en el equilibrio mineral de los tejidos dentales?",
+    "q_en": "Which process participates in the mineral balance of dental tissues?",
+    "a": [
+      [
+        "Intercambio dinámico de calcio y fosfato",
+        40,
+        []
+      ],
+      [
+        "Desmineralización y remineralización",
+        35,
+        []
+      ],
+      [
+        "Balance iónico entre fluido oral y superficie dental",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Dynamic exchange of calcium and phosphate",
+      "Demineralization and remineralization",
+      "Ionic balance between oral fluid and tooth surface"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Dawes C et al. The functions of human saliva: a review. Arch Oral Biol. 2015;60(6):863-874. Fejerskov O, Nyvad B, Kidd E. Dental Caries: The Disease and Its Clinical Management. 3rd ed. Wiley Blackwell; 2015.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-019",
+    "cat": "Fisiología oral",
+    "difficulty": "medio",
+    "q": "¿Qué función tiene el fluoruro en la remineralización?",
+    "q_en": "What role does fluoride play in remineralization?",
+    "a": [
+      [
+        "Favorece remineralización y reduce desmineralización",
+        40,
+        []
+      ],
+      [
+        "Puede favorecer mineral menos soluble",
+        35,
+        []
+      ],
+      [
+        "Disminuye pérdida mineral ante desafíos ácidos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Promotes remineralization and reduces demineralization",
+      "Can favor less soluble mineral",
+      "Reduces mineral loss during acid challenges"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Dawes C et al. The functions of human saliva: a review. Arch Oral Biol. 2015;60(6):863-874. Fejerskov O, Nyvad B, Kidd E. Dental Caries: The Disease and Its Clinical Management. 3rd ed. Wiley Blackwell; 2015.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-020",
+    "cat": "Fisiología oral",
+    "difficulty": "medio",
+    "q": "¿Qué estructura detecta principalmente la fuerza mecánica aplicada al diente?",
+    "q_en": "Which structure mainly detects mechanical force applied to a tooth?",
+    "a": [
+      [
+        "Ligamento periodontal",
+        40,
+        []
+      ],
+      [
+        "Mecanorreceptores periodontales",
+        35,
+        []
+      ],
+      [
+        "Terminaciones sensoriales del periodonto",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Periodontal ligament",
+      "Periodontal mechanoreceptors",
+      "Sensory endings in the periodontium"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nanci A. Ten Cate's Oral Histology. 9th ed. Elsevier; 2017. Matthews B, editor. Oral Physiology. Elsevier; 1995.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-021",
+    "cat": "Fisiología oral",
+    "difficulty": "medio",
+    "q": "¿Qué información aporta la propiocepción periodontal?",
+    "q_en": "What information does periodontal proprioception provide?",
+    "a": [
+      [
+        "Carga, dirección y contacto dentario",
+        40,
+        []
+      ],
+      [
+        "Retroalimentación sensorial durante la mordida",
+        35,
+        []
+      ],
+      [
+        "Información para modular la fuerza masticatoria",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Load, direction, and tooth contact",
+      "Sensory feedback during biting",
+      "Information to modulate chewing force"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nanci A. Ten Cate's Oral Histology. 9th ed. Elsevier; 2017. Matthews B, editor. Oral Physiology. Elsevier; 1995.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-022",
+    "cat": "Fisiología oral",
+    "difficulty": "medio",
+    "q": "¿Qué receptores participan en la percepción del dolor dental?",
+    "q_en": "Which receptors participate in dental pain perception?",
+    "a": [
+      [
+        "Terminaciones nerviosas libres nociceptivas",
+        40,
+        []
+      ],
+      [
+        "Fibras sensoriales pulpares que responden a estímulos nocivos",
+        35,
+        []
+      ],
+      [
+        "Nociceptores asociados con fibras A-delta y C",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Free nerve-ending nociceptors",
+      "Pulpal sensory fibers responding to noxious stimuli",
+      "Nociceptors associated with A-delta and C fibers"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nanci A. Ten Cate's Oral Histology. 9th ed. Elsevier; 2017. Matthews B, editor. Oral Physiology. Elsevier; 1995.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-023",
+    "cat": "Fisiología oral",
+    "difficulty": "medio",
+    "q": "¿Qué característica se asocia con fibras A-delta pulpares?",
+    "q_en": "What is associated with pulpal A-delta fibers?",
+    "a": [
+      [
+        "Dolor rápido, agudo y relativamente localizado",
+        40,
+        []
+      ],
+      [
+        "Respuesta breve ante estímulos como frío",
+        35,
+        []
+      ],
+      [
+        "Transmisión del dolor inicial relativamente rápido",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Fast, sharp, and relatively localized pain",
+      "Brief response to stimuli such as cold",
+      "Transmission of relatively rapid initial pain"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nanci A. Ten Cate's Oral Histology. 9th ed. Elsevier; 2017. Matthews B, editor. Oral Physiology. Elsevier; 1995.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-024",
+    "cat": "Fisiología oral",
+    "difficulty": "medio",
+    "q": "¿Qué característica se asocia con fibras C pulpares?",
+    "q_en": "What is associated with pulpal C fibers?",
+    "a": [
+      [
+        "Dolor más lento, sordo y persistente",
+        40,
+        []
+      ],
+      [
+        "Respuesta prolongada y mal localizada",
+        35,
+        []
+      ],
+      [
+        "Fibras relacionadas con dolor profundo e inflamatorio",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Slower, dull, and persistent pain",
+      "Prolonged and poorly localized response",
+      "Fibers associated with deep and inflammatory pain"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nanci A. Ten Cate's Oral Histology. 9th ed. Elsevier; 2017. Matthews B, editor. Oral Physiology. Elsevier; 1995.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-025",
+    "cat": "Fisiología oral",
+    "difficulty": "medio",
+    "q": "¿Qué función tiene la pulpa dental además de formar dentina?",
+    "q_en": "What function does dental pulp have besides forming dentin?",
+    "a": [
+      [
+        "Nutritiva, sensorial y defensiva",
+        40,
+        []
+      ],
+      [
+        "Mantiene vitalidad y responde a estímulos",
+        35,
+        []
+      ],
+      [
+        "Participa en reparación y defensa dentinopulpar",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Nutritive, sensory, and defensive",
+      "Maintains vitality and responds to stimuli",
+      "Participates in dentin-pulp repair and defense"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nanci A. Ten Cate's Oral Histology. 9th ed. Elsevier; 2017. Matthews B, editor. Oral Physiology. Elsevier; 1995.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-026",
+    "cat": "Fisiología oral",
+    "difficulty": "medio",
+    "q": "¿Qué células forman dentina?",
+    "q_en": "Which cells form dentin?",
+    "a": [
+      [
+        "Odontoblastos",
+        40,
+        []
+      ],
+      [
+        "Células odontoblásticas periféricas de la pulpa",
+        35,
+        []
+      ],
+      [
+        "Células especializadas que secretan matriz dentinaria",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Odontoblasts",
+      "Peripheral odontoblast cells of the pulp",
+      "Specialized cells that secrete dentin matrix"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nanci A. Ten Cate's Oral Histology. 9th ed. Elsevier; 2017. Matthews B, editor. Oral Physiology. Elsevier; 1995.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-027",
+    "cat": "Fisiología oral",
+    "difficulty": "medio",
+    "q": "¿Qué ocurre con la dentina secundaria a lo largo de la vida?",
+    "q_en": "What happens to secondary dentin throughout life?",
+    "a": [
+      [
+        "Se deposita lentamente después de completarse la raíz",
+        40,
+        []
+      ],
+      [
+        "Aumenta gradualmente y reduce el volumen pulpar",
+        35,
+        []
+      ],
+      [
+        "Continúa la aposición dentinaria fisiológica",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "It is deposited slowly after root formation is complete",
+      "It gradually increases and reduces pulp volume",
+      "Physiological dentin apposition continues"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nanci A. Ten Cate's Oral Histology. 9th ed. Elsevier; 2017. Matthews B, editor. Oral Physiology. Elsevier; 1995.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-028",
+    "cat": "Fisiología oral",
+    "difficulty": "medio",
+    "q": "¿Qué explica la teoría hidrodinámica de sensibilidad dentinaria?",
+    "q_en": "What does the hydrodynamic theory of dentin sensitivity explain?",
+    "a": [
+      [
+        "Movimiento de fluido tubular que activa terminaciones nerviosas",
+        40,
+        []
+      ],
+      [
+        "Desplazamiento del fluido por estímulos térmicos, táctiles u osmóticos",
+        35,
+        []
+      ],
+      [
+        "Dolor asociado al movimiento del fluido dentinario",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Tubular fluid movement that activates nerve endings",
+      "Fluid displacement by thermal, tactile, or osmotic stimuli",
+      "Pain associated with dentinal fluid movement"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nanci A. Ten Cate's Oral Histology. 9th ed. Elsevier; 2017. Matthews B, editor. Oral Physiology. Elsevier; 1995.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-029",
+    "cat": "Fisiología oral",
+    "difficulty": "medio",
+    "q": "¿Qué función cumple el ligamento periodontal?",
+    "q_en": "What is the function of the periodontal ligament?",
+    "a": [
+      [
+        "Une cemento con hueso alveolar y amortigua cargas",
+        40,
+        []
+      ],
+      [
+        "Distribuye fuerzas y permite movilidad fisiológica",
+        35,
+        []
+      ],
+      [
+        "Aporta soporte, sensibilidad y nutrición al periodonto",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "It connects cementum to alveolar bone and cushions loads",
+      "It distributes forces and allows physiological mobility",
+      "It provides support, sensation, and nutrition to the periodontium"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nanci A. Ten Cate's Oral Histology. 9th ed. Elsevier; 2017. Matthews B, editor. Oral Physiology. Elsevier; 1995.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-030",
+    "cat": "Fisiología oral",
+    "difficulty": "medio",
+    "q": "¿Qué detectan los mecanorreceptores del ligamento periodontal?",
+    "q_en": "What do periodontal ligament mechanoreceptors detect?",
+    "a": [
+      [
+        "Deformación y carga mecánica del diente",
+        40,
+        []
+      ],
+      [
+        "Magnitud y dirección de fuerzas oclusales",
+        35,
+        []
+      ],
+      [
+        "Contacto dental y cambios de presión periodontal",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Tooth deformation and mechanical loading",
+      "Magnitude and direction of occlusal forces",
+      "Tooth contact and changes in periodontal pressure"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nanci A. Ten Cate's Oral Histology. 9th ed. Elsevier; 2017. Matthews B, editor. Oral Physiology. Elsevier; 1995.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-031",
+    "cat": "Fisiología oral",
+    "difficulty": "medio",
+    "q": "¿Qué papel tiene la saliva en la deglución?",
+    "q_en": "What role does saliva play in swallowing?",
+    "a": [
+      [
+        "Humedece y cohesiona el bolo alimenticio",
+        40,
+        []
+      ],
+      [
+        "Facilita el transporte del bolo",
+        35,
+        []
+      ],
+      [
+        "Lubrica el alimento para su paso seguro",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "It moistens and holds the food bolus together",
+      "It facilitates bolus transport",
+      "It lubricates food for safe passage"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Guyton and Hall. Textbook of Medical Physiology. 14th ed. Elsevier; 2021. Scully C. Oral and Maxillofacial Medicine. 3rd ed. Elsevier; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-032",
+    "cat": "Fisiología oral",
+    "difficulty": "medio",
+    "q": "¿Qué fase de la deglución es principalmente voluntaria?",
+    "q_en": "Which phase of swallowing is primarily voluntary?",
+    "a": [
+      [
+        "Fase oral",
+        40,
+        []
+      ],
+      [
+        "Preparación y propulsión oral del bolo",
+        35,
+        []
+      ],
+      [
+        "Etapa inicial controlada conscientemente",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Oral phase",
+      "Oral preparation and propulsion of the bolus",
+      "Initial consciously controlled stage"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Guyton and Hall. Textbook of Medical Physiology. 14th ed. Elsevier; 2021. Scully C. Oral and Maxillofacial Medicine. 3rd ed. Elsevier; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-033",
+    "cat": "Fisiología oral",
+    "difficulty": "medio",
+    "q": "¿Qué ocurre durante la fase faríngea de la deglución?",
+    "q_en": "What occurs during the pharyngeal phase of swallowing?",
+    "a": [
+      [
+        "Se activa una secuencia refleja que protege la vía aérea",
+        40,
+        []
+      ],
+      [
+        "El bolo atraviesa faringe con coordinación neuromuscular",
+        35,
+        []
+      ],
+      [
+        "Se coordina tránsito faríngeo y cierre de vía respiratoria",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "A reflex sequence is activated to protect the airway",
+      "The bolus passes through the pharynx with neuromuscular coordination",
+      "Pharyngeal transit and airway closure are coordinated"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Guyton and Hall. Textbook of Medical Physiology. 14th ed. Elsevier; 2021. Scully C. Oral and Maxillofacial Medicine. 3rd ed. Elsevier; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-034",
+    "cat": "Fisiología oral",
+    "difficulty": "medio",
+    "q": "¿Qué función tienen los músculos de la masticación?",
+    "q_en": "What is the function of the muscles of mastication?",
+    "a": [
+      [
+        "Generar y controlar movimientos mandibulares",
+        40,
+        []
+      ],
+      [
+        "Producir elevación, protrusión, retrusión y lateralidad",
+        35,
+        []
+      ],
+      [
+        "Fragmentar alimento y mantener eficiencia masticatoria",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Generate and control mandibular movements",
+      "Produce elevation, protrusion, retrusion, and lateral movement",
+      "Break down food and maintain chewing efficiency"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Guyton and Hall. Textbook of Medical Physiology. 14th ed. Elsevier; 2021. Scully C. Oral and Maxillofacial Medicine. 3rd ed. Elsevier; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-035",
+    "cat": "Fisiología oral",
+    "difficulty": "medio",
+    "q": "¿Qué músculo es un importante elevador de la mandíbula?",
+    "q_en": "Which muscle is an important elevator of the mandible?",
+    "a": [
+      [
+        "Masetero",
+        40,
+        []
+      ],
+      [
+        "Músculo masetero",
+        35,
+        []
+      ],
+      [
+        "Masetero, junto con temporal y pterigoideo medial",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Masseter",
+      "Masseter muscle",
+      "Masseter, together with temporalis and medial pterygoid"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Guyton and Hall. Textbook of Medical Physiology. 14th ed. Elsevier; 2021. Scully C. Oral and Maxillofacial Medicine. 3rd ed. Elsevier; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-036",
+    "cat": "Fisiología oral",
+    "difficulty": "dificil",
+    "q": "¿Qué músculo participa de forma importante en protrusión mandibular?",
+    "q_en": "Which muscle importantly participates in mandibular protrusion?",
+    "a": [
+      [
+        "Pterigoideo lateral",
+        40,
+        []
+      ],
+      [
+        "Contracción bilateral del pterigoideo lateral",
+        35,
+        []
+      ],
+      [
+        "El pterigoideo lateral contribuye al avance mandibular",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Lateral pterygoid",
+      "Bilateral contraction of the lateral pterygoid",
+      "The lateral pterygoid contributes to mandibular advancement"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Guyton and Hall. Textbook of Medical Physiology. 14th ed. Elsevier; 2021. Scully C. Oral and Maxillofacial Medicine. 3rd ed. Elsevier; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-037",
+    "cat": "Fisiología oral",
+    "difficulty": "dificil",
+    "q": "¿Qué nervio lleva inervación motora a músculos de la masticación?",
+    "q_en": "Which nerve provides motor innervation to muscles of mastication?",
+    "a": [
+      [
+        "División mandibular del trigémino",
+        40,
+        []
+      ],
+      [
+        "V3 del nervio trigémino",
+        35,
+        []
+      ],
+      [
+        "Rama mandibular del quinto par craneal",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Mandibular division of the trigeminal nerve",
+      "V3 of the trigeminal nerve",
+      "Mandibular branch of cranial nerve five"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Guyton and Hall. Textbook of Medical Physiology. 14th ed. Elsevier; 2021. Scully C. Oral and Maxillofacial Medicine. 3rd ed. Elsevier; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-038",
+    "cat": "Fisiología oral",
+    "difficulty": "dificil",
+    "q": "¿Qué nervio transmite gran parte de la sensibilidad general oral?",
+    "q_en": "Which nerve transmits much of the general oral sensation?",
+    "a": [
+      [
+        "Nervio trigémino",
+        40,
+        []
+      ],
+      [
+        "Ramas sensitivas de V2 y V3",
+        35,
+        []
+      ],
+      [
+        "Quinto par craneal y sus divisiones maxilar y mandibular",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Trigeminal nerve",
+      "Sensory branches of V2 and V3",
+      "Fifth cranial nerve and its maxillary and mandibular divisions"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Guyton and Hall. Textbook of Medical Physiology. 14th ed. Elsevier; 2021. Scully C. Oral and Maxillofacial Medicine. 3rd ed. Elsevier; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-039",
+    "cat": "Fisiología oral",
+    "difficulty": "dificil",
+    "q": "¿Qué nervio lleva el gusto de los dos tercios anteriores de la lengua?",
+    "q_en": "Which nerve carries taste from the anterior two-thirds of the tongue?",
+    "a": [
+      [
+        "Cuerda del tímpano, rama del facial",
+        40,
+        []
+      ],
+      [
+        "Fibras gustativas del nervio facial",
+        35,
+        []
+      ],
+      [
+        "VII par craneal mediante la cuerda del tímpano",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Chorda tympani, a branch of the facial nerve",
+      "Taste fibers of the facial nerve",
+      "Cranial nerve VII via the chorda tympani"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Guyton and Hall. Textbook of Medical Physiology. 14th ed. Elsevier; 2021. Scully C. Oral and Maxillofacial Medicine. 3rd ed. Elsevier; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-040",
+    "cat": "Fisiología oral",
+    "difficulty": "dificil",
+    "q": "¿Qué nervio lleva el gusto del tercio posterior de la lengua?",
+    "q_en": "Which nerve carries taste from the posterior third of the tongue?",
+    "a": [
+      [
+        "Glosofaríngeo",
+        40,
+        []
+      ],
+      [
+        "IX par craneal",
+        35,
+        []
+      ],
+      [
+        "Fibras gustativas del nervio glosofaríngeo",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Glossopharyngeal nerve",
+      "Cranial nerve IX",
+      "Taste fibers of the glossopharyngeal nerve"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Guyton and Hall. Textbook of Medical Physiology. 14th ed. Elsevier; 2021. Scully C. Oral and Maxillofacial Medicine. 3rd ed. Elsevier; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-041",
+    "cat": "Fisiología oral",
+    "difficulty": "dificil",
+    "q": "¿Qué función cumple la lengua durante la alimentación?",
+    "q_en": "What function does the tongue perform during eating?",
+    "a": [
+      [
+        "Manipula alimento, forma bolo y participa en deglución",
+        40,
+        []
+      ],
+      [
+        "Ayuda a mezclar alimento con saliva",
+        35,
+        []
+      ],
+      [
+        "Coordina transporte oral, gusto y articulación del habla",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "It manipulates food, forms the bolus, and participates in swallowing",
+      "It helps mix food with saliva",
+      "It coordinates oral transport, taste, and speech articulation"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Guyton and Hall. Textbook of Medical Physiology. 14th ed. Elsevier; 2021. Scully C. Oral and Maxillofacial Medicine. 3rd ed. Elsevier; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-042",
+    "cat": "Fisiología oral",
+    "difficulty": "dificil",
+    "q": "¿Qué es la propiocepción orofacial?",
+    "q_en": "What is orofacial proprioception?",
+    "a": [
+      [
+        "Percepción de posición y movimiento de estructuras orofaciales",
+        40,
+        []
+      ],
+      [
+        "Información sensorial sobre postura y desplazamiento mandibular",
+        35,
+        []
+      ],
+      [
+        "Retroalimentación para coordinar funciones orales",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Perception of position and movement of orofacial structures",
+      "Sensory information about mandibular posture and movement",
+      "Feedback for coordinating oral functions"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Guyton and Hall. Textbook of Medical Physiology. 14th ed. Elsevier; 2021. Scully C. Oral and Maxillofacial Medicine. 3rd ed. Elsevier; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-043",
+    "cat": "Fisiología oral",
+    "difficulty": "dificil",
+    "q": "¿Qué función tiene la articulación temporomandibular?",
+    "q_en": "What is the function of the temporomandibular joint?",
+    "a": [
+      [
+        "Permite movimientos mandibulares para masticar y hablar",
+        40,
+        []
+      ],
+      [
+        "Guía rotación y traslación del cóndilo",
+        35,
+        []
+      ],
+      [
+        "Conecta mandíbula y temporal con movilidad controlada",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "It enables mandibular movements for chewing and speaking",
+      "It guides condylar rotation and translation",
+      "It connects the mandible and temporal bone with controlled mobility"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Guyton and Hall. Textbook of Medical Physiology. 14th ed. Elsevier; 2021. Scully C. Oral and Maxillofacial Medicine. 3rd ed. Elsevier; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-044",
+    "cat": "Fisiología oral",
+    "difficulty": "dificil",
+    "q": "¿Qué caracteriza la rotación inicial de la ATM?",
+    "q_en": "What characterizes initial rotation of the TMJ?",
+    "a": [
+      [
+        "Giro condilar predominante en compartimento inferior",
+        40,
+        []
+      ],
+      [
+        "Rotación entre cóndilo y disco articular",
+        35,
+        []
+      ],
+      [
+        "Movimiento tipo bisagra durante apertura inicial",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Predominant condylar rotation in the lower compartment",
+      "Rotation between the condyle and articular disc",
+      "Hinge-like movement during initial opening"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Guyton and Hall. Textbook of Medical Physiology. 14th ed. Elsevier; 2021. Scully C. Oral and Maxillofacial Medicine. 3rd ed. Elsevier; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-045",
+    "cat": "Fisiología oral",
+    "difficulty": "dificil",
+    "q": "¿Qué caracteriza la traslación mandibular en la ATM?",
+    "q_en": "What characterizes mandibular translation in the TMJ?",
+    "a": [
+      [
+        "Desplazamiento del complejo cóndilo-disco sobre eminencia articular",
+        40,
+        []
+      ],
+      [
+        "Deslizamiento anterior del cóndilo y disco",
+        35,
+        []
+      ],
+      [
+        "Movimiento que contribuye a apertura amplia",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Movement of the condyle-disc complex along the articular eminence",
+      "Anterior gliding of the condyle and disc",
+      "Movement that contributes to wide opening"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Guyton and Hall. Textbook of Medical Physiology. 14th ed. Elsevier; 2021. Scully C. Oral and Maxillofacial Medicine. 3rd ed. Elsevier; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-046",
+    "cat": "Fisiología oral",
+    "difficulty": "dificil",
+    "q": "¿Qué papel tiene el disco articular de la ATM?",
+    "q_en": "What is the role of the TMJ articular disc?",
+    "a": [
+      [
+        "Mejora congruencia y distribuye cargas articulares",
+        40,
+        []
+      ],
+      [
+        "Divide la articulación en compartimentos funcionales",
+        35,
+        []
+      ],
+      [
+        "Facilita movimientos coordinados entre cóndilo y temporal",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "It improves congruence and distributes joint loads",
+      "It divides the joint into functional compartments",
+      "It facilitates coordinated movement between condyle and temporal bone"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Guyton and Hall. Textbook of Medical Physiology. 14th ed. Elsevier; 2021. Scully C. Oral and Maxillofacial Medicine. 3rd ed. Elsevier; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-047",
+    "cat": "Fisiología oral",
+    "difficulty": "dificil",
+    "q": "¿Qué es la dimensión vertical de reposo mandibular?",
+    "q_en": "What is mandibular vertical dimension at rest?",
+    "a": [
+      [
+        "Distancia entre referencias maxilar y mandibular con músculos en reposo",
+        40,
+        []
+      ],
+      [
+        "Posición postural mandibular sin contacto dentario",
+        35,
+        []
+      ],
+      [
+        "Relación vertical con mandíbula en reposo fisiológico",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Distance between maxillary and mandibular references with muscles at rest",
+      "Mandibular postural position without tooth contact",
+      "Vertical relationship with the mandible in physiological rest"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Guyton and Hall. Textbook of Medical Physiology. 14th ed. Elsevier; 2021. Scully C. Oral and Maxillofacial Medicine. 3rd ed. Elsevier; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-048",
+    "cat": "Fisiología oral",
+    "difficulty": "dificil",
+    "q": "¿Qué función fisiológica cumple el reflejo nauseoso?",
+    "q_en": "What physiological function does the gag reflex serve?",
+    "a": [
+      [
+        "Respuesta protectora ante estímulos faríngeos",
+        40,
+        []
+      ],
+      [
+        "Ayuda a evitar entrada de material no deseado",
+        35,
+        []
+      ],
+      [
+        "Activa respuestas motoras reflejas ante estimulación sensorial",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Protective response to pharyngeal stimuli",
+      "Helps prevent entry of unwanted material",
+      "Activates reflex motor responses to sensory stimulation"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Guyton and Hall. Textbook of Medical Physiology. 14th ed. Elsevier; 2021. Scully C. Oral and Maxillofacial Medicine. 3rd ed. Elsevier; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-049",
+    "cat": "Fisiología oral",
+    "difficulty": "dificil",
+    "q": "¿Qué es la propiocepción lingual y oral en el habla?",
+    "q_en": "What is lingual and oral proprioception in speech?",
+    "a": [
+      [
+        "Retroalimentación sensorial que ajusta posición y movimiento",
+        40,
+        []
+      ],
+      [
+        "Información para coordinar lengua, labios y mandíbula",
+        35,
+        []
+      ],
+      [
+        "Control sensoriomotor de los articuladores del habla",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Sensory feedback that adjusts position and movement",
+      "Information to coordinate tongue, lips, and jaw",
+      "Sensorimotor control of speech articulators"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Guyton and Hall. Textbook of Medical Physiology. 14th ed. Elsevier; 2021. Scully C. Oral and Maxillofacial Medicine. 3rd ed. Elsevier; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FISO-050",
+    "cat": "Fisiología oral",
+    "difficulty": "dificil",
+    "q": "¿Qué función tienen los corpúsculos gustativos?",
+    "q_en": "What is the function of taste buds?",
+    "a": [
+      [
+        "Detectar sustancias químicas disueltas y transducir señales gustativas",
+        40,
+        []
+      ],
+      [
+        "Convertir estímulos químicos en actividad nerviosa",
+        35,
+        []
+      ],
+      [
+        "Participar en la percepción de sabores básicos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Detect dissolved chemicals and transduce taste signals",
+      "Convert chemical stimuli into neural activity",
+      "Participate in perception of basic tastes"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Guyton and Hall. Textbook of Medical Physiology. 14th ed. Elsevier; 2021. Scully C. Oral and Maxillofacial Medicine. 3rd ed. Elsevier; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  }
+]

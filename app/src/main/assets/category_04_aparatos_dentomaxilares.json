@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "ADM-001",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "facil",
+    "q": "¿Qué criterio orienta la selección entre aparato fijo y removible?",
+    "a": [
+      [
+        "La indicación parte del diagnóstico individual",
+        34,
+        []
+      ],
+      [
+        "El diseño debe ajustarse a la anatomía y objetivo",
+        33,
+        []
+      ],
+      [
+        "Se requieren controles profesionales",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "Which criterion guides the choice between a fixed and removable appliance?",
+    "a_en": [
+      "Indication starts with an individual diagnosis",
+      "Design must fit anatomy and the objective",
+      "Professional monitoring is required"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-002",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "medio",
+    "q": "¿Qué debe comprobarse antes de instalar una placa removible?",
+    "a": [
+      [
+        "La indicación parte del diagnóstico individual",
+        34,
+        []
+      ],
+      [
+        "El diseño debe ajustarse a la anatomía y objetivo",
+        33,
+        []
+      ],
+      [
+        "Se requieren controles profesionales",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "What should be checked before fitting a removable plate?",
+    "a_en": [
+      "Indication starts with an individual diagnosis",
+      "Design must fit anatomy and the objective",
+      "Professional monitoring is required"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-003",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "dificil",
+    "q": "¿Qué función cumplen los ganchos Adams?",
+    "a": [
+      [
+        "La indicación parte del diagnóstico individual",
+        34,
+        []
+      ],
+      [
+        "El diseño debe ajustarse a la anatomía y objetivo",
+        33,
+        []
+      ],
+      [
+        "Se requieren controles profesionales",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "What is the function of Adams clasps?",
+    "a_en": [
+      "Indication starts with an individual diagnosis",
+      "Design must fit anatomy and the objective",
+      "Professional monitoring is required"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-004",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "facil",
+    "q": "¿Qué elementos puede incluir una placa activa?",
+    "a": [
+      [
+        "La indicación parte del diagnóstico individual",
+        34,
+        []
+      ],
+      [
+        "El diseño debe ajustarse a la anatomía y objetivo",
+        33,
+        []
+      ],
+      [
+        "Se requieren controles profesionales",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "Which components may an active plate include?",
+    "a_en": [
+      "Indication starts with an individual diagnosis",
+      "Design must fit anatomy and the objective",
+      "Professional monitoring is required"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-005",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "medio",
+    "q": "¿Qué caracteriza a un aparato dentosoportado?",
+    "a": [
+      [
+        "La indicación parte del diagnóstico individual",
+        34,
+        []
+      ],
+      [
+        "El diseño debe ajustarse a la anatomía y objetivo",
+        33,
+        []
+      ],
+      [
+        "Se requieren controles profesionales",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "What characterizes a tooth-supported appliance?",
+    "a_en": [
+      "Indication starts with an individual diagnosis",
+      "Design must fit anatomy and the objective",
+      "Professional monitoring is required"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-006",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "dificil",
+    "q": "¿Qué objetivo tiene el tornillo de expansión transversal?",
+    "a": [
+      [
+        "La respuesta depende de edad y maduración",
+        34,
+        []
+      ],
+      [
+        "La activación sigue un protocolo prescrito",
+        33,
+        []
+      ],
+      [
+        "Deben vigilarse tejidos y cambios oclusales",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "What is the purpose of a transverse expansion screw?",
+    "a_en": [
+      "Response depends on age and maturation",
+      "Activation follows a prescribed protocol",
+      "Tissues and occlusal changes must be monitored"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-007",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "facil",
+    "q": "¿Qué diferencia la expansión dentoalveolar de la ortopédica?",
+    "a": [
+      [
+        "La respuesta depende de edad y maduración",
+        34,
+        []
+      ],
+      [
+        "La activación sigue un protocolo prescrito",
+        33,
+        []
+      ],
+      [
+        "Deben vigilarse tejidos y cambios oclusales",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "What distinguishes dentoalveolar from orthopedic expansion?",
+    "a_en": [
+      "Response depends on age and maturation",
+      "Activation follows a prescribed protocol",
+      "Tissues and occlusal changes must be monitored"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-008",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "medio",
+    "q": "¿Qué caracteriza al disyuntor tipo Hyrax?",
+    "a": [
+      [
+        "La respuesta depende de edad y maduración",
+        34,
+        []
+      ],
+      [
+        "La activación sigue un protocolo prescrito",
+        33,
+        []
+      ],
+      [
+        "Deben vigilarse tejidos y cambios oclusales",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "What characterizes a Hyrax expander?",
+    "a_en": [
+      "Response depends on age and maturation",
+      "Activation follows a prescribed protocol",
+      "Tissues and occlusal changes must be monitored"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-009",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "dificil",
+    "q": "¿Qué caracteriza al expansor tipo Haas?",
+    "a": [
+      [
+        "La respuesta depende de edad y maduración",
+        34,
+        []
+      ],
+      [
+        "La activación sigue un protocolo prescrito",
+        33,
+        []
+      ],
+      [
+        "Deben vigilarse tejidos y cambios oclusales",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "What characterizes a Haas expander?",
+    "a_en": [
+      "Response depends on age and maturation",
+      "Activation follows a prescribed protocol",
+      "Tissues and occlusal changes must be monitored"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-010",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "facil",
+    "q": "¿Qué debe vigilarse durante la expansión maxilar?",
+    "a": [
+      [
+        "La respuesta depende de edad y maduración",
+        34,
+        []
+      ],
+      [
+        "La activación sigue un protocolo prescrito",
+        33,
+        []
+      ],
+      [
+        "Deben vigilarse tejidos y cambios oclusales",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "What should be monitored during maxillary expansion?",
+    "a_en": [
+      "Response depends on age and maturation",
+      "Activation follows a prescribed protocol",
+      "Tissues and occlusal changes must be monitored"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-011",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "medio",
+    "q": "¿Para qué se mantiene pasivo un expansor al terminar la activación?",
+    "a": [
+      [
+        "La respuesta depende de edad y maduración",
+        34,
+        []
+      ],
+      [
+        "La activación sigue un protocolo prescrito",
+        33,
+        []
+      ],
+      [
+        "Deben vigilarse tejidos y cambios oclusales",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "Why is an expander kept passive after activation ends?",
+    "a_en": [
+      "Response depends on age and maturation",
+      "Activation follows a prescribed protocol",
+      "Tissues and occlusal changes must be monitored"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-012",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "dificil",
+    "q": "¿Qué factores influyen en la respuesta esquelética a la expansión?",
+    "a": [
+      [
+        "La respuesta depende de edad y maduración",
+        34,
+        []
+      ],
+      [
+        "La activación sigue un protocolo prescrito",
+        33,
+        []
+      ],
+      [
+        "Deben vigilarse tejidos y cambios oclusales",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "Which factors influence the skeletal response to expansion?",
+    "a_en": [
+      "Response depends on age and maturation",
+      "Activation follows a prescribed protocol",
+      "Tissues and occlusal changes must be monitored"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-013",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "facil",
+    "q": "¿Qué caracteriza a un aparato funcional removible?",
+    "a": [
+      [
+        "Su efecto depende del diseño y cooperación",
+        34,
+        []
+      ],
+      [
+        "Puede aprovechar crecimiento y función muscular",
+        33,
+        []
+      ],
+      [
+        "No sustituye el diagnóstico de la discrepancia",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "What characterizes a removable functional appliance?",
+    "a_en": [
+      "Its effect depends on design and cooperation",
+      "It may harness growth and muscle function",
+      "It does not replace diagnosis of the discrepancy"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-014",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "medio",
+    "q": "¿Qué rasgo identifica al activador de Andresen?",
+    "a": [
+      [
+        "Su efecto depende del diseño y cooperación",
+        34,
+        []
+      ],
+      [
+        "Puede aprovechar crecimiento y función muscular",
+        33,
+        []
+      ],
+      [
+        "No sustituye el diagnóstico de la discrepancia",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "What feature identifies the Andresen activator?",
+    "a_en": [
+      "Its effect depends on design and cooperation",
+      "It may harness growth and muscle function",
+      "It does not replace diagnosis of the discrepancy"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-015",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "dificil",
+    "q": "¿Qué componentes funcionales tiene el Twin Block?",
+    "a": [
+      [
+        "Su efecto depende del diseño y cooperación",
+        34,
+        []
+      ],
+      [
+        "Puede aprovechar crecimiento y función muscular",
+        33,
+        []
+      ],
+      [
+        "No sustituye el diagnóstico de la discrepancia",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "Which functional components does the Twin Block have?",
+    "a_en": [
+      "Its effect depends on design and cooperation",
+      "It may harness growth and muscle function",
+      "It does not replace diagnosis of the discrepancy"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-016",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "facil",
+    "q": "¿Qué elementos caracterizan al regulador funcional de Frankel?",
+    "a": [
+      [
+        "Su efecto depende del diseño y cooperación",
+        34,
+        []
+      ],
+      [
+        "Puede aprovechar crecimiento y función muscular",
+        33,
+        []
+      ],
+      [
+        "No sustituye el diagnóstico de la discrepancia",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "Which elements characterize the Frankel functional regulator?",
+    "a_en": [
+      "Its effect depends on design and cooperation",
+      "It may harness growth and muscle function",
+      "It does not replace diagnosis of the discrepancy"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-017",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "medio",
+    "q": "¿Qué distingue al aparato Herbst?",
+    "a": [
+      [
+        "Su efecto depende del diseño y cooperación",
+        34,
+        []
+      ],
+      [
+        "Puede aprovechar crecimiento y función muscular",
+        33,
+        []
+      ],
+      [
+        "No sustituye el diagnóstico de la discrepancia",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "What distinguishes the Herbst appliance?",
+    "a_en": [
+      "Its effect depends on design and cooperation",
+      "It may harness growth and muscle function",
+      "It does not replace diagnosis of the discrepancy"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-018",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "dificil",
+    "q": "¿Cuál es el objetivo de la máscara facial de protracción?",
+    "a": [
+      [
+        "Su efecto depende del diseño y cooperación",
+        34,
+        []
+      ],
+      [
+        "Puede aprovechar crecimiento y función muscular",
+        33,
+        []
+      ],
+      [
+        "No sustituye el diagnóstico de la discrepancia",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "What is the purpose of a protraction facemask?",
+    "a_en": [
+      "Its effect depends on design and cooperation",
+      "It may harness growth and muscle function",
+      "It does not replace diagnosis of the discrepancy"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-019",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "facil",
+    "q": "¿Qué se debe valorar al indicar ortopedia dentofacial?",
+    "a": [
+      [
+        "Su efecto depende del diseño y cooperación",
+        34,
+        []
+      ],
+      [
+        "Puede aprovechar crecimiento y función muscular",
+        33,
+        []
+      ],
+      [
+        "No sustituye el diagnóstico de la discrepancia",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "What should be assessed when prescribing dentofacial orthopedics?",
+    "a_en": [
+      "Its effect depends on design and cooperation",
+      "It may harness growth and muscle function",
+      "It does not replace diagnosis of the discrepancy"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-020",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "medio",
+    "q": "¿Qué limitación tiene la terapia funcional respecto a la cooperación?",
+    "a": [
+      [
+        "Su efecto depende del diseño y cooperación",
+        34,
+        []
+      ],
+      [
+        "Puede aprovechar crecimiento y función muscular",
+        33,
+        []
+      ],
+      [
+        "No sustituye el diagnóstico de la discrepancia",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "What limitation does functional therapy have regarding cooperation?",
+    "a_en": [
+      "Its effect depends on design and cooperation",
+      "It may harness growth and muscle function",
+      "It does not replace diagnosis of the discrepancy"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-021",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "dificil",
+    "q": "¿Cuál es el objetivo de un mantenedor de espacio?",
+    "a": [
+      [
+        "Se indica tras valorar erupción y espacio",
+        34,
+        []
+      ],
+      [
+        "Debe considerarse el diente sucesor",
+        33,
+        []
+      ],
+      [
+        "Requiere seguimiento clínico",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "What is the purpose of a space maintainer?",
+    "a_en": [
+      "It is prescribed after assessing eruption and space",
+      "The successor tooth must be considered",
+      "It requires clinical follow-up"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-022",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "facil",
+    "q": "¿Qué caracteriza al mantenedor banda y asa?",
+    "a": [
+      [
+        "Se indica tras valorar erupción y espacio",
+        34,
+        []
+      ],
+      [
+        "Debe considerarse el diente sucesor",
+        33,
+        []
+      ],
+      [
+        "Requiere seguimiento clínico",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "What characterizes a band-and-loop maintainer?",
+    "a_en": [
+      "It is prescribed after assessing eruption and space",
+      "The successor tooth must be considered",
+      "It requires clinical follow-up"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-023",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "medio",
+    "q": "¿Qué función tiene el arco lingual inferior?",
+    "a": [
+      [
+        "Se indica tras valorar erupción y espacio",
+        34,
+        []
+      ],
+      [
+        "Debe considerarse el diente sucesor",
+        33,
+        []
+      ],
+      [
+        "Requiere seguimiento clínico",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "What is the function of a lower lingual arch?",
+    "a_en": [
+      "It is prescribed after assessing eruption and space",
+      "The successor tooth must be considered",
+      "It requires clinical follow-up"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-024",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "dificil",
+    "q": "¿Qué rasgo identifica al botón de Nance?",
+    "a": [
+      [
+        "Se indica tras valorar erupción y espacio",
+        34,
+        []
+      ],
+      [
+        "Debe considerarse el diente sucesor",
+        33,
+        []
+      ],
+      [
+        "Requiere seguimiento clínico",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "What feature identifies a Nance appliance?",
+    "a_en": [
+      "It is prescribed after assessing eruption and space",
+      "The successor tooth must be considered",
+      "It requires clinical follow-up"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-025",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "facil",
+    "q": "¿Qué factores determinan la indicación de un mantenedor?",
+    "a": [
+      [
+        "Se indica tras valorar erupción y espacio",
+        34,
+        []
+      ],
+      [
+        "Debe considerarse el diente sucesor",
+        33,
+        []
+      ],
+      [
+        "Requiere seguimiento clínico",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "Which factors determine the indication for a space maintainer?",
+    "a_en": [
+      "It is prescribed after assessing eruption and space",
+      "The successor tooth must be considered",
+      "It requires clinical follow-up"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-026",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "medio",
+    "q": "¿Qué diferencia a un recuperador de espacio de un mantenedor?",
+    "a": [
+      [
+        "Se indica tras valorar erupción y espacio",
+        34,
+        []
+      ],
+      [
+        "Debe considerarse el diente sucesor",
+        33,
+        []
+      ],
+      [
+        "Requiere seguimiento clínico",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "How does a space regainer differ from a maintainer?",
+    "a_en": [
+      "It is prescribed after assessing eruption and space",
+      "The successor tooth must be considered",
+      "It requires clinical follow-up"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-027",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "dificil",
+    "q": "¿Qué puede ocurrir si no se controla un mantenedor fijo?",
+    "a": [
+      [
+        "Se indica tras valorar erupción y espacio",
+        34,
+        []
+      ],
+      [
+        "Debe considerarse el diente sucesor",
+        33,
+        []
+      ],
+      [
+        "Requiere seguimiento clínico",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "What may happen if a fixed maintainer is not monitored?",
+    "a_en": [
+      "It is prescribed after assessing eruption and space",
+      "The successor tooth must be considered",
+      "It requires clinical follow-up"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-028",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "facil",
+    "q": "¿Qué objetivo tiene una rejilla lingual?",
+    "a": [
+      [
+        "Debe integrarse a un abordaje conductual",
+        34,
+        []
+      ],
+      [
+        "La indicación considera edad y repercusiones",
+        33,
+        []
+      ],
+      [
+        "Se evitan medidas punitivas o humillantes",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "What is the purpose of a tongue crib?",
+    "a_en": [
+      "It should be part of a behavioral approach",
+      "Indication considers age and effects",
+      "Punitive or humiliating measures are avoided"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-029",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "medio",
+    "q": "¿Qué debe acompañar al uso de un aparato rompehábitos?",
+    "a": [
+      [
+        "Debe integrarse a un abordaje conductual",
+        34,
+        []
+      ],
+      [
+        "La indicación considera edad y repercusiones",
+        33,
+        []
+      ],
+      [
+        "Se evitan medidas punitivas o humillantes",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "What should accompany use of a habit-breaking appliance?",
+    "a_en": [
+      "It should be part of a behavioral approach",
+      "Indication considers age and effects",
+      "Punitive or humiliating measures are avoided"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-030",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "dificil",
+    "q": "¿Qué se evalúa ante un hábito de succión digital persistente?",
+    "a": [
+      [
+        "Debe integrarse a un abordaje conductual",
+        34,
+        []
+      ],
+      [
+        "La indicación considera edad y repercusiones",
+        33,
+        []
+      ],
+      [
+        "Se evitan medidas punitivas o humillantes",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "What is assessed in persistent digit sucking?",
+    "a_en": [
+      "It should be part of a behavioral approach",
+      "Indication considers age and effects",
+      "Punitive or humiliating measures are avoided"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-031",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "facil",
+    "q": "¿Qué caracteriza a un plano de mordida anterior?",
+    "a": [
+      [
+        "La indicación parte del diagnóstico individual",
+        34,
+        []
+      ],
+      [
+        "El diseño debe ajustarse a la anatomía y objetivo",
+        33,
+        []
+      ],
+      [
+        "Se requieren controles profesionales",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "What characterizes an anterior bite plane?",
+    "a_en": [
+      "Indication starts with an individual diagnosis",
+      "Design must fit anatomy and the objective",
+      "Professional monitoring is required"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-032",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "medio",
+    "q": "¿Qué objetivo puede tener una férula oclusal?",
+    "a": [
+      [
+        "La indicación parte del diagnóstico individual",
+        34,
+        []
+      ],
+      [
+        "El diseño debe ajustarse a la anatomía y objetivo",
+        33,
+        []
+      ],
+      [
+        "Se requieren controles profesionales",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "What may be the purpose of an occlusal splint?",
+    "a_en": [
+      "Indication starts with an individual diagnosis",
+      "Design must fit anatomy and the objective",
+      "Professional monitoring is required"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-033",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "dificil",
+    "q": "¿Qué elementos suelen integrar un retenedor Hawley?",
+    "a": [
+      [
+        "El protocolo se individualiza según riesgo de recidiva",
+        34,
+        []
+      ],
+      [
+        "La higiene y el estado periodontal son relevantes",
+        33,
+        []
+      ],
+      [
+        "Se requiere vigilancia de ajuste e integridad",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "Which components commonly make up a Hawley retainer?",
+    "a_en": [
+      "The protocol is individualized according to relapse risk",
+      "Hygiene and periodontal status are relevant",
+      "Fit and integrity must be monitored"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-034",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "facil",
+    "q": "¿Qué caracteriza a un retenedor termoplástico?",
+    "a": [
+      [
+        "El protocolo se individualiza según riesgo de recidiva",
+        34,
+        []
+      ],
+      [
+        "La higiene y el estado periodontal son relevantes",
+        33,
+        []
+      ],
+      [
+        "Se requiere vigilancia de ajuste e integridad",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "What characterizes a thermoplastic retainer?",
+    "a_en": [
+      "The protocol is individualized according to relapse risk",
+      "Hygiene and periodontal status are relevant",
+      "Fit and integrity must be monitored"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-035",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "medio",
+    "q": "¿Qué requiere un retenedor fijo adherido?",
+    "a": [
+      [
+        "El protocolo se individualiza según riesgo de recidiva",
+        34,
+        []
+      ],
+      [
+        "La higiene y el estado periodontal son relevantes",
+        33,
+        []
+      ],
+      [
+        "Se requiere vigilancia de ajuste e integridad",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "What does a bonded fixed retainer require?",
+    "a_en": [
+      "The protocol is individualized according to relapse risk",
+      "Hygiene and periodontal status are relevant",
+      "Fit and integrity must be monitored"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-036",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "dificil",
+    "q": "¿Por qué se indica retención tras ortodoncia?",
+    "a": [
+      [
+        "El protocolo se individualiza según riesgo de recidiva",
+        34,
+        []
+      ],
+      [
+        "La higiene y el estado periodontal son relevantes",
+        33,
+        []
+      ],
+      [
+        "Se requiere vigilancia de ajuste e integridad",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "Why is retention prescribed after orthodontics?",
+    "a_en": [
+      "The protocol is individualized according to relapse risk",
+      "Hygiene and periodontal status are relevant",
+      "Fit and integrity must be monitored"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-037",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "facil",
+    "q": "¿Qué factores orientan la elección del retenedor?",
+    "a": [
+      [
+        "El protocolo se individualiza según riesgo de recidiva",
+        34,
+        []
+      ],
+      [
+        "La higiene y el estado periodontal son relevantes",
+        33,
+        []
+      ],
+      [
+        "Se requiere vigilancia de ajuste e integridad",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "Which factors guide retainer selection?",
+    "a_en": [
+      "The protocol is individualized according to relapse risk",
+      "Hygiene and periodontal status are relevant",
+      "Fit and integrity must be monitored"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-038",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "medio",
+    "q": "¿Qué función cumplen los elásticos intermaxilares?",
+    "a": [
+      [
+        "La fuerza y el vector determinan el efecto biomecánico",
+        34,
+        []
+      ],
+      [
+        "El anclaje debe planificarse",
+        33,
+        []
+      ],
+      [
+        "La respuesta dentaria debe controlarse",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "What is the function of intermaxillary elastics?",
+    "a_en": [
+      "Force and vector determine the biomechanical effect",
+      "Anchorage must be planned",
+      "Dental response must be monitored"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-039",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "dificil",
+    "q": "¿Qué efecto puede producir un resorte abierto?",
+    "a": [
+      [
+        "La fuerza y el vector determinan el efecto biomecánico",
+        34,
+        []
+      ],
+      [
+        "El anclaje debe planificarse",
+        33,
+        []
+      ],
+      [
+        "La respuesta dentaria debe controlarse",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "What effect can an open-coil spring produce?",
+    "a_en": [
+      "Force and vector determine the biomechanical effect",
+      "Anchorage must be planned",
+      "Dental response must be monitored"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-040",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "facil",
+    "q": "¿Qué efecto puede producir un resorte cerrado?",
+    "a": [
+      [
+        "La fuerza y el vector determinan el efecto biomecánico",
+        34,
+        []
+      ],
+      [
+        "El anclaje debe planificarse",
+        33,
+        []
+      ],
+      [
+        "La respuesta dentaria debe controlarse",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "What effect can a closed-coil spring produce?",
+    "a_en": [
+      "Force and vector determine the biomechanical effect",
+      "Anchorage must be planned",
+      "Dental response must be monitored"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-041",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "medio",
+    "q": "¿Qué se entiende por anclaje ortodóncico?",
+    "a": [
+      [
+        "La fuerza y el vector determinan el efecto biomecánico",
+        34,
+        []
+      ],
+      [
+        "El anclaje debe planificarse",
+        33,
+        []
+      ],
+      [
+        "La respuesta dentaria debe controlarse",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "What is meant by orthodontic anchorage?",
+    "a_en": [
+      "Force and vector determine the biomechanical effect",
+      "Anchorage must be planned",
+      "Dental response must be monitored"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-042",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "dificil",
+    "q": "¿Qué función tienen los miniimplantes ortodóncicos?",
+    "a": [
+      [
+        "La fuerza y el vector determinan el efecto biomecánico",
+        34,
+        []
+      ],
+      [
+        "El anclaje debe planificarse",
+        33,
+        []
+      ],
+      [
+        "La respuesta dentaria debe controlarse",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "What is the function of orthodontic miniscrews?",
+    "a_en": [
+      "Force and vector determine the biomechanical effect",
+      "Anchorage must be planned",
+      "Dental response must be monitored"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-043",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "facil",
+    "q": "¿Qué cuidados necesita un aparato removible?",
+    "a": [
+      [
+        "La higiene reduce acumulación de placa",
+        34,
+        []
+      ],
+      [
+        "El paciente debe conocer uso y limpieza",
+        33,
+        []
+      ],
+      [
+        "Las piezas dañadas requieren valoración profesional",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "What care does a removable appliance need?",
+    "a_en": [
+      "Hygiene reduces plaque accumulation",
+      "The patient must know wear and cleaning instructions",
+      "Damaged components require professional assessment"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-044",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "medio",
+    "q": "¿Qué cuidados necesita un aparato fijo?",
+    "a": [
+      [
+        "La higiene reduce acumulación de placa",
+        34,
+        []
+      ],
+      [
+        "El paciente debe conocer uso y limpieza",
+        33,
+        []
+      ],
+      [
+        "Las piezas dañadas requieren valoración profesional",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "What care does a fixed appliance need?",
+    "a_en": [
+      "Hygiene reduces plaque accumulation",
+      "The patient must know wear and cleaning instructions",
+      "Damaged components require professional assessment"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-045",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "dificil",
+    "q": "¿Qué complicaciones pueden relacionarse con aparatos dentomaxilares?",
+    "a": [
+      [
+        "La higiene reduce acumulación de placa",
+        34,
+        []
+      ],
+      [
+        "El paciente debe conocer uso y limpieza",
+        33,
+        []
+      ],
+      [
+        "Las piezas dañadas requieren valoración profesional",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "Which complications may be associated with dentomaxillary appliances?",
+    "a_en": [
+      "Hygiene reduces plaque accumulation",
+      "The patient must know wear and cleaning instructions",
+      "Damaged components require professional assessment"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-046",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "facil",
+    "q": "¿Qué signos requieren revisión del aparato?",
+    "a": [
+      [
+        "Se consideran objetivos terapéuticos y alternativas",
+        34,
+        []
+      ],
+      [
+        "Se valoran tejidos dentales y periodontales",
+        33,
+        []
+      ],
+      [
+        "La cooperación y el contexto del paciente importan",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "Which signs require appliance review?",
+    "a_en": [
+      "Therapeutic goals and alternatives are considered",
+      "Dental and periodontal tissues are assessed",
+      "Patient cooperation and context matter"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-047",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "medio",
+    "q": "¿Qué debe explicarse sobre activación y uso al paciente?",
+    "a": [
+      [
+        "Se consideran objetivos terapéuticos y alternativas",
+        34,
+        []
+      ],
+      [
+        "Se valoran tejidos dentales y periodontales",
+        33,
+        []
+      ],
+      [
+        "La cooperación y el contexto del paciente importan",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "What should patients be told about activation and wear?",
+    "a_en": [
+      "Therapeutic goals and alternatives are considered",
+      "Dental and periodontal tissues are assessed",
+      "Patient cooperation and context matter"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-048",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "dificil",
+    "q": "¿Qué debe documentarse en cada control?",
+    "a": [
+      [
+        "Se documentan ajustes y respuesta clínica",
+        34,
+        []
+      ],
+      [
+        "Se identifican efectos adversos tempranamente",
+        33,
+        []
+      ],
+      [
+        "El plan se modifica según evolución",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "What should be documented at each review?",
+    "a_en": [
+      "Adjustments and clinical response are documented",
+      "Adverse effects are identified early",
+      "The plan is modified according to progress"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-049",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "facil",
+    "q": "¿Cómo se evalúa la evolución de un tratamiento con aparato?",
+    "a": [
+      [
+        "Se documentan ajustes y respuesta clínica",
+        34,
+        []
+      ],
+      [
+        "Se identifican efectos adversos tempranamente",
+        33,
+        []
+      ],
+      [
+        "El plan se modifica según evolución",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "How is progress with an appliance evaluated?",
+    "a_en": [
+      "Adjustments and clinical response are documented",
+      "Adverse effects are identified early",
+      "The plan is modified according to progress"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ADM-050",
+    "cat": "Aparatos dentomaxilares",
+    "difficulty": "medio",
+    "q": "¿Qué hacer si el aparato se fractura o se desprende?",
+    "a": [
+      [
+        "Se documentan ajustes y respuesta clínica",
+        34,
+        []
+      ],
+      [
+        "Se identifican efectos adversos tempranamente",
+        33,
+        []
+      ],
+      [
+        "El plan se modifica según evolución",
+        33,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed. Elsevier, 2019; Graber LW et al. Orthodontics: Current Principles and Techniques, 7th ed. Elsevier, 2022; American Academy of Pediatric Dentistry. Management of the Developing Dentition and Occlusion in Pediatric Dentistry (latest applicable revision). References are bibliography candidates; question-level verification remains pending.",
+    "q_en": "What should be done if an appliance fractures or detaches?",
+    "a_en": [
+      "Adjustments and clinical response are documented",
+      "Adverse effects are identified early",
+      "The plan is modified according to progress"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  }
+]

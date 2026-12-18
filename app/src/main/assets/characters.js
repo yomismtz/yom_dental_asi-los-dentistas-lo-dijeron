@@ -1,17 +1,21 @@
 'use strict';
 
 const CHARACTERS = [
-  { name: 'MOLARÍN', icon: '🦷', art:'characters/molarin.svg', subtitle: 'El clásico' },
-  { name: 'CANINO', icon: '😁', art:'characters/canino.svg', subtitle: 'El competitivo' },
-  { name: 'INCISIVA', icon: '✨', art:'characters/incisiva.svg', subtitle: 'La brillante' },
-  { name: 'CEPILLÍN', icon: '🪥', art:'characters/cepillin.svg', subtitle: 'El preventivo' },
-  { name: 'BRACKETS', icon: '😬', art:'characters/brackets.svg', subtitle: 'El ortodóncico' },
-  { name: 'FLUORITA', icon: '🧚', art:'characters/fluorita.svg', subtitle: 'La protectora' },
-  { name: 'DR. MUELA', icon: '🥼', art:'characters/dr_muela.svg', subtitle: 'El clínico' },
-  { name: 'MUELA DEL JUICIO', icon: '😎', art:'characters/juicio.svg', subtitle: 'El sabio' }
+{ name:'AGAPORNI', icon:'🦜', subtitle:'El compañero colorido', sound:'agaporni.mp3', colors:['#176b55','#0b2925','#b6e6a4','#f2c66d'] },
+{ name:'BÚHO REAL', icon:'🦉', subtitle:'El observador', sound:'buho real.mp3', colors:['#79502d','#24170f','#e7c99b','#e4a64c'] },
+{ name:'COLIBRÍ', icon:'🐦', subtitle:'El veloz', sound:'colibri.mp3', colors:['#087e8b','#092d3c','#9be9df','#f3cf65'] },
+{ name:'CUERVO', icon:'🐦‍⬛', subtitle:'El estratega', sound:'cuervo.mp3', colors:['#454b59','#11151e','#c3c9d5','#8e9cb5'] },
+{ name:'FAISÁN', icon:'🦚', subtitle:'El elegante', sound:'faisan.mp3', colors:['#9a4b20','#2b1b22','#f0b66c','#b7c86a'] },
+{ name:'GALLO', icon:'🐓', subtitle:'El enérgico', sound:'gallo.mp3', colors:['#a62924','#35100e','#f1c56b','#f5e4c1'] },
+{ name:'GUACAMAYA ROJA', icon:'🦜', subtitle:'La vibrante', sound:'guacamaya roja.mp3', colors:['#b52d25','#35100d','#ffd36c','#2b9b65'] },
+{ name:'GUACAMAYO AZUL', icon:'🦜', subtitle:'El tropical', sound:'guacamayo azul.mp3', colors:['#1764a5','#0a203d','#f3d56b','#f3b64f'] },
+{ name:'NINFA', icon:'🐤', subtitle:'La curiosa', sound:'ninfa.mp3', colors:['#b77b35','#332317','#f5d99b','#d77d62'] },
+{ name:'PAVO REAL', icon:'🦚', subtitle:'El majestuoso', sound:'pavo real.mp3', colors:['#167b76','#102b43','#8ed9c7','#d9b45b'] },
+{ name:'QUETZAL', icon:'🐦', subtitle:'El emblemático', sound:'quetzal.mp3', colors:['#16734e','#092a25','#b5e8a7','#d6b85b'] },
+{ name:'TUCÁN', icon:'🐧', subtitle:'La mascota principal', sound:'tucan.mp3', colors:['#510333','#210b22','#f0c5dc','#d9b45b'] }
 ];
 
-let teamCharacters = [0, 4];
+let teamCharacters = [11, 0];
 
 (function loadCharacterSettings() {
   try {
@@ -19,7 +23,7 @@ let teamCharacters = [0, 4];
     if (Array.isArray(saved.teamCharacters) && saved.teamCharacters.length === 2) {
       teamCharacters = saved.teamCharacters.map((n, idx) => {
         const value = Number(n);
-        return Number.isInteger(value) && value >= 0 && value < CHARACTERS.length ? value : (idx === 0 ? 0 : 4);
+        return Number.isInteger(value) && value >= 0 && value < CHARACTERS.length ? value : (idx === 0 ? 11 : 0);
       });
     }
   } catch (_) {}
@@ -33,7 +37,7 @@ characterStyle.textContent = `
   .teamInput{width:100%;padding:.75rem;border:1px solid #b99151;border-radius:10px;background:#240707;color:white;font:inherit;font-weight:800;text-transform:uppercase}
   .characterGrid{display:grid;grid-template-columns:repeat(4,1fr);gap:.45rem;margin-top:.75rem}
   .characterCard{min-height:82px;border:1px solid #704b28;border-radius:12px;background:#260808;padding:.45rem .25rem;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.18rem}
-  .characterCard .charIcon{font-size:2rem;line-height:1}
+  .characterCard .charIcon{font-size:2.3rem;line-height:1}\n  .characterCard{border-color:var(--mascot-accent,#704b28);background:var(--mascot-panel,#260808);color:var(--mascot-text,#fff)}
   .characterCard .charArt{width:54px;height:54px;object-fit:contain;border-radius:12px}
   .teamName .avatarArt{width:30px;height:30px;object-fit:contain;vertical-align:middle;margin-right:.3rem}
   .characterCard .charName{font-size:.68rem;font-weight:900;text-align:center}
@@ -60,6 +64,23 @@ function characterArtHtml(teamIndex,className='winnerCharArt'){
   return c&&c.art?`<img class="${className}" src="${c.art}" alt="${c.name}">`:`<span>${c?.icon||'🦷'}</span>`;
 }
 
+function mascotApplyTheme(teamIndex){
+  const mascot=characterFor(typeof teamIndex==='number'?teamIndex:0);
+  if(!mascot||!mascot.colors)return;
+  const root=document.documentElement;
+  root.style.setProperty('--mascot-primary',mascot.colors[0]);
+  root.style.setProperty('--mascot-deep',mascot.colors[1]);
+  root.style.setProperty('--mascot-accent',mascot.colors[2]);
+  root.style.setProperty('--mascot-fire',mascot.colors[3]);
+  root.style.setProperty('--mascot-panel',mascot.colors[1]);
+  root.dataset.mascot=mascot.name.toLowerCase().replace(/[^a-z0-9]+/g,'-');
+  document.querySelectorAll('.team').forEach((el,idx)=>el.style.setProperty('--team-mascot-color',characterFor(idx).colors[0]));
+}
+function mascotPlaySound(teamIndex){
+  const mascot=characterFor(typeof teamIndex==='number'?teamIndex:0);
+  if(!mascot||!mascot.sound||window.v3MasterMuted)return;
+  try{const audio=new Audio(mascot.sound);audio.volume=.75;audio.play().catch(()=>{});}catch(_){}
+}
 function saveCharacterSettings() {
   localStorage.setItem('dentistas-characters', JSON.stringify({ teamCharacters }));
 }
@@ -69,7 +90,7 @@ updateScoreUI = function updateScoreUIWithCharacters() {
   originalUpdateScoreUI();
   document.querySelectorAll('.teamName').forEach((button, idx) => {
     const character = characterFor(idx);
-    button.innerHTML = `<img class="avatarArt" src="${character.art}" alt="" aria-hidden="true"><span>${teamNames[idx]}</span>`;
+    button.innerHTML = `<span class="avatar" aria-hidden="true">${character.icon}</span><span>${teamNames[idx]}</span>`;
     button.title = character.name;
   });
 };
@@ -88,7 +109,7 @@ updateTurnUI = function updateTurnUIWithCharacters() {
 function setupCharacterCards(teamIndex, container) {
   container.innerHTML = CHARACTERS.map((character, idx) => `
     <button type="button" class="characterCard ${teamCharacters[teamIndex] === idx ? 'selected' : ''}" data-character="${idx}">
-      <img class="charArt" src="${character.art}" alt="${character.name}">
+      <span class="charIcon" aria-hidden="true">${character.icon}</span>
       <span class="charName">${character.name}</span>
     </button>
   `).join('');
@@ -142,6 +163,7 @@ function showCharacterSetup() {
 
   setupCharacterCards(0, $('#charactersTeam1'));
   setupCharacterCards(1, $('#charactersTeam2'));
+  mascotApplyTheme(0);
 
   $('#confirmTeams').onclick = () => {
     const name1 = ($('#setupName1').value || 'EQUIPO 1').trim().toUpperCase().slice(0, 18);
@@ -215,3 +237,14 @@ finishGame = function finishGameWithCharacters() {
 
 $('#start').onclick = showCharacterSetup;
 updateScoreUI();
+
+let mascotLastTeam=-1;
+const mascotTurnObserver=setInterval(()=>{
+ if(typeof currentTeam==='number'&&currentTeam!==mascotLastTeam&&phase!=='over'&&!$('#game')?.classList.contains('hidden')){
+  mascotLastTeam=currentTeam;mascotApplyTheme(currentTeam);mascotPlaySound(currentTeam);
+ }
+},180);
+
+
+// Public API consumed by the Android home-screen controller.
+window.DentistasCharacterActions = { setup: showCharacterSetup };

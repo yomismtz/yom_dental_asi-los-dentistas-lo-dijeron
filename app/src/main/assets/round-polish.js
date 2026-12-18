@@ -187,7 +187,7 @@ startNewGame=function(){
   rpRemovePrompt();
   rpReviewing=false;
   rpSkipReviewOnce=false;
-  rpBaseStartNewGame();
+  return rpBaseStartNewGame();
 };
 
 rpSyncAnswerCount();

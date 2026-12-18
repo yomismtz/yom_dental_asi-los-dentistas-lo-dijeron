@@ -1,0 +1,2873 @@
+[
+  {
+    "id": "ORG9-001",
+    "cat": "Realización del expediente clínico",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro elementos que deben considerarse en la identificación del paciente?",
+    "a": [
+      [
+        "nombre completo",
+        45,
+        []
+      ],
+      [
+        "edad",
+        30,
+        []
+      ],
+      [
+        "sexo",
+        15,
+        []
+      ],
+      [
+        "número de expediente",
+        10,
+        []
+      ]
+    ],
+    "source": "NOM-004-SSA3-2012, Del expediente clínico; NOM-013-SSA2-2015, Para la prevención y control de enfermedades bucales."
+  },
+  {
+    "id": "ORG9-005",
+    "cat": "Realización del expediente clínico",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro elementos que deben considerarse en el motivo de consulta?",
+    "a": [
+      [
+        "motivo principal",
+        45,
+        []
+      ],
+      [
+        "síntoma o molestia",
+        30,
+        []
+      ],
+      [
+        "tiempo de evolución",
+        15,
+        []
+      ],
+      [
+        "demanda del paciente",
+        10,
+        []
+      ]
+    ],
+    "source": "NOM-004-SSA3-2012, Del expediente clínico; NOM-013-SSA2-2015, Para la prevención y control de enfermedades bucales."
+  },
+  {
+    "id": "ORG9-009",
+    "cat": "Realización del expediente clínico",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro elementos que deben considerarse en los antecedentes heredofamiliares?",
+    "a": [
+      [
+        "diabetes mellitus",
+        45,
+        []
+      ],
+      [
+        "hipertensión arterial",
+        30,
+        []
+      ],
+      [
+        "enfermedades cardiovasculares",
+        15,
+        []
+      ],
+      [
+        "antecedentes de cáncer",
+        10,
+        []
+      ]
+    ],
+    "source": "NOM-004-SSA3-2012, Del expediente clínico; NOM-013-SSA2-2015, Para la prevención y control de enfermedades bucales."
+  },
+  {
+    "id": "ORG9-013",
+    "cat": "Realización del expediente clínico",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro elementos que deben considerarse en los antecedentes personales patológicos?",
+    "a": [
+      [
+        "enfermedades previas",
+        45,
+        []
+      ],
+      [
+        "cirugías",
+        30,
+        []
+      ],
+      [
+        "hospitalizaciones",
+        15,
+        []
+      ],
+      [
+        "traumatismos relevantes",
+        10,
+        []
+      ]
+    ],
+    "source": "NOM-004-SSA3-2012, Del expediente clínico; NOM-013-SSA2-2015, Para la prevención y control de enfermedades bucales."
+  },
+  {
+    "id": "ORG9-017",
+    "cat": "Realización del expediente clínico",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro elementos que deben considerarse en las alergias?",
+    "a": [
+      [
+        "medicamentos",
+        45,
+        []
+      ],
+      [
+        "látex",
+        30,
+        []
+      ],
+      [
+        "alimentos",
+        15,
+        []
+      ],
+      [
+        "anestésicos locales",
+        10,
+        []
+      ]
+    ],
+    "source": "NOM-004-SSA3-2012, Del expediente clínico; NOM-013-SSA2-2015, Para la prevención y control de enfermedades bucales."
+  },
+  {
+    "id": "ORG9-021",
+    "cat": "Realización del expediente clínico",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro elementos que deben considerarse en la medicación actual?",
+    "a": [
+      [
+        "nombre del medicamento",
+        45,
+        []
+      ],
+      [
+        "dosis",
+        30,
+        []
+      ],
+      [
+        "frecuencia",
+        15,
+        []
+      ],
+      [
+        "duración del tratamiento",
+        10,
+        []
+      ]
+    ],
+    "source": "NOM-004-SSA3-2012, Del expediente clínico; NOM-013-SSA2-2015, Para la prevención y control de enfermedades bucales."
+  },
+  {
+    "id": "ORG9-025",
+    "cat": "Realización del expediente clínico",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro elementos que deben considerarse en los signos vitales?",
+    "a": [
+      [
+        "presión arterial",
+        45,
+        []
+      ],
+      [
+        "frecuencia cardiaca",
+        30,
+        []
+      ],
+      [
+        "temperatura",
+        15,
+        []
+      ],
+      [
+        "frecuencia respiratoria",
+        10,
+        []
+      ]
+    ],
+    "source": "NOM-004-SSA3-2012, Del expediente clínico; NOM-013-SSA2-2015, Para la prevención y control de enfermedades bucales."
+  },
+  {
+    "id": "ORG9-029",
+    "cat": "Realización del expediente clínico",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro elementos que deben considerarse en la exploración extraoral?",
+    "a": [
+      [
+        "simetría facial",
+        45,
+        []
+      ],
+      [
+        "ganglios regionales",
+        30,
+        []
+      ],
+      [
+        "piel",
+        15,
+        []
+      ],
+      [
+        "labios y tejidos periorales",
+        10,
+        []
+      ]
+    ],
+    "source": "NOM-004-SSA3-2012, Del expediente clínico; NOM-013-SSA2-2015, Para la prevención y control de enfermedades bucales."
+  },
+  {
+    "id": "ORG9-033",
+    "cat": "Realización del expediente clínico",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro elementos que deben considerarse en la exploración de las mucosas orales?",
+    "a": [
+      [
+        "color",
+        45,
+        []
+      ],
+      [
+        "integridad",
+        30,
+        []
+      ],
+      [
+        "lesiones",
+        15,
+        []
+      ],
+      [
+        "humedad",
+        10,
+        []
+      ]
+    ],
+    "source": "NOM-004-SSA3-2012, Del expediente clínico; NOM-013-SSA2-2015, Para la prevención y control de enfermedades bucales."
+  },
+  {
+    "id": "ORG9-037",
+    "cat": "Realización del expediente clínico",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro elementos que deben considerarse en la exploración dental?",
+    "a": [
+      [
+        "caries",
+        45,
+        []
+      ],
+      [
+        "fracturas",
+        30,
+        []
+      ],
+      [
+        "restauraciones",
+        15,
+        []
+      ],
+      [
+        "ausencias dentarias",
+        10,
+        []
+      ]
+    ],
+    "source": "NOM-004-SSA3-2012, Del expediente clínico; NOM-013-SSA2-2015, Para la prevención y control de enfermedades bucales."
+  },
+  {
+    "id": "ORG9-041",
+    "cat": "Realización del expediente clínico",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro elementos que deben considerarse en la evaluación periodontal?",
+    "a": [
+      [
+        "sangrado al sondaje",
+        45,
+        []
+      ],
+      [
+        "profundidad de sondaje",
+        30,
+        []
+      ],
+      [
+        "movilidad dentaria",
+        15,
+        []
+      ],
+      [
+        "recesión gingival",
+        10,
+        []
+      ]
+    ],
+    "source": "NOM-004-SSA3-2012, Del expediente clínico; NOM-013-SSA2-2015, Para la prevención y control de enfermedades bucales."
+  },
+  {
+    "id": "ORG9-045",
+    "cat": "Realización del expediente clínico",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro elementos que deben considerarse en la evaluación de la articulación temporomandibular?",
+    "a": [
+      [
+        "dolor",
+        45,
+        []
+      ],
+      [
+        "ruidos articulares",
+        30,
+        []
+      ],
+      [
+        "amplitud de apertura",
+        15,
+        []
+      ],
+      [
+        "desviación durante la apertura",
+        10,
+        []
+      ]
+    ],
+    "source": "NOM-004-SSA3-2012, Del expediente clínico; NOM-013-SSA2-2015, Para la prevención y control de enfermedades bucales."
+  },
+  {
+    "id": "ORG9-049",
+    "cat": "Realización del expediente clínico",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro elementos que deben considerarse en el examen oclusal?",
+    "a": [
+      [
+        "overjet",
+        45,
+        []
+      ],
+      [
+        "overbite",
+        30,
+        []
+      ],
+      [
+        "relación molar",
+        15,
+        []
+      ],
+      [
+        "mordida cruzada",
+        10,
+        []
+      ]
+    ],
+    "source": "NOM-004-SSA3-2012, Del expediente clínico; NOM-013-SSA2-2015, Para la prevención y control de enfermedades bucales."
+  },
+  {
+    "id": "ORG9-053",
+    "cat": "Realización del expediente clínico",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro elementos que deben considerarse en el odontograma?",
+    "a": [
+      [
+        "dientes presentes",
+        45,
+        []
+      ],
+      [
+        "superficies dentarias",
+        30,
+        []
+      ],
+      [
+        "restauraciones",
+        15,
+        []
+      ],
+      [
+        "ausencias dentarias",
+        10,
+        []
+      ]
+    ],
+    "source": "NOM-004-SSA3-2012, Del expediente clínico; NOM-013-SSA2-2015, Para la prevención y control de enfermedades bucales."
+  },
+  {
+    "id": "ORG9-061",
+    "cat": "Realización del expediente clínico",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro elementos que deben considerarse en la formulación del diagnóstico?",
+    "a": [
+      [
+        "diagnóstico clínico",
+        45,
+        []
+      ],
+      [
+        "diagnóstico diferencial",
+        30,
+        []
+      ],
+      [
+        "hallazgos que sustentan el diagnóstico",
+        15,
+        []
+      ],
+      [
+        "estudios complementarios pertinentes",
+        10,
+        []
+      ]
+    ],
+    "source": "NOM-004-SSA3-2012, Del expediente clínico; NOM-013-SSA2-2015, Para la prevención y control de enfermedades bucales."
+  },
+  {
+    "id": "ORG9-065",
+    "cat": "Realización del expediente clínico",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro elementos que deben considerarse en el pronóstico clínico?",
+    "a": [
+      [
+        "factores de riesgo",
+        45,
+        []
+      ],
+      [
+        "respuesta esperada al tratamiento",
+        30,
+        []
+      ],
+      [
+        "evolución probable",
+        15,
+        []
+      ],
+      [
+        "limitaciones o incertidumbres",
+        10,
+        []
+      ]
+    ],
+    "source": "NOM-004-SSA3-2012, Del expediente clínico; NOM-013-SSA2-2015, Para la prevención y control de enfermedades bucales."
+  },
+  {
+    "id": "ORG9-069",
+    "cat": "Realización del expediente clínico",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro elementos que deben considerarse en el plan de tratamiento?",
+    "a": [
+      [
+        "prioridades clínicas",
+        45,
+        []
+      ],
+      [
+        "procedimientos",
+        30,
+        []
+      ],
+      [
+        "secuencia terapéutica",
+        15,
+        []
+      ],
+      [
+        "alternativas de tratamiento",
+        10,
+        []
+      ]
+    ],
+    "source": "NOM-004-SSA3-2012, Del expediente clínico; NOM-013-SSA2-2015, Para la prevención y control de enfermedades bucales."
+  },
+  {
+    "id": "ORG9-073",
+    "cat": "Realización del expediente clínico",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro elementos que deben considerarse en el consentimiento informado?",
+    "a": [
+      [
+        "naturaleza del procedimiento",
+        45,
+        []
+      ],
+      [
+        "riesgos",
+        30,
+        []
+      ],
+      [
+        "beneficios",
+        15,
+        []
+      ],
+      [
+        "alternativas",
+        10,
+        []
+      ]
+    ],
+    "source": "NOM-004-SSA3-2012, Del expediente clínico; NOM-013-SSA2-2015, Para la prevención y control de enfermedades bucales."
+  },
+  {
+    "id": "ORG9-077",
+    "cat": "Realización del expediente clínico",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro elementos que deben considerarse en la nota de evolución?",
+    "a": [
+      [
+        "fecha y hora",
+        45,
+        []
+      ],
+      [
+        "cambios clínicos",
+        30,
+        []
+      ],
+      [
+        "procedimientos realizados",
+        15,
+        []
+      ],
+      [
+        "indicaciones y seguimiento",
+        10,
+        []
+      ]
+    ],
+    "source": "NOM-004-SSA3-2012, Del expediente clínico; NOM-013-SSA2-2015, Para la prevención y control de enfermedades bucales."
+  },
+  {
+    "id": "ORG9-081",
+    "cat": "Realización del expediente clínico",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro elementos que deben considerarse en la nota postoperatoria?",
+    "a": [
+      [
+        "procedimiento realizado",
+        45,
+        []
+      ],
+      [
+        "hallazgos",
+        30,
+        []
+      ],
+      [
+        "complicaciones o incidencias",
+        15,
+        []
+      ],
+      [
+        "indicaciones postoperatorias",
+        10,
+        []
+      ]
+    ],
+    "source": "NOM-004-SSA3-2012, Del expediente clínico; NOM-013-SSA2-2015, Para la prevención y control de enfermedades bucales."
+  },
+  {
+    "id": "ORG9-085",
+    "cat": "Realización del expediente clínico",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro elementos que deben considerarse en la referencia clínica?",
+    "a": [
+      [
+        "motivo de referencia",
+        45,
+        []
+      ],
+      [
+        "profesional o especialidad receptora",
+        30,
+        []
+      ],
+      [
+        "resumen clínico relevante",
+        15,
+        []
+      ],
+      [
+        "grado de urgencia",
+        10,
+        []
+      ]
+    ],
+    "source": "NOM-004-SSA3-2012, Del expediente clínico; NOM-013-SSA2-2015, Para la prevención y control de enfermedades bucales."
+  },
+  {
+    "id": "ORG9-089",
+    "cat": "Realización del expediente clínico",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro elementos que deben considerarse en los estudios de imagen en el expediente?",
+    "a": [
+      [
+        "tipo de estudio",
+        45,
+        []
+      ],
+      [
+        "fecha",
+        30,
+        []
+      ],
+      [
+        "hallazgos",
+        15,
+        []
+      ],
+      [
+        "interpretación o reporte",
+        10,
+        []
+      ]
+    ],
+    "source": "NOM-004-SSA3-2012, Del expediente clínico; NOM-013-SSA2-2015, Para la prevención y control de enfermedades bucales."
+  },
+  {
+    "id": "ORG9-093",
+    "cat": "Realización del expediente clínico",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro elementos que deben considerarse en los registros fotográficos odontológicos?",
+    "a": [
+      [
+        "fotografía frontal",
+        45,
+        []
+      ],
+      [
+        "fotografía de perfil",
+        30,
+        []
+      ],
+      [
+        "fotografías intraorales",
+        15,
+        []
+      ],
+      [
+        "fotografías oclusales",
+        10,
+        []
+      ]
+    ],
+    "source": "NOM-004-SSA3-2012, Del expediente clínico; NOM-013-SSA2-2015, Para la prevención y control de enfermedades bucales."
+  },
+  {
+    "id": "ORG9-097",
+    "cat": "Realización del expediente clínico",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro elementos que deben considerarse en la confidencialidad y el manejo del expediente clínico?",
+    "a": [
+      [
+        "privacidad",
+        45,
+        []
+      ],
+      [
+        "acceso autorizado",
+        30,
+        []
+      ],
+      [
+        "resguardo seguro",
+        15,
+        []
+      ],
+      [
+        "protección de datos personales",
+        10,
+        []
+      ]
+    ],
+    "source": "NOM-004-SSA3-2012, Del expediente clínico; NOM-013-SSA2-2015, Para la prevención y control de enfermedades bucales."
+  },
+  {
+    "id": "ORG10-001",
+    "cat": "Ortodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con los hallazgos compatibles con una Clase I de Angle?",
+    "a": [
+      [
+        "relación molar Clase I",
+        45,
+        []
+      ],
+      [
+        "relación canina Clase I",
+        30,
+        []
+      ],
+      [
+        "puede coexistir con apiñamiento",
+        15,
+        []
+      ],
+      [
+        "no implica oclusión ideal",
+        10,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, revisión 2024; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG10-005",
+    "cat": "Ortodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con las características de una Clase II de Angle?",
+    "a": [
+      [
+        "relación molar distal",
+        45,
+        []
+      ],
+      [
+        "división 1 o división 2",
+        30,
+        []
+      ],
+      [
+        "retrusión mandibular puede contribuir",
+        15,
+        []
+      ],
+      [
+        "protrusión dentoalveolar maxilar puede contribuir",
+        10,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, revisión 2024; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG10-009",
+    "cat": "Ortodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con las características de una Clase III de Angle?",
+    "a": [
+      [
+        "relación molar mesial",
+        45,
+        []
+      ],
+      [
+        "overjet negativo puede presentarse",
+        30,
+        []
+      ],
+      [
+        "exceso mandibular puede contribuir",
+        15,
+        []
+      ],
+      [
+        "deficiencia maxilar puede contribuir",
+        10,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, revisión 2024; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG10-013",
+    "cat": "Ortodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con el overjet?",
+    "a": [
+      [
+        "resalte horizontal",
+        45,
+        []
+      ],
+      [
+        "medición en milímetros",
+        30,
+        []
+      ],
+      [
+        "positivo cuando incisivos superiores están por delante",
+        15,
+        []
+      ],
+      [
+        "negativo en mordida cruzada anterior",
+        10,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, revisión 2024; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG10-017",
+    "cat": "Ortodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con el overbite?",
+    "a": [
+      [
+        "solapamiento vertical incisivo",
+        45,
+        []
+      ],
+      [
+        "medición en milímetros",
+        30,
+        []
+      ],
+      [
+        "cobertura expresable en porcentaje",
+        15,
+        []
+      ],
+      [
+        "puede ser profundo o reducido",
+        10,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, revisión 2024; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG10-021",
+    "cat": "Ortodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con una mordida abierta?",
+    "a": [
+      [
+        "falta de contacto vertical",
+        45,
+        []
+      ],
+      [
+        "puede ser anterior",
+        30,
+        []
+      ],
+      [
+        "puede ser posterior",
+        15,
+        []
+      ],
+      [
+        "puede tener componente dental o esquelético",
+        10,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, revisión 2024; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG10-025",
+    "cat": "Ortodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con una mordida cruzada?",
+    "a": [
+      [
+        "relación transversal invertida",
+        45,
+        []
+      ],
+      [
+        "puede ser anterior",
+        30,
+        []
+      ],
+      [
+        "puede ser posterior",
+        15,
+        []
+      ],
+      [
+        "puede ser unilateral o bilateral",
+        10,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, revisión 2024; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG10-029",
+    "cat": "Ortodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con el apiñamiento dental?",
+    "a": [
+      [
+        "discrepancia entre espacio disponible y requerido",
+        45,
+        []
+      ],
+      [
+        "puede producir rotaciones",
+        30,
+        []
+      ],
+      [
+        "puede producir erupción ectópica",
+        15,
+        []
+      ],
+      [
+        "puede graduarse por magnitud",
+        10,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, revisión 2024; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG10-033",
+    "cat": "Ortodoncia",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con un diastema?",
+    "a": [
+      [
+        "espacio entre dientes adyacentes",
+        45,
+        []
+      ],
+      [
+        "puede ser localizado",
+        30,
+        []
+      ],
+      [
+        "puede ser generalizado",
+        15,
+        []
+      ],
+      [
+        "diastema interincisivo puede ser fisiológico durante el desarrollo",
+        10,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, revisión 2024; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG10-037",
+    "cat": "Ortodoncia",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con la curva de Spee?",
+    "a": [
+      [
+        "curvatura sagital de la arcada",
+        45,
+        []
+      ],
+      [
+        "se observa en dimensión anteroposterior",
+        30,
+        []
+      ],
+      [
+        "puede estar aumentada",
+        15,
+        []
+      ],
+      [
+        "puede estar plana o invertida",
+        10,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, revisión 2024; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG10-041",
+    "cat": "Ortodoncia",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con la curva de Wilson?",
+    "a": [
+      [
+        "curvatura mediolateral posterior",
+        45,
+        []
+      ],
+      [
+        "relacionada con inclinación bucolingual",
+        30,
+        []
+      ],
+      [
+        "se describe en dientes posteriores",
+        15,
+        []
+      ],
+      [
+        "puede reflejar compensación dentoalveolar",
+        10,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, revisión 2024; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG10-045",
+    "cat": "Ortodoncia",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con las líneas medias dentales?",
+    "a": [
+      [
+        "línea media superior",
+        45,
+        []
+      ],
+      [
+        "línea media inferior",
+        30,
+        []
+      ],
+      [
+        "desviación respecto a la línea facial",
+        15,
+        []
+      ],
+      [
+        "relación entre ambas líneas medias",
+        10,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, revisión 2024; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG10-049",
+    "cat": "Ortodoncia",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con el ángulo SNA?",
+    "a": [
+      [
+        "ángulo SNA",
+        45,
+        []
+      ],
+      [
+        "posición anteroposterior del maxilar",
+        30,
+        []
+      ],
+      [
+        "punto A como referencia",
+        15,
+        []
+      ],
+      [
+        "comparación con normas cefalométricas",
+        10,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, revisión 2024; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG10-053",
+    "cat": "Ortodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con el ángulo SNB?",
+    "a": [
+      [
+        "ángulo SNB",
+        45,
+        []
+      ],
+      [
+        "posición anteroposterior de la mandíbula",
+        30,
+        []
+      ],
+      [
+        "punto B como referencia",
+        15,
+        []
+      ],
+      [
+        "comparación con normas cefalométricas",
+        10,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, revisión 2024; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG10-057",
+    "cat": "Ortodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con el ángulo ANB?",
+    "a": [
+      [
+        "ángulo ANB",
+        45,
+        []
+      ],
+      [
+        "relación anteroposterior maxilomandibular",
+        30,
+        []
+      ],
+      [
+        "se calcula como SNA menos SNB",
+        15,
+        []
+      ],
+      [
+        "interpretación junto con otras variables",
+        10,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, revisión 2024; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG10-061",
+    "cat": "Ortodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con el ángulo SN-GoGn?",
+    "a": [
+      [
+        "ángulo SN-GoGn",
+        45,
+        []
+      ],
+      [
+        "orientación vertical mandibular",
+        30,
+        []
+      ],
+      [
+        "relación entre base craneal y plano mandibular",
+        15,
+        []
+      ],
+      [
+        "valoración del patrón vertical",
+        10,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, revisión 2024; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG10-065",
+    "cat": "Ortodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con el análisis de Wits?",
+    "a": [
+      [
+        "proyección de A y B sobre plano oclusal",
+        45,
+        []
+      ],
+      [
+        "distancia AO-BO",
+        30,
+        []
+      ],
+      [
+        "valoración sagital esquelética",
+        15,
+        []
+      ],
+      [
+        "método complementario al ANB",
+        10,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, revisión 2024; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG10-069",
+    "cat": "Ortodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con un análisis cefalométrico?",
+    "a": [
+      [
+        "ángulos cefalométricos",
+        45,
+        []
+      ],
+      [
+        "distancias lineales",
+        30,
+        []
+      ],
+      [
+        "relaciones entre estructuras",
+        15,
+        []
+      ],
+      [
+        "valoración sagital y vertical",
+        10,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, revisión 2024; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG10-073",
+    "cat": "Ortodoncia",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con el crecimiento mandibular?",
+    "a": [
+      [
+        "remodelación ósea",
+        45,
+        []
+      ],
+      [
+        "crecimiento condilar",
+        30,
+        []
+      ],
+      [
+        "rotación mandibular durante crecimiento",
+        15,
+        []
+      ],
+      [
+        "desplazamiento mandibular durante crecimiento",
+        10,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, revisión 2024; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG10-077",
+    "cat": "Ortodoncia",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con el crecimiento maxilar?",
+    "a": [
+      [
+        "remodelación de superficies maxilares",
+        45,
+        []
+      ],
+      [
+        "crecimiento sutural",
+        30,
+        []
+      ],
+      [
+        "desplazamiento maxilar",
+        15,
+        []
+      ],
+      [
+        "cambios transversales y anteroposteriores",
+        10,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, revisión 2024; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG10-081",
+    "cat": "Ortodoncia",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con la expansión maxilar?",
+    "a": [
+      [
+        "aumento transversal",
+        45,
+        []
+      ],
+      [
+        "efectos dentoalveolares",
+        30,
+        []
+      ],
+      [
+        "efectos esqueléticos según aparato y maduración",
+        15,
+        []
+      ],
+      [
+        "necesidad de diagnóstico transversal",
+        10,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, revisión 2024; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG10-085",
+    "cat": "Ortodoncia",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con la aparatología ortodóncica fija?",
+    "a": [
+      [
+        "brackets",
+        45,
+        []
+      ],
+      [
+        "arco de alambre",
+        30,
+        []
+      ],
+      [
+        "ligaduras o mecanismos de unión",
+        15,
+        []
+      ],
+      [
+        "tubos molares",
+        10,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, revisión 2024; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG10-089",
+    "cat": "Ortodoncia",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con la fase de alineación y nivelación?",
+    "a": [
+      [
+        "alineación dental",
+        45,
+        []
+      ],
+      [
+        "nivelación de la arcada",
+        30,
+        []
+      ],
+      [
+        "control de rotaciones",
+        15,
+        []
+      ],
+      [
+        "secuencia de arcos según el plan",
+        10,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, revisión 2024; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG10-093",
+    "cat": "Ortodoncia",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con el anclaje ortodóncico?",
+    "a": [
+      [
+        "resistencia al movimiento no deseado",
+        45,
+        []
+      ],
+      [
+        "unidades dentarias de anclaje",
+        30,
+        []
+      ],
+      [
+        "anclaje esquelético cuando está indicado",
+        15,
+        []
+      ],
+      [
+        "control de efectos recíprocos de las fuerzas",
+        10,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, revisión 2024; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG10-097",
+    "cat": "Ortodoncia",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con la ortodoncia interceptiva?",
+    "a": [
+      [
+        "intervención durante el desarrollo",
+        45,
+        []
+      ],
+      [
+        "manejo de espacio cuando está indicado",
+        30,
+        []
+      ],
+      [
+        "aprovechamiento del crecimiento cuando es relevante",
+        15,
+        []
+      ],
+      [
+        "control de hábitos que afectan la oclusión",
+        10,
+        []
+      ]
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, revisión 2024; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG11-001",
+    "cat": "Ortopedia maxilar",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con el diagnóstico ortopédico maxilar?",
+    "a": [
+      [
+        "historia clínica",
+        45,
+        []
+      ],
+      [
+        "examen clínico",
+        30,
+        []
+      ],
+      [
+        "análisis funcional",
+        15,
+        []
+      ],
+      [
+        "registros complementarios indicados",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, 2024; Proffit WR et al. Contemporary Orthodontics; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG11-005",
+    "cat": "Ortopedia maxilar",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con la planificación ortopédica durante el crecimiento?",
+    "a": [
+      [
+        "edad y maduración",
+        45,
+        []
+      ],
+      [
+        "patrón de crecimiento",
+        30,
+        []
+      ],
+      [
+        "magnitud de la discrepancia",
+        15,
+        []
+      ],
+      [
+        "respuesta individual",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, 2024; Proffit WR et al. Contemporary Orthodontics; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG11-009",
+    "cat": "Ortopedia maxilar",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con la indicación de expansión maxilar?",
+    "a": [
+      [
+        "deficiencia transversal",
+        45,
+        []
+      ],
+      [
+        "origen dental o esquelético",
+        30,
+        []
+      ],
+      [
+        "estado de crecimiento",
+        15,
+        []
+      ],
+      [
+        "objetivo terapéutico",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, 2024; Proffit WR et al. Contemporary Orthodontics; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG11-013",
+    "cat": "Ortopedia maxilar",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con los efectos de la disyunción maxilar en un paciente susceptible?",
+    "a": [
+      [
+        "respuesta sutural",
+        45,
+        []
+      ],
+      [
+        "efectos dentoalveolares",
+        30,
+        []
+      ],
+      [
+        "aumento transversal",
+        15,
+        []
+      ],
+      [
+        "necesidad de seguimiento",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, 2024; Proffit WR et al. Contemporary Orthodontics; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG11-017",
+    "cat": "Ortopedia maxilar",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con los componentes de una Clase III?",
+    "a": [
+      [
+        "deficiencia maxilar",
+        45,
+        []
+      ],
+      [
+        "prognatismo mandibular",
+        30,
+        []
+      ],
+      [
+        "desplazamiento funcional",
+        15,
+        []
+      ],
+      [
+        "combinación de factores",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, 2024; Proffit WR et al. Contemporary Orthodontics; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG11-021",
+    "cat": "Ortopedia maxilar",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con la indicación de una máscara facial?",
+    "a": [
+      [
+        "discrepancia sagital",
+        45,
+        []
+      ],
+      [
+        "crecimiento remanente",
+        30,
+        []
+      ],
+      [
+        "anclaje del aparato",
+        15,
+        []
+      ],
+      [
+        "cooperación",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, 2024; Proffit WR et al. Contemporary Orthodontics; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG11-025",
+    "cat": "Ortopedia maxilar",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con los factores que explican una Clase II?",
+    "a": [
+      [
+        "retrusión mandibular",
+        45,
+        []
+      ],
+      [
+        "protrusión maxilar",
+        30,
+        []
+      ],
+      [
+        "componente dentoalveolar",
+        15,
+        []
+      ],
+      [
+        "combinación de factores",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, 2024; Proffit WR et al. Contemporary Orthodontics; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG11-029",
+    "cat": "Ortopedia maxilar",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con los efectos de un aparato funcional para Clase II?",
+    "a": [
+      [
+        "cambios dentoalveolares",
+        45,
+        []
+      ],
+      [
+        "cambios en la posición mandibular",
+        30,
+        []
+      ],
+      [
+        "modificación de la relación sagital",
+        15,
+        []
+      ],
+      [
+        "respuesta esquelética variable",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, 2024; Proffit WR et al. Contemporary Orthodontics; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG11-033",
+    "cat": "Ortopedia maxilar",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con la vigilancia durante el uso de un activador removible?",
+    "a": [
+      [
+        "cooperación",
+        45,
+        []
+      ],
+      [
+        "adaptación",
+        30,
+        []
+      ],
+      [
+        "cambios oclusales",
+        15,
+        []
+      ],
+      [
+        "integridad del aparato",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, 2024; Proffit WR et al. Contemporary Orthodontics; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG11-037",
+    "cat": "Ortopedia maxilar",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con el uso de Twin Block?",
+    "a": [
+      [
+        "avance mandibular",
+        45,
+        []
+      ],
+      [
+        "cooperación",
+        30,
+        []
+      ],
+      [
+        "ajuste de los bloques",
+        15,
+        []
+      ],
+      [
+        "control de la oclusión",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, 2024; Proffit WR et al. Contemporary Orthodontics; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG11-041",
+    "cat": "Ortopedia maxilar",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con las características del aparato Herbst?",
+    "a": [
+      [
+        "avance mandibular mediante mecanismo fijo",
+        45,
+        []
+      ],
+      [
+        "efectos dentoalveolares",
+        30,
+        []
+      ],
+      [
+        "posibles efectos esqueléticos durante crecimiento",
+        15,
+        []
+      ],
+      [
+        "menor dependencia de cooperación removible",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, 2024; Proffit WR et al. Contemporary Orthodontics; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG11-045",
+    "cat": "Ortopedia maxilar",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con el efecto dentofacial de un hábito oral?",
+    "a": [
+      [
+        "frecuencia",
+        45,
+        []
+      ],
+      [
+        "duración",
+        30,
+        []
+      ],
+      [
+        "intensidad",
+        15,
+        []
+      ],
+      [
+        "edad",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, 2024; Proffit WR et al. Contemporary Orthodontics; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG11-049",
+    "cat": "Ortopedia maxilar",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con las alteraciones asociadas con succión digital prolongada?",
+    "a": [
+      [
+        "aumento del resalte",
+        45,
+        []
+      ],
+      [
+        "mordida abierta anterior",
+        30,
+        []
+      ],
+      [
+        "estrechamiento maxilar",
+        15,
+        []
+      ],
+      [
+        "mordida cruzada posterior",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, 2024; Proffit WR et al. Contemporary Orthodontics; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG11-053",
+    "cat": "Ortopedia maxilar",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con la evaluación de una función lingual atípica?",
+    "a": [
+      [
+        "posición en reposo",
+        45,
+        []
+      ],
+      [
+        "deglución",
+        30,
+        []
+      ],
+      [
+        "competencia labial",
+        15,
+        []
+      ],
+      [
+        "relación con la oclusión",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, 2024; Proffit WR et al. Contemporary Orthodontics; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG11-057",
+    "cat": "Ortopedia maxilar",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con la evaluación de una mordida cruzada posterior?",
+    "a": [
+      [
+        "origen dental o esquelético",
+        45,
+        []
+      ],
+      [
+        "desplazamiento funcional",
+        30,
+        []
+      ],
+      [
+        "asimetría",
+        15,
+        []
+      ],
+      [
+        "estado de crecimiento",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, 2024; Proffit WR et al. Contemporary Orthodontics; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG11-061",
+    "cat": "Ortopedia maxilar",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con el diagnóstico diferencial de una mordida cruzada anterior?",
+    "a": [
+      [
+        "inclinación dental",
+        45,
+        []
+      ],
+      [
+        "Clase III esquelética",
+        30,
+        []
+      ],
+      [
+        "desplazamiento funcional",
+        15,
+        []
+      ],
+      [
+        "disponibilidad de espacio",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, 2024; Proffit WR et al. Contemporary Orthodontics; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG11-065",
+    "cat": "Ortopedia maxilar",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con las variables de una discrepancia vertical?",
+    "a": [
+      [
+        "altura facial",
+        45,
+        []
+      ],
+      [
+        "rotación mandibular",
+        30,
+        []
+      ],
+      [
+        "mordida abierta o profunda",
+        15,
+        []
+      ],
+      [
+        "dirección del crecimiento",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, 2024; Proffit WR et al. Contemporary Orthodontics; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG11-069",
+    "cat": "Ortopedia maxilar",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con la cefalometría en el diagnóstico ortopédico?",
+    "a": [
+      [
+        "relaciones sagitales",
+        45,
+        []
+      ],
+      [
+        "relaciones verticales",
+        30,
+        []
+      ],
+      [
+        "relaciones dentoesqueléticas",
+        15,
+        []
+      ],
+      [
+        "comparación longitudinal",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, 2024; Proffit WR et al. Contemporary Orthodontics; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG11-073",
+    "cat": "Ortopedia maxilar",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con la vía aérea en la valoración ortopédica?",
+    "a": [
+      [
+        "identificar signos respiratorios relevantes",
+        45,
+        []
+      ],
+      [
+        "integrar hallazgos clínicos",
+        30,
+        []
+      ],
+      [
+        "considerar factores respiratorios",
+        15,
+        []
+      ],
+      [
+        "derivar cuando corresponde",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, 2024; Proffit WR et al. Contemporary Orthodontics; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG11-077",
+    "cat": "Ortopedia maxilar",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con el efecto de una fuerza ortopédica?",
+    "a": [
+      [
+        "dirección",
+        45,
+        []
+      ],
+      [
+        "magnitud y duración",
+        30,
+        []
+      ],
+      [
+        "punto de aplicación",
+        15,
+        []
+      ],
+      [
+        "respuesta biológica",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, 2024; Proffit WR et al. Contemporary Orthodontics; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG11-081",
+    "cat": "Ortopedia maxilar",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con la elección de un aparato ortopédico?",
+    "a": [
+      [
+        "diagnóstico",
+        45,
+        []
+      ],
+      [
+        "crecimiento",
+        30,
+        []
+      ],
+      [
+        "objetivo terapéutico",
+        15,
+        []
+      ],
+      [
+        "cooperación prevista",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, 2024; Proffit WR et al. Contemporary Orthodontics; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG11-085",
+    "cat": "Ortopedia maxilar",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con la evaluación previa al inicio de una terapia ortopédica?",
+    "a": [
+      [
+        "salud dental y periodontal",
+        45,
+        []
+      ],
+      [
+        "higiene oral",
+        30,
+        []
+      ],
+      [
+        "capacidad de cooperación",
+        15,
+        []
+      ],
+      [
+        "limitaciones del tratamiento",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, 2024; Proffit WR et al. Contemporary Orthodontics; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG11-089",
+    "cat": "Ortopedia maxilar",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con la información que debe conocer un paciente que utiliza un aparato removible?",
+    "a": [
+      [
+        "horas de uso",
+        45,
+        []
+      ],
+      [
+        "higiene del aparato",
+        30,
+        []
+      ],
+      [
+        "almacenamiento seguro",
+        15,
+        []
+      ],
+      [
+        "citas de control",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, 2024; Proffit WR et al. Contemporary Orthodontics; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG11-093",
+    "cat": "Ortopedia maxilar",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con la evaluación después de una intervención ortopédica?",
+    "a": [
+      [
+        "estabilidad",
+        45,
+        []
+      ],
+      [
+        "oclusión",
+        30,
+        []
+      ],
+      [
+        "crecimiento posterior",
+        15,
+        []
+      ],
+      [
+        "necesidad de retención o tratamiento adicional",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, 2024; Proffit WR et al. Contemporary Orthodontics; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG11-097",
+    "cat": "Ortopedia maxilar",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con la estabilidad del resultado ortopédico?",
+    "a": [
+      [
+        "oclusión final",
+        45,
+        []
+      ],
+      [
+        "cambios durante el crecimiento",
+        30,
+        []
+      ],
+      [
+        "retención indicada",
+        15,
+        []
+      ],
+      [
+        "recidiva clínica",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry, 2024; Proffit WR et al. Contemporary Orthodontics; literatura ortodóncica indexada en PubMed."
+  },
+  {
+    "id": "ORG12-001",
+    "cat": "Endodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con el diagnóstico endodóntico?",
+    "a": [
+      [
+        "historia del dolor",
+        45,
+        []
+      ],
+      [
+        "examen clínico",
+        30,
+        []
+      ],
+      [
+        "pruebas pulpares y periapicales",
+        15,
+        []
+      ],
+      [
+        "hallazgos radiográficos indicados",
+        10,
+        []
+      ]
+    ],
+    "source": "Duncan HF et al. ESE S3-level clinical practice guideline, 2023; literatura endodóntica indexada en PubMed."
+  },
+  {
+    "id": "ORG12-005",
+    "cat": "Endodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con el diagnóstico de pulpitis irreversible sintomática?",
+    "a": [
+      [
+        "dolor espontáneo",
+        45,
+        []
+      ],
+      [
+        "dolor persistente ante estímulos térmicos",
+        30,
+        []
+      ],
+      [
+        "dolor referido o irradiado",
+        15,
+        []
+      ],
+      [
+        "respuesta que persiste después de retirar el estímulo",
+        10,
+        []
+      ]
+    ],
+    "source": "Duncan HF et al. ESE S3-level clinical practice guideline, 2023; literatura endodóntica indexada en PubMed."
+  },
+  {
+    "id": "ORG12-009",
+    "cat": "Endodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con el diagnóstico de necrosis pulpar?",
+    "a": [
+      [
+        "ausencia de respuesta a pruebas de sensibilidad",
+        45,
+        []
+      ],
+      [
+        "historia compatible con pérdida de vitalidad",
+        30,
+        []
+      ],
+      [
+        "cambio de coloración cuando está presente",
+        15,
+        []
+      ],
+      [
+        "hallazgos periapicales compatibles",
+        10,
+        []
+      ]
+    ],
+    "source": "Duncan HF et al. ESE S3-level clinical practice guideline, 2023; literatura endodóntica indexada en PubMed."
+  },
+  {
+    "id": "ORG12-013",
+    "cat": "Endodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con la periodontitis apical sintomática?",
+    "a": [
+      [
+        "dolor a la percusión",
+        45,
+        []
+      ],
+      [
+        "dolor a la palpación apical",
+        30,
+        []
+      ],
+      [
+        "sensación de diente elevado",
+        15,
+        []
+      ],
+      [
+        "alteración periapical que puede no ser visible inicialmente",
+        10,
+        []
+      ]
+    ],
+    "source": "Duncan HF et al. ESE S3-level clinical practice guideline, 2023; literatura endodóntica indexada en PubMed."
+  },
+  {
+    "id": "ORG12-017",
+    "cat": "Endodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con un absceso apical agudo?",
+    "a": [
+      [
+        "inicio rápido",
+        45,
+        []
+      ],
+      [
+        "dolor intenso",
+        30,
+        []
+      ],
+      [
+        "tumefacción",
+        15,
+        []
+      ],
+      [
+        "acumulación de pus",
+        10,
+        []
+      ]
+    ],
+    "source": "Duncan HF et al. ESE S3-level clinical practice guideline, 2023; literatura endodóntica indexada en PubMed."
+  },
+  {
+    "id": "ORG12-021",
+    "cat": "Endodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con el estado pulpar?",
+    "a": [
+      [
+        "frío",
+        45,
+        []
+      ],
+      [
+        "calor en casos seleccionados",
+        30,
+        []
+      ],
+      [
+        "prueba eléctrica",
+        15,
+        []
+      ],
+      [
+        "comparación con dientes control",
+        10,
+        []
+      ]
+    ],
+    "source": "Duncan HF et al. ESE S3-level clinical practice guideline, 2023; literatura endodóntica indexada en PubMed."
+  },
+  {
+    "id": "ORG12-025",
+    "cat": "Endodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con la percusión y la palpación en endodoncia?",
+    "a": [
+      [
+        "información sobre tejidos periapicales",
+        45,
+        []
+      ],
+      [
+        "detección de sensibilidad",
+        30,
+        []
+      ],
+      [
+        "comparación con dientes control",
+        15,
+        []
+      ],
+      [
+        "orientación sobre inflamación apical",
+        10,
+        []
+      ]
+    ],
+    "source": "Duncan HF et al. ESE S3-level clinical practice guideline, 2023; literatura endodóntica indexada en PubMed."
+  },
+  {
+    "id": "ORG12-029",
+    "cat": "Endodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con la imagen radiográfica en el diagnóstico endodóntico?",
+    "a": [
+      [
+        "evaluación de tejidos periapicales",
+        45,
+        []
+      ],
+      [
+        "análisis de anatomía radicular",
+        30,
+        []
+      ],
+      [
+        "detección de cambios óseos",
+        15,
+        []
+      ],
+      [
+        "apoyo al diagnóstico clínico",
+        10,
+        []
+      ]
+    ],
+    "source": "Duncan HF et al. ESE S3-level clinical practice guideline, 2023; literatura endodóntica indexada en PubMed."
+  },
+  {
+    "id": "ORG12-033",
+    "cat": "Endodoncia",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con el aislamiento absoluto?",
+    "a": [
+      [
+        "control de humedad",
+        45,
+        []
+      ],
+      [
+        "protección del paciente",
+        30,
+        []
+      ],
+      [
+        "reducción de contaminación",
+        15,
+        []
+      ],
+      [
+        "mejor acceso al campo operatorio",
+        10,
+        []
+      ]
+    ],
+    "source": "Duncan HF et al. ESE S3-level clinical practice guideline, 2023; literatura endodóntica indexada en PubMed."
+  },
+  {
+    "id": "ORG12-037",
+    "cat": "Endodoncia",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con la cavidad de acceso endodóntico?",
+    "a": [
+      [
+        "localizar los orificios de los conductos",
+        45,
+        []
+      ],
+      [
+        "permitir acceso adecuado a los conductos",
+        30,
+        []
+      ],
+      [
+        "conservar estructura dental innecesariamente no removida",
+        15,
+        []
+      ],
+      [
+        "facilitar la instrumentación",
+        10,
+        []
+      ]
+    ],
+    "source": "Duncan HF et al. ESE S3-level clinical practice guideline, 2023; literatura endodóntica indexada en PubMed."
+  },
+  {
+    "id": "ORG12-041",
+    "cat": "Endodoncia",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con el tratamiento del sistema de conductos?",
+    "a": [
+      [
+        "curvaturas",
+        45,
+        []
+      ],
+      [
+        "conductos estrechos o calcificados",
+        30,
+        []
+      ],
+      [
+        "anatomía compleja",
+        15,
+        []
+      ],
+      [
+        "conductos accesorios",
+        10,
+        []
+      ]
+    ],
+    "source": "Duncan HF et al. ESE S3-level clinical practice guideline, 2023; literatura endodóntica indexada en PubMed."
+  },
+  {
+    "id": "ORG12-045",
+    "cat": "Endodoncia",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con la determinación de la longitud de trabajo?",
+    "a": [
+      [
+        "localizador apical electrónico",
+        45,
+        []
+      ],
+      [
+        "radiografía",
+        30,
+        []
+      ],
+      [
+        "referencia anatómica reproducible",
+        15,
+        []
+      ],
+      [
+        "verificación durante el procedimiento",
+        10,
+        []
+      ]
+    ],
+    "source": "Duncan HF et al. ESE S3-level clinical practice guideline, 2023; literatura endodóntica indexada en PubMed."
+  },
+  {
+    "id": "ORG12-049",
+    "cat": "Endodoncia",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con la preparación químico-mecánica?",
+    "a": [
+      [
+        "disminuir la carga microbiana",
+        45,
+        []
+      ],
+      [
+        "conformar el conducto",
+        30,
+        []
+      ],
+      [
+        "facilitar la irrigación",
+        15,
+        []
+      ],
+      [
+        "conservar dentina y anatomía útil",
+        10,
+        []
+      ]
+    ],
+    "source": "Duncan HF et al. ESE S3-level clinical practice guideline, 2023; literatura endodóntica indexada en PubMed."
+  },
+  {
+    "id": "ORG12-053",
+    "cat": "Endodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con la irrigación durante el tratamiento endodóntico?",
+    "a": [
+      [
+        "arrastre de detritos",
+        45,
+        []
+      ],
+      [
+        "acción antimicrobiana",
+        30,
+        []
+      ],
+      [
+        "disolución de tejido cuando el irrigante lo permite",
+        15,
+        []
+      ],
+      [
+        "alcanzar zonas que los instrumentos no contactan",
+        10,
+        []
+      ]
+    ],
+    "source": "Duncan HF et al. ESE S3-level clinical practice guideline, 2023; literatura endodóntica indexada en PubMed."
+  },
+  {
+    "id": "ORG12-057",
+    "cat": "Endodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con el hipoclorito de sodio como irrigante?",
+    "a": [
+      [
+        "actividad antimicrobiana",
+        45,
+        []
+      ],
+      [
+        "capacidad de disolver tejido orgánico",
+        30,
+        []
+      ],
+      [
+        "amplio uso clínico",
+        15,
+        []
+      ],
+      [
+        "dependencia de concentración y protocolo",
+        10,
+        []
+      ]
+    ],
+    "source": "Duncan HF et al. ESE S3-level clinical practice guideline, 2023; literatura endodóntica indexada en PubMed."
+  },
+  {
+    "id": "ORG12-061",
+    "cat": "Endodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con el EDTA en endodoncia?",
+    "a": [
+      [
+        "quelación de componentes inorgánicos",
+        45,
+        []
+      ],
+      [
+        "remoción de la capa de barrillo",
+        30,
+        []
+      ],
+      [
+        "mejoramiento de la limpieza de superficies dentinarias",
+        15,
+        []
+      ],
+      [
+        "uso como complemento del protocolo de irrigación",
+        10,
+        []
+      ]
+    ],
+    "source": "Duncan HF et al. ESE S3-level clinical practice guideline, 2023; literatura endodóntica indexada en PubMed."
+  },
+  {
+    "id": "ORG12-065",
+    "cat": "Endodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con la activación de los irrigantes?",
+    "a": [
+      [
+        "mejor distribución del irrigante",
+        45,
+        []
+      ],
+      [
+        "mayor intercambio en irregularidades",
+        30,
+        []
+      ],
+      [
+        "mejor limpieza en determinadas condiciones",
+        15,
+        []
+      ],
+      [
+        "complemento de la instrumentación",
+        10,
+        []
+      ]
+    ],
+    "source": "Duncan HF et al. ESE S3-level clinical practice guideline, 2023; literatura endodóntica indexada en PubMed."
+  },
+  {
+    "id": "ORG12-069",
+    "cat": "Endodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con un medicamento intraconducto?",
+    "a": [
+      [
+        "cuando el tratamiento se realiza en varias citas",
+        45,
+        []
+      ],
+      [
+        "cuando existe indicación clínica específica",
+        30,
+        []
+      ],
+      [
+        "cuando se busca controlar microorganismos residuales",
+        15,
+        []
+      ],
+      [
+        "cuando el caso requiere manejo entre sesiones",
+        10,
+        []
+      ]
+    ],
+    "source": "Duncan HF et al. ESE S3-level clinical practice guideline, 2023; literatura endodóntica indexada en PubMed."
+  },
+  {
+    "id": "ORG12-073",
+    "cat": "Endodoncia",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con la obturación del sistema de conductos?",
+    "a": [
+      [
+        "rellenar el espacio preparado",
+        45,
+        []
+      ],
+      [
+        "reducir espacios disponibles para microorganismos",
+        30,
+        []
+      ],
+      [
+        "favorecer un sellado adecuado",
+        15,
+        []
+      ],
+      [
+        "mantener la preparación dentro de límites apropiados",
+        10,
+        []
+      ]
+    ],
+    "source": "Duncan HF et al. ESE S3-level clinical practice guideline, 2023; literatura endodóntica indexada en PubMed."
+  },
+  {
+    "id": "ORG12-077",
+    "cat": "Endodoncia",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con la gutapercha como material de obturación?",
+    "a": [
+      [
+        "biocompatibilidad relativa",
+        45,
+        []
+      ],
+      [
+        "manejo clínico",
+        30,
+        []
+      ],
+      [
+        "estabilidad dimensional relativamente favorable",
+        15,
+        []
+      ],
+      [
+        "posibilidad de combinarla con sellador",
+        10,
+        []
+      ]
+    ],
+    "source": "Duncan HF et al. ESE S3-level clinical practice guideline, 2023; literatura endodóntica indexada en PubMed."
+  },
+  {
+    "id": "ORG12-081",
+    "cat": "Endodoncia",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con un sellador endodóntico?",
+    "a": [
+      [
+        "rellenar irregularidades entre la gutapercha y la dentina",
+        45,
+        []
+      ],
+      [
+        "mejorar el sellado",
+        30,
+        []
+      ],
+      [
+        "penetrar espacios que el cono no ocupa",
+        15,
+        []
+      ],
+      [
+        "complementar la obturación",
+        10,
+        []
+      ]
+    ],
+    "source": "Duncan HF et al. ESE S3-level clinical practice guideline, 2023; literatura endodóntica indexada en PubMed."
+  },
+  {
+    "id": "ORG12-085",
+    "cat": "Endodoncia",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con la atención después del tratamiento de conductos?",
+    "a": [
+      [
+        "sellado coronal",
+        45,
+        []
+      ],
+      [
+        "restaurabilidad",
+        30,
+        []
+      ],
+      [
+        "protección de estructura remanente",
+        15,
+        []
+      ],
+      [
+        "necesidad de restauración definitiva",
+        10,
+        []
+      ]
+    ],
+    "source": "Duncan HF et al. ESE S3-level clinical practice guideline, 2023; literatura endodóntica indexada en PubMed."
+  },
+  {
+    "id": "ORG12-089",
+    "cat": "Endodoncia",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con el dolor después de un tratamiento endodóntico?",
+    "a": [
+      [
+        "inflamación periapical preexistente",
+        45,
+        []
+      ],
+      [
+        "extrusión de detritos o irrigantes",
+        30,
+        []
+      ],
+      [
+        "instrumentación más allá de los límites",
+        15,
+        []
+      ],
+      [
+        "respuesta inflamatoria individual",
+        10,
+        []
+      ]
+    ],
+    "source": "Duncan HF et al. ESE S3-level clinical practice guideline, 2023; literatura endodóntica indexada en PubMed."
+  },
+  {
+    "id": "ORG12-093",
+    "cat": "Endodoncia",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con la atención de una urgencia endodóntica?",
+    "a": [
+      [
+        "control del dolor",
+        45,
+        []
+      ],
+      [
+        "control de infección cuando corresponda",
+        30,
+        []
+      ],
+      [
+        "establecer diagnóstico",
+        15,
+        []
+      ],
+      [
+        "realizar el tratamiento indicado para la situación clínica",
+        10,
+        []
+      ]
+    ],
+    "source": "Duncan HF et al. ESE S3-level clinical practice guideline, 2023; literatura endodóntica indexada en PubMed."
+  },
+  {
+    "id": "ORG12-097",
+    "cat": "Endodoncia",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos clave relacionados con un traumatismo dental con posible compromiso pulpar?",
+    "a": [
+      [
+        "tipo de lesión",
+        45,
+        []
+      ],
+      [
+        "estado pulpar",
+        30,
+        []
+      ],
+      [
+        "estado periodontal",
+        15,
+        []
+      ],
+      [
+        "maduración radicular",
+        10,
+        []
+      ]
+    ],
+    "source": "Duncan HF et al. ESE S3-level clinical practice guideline, 2023; literatura endodóntica indexada en PubMed."
+  }
+]

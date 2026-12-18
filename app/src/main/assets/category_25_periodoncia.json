@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "PER-001",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuál es una característica fundamental de biofilm dental y gingival?",
+    "q_en": "What is a key feature of dental and gingival biofilm?",
+    "a": [
+      [
+        "Comunidad microbiana organizada adherida a superficies orales que participa en la inflamación gingival.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: comunidad microbiana organizada adherida a superficies orales que participa en la inflamación gingival.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que comunidad microbiana organizada adherida a superficies orales que participa en la inflamación gingival.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "An organized microbial community attached to oral surfaces that contributes to gingival inflammation.",
+      "Clinically: an organized microbial community attached to oral surfaces that contributes to gingival inflammation.",
+      "The correct interpretation considers that an organized microbial community attached to oral surfaces that contributes to gingival inflammation."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-002",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuál es una característica fundamental de gingivitis inducida por biofilm?",
+    "q_en": "What is a key feature of dental biofilm-induced gingivitis?",
+    "a": [
+      [
+        "Inflamación gingival sin pérdida de inserción periodontal atribuible a periodontitis.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: inflamación gingival sin pérdida de inserción periodontal atribuible a periodontitis.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que inflamación gingival sin pérdida de inserción periodontal atribuible a periodontitis.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Gingival inflammation without periodontal attachment loss attributable to periodontitis.",
+      "Clinically: gingival inflammation without periodontal attachment loss attributable to periodontitis.",
+      "The correct interpretation considers that gingival inflammation without periodontal attachment loss attributable to periodontitis."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-003",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuál es una característica fundamental de reversibilidad de la gingivitis?",
+    "q_en": "What is a key feature of reversibility of gingivitis?",
+    "a": [
+      [
+        "La inflamación puede resolverse al controlar el biofilm y los factores retentivos locales.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: la inflamación puede resolverse al controlar el biofilm y los factores retentivos locales.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que la inflamación puede resolverse al controlar el biofilm y los factores retentivos locales.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Inflammation can resolve when biofilm and local retentive factors are controlled.",
+      "Clinically: inflammation can resolve when biofilm and local retentive factors are controlled.",
+      "The correct interpretation considers that inflammation can resolve when biofilm and local retentive factors are controlled."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-004",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuál es una característica fundamental de periodontitis?",
+    "q_en": "What is a key feature of periodontitis?",
+    "a": [
+      [
+        "Enfermedad inflamatoria asociada a disbiosis del biofilm y caracterizada por pérdida de soporte periodontal.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: enfermedad inflamatoria asociada a disbiosis del biofilm y caracterizada por pérdida de soporte periodontal.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que enfermedad inflamatoria asociada a disbiosis del biofilm y caracterizada por pérdida de soporte periodontal.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Inflammatory disease associated with biofilm dysbiosis and characterized by loss of periodontal support.",
+      "Clinically: inflammatory disease associated with biofilm dysbiosis and characterized by loss of periodontal support.",
+      "The correct interpretation considers that inflammatory disease associated with biofilm dysbiosis and characterized by loss of periodontal support."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-005",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuál es una característica fundamental de pérdida de inserción clínica?",
+    "q_en": "What is a key feature of clinical attachment loss?",
+    "a": [
+      [
+        "Se mide desde la unión amelocementaria hasta el fondo del surco o bolsa periodontal.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: se mide desde la unión amelocementaria hasta el fondo del surco o bolsa periodontal.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que se mide desde la unión amelocementaria hasta el fondo del surco o bolsa periodontal.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Measured from the cementoenamel junction to the base of the sulcus or periodontal pocket.",
+      "Clinically: measured from the cementoenamel junction to the base of the sulcus or periodontal pocket.",
+      "The correct interpretation considers that measured from the cementoenamel junction to the base of the sulcus or periodontal pocket."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-006",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuál es una característica fundamental de profundidad de sondaje?",
+    "q_en": "What is a key feature of probing pocket depth?",
+    "a": [
+      [
+        "Distancia desde el margen gingival hasta el fondo sondable del surco o bolsa.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: distancia desde el margen gingival hasta el fondo sondable del surco o bolsa.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que distancia desde el margen gingival hasta el fondo sondable del surco o bolsa.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Distance from the gingival margin to the probeable base of the sulcus or pocket.",
+      "Clinically: distance from the gingival margin to the probeable base of the sulcus or pocket.",
+      "The correct interpretation considers that distance from the gingival margin to the probeable base of the sulcus or pocket."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-007",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuál es una característica fundamental de sangrado al sondaje?",
+    "q_en": "What is a key feature of bleeding on probing?",
+    "a": [
+      [
+        "Signo de inflamación que debe interpretarse junto con otros hallazgos y no como diagnóstico aislado.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: signo de inflamación que debe interpretarse junto con otros hallazgos y no como diagnóstico aislado.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que signo de inflamación que debe interpretarse junto con otros hallazgos y no como diagnóstico aislado.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "A sign of inflammation that should be interpreted with other findings, not as a standalone diagnosis.",
+      "Clinically: a sign of inflammation that should be interpreted with other findings, not as a standalone diagnosis.",
+      "The correct interpretation considers that a sign of inflammation that should be interpreted with other findings, not as a standalone diagnosis."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-008",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuál es una característica fundamental de supuración periodontal?",
+    "q_en": "What is a key feature of periodontal suppuration?",
+    "a": [
+      [
+        "Exudado purulento al sondaje o presión que puede indicar inflamación/infección activa.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: exudado purulento al sondaje o presión que puede indicar inflamación/infección activa.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que exudado purulento al sondaje o presión que puede indicar inflamación/infección activa.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Purulent exudate on probing or pressure that may indicate active inflammation or infection.",
+      "Clinically: purulent exudate on probing or pressure that may indicate active inflammation or infection.",
+      "The correct interpretation considers that purulent exudate on probing or pressure that may indicate active inflammation or infection."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-009",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuál es una característica fundamental de movilidad dental?",
+    "q_en": "What is a key feature of tooth mobility?",
+    "a": [
+      [
+        "Se evalúa clínicamente y puede relacionarse con pérdida de soporte, trauma oclusal u otras causas.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: se evalúa clínicamente y puede relacionarse con pérdida de soporte, trauma oclusal u otras causas.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que se evalúa clínicamente y puede relacionarse con pérdida de soporte, trauma oclusal u otras causas.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Assessed clinically and may relate to support loss, occlusal trauma, or other causes.",
+      "Clinically: assessed clinically and may relate to support loss, occlusal trauma, or other causes.",
+      "The correct interpretation considers that assessed clinically and may relate to support loss, occlusal trauma, or other causes."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-010",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuál es una característica fundamental de furcación?",
+    "q_en": "What is a key feature of furcation involvement?",
+    "a": [
+      [
+        "Pérdida de soporte interradicular en dientes multirradiculares, evaluada con sonda específica.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: pérdida de soporte interradicular en dientes multirradiculares, evaluada con sonda específica.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que pérdida de soporte interradicular en dientes multirradiculares, evaluada con sonda específica.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Interradicular support loss in multirooted teeth, assessed with a dedicated probe.",
+      "Clinically: interradicular support loss in multirooted teeth, assessed with a dedicated probe.",
+      "The correct interpretation considers that interradicular support loss in multirooted teeth, assessed with a dedicated probe."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-011",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuál es una característica fundamental de clasificación periodontal 2017?",
+    "q_en": "What is a key feature of 2017 periodontal classification?",
+    "a": [
+      [
+        "Integra estadio, grado y extensión o distribución para describir periodontitis.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: integra estadio, grado y extensión o distribución para describir periodontitis.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que integra estadio, grado y extensión o distribución para describir periodontitis.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Uses stage, grade, and extent or distribution to describe periodontitis.",
+      "Clinically: uses stage, grade, and extent or distribution to describe periodontitis.",
+      "The correct interpretation considers that uses stage, grade, and extent or distribution to describe periodontitis."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-012",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuál es una característica fundamental de estadios periodontitis?",
+    "q_en": "What is a key feature of periodontitis stages?",
+    "a": [
+      [
+        "Reflejan severidad y complejidad del manejo, considerando pérdida de inserción y pérdida ósea.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: reflejan severidad y complejidad del manejo, considerando pérdida de inserción y pérdida ósea.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que reflejan severidad y complejidad del manejo, considerando pérdida de inserción y pérdida ósea.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Reflect severity and management complexity, considering attachment and bone loss.",
+      "Clinically: reflect severity and management complexity, considering attachment and bone loss.",
+      "The correct interpretation considers that reflect severity and management complexity, considering attachment and bone loss."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-013",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuál es una característica fundamental de grados periodontitis?",
+    "q_en": "What is a key feature of periodontitis grades?",
+    "a": [
+      [
+        "Estiman velocidad de progresión y consideran evidencia directa o modificadores de riesgo.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: estiman velocidad de progresión y consideran evidencia directa o modificadores de riesgo.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que estiman velocidad de progresión y consideran evidencia directa o modificadores de riesgo.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Estimate progression rate and consider direct evidence or risk modifiers.",
+      "Clinically: estimate progression rate and consider direct evidence or risk modifiers.",
+      "The correct interpretation considers that estimate progression rate and consider direct evidence or risk modifiers."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-014",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuál es una característica fundamental de periodontitis localizada y generalizada?",
+    "q_en": "What is a key feature of localized and generalized periodontitis?",
+    "a": [
+      [
+        "La extensión se describe según la proporción de dientes afectados conforme a la clasificación vigente.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: la extensión se describe según la proporción de dientes afectados conforme a la clasificación vigente.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que la extensión se describe según la proporción de dientes afectados conforme a la clasificación vigente.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Extent is described according to the proportion of affected teeth under the current classification.",
+      "Clinically: extent is described according to the proportion of affected teeth under the current classification.",
+      "The correct interpretation considers that extent is described according to the proportion of affected teeth under the current classification."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-015",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuál es una característica fundamental de periodontitis molar-incisivo?",
+    "q_en": "What is a key feature of molar-incisor pattern periodontitis?",
+    "a": [
+      [
+        "Patrón que afecta principalmente primeros molares e incisivos y se clasifica según criterios actuales.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: patrón que afecta principalmente primeros molares e incisivos y se clasifica según criterios actuales.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que patrón que afecta principalmente primeros molares e incisivos y se clasifica según criterios actuales.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Pattern mainly affecting first molars and incisors, classified according to current criteria.",
+      "Clinically: pattern mainly affecting first molars and incisors, classified according to current criteria.",
+      "The correct interpretation considers that pattern mainly affecting first molars and incisors, classified according to current criteria."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-016",
+    "cat": "Periodoncia",
+    "difficulty": "media",
+    "q": "¿Cuál es una característica fundamental de factores de riesgo periodontal?",
+    "q_en": "What is a key feature of periodontal risk factors?",
+    "a": [
+      [
+        "El tabaquismo y la diabetes mal controlada modifican el riesgo y la respuesta terapéutica.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: el tabaquismo y la diabetes mal controlada modifican el riesgo y la respuesta terapéutica.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que el tabaquismo y la diabetes mal controlada modifican el riesgo y la respuesta terapéutica.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Smoking and poorly controlled diabetes modify risk and treatment response.",
+      "Clinically: smoking and poorly controlled diabetes modify risk and treatment response.",
+      "The correct interpretation considers that smoking and poorly controlled diabetes modify risk and treatment response."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-017",
+    "cat": "Periodoncia",
+    "difficulty": "media",
+    "q": "¿Cuál es una característica fundamental de diabetes y periodontitis?",
+    "q_en": "What is a key feature of diabetes and periodontitis?",
+    "a": [
+      [
+        "Existe una relación bidireccional: la diabetes afecta el riesgo periodontal y la periodontitis puede dificultar el control glucémico.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: existe una relación bidireccional: la diabetes afecta el riesgo periodontal y la periodontitis puede dificultar el control glucémico.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que existe una relación bidireccional: la diabetes afecta el riesgo periodontal y la periodontitis puede dificultar el control glucémico.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "A bidirectional relationship exists: diabetes affects periodontal risk, and periodontitis may complicate glycemic control.",
+      "Clinically: a bidirectional relationship exists: diabetes affects periodontal risk, and periodontitis may complicate glycemic control.",
+      "The correct interpretation considers that a bidirectional relationship exists: diabetes affects periodontal risk, and periodontitis may complicate glycemic control."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-018",
+    "cat": "Periodoncia",
+    "difficulty": "media",
+    "q": "¿Cuál es una característica fundamental de tabaquismo y periodonto?",
+    "q_en": "What is a key feature of smoking and the periodontium?",
+    "a": [
+      [
+        "El tabaco aumenta el riesgo de periodontitis y puede reducir signos visibles de sangrado gingival.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: el tabaco aumenta el riesgo de periodontitis y puede reducir signos visibles de sangrado gingival.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que el tabaco aumenta el riesgo de periodontitis y puede reducir signos visibles de sangrado gingival.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Tobacco increases periodontitis risk and may reduce visible signs of gingival bleeding.",
+      "Clinically: tobacco increases periodontitis risk and may reduce visible signs of gingival bleeding.",
+      "The correct interpretation considers that tobacco increases periodontitis risk and may reduce visible signs of gingival bleeding."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-019",
+    "cat": "Periodoncia",
+    "difficulty": "media",
+    "q": "¿Cuál es una característica fundamental de embarazo y gingivitis?",
+    "q_en": "What is a key feature of pregnancy and gingivitis?",
+    "a": [
+      [
+        "Los cambios hormonales pueden intensificar la respuesta gingival al biofilm, sin sustituir su papel etiológico.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: los cambios hormonales pueden intensificar la respuesta gingival al biofilm, sin sustituir su papel etiológico.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que los cambios hormonales pueden intensificar la respuesta gingival al biofilm, sin sustituir su papel etiológico.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Hormonal changes may intensify the gingival response to biofilm without replacing its etiologic role.",
+      "Clinically: hormonal changes may intensify the gingival response to biofilm without replacing its etiologic role.",
+      "The correct interpretation considers that hormonal changes may intensify the gingival response to biofilm without replacing its etiologic role."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-020",
+    "cat": "Periodoncia",
+    "difficulty": "media",
+    "q": "¿Cuál es una característica fundamental de control mecánico del biofilm?",
+    "q_en": "What is a key feature of mechanical biofilm control?",
+    "a": [
+      [
+        "El cepillado y la limpieza interdental son medidas centrales del autocuidado periodontal.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: el cepillado y la limpieza interdental son medidas centrales del autocuidado periodontal.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que el cepillado y la limpieza interdental son medidas centrales del autocuidado periodontal.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Toothbrushing and interdental cleaning are central periodontal self-care measures.",
+      "Clinically: toothbrushing and interdental cleaning are central periodontal self-care measures.",
+      "The correct interpretation considers that toothbrushing and interdental cleaning are central periodontal self-care measures."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-021",
+    "cat": "Periodoncia",
+    "difficulty": "media",
+    "q": "¿Cuál es una característica fundamental de instrumentación subgingival?",
+    "q_en": "What is a key feature of subgingival instrumentation?",
+    "a": [
+      [
+        "Elimina biofilm y cálculo subgingivales como parte del tratamiento periodontal no quirúrgico.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: elimina biofilm y cálculo subgingivales como parte del tratamiento periodontal no quirúrgico.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que elimina biofilm y cálculo subgingivales como parte del tratamiento periodontal no quirúrgico.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Removes subgingival biofilm and calculus as part of nonsurgical periodontal treatment.",
+      "Clinically: removes subgingival biofilm and calculus as part of nonsurgical periodontal treatment.",
+      "The correct interpretation considers that removes subgingival biofilm and calculus as part of nonsurgical periodontal treatment."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-022",
+    "cat": "Periodoncia",
+    "difficulty": "media",
+    "q": "¿Cuál es una característica fundamental de raspado y alisado radicular?",
+    "q_en": "What is a key feature of scaling and root planing?",
+    "a": [
+      [
+        "Instrumentación para desorganizar biofilm y retirar depósitos adheridos de superficies radiculares.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: instrumentación para desorganizar biofilm y retirar depósitos adheridos de superficies radiculares.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que instrumentación para desorganizar biofilm y retirar depósitos adheridos de superficies radiculares.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Instrumentation to disrupt biofilm and remove deposits attached to root surfaces.",
+      "Clinically: instrumentation to disrupt biofilm and remove deposits attached to root surfaces.",
+      "The correct interpretation considers that instrumentation to disrupt biofilm and remove deposits attached to root surfaces."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-023",
+    "cat": "Periodoncia",
+    "difficulty": "media",
+    "q": "¿Cuál es una característica fundamental de mantenimiento periodontal?",
+    "q_en": "What is a key feature of periodontal maintenance?",
+    "a": [
+      [
+        "Seguimiento individualizado que incluye reevaluación, control de biofilm y manejo de factores de riesgo.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: seguimiento individualizado que incluye reevaluación, control de biofilm y manejo de factores de riesgo.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que seguimiento individualizado que incluye reevaluación, control de biofilm y manejo de factores de riesgo.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Individualized follow-up including reassessment, biofilm control, and risk-factor management.",
+      "Clinically: individualized follow-up including reassessment, biofilm control, and risk-factor management.",
+      "The correct interpretation considers that individualized follow-up including reassessment, biofilm control, and risk-factor management."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-024",
+    "cat": "Periodoncia",
+    "difficulty": "media",
+    "q": "¿Cuál es una característica fundamental de reevaluación periodontal?",
+    "q_en": "What is a key feature of periodontal reevaluation?",
+    "a": [
+      [
+        "Se realiza tras la terapia inicial para valorar respuesta y decidir necesidades adicionales.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: se realiza tras la terapia inicial para valorar respuesta y decidir necesidades adicionales.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que se realiza tras la terapia inicial para valorar respuesta y decidir necesidades adicionales.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Performed after initial therapy to assess response and determine further needs.",
+      "Clinically: performed after initial therapy to assess response and determine further needs.",
+      "The correct interpretation considers that performed after initial therapy to assess response and determine further needs."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-025",
+    "cat": "Periodoncia",
+    "difficulty": "media",
+    "q": "¿Cuál es una característica fundamental de absceso periodontal?",
+    "q_en": "What is a key feature of periodontal abscess?",
+    "a": [
+      [
+        "Acumulación localizada de pus en tejidos periodontales, con dolor e inflamación variables.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: acumulación localizada de pus en tejidos periodontales, con dolor e inflamación variables.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que acumulación localizada de pus en tejidos periodontales, con dolor e inflamación variables.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Localized accumulation of pus in periodontal tissues, with variable pain and swelling.",
+      "Clinically: localized accumulation of pus in periodontal tissues, with variable pain and swelling.",
+      "The correct interpretation considers that localized accumulation of pus in periodontal tissues, with variable pain and swelling."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-026",
+    "cat": "Periodoncia",
+    "difficulty": "media",
+    "q": "¿Cuál es una característica fundamental de lesión endoperiodontal?",
+    "q_en": "What is a key feature of endo-periodontal lesion?",
+    "a": [
+      [
+        "Comunicación patológica entre tejidos pulpares y periodontales que requiere diagnóstico diferencial.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: comunicación patológica entre tejidos pulpares y periodontales que requiere diagnóstico diferencial.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que comunicación patológica entre tejidos pulpares y periodontales que requiere diagnóstico diferencial.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Pathologic communication between pulpal and periodontal tissues requiring differential diagnosis.",
+      "Clinically: pathologic communication between pulpal and periodontal tissues requiring differential diagnosis.",
+      "The correct interpretation considers that pathologic communication between pulpal and periodontal tissues requiring differential diagnosis."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-027",
+    "cat": "Periodoncia",
+    "difficulty": "media",
+    "q": "¿Cuál es una característica fundamental de trauma oclusal?",
+    "q_en": "What is a key feature of occlusal trauma?",
+    "a": [
+      [
+        "Lesión del aparato de inserción por fuerzas oclusales; no inicia por sí sola la periodontitis inducida por biofilm.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: lesión del aparato de inserción por fuerzas oclusales; no inicia por sí sola la periodontitis inducida por biofilm.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que lesión del aparato de inserción por fuerzas oclusales; no inicia por sí sola la periodontitis inducida por biofilm.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Injury to the attachment apparatus from occlusal forces; it does not independently initiate biofilm-induced periodontitis.",
+      "Clinically: injury to the attachment apparatus from occlusal forces; it does not independently initiate biofilm-induced periodontitis.",
+      "The correct interpretation considers that injury to the attachment apparatus from occlusal forces; it does not independently initiate biofilm-induced periodontitis."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-028",
+    "cat": "Periodoncia",
+    "difficulty": "media",
+    "q": "¿Cuál es una característica fundamental de recesión gingival?",
+    "q_en": "What is a key feature of gingival recession?",
+    "a": [
+      [
+        "Desplazamiento apical del margen gingival respecto a la unión amelocementaria.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: desplazamiento apical del margen gingival respecto a la unión amelocementaria.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que desplazamiento apical del margen gingival respecto a la unión amelocementaria.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Apical displacement of the gingival margin relative to the cementoenamel junction.",
+      "Clinically: apical displacement of the gingival margin relative to the cementoenamel junction.",
+      "The correct interpretation considers that apical displacement of the gingival margin relative to the cementoenamel junction."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-029",
+    "cat": "Periodoncia",
+    "difficulty": "media",
+    "q": "¿Cuál es una característica fundamental de fenotipo periodontal?",
+    "q_en": "What is a key feature of periodontal phenotype?",
+    "a": [
+      [
+        "Describe características gingivales y óseas, incluido grosor gingival y dimensión del tejido queratinizado.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: describe características gingivales y óseas, incluido grosor gingival y dimensión del tejido queratinizado.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que describe características gingivales y óseas, incluido grosor gingival y dimensión del tejido queratinizado.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Describes gingival and bone characteristics, including gingival thickness and keratinized tissue dimension.",
+      "Clinically: describes gingival and bone characteristics, including gingival thickness and keratinized tissue dimension.",
+      "The correct interpretation considers that describes gingival and bone characteristics, including gingival thickness and keratinized tissue dimension."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-030",
+    "cat": "Periodoncia",
+    "difficulty": "media",
+    "q": "¿Cuál es una característica fundamental de biotipo y fenotipo periodontal?",
+    "q_en": "What is a key feature of periodontal biotype and phenotype?",
+    "a": [
+      [
+        "El término fenotipo incorpora variaciones del tejido y su influencia por factores ambientales.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: el término fenotipo incorpora variaciones del tejido y su influencia por factores ambientales.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que el término fenotipo incorpora variaciones del tejido y su influencia por factores ambientales.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "The term phenotype includes tissue variations and their influence by environmental factors.",
+      "Clinically: the term phenotype includes tissue variations and their influence by environmental factors.",
+      "The correct interpretation considers that the term phenotype includes tissue variations and their influence by environmental factors."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-031",
+    "cat": "Periodoncia",
+    "difficulty": "media",
+    "q": "¿Cuál es una característica fundamental de ancho de tejido queratinizado?",
+    "q_en": "What is a key feature of width of keratinized tissue?",
+    "a": [
+      [
+        "Se mide desde el margen gingival hasta la unión mucogingival.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: se mide desde el margen gingival hasta la unión mucogingival.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que se mide desde el margen gingival hasta la unión mucogingival.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Measured from the gingival margin to the mucogingival junction.",
+      "Clinically: measured from the gingival margin to the mucogingival junction.",
+      "The correct interpretation considers that measured from the gingival margin to the mucogingival junction."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-032",
+    "cat": "Periodoncia",
+    "difficulty": "media",
+    "q": "¿Cuál es una característica fundamental de mucogingival?",
+    "q_en": "What is a key feature of mucogingival conditions?",
+    "a": [
+      [
+        "Incluyen alteraciones de recesión, profundidad vestibular, frenillos y cantidad de tejido queratinizado.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: incluyen alteraciones de recesión, profundidad vestibular, frenillos y cantidad de tejido queratinizado.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que incluyen alteraciones de recesión, profundidad vestibular, frenillos y cantidad de tejido queratinizado.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Include recession, vestibular depth, frena, and amount of keratinized tissue.",
+      "Clinically: include recession, vestibular depth, frena, and amount of keratinized tissue.",
+      "The correct interpretation considers that include recession, vestibular depth, frena, and amount of keratinized tissue."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-033",
+    "cat": "Periodoncia",
+    "difficulty": "media",
+    "q": "¿Cuál es una característica fundamental de cálculo dental?",
+    "q_en": "What is a key feature of dental calculus?",
+    "a": [
+      [
+        "Biofilm mineralizado que actúa como factor retentivo y requiere instrumentación para su eliminación.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: biofilm mineralizado que actúa como factor retentivo y requiere instrumentación para su eliminación.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que biofilm mineralizado que actúa como factor retentivo y requiere instrumentación para su eliminación.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Mineralized biofilm that acts as a retentive factor and requires instrumentation for removal.",
+      "Clinically: mineralized biofilm that acts as a retentive factor and requires instrumentation for removal.",
+      "The correct interpretation considers that mineralized biofilm that acts as a retentive factor and requires instrumentation for removal."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-034",
+    "cat": "Periodoncia",
+    "difficulty": "media",
+    "q": "¿Cuál es una característica fundamental de cemento radicular y cálculo?",
+    "q_en": "What is a key feature of root cementum and calculus?",
+    "a": [
+      [
+        "La instrumentación debe ser eficaz y conservadora para evitar pérdida innecesaria de tejido dentario.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: la instrumentación debe ser eficaz y conservadora para evitar pérdida innecesaria de tejido dentario.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que la instrumentación debe ser eficaz y conservadora para evitar pérdida innecesaria de tejido dentario.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Instrumentation should be effective and conservative to avoid unnecessary loss of tooth structure.",
+      "Clinically: instrumentation should be effective and conservative to avoid unnecessary loss of tooth structure.",
+      "The correct interpretation considers that instrumentation should be effective and conservative to avoid unnecessary loss of tooth structure."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-035",
+    "cat": "Periodoncia",
+    "difficulty": "media",
+    "q": "¿Cuál es una característica fundamental de microbiota subgingival?",
+    "q_en": "What is a key feature of subgingival microbiota?",
+    "a": [
+      [
+        "Comunidad microbiana compleja cuya disbiosis se asocia con periodontitis; no existe un único patógeno universal.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: comunidad microbiana compleja cuya disbiosis se asocia con periodontitis; no existe un único patógeno universal.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que comunidad microbiana compleja cuya disbiosis se asocia con periodontitis; no existe un único patógeno universal.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Complex microbial community whose dysbiosis is associated with periodontitis; there is no single universal pathogen.",
+      "Clinically: complex microbial community whose dysbiosis is associated with periodontitis; there is no single universal pathogen.",
+      "The correct interpretation considers that complex microbial community whose dysbiosis is associated with periodontitis; there is no single universal pathogen."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-036",
+    "cat": "Periodoncia",
+    "difficulty": "media",
+    "q": "¿Cuál es una característica fundamental de respuesta del huésped?",
+    "q_en": "What is a key feature of host response?",
+    "a": [
+      [
+        "La inflamación del huésped contribuye a la destrucción del tejido conectivo y hueso alveolar.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: la inflamación del huésped contribuye a la destrucción del tejido conectivo y hueso alveolar.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que la inflamación del huésped contribuye a la destrucción del tejido conectivo y hueso alveolar.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "The host inflammatory response contributes to connective tissue and alveolar bone destruction.",
+      "Clinically: the host inflammatory response contributes to connective tissue and alveolar bone destruction.",
+      "The correct interpretation considers that the host inflammatory response contributes to connective tissue and alveolar bone destruction."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-037",
+    "cat": "Periodoncia",
+    "difficulty": "media",
+    "q": "¿Cuál es una característica fundamental de pérdida ósea alveolar?",
+    "q_en": "What is a key feature of alveolar bone loss?",
+    "a": [
+      [
+        "Se valora clínicamente y mediante radiografías, considerando limitaciones y patrón de pérdida.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: se valora clínicamente y mediante radiografías, considerando limitaciones y patrón de pérdida.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que se valora clínicamente y mediante radiografías, considerando limitaciones y patrón de pérdida.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Assessed clinically and radiographically, considering limitations and the pattern of loss.",
+      "Clinically: assessed clinically and radiographically, considering limitations and the pattern of loss.",
+      "The correct interpretation considers that assessed clinically and radiographically, considering limitations and the pattern of loss."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-038",
+    "cat": "Periodoncia",
+    "difficulty": "media",
+    "q": "¿Cuál es una característica fundamental de defecto infraóseo?",
+    "q_en": "What is a key feature of infrabony defect?",
+    "a": [
+      [
+        "Defecto óseo cuyo fondo se localiza apicalmente respecto a la cresta alveolar residual.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: defecto óseo cuyo fondo se localiza apicalmente respecto a la cresta alveolar residual.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que defecto óseo cuyo fondo se localiza apicalmente respecto a la cresta alveolar residual.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Bone defect whose base is located apical to the remaining alveolar crest.",
+      "Clinically: bone defect whose base is located apical to the remaining alveolar crest.",
+      "The correct interpretation considers that bone defect whose base is located apical to the remaining alveolar crest."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-039",
+    "cat": "Periodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuál es una característica fundamental de defecto supraóseo?",
+    "q_en": "What is a key feature of suprabony defect?",
+    "a": [
+      [
+        "La base de la bolsa se encuentra coronal a la cresta alveolar residual.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: la base de la bolsa se encuentra coronal a la cresta alveolar residual.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que la base de la bolsa se encuentra coronal a la cresta alveolar residual.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "The base of the pocket lies coronal to the remaining alveolar crest.",
+      "Clinically: the base of the pocket lies coronal to the remaining alveolar crest.",
+      "The correct interpretation considers that the base of the pocket lies coronal to the remaining alveolar crest."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-040",
+    "cat": "Periodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuál es una característica fundamental de dehiscencia y fenestración?",
+    "q_en": "What is a key feature of dehiscence and fenestration?",
+    "a": [
+      [
+        "Defectos de la cortical alveolar que pueden influir en recesión y planificación periodontal.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: defectos de la cortical alveolar que pueden influir en recesión y planificación periodontal.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que defectos de la cortical alveolar que pueden influir en recesión y planificación periodontal.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Alveolar cortical defects that may influence recession and periodontal planning.",
+      "Clinically: alveolar cortical defects that may influence recession and periodontal planning.",
+      "The correct interpretation considers that alveolar cortical defects that may influence recession and periodontal planning."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-041",
+    "cat": "Periodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuál es una característica fundamental de gingivitis necrosante?",
+    "q_en": "What is a key feature of necrotizing gingivitis?",
+    "a": [
+      [
+        "Presenta necrosis y ulceración de papilas, dolor y sangrado, y requiere atención pronta.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: presenta necrosis y ulceración de papilas, dolor y sangrado, y requiere atención pronta.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que presenta necrosis y ulceración de papilas, dolor y sangrado, y requiere atención pronta.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Presents papillary necrosis and ulceration, pain, and bleeding, and requires prompt care.",
+      "Clinically: presents papillary necrosis and ulceration, pain, and bleeding, and requires prompt care.",
+      "The correct interpretation considers that presents papillary necrosis and ulceration, pain, and bleeding, and requires prompt care."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-042",
+    "cat": "Periodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuál es una característica fundamental de periodontitis necrosante?",
+    "q_en": "What is a key feature of necrotizing periodontitis?",
+    "a": [
+      [
+        "Se caracteriza por necrosis gingival con pérdida rápida de inserción y hueso.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: se caracteriza por necrosis gingival con pérdida rápida de inserción y hueso.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que se caracteriza por necrosis gingival con pérdida rápida de inserción y hueso.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Characterized by gingival necrosis with rapid attachment and bone loss.",
+      "Clinically: characterized by gingival necrosis with rapid attachment and bone loss.",
+      "The correct interpretation considers that characterized by gingival necrosis with rapid attachment and bone loss."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-043",
+    "cat": "Periodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuál es una característica fundamental de enfermedad periodontal y halitosis?",
+    "q_en": "What is a key feature of periodontal disease and halitosis?",
+    "a": [
+      [
+        "La enfermedad periodontal puede contribuir al mal olor oral, pero la halitosis tiene múltiples causas.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: la enfermedad periodontal puede contribuir al mal olor oral, pero la halitosis tiene múltiples causas.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que la enfermedad periodontal puede contribuir al mal olor oral, pero la halitosis tiene múltiples causas.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Periodontal disease may contribute to oral malodor, but halitosis has multiple causes.",
+      "Clinically: periodontal disease may contribute to oral malodor, but halitosis has multiple causes.",
+      "The correct interpretation considers that periodontal disease may contribute to oral malodor, but halitosis has multiple causes."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-044",
+    "cat": "Periodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuál es una característica fundamental de periimplantitis?",
+    "q_en": "What is a key feature of peri-implantitis?",
+    "a": [
+      [
+        "Condición inflamatoria asociada a biofilm con pérdida progresiva de hueso de soporte alrededor del implante.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: condición inflamatoria asociada a biofilm con pérdida progresiva de hueso de soporte alrededor del implante.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que condición inflamatoria asociada a biofilm con pérdida progresiva de hueso de soporte alrededor del implante.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Biofilm-associated inflammatory condition with progressive loss of supporting bone around an implant.",
+      "Clinically: biofilm-associated inflammatory condition with progressive loss of supporting bone around an implant.",
+      "The correct interpretation considers that biofilm-associated inflammatory condition with progressive loss of supporting bone around an implant."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-045",
+    "cat": "Periodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuál es una característica fundamental de mucositis periimplantaria?",
+    "q_en": "What is a key feature of peri-implant mucositis?",
+    "a": [
+      [
+        "Inflamación de tejidos blandos periimplantarios sin pérdida ósea progresiva atribuible a periimplantitis.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: inflamación de tejidos blandos periimplantarios sin pérdida ósea progresiva atribuible a periimplantitis.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que inflamación de tejidos blandos periimplantarios sin pérdida ósea progresiva atribuible a periimplantitis.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Inflammation of peri-implant soft tissues without progressive bone loss attributable to peri-implantitis.",
+      "Clinically: inflammation of peri-implant soft tissues without progressive bone loss attributable to peri-implantitis.",
+      "The correct interpretation considers that inflammation of peri-implant soft tissues without progressive bone loss attributable to peri-implantitis."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-046",
+    "cat": "Periodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuál es una característica fundamental de cirugía periodontal regenerativa?",
+    "q_en": "What is a key feature of periodontal regenerative surgery?",
+    "a": [
+      [
+        "Busca reconstruir componentes del aparato de soporte perdidos en defectos seleccionados.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: busca reconstruir componentes del aparato de soporte perdidos en defectos seleccionados.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que busca reconstruir componentes del aparato de soporte perdidos en defectos seleccionados.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Aims to reconstruct lost components of the supporting apparatus in selected defects.",
+      "Clinically: aims to reconstruct lost components of the supporting apparatus in selected defects.",
+      "The correct interpretation considers that aims to reconstruct lost components of the supporting apparatus in selected defects."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-047",
+    "cat": "Periodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuál es una característica fundamental de cirugía periodontal resectiva?",
+    "q_en": "What is a key feature of periodontal resective surgery?",
+    "a": [
+      [
+        "Modifica tejidos blandos o duros para reducir bolsas o facilitar el mantenimiento, según indicación.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: modifica tejidos blandos o duros para reducir bolsas o facilitar el mantenimiento, según indicación.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que modifica tejidos blandos o duros para reducir bolsas o facilitar el mantenimiento, según indicación.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Modifies soft or hard tissues to reduce pockets or facilitate maintenance, when indicated.",
+      "Clinically: modifies soft or hard tissues to reduce pockets or facilitate maintenance, when indicated.",
+      "The correct interpretation considers that modifies soft or hard tissues to reduce pockets or facilitate maintenance, when indicated."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-048",
+    "cat": "Periodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuál es una característica fundamental de injerto de tejido conectivo?",
+    "q_en": "What is a key feature of connective tissue graft?",
+    "a": [
+      [
+        "Se utiliza en procedimientos mucogingivales para aumentar grosor o cubrir recesiones seleccionadas.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: se utiliza en procedimientos mucogingivales para aumentar grosor o cubrir recesiones seleccionadas.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que se utiliza en procedimientos mucogingivales para aumentar grosor o cubrir recesiones seleccionadas.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Used in mucogingival procedures to increase tissue thickness or cover selected recessions.",
+      "Clinically: used in mucogingival procedures to increase tissue thickness or cover selected recessions.",
+      "The correct interpretation considers that used in mucogingival procedures to increase tissue thickness or cover selected recessions."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-049",
+    "cat": "Periodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuál es una característica fundamental de corona clínica y anchura supracrestal?",
+    "q_en": "What is a key feature of clinical crown and supracrestal tissue attachment?",
+    "a": [
+      [
+        "La restauración debe respetar la inserción tisular supracrestal para evitar inflamación persistente.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: la restauración debe respetar la inserción tisular supracrestal para evitar inflamación persistente.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que la restauración debe respetar la inserción tisular supracrestal para evitar inflamación persistente.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Restorations should respect the supracrestal tissue attachment to avoid persistent inflammation.",
+      "Clinically: restorations should respect the supracrestal tissue attachment to avoid persistent inflammation.",
+      "The correct interpretation considers that restorations should respect the supracrestal tissue attachment to avoid persistent inflammation."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PER-050",
+    "cat": "Periodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuál es una característica fundamental de pronóstico periodontal?",
+    "q_en": "What is a key feature of periodontal prognosis?",
+    "a": [
+      [
+        "Se determina considerando severidad, distribución, factores de riesgo, respuesta y posibilidad de mantenimiento.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: se determina considerando severidad, distribución, factores de riesgo, respuesta y posibilidad de mantenimiento.",
+        35,
+        []
+      ],
+      [
+        "La interpretación correcta considera que se determina considerando severidad, distribución, factores de riesgo, respuesta y posibilidad de mantenimiento.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Determined by considering severity, distribution, risk factors, response, and maintainability.",
+      "Clinically: determined by considering severity, distribution, risk factors, response, and maintainability.",
+      "The correct interpretation considers that determined by considering severity, distribution, risk factors, response, and maintainability."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Newman and Carranza's Clinical Periodontology, 14th ed.; Papapanou et al., 2018 World Workshop classification; Sanz et al., EFP S3 clinical practice guidelines.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  }
+]

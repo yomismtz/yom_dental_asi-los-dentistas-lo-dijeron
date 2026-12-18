@@ -413,11 +413,11 @@ window.v3AfterGameStarted=function(){
   if(v3Settings.rehearsal&&typeof v2Host==='function')v2Host('Modo ensayo: 3 preguntas. No se guardará en estadísticas.','good');
 };
 const v3BaseStart=startNewGame;
-startNewGame=function(){
+startNewGame=async function(){
   v3Settings.rehearsal=!!v3RehearsalLaunch;v3RehearsalLaunch=false;v3SaveSettings();
   v3SessionStartedAt=Date.now();v3SessionSaved=false;
   if(v3Settings.research&&!v3Settings.researchCode)v3Settings.researchCode=v3NowCode();
-  return v3BaseStart();
+  return await v3BaseStart();
 };
 
 const v3BaseShow=showRound;
