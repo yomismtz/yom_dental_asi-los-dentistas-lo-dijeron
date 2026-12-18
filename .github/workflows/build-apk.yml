@@ -449,6 +449,15 @@ jobs:
           python3 scripts/validate_home_controls.py
           node scripts/test_home_controls.js
 
+      - name: Instalar Chromium para pruebas funcionales
+        run: |
+          npm install --no-save --package-lock=false playwright
+          npx playwright install --with-deps chromium
+
+      - name: Pruebas end-to-end de interacción y táctiles
+        run: |
+          node scripts/test_browser_flows.js
+
       - name: Set up JDK 17
         uses: actions/setup-java@v5
         with:
