@@ -574,4 +574,15 @@ button:focus-visible{outline:3px solid #d58ab5;outline-offset:2px}
 :root{--app-font-scale:1;--app-font-family:Arial,Helvetica,sans-serif}
 html,body,button,input,select,textarea{font-family:var(--app-font-family)!important}
 body{font-size:calc(16px * var(--app-font-scale))}
-#question,.studyCard h3,.studyHeader h1,.modalCard h2{font-size:calc(1em * var(--app-font-scale))}
+
+
+/* Font-size presets cover game prompts, study cards and modal content. */
+html[data-font-scale="0.9"] #question{font-size:clamp(18px,2.5vw,36px)!important}
+html[data-font-scale="1.15"] #question{font-size:clamp(25px,3.6vw,50px)!important}
+html[data-font-scale="1.3"] #question{font-size:clamp(28px,4vw,56px)!important}
+html[data-font-scale="0.9"] .studyCard h3{font-size:15px!important}
+html[data-font-scale="1.15"] .studyCard h3{font-size:20px!important}
+html[data-font-scale="1.3"] .studyCard h3{font-size:23px!important}
+html[data-font-scale="0.9"] .studyHeader h1,html[data-font-scale="0.9"] .modalCard h2{font-size:22px!important}
+html[data-font-scale="1.15"] .studyHeader h1,html[data-font-scale="1.15"] .modalCard h2{font-size:29px!important}
+html[data-font-scale="1.3"] .studyHeader h1,html[data-font-scale="1.3"] .modalCard h2{font-size:33px!important}
