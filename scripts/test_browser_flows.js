@@ -73,10 +73,16 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
     assert.equal(await page.locator('#studyList details[open]').count(),cards,'Expand-all did not open every answer');
     await page.locator('#studyBack').click();
 
-    // Team setup, actual game, reveal, scoring, undo, reset, strike and navigation.
+    // Team setup, specialty selection, actual game, reveal, scoring, undo, reset, strike and navigation.
     await page.locator('#start').click();
-    await page.waitForSelector('#confirmTeams');
-    await page.locator('#confirmTeams').click();
+    await page.waitForSelector('#spNextSpecialty');
+    await page.locator('#spNextSpecialty').click();
+    await page.waitForSelector('#spStartGame');
+    const availableSpecialties=await page.locator('.specialtyCard:not(.disabled)').count();
+    assert.ok(availableSpecialties>0,'No hay especialidades disponibles para iniciar una partida');
+    await page.locator('.specialtyCard:not(.disabled)').first().click();
+    await page.locator('#spDifficulty').selectOption('mix');
+    await page.locator('#spStartGame').click();
     await page.waitForFunction(()=>!document.querySelector('#game').classList.contains('hidden'));
     await page.waitForFunction(()=>document.querySelectorAll('#answers .answer').length>0);
     await page.locator('#answers .answer').first().click();
