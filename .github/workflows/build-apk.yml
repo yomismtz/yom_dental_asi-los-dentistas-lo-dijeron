@@ -533,3 +533,5 @@ jobs:
 # Build includes animal mascot themes, sound assets, and syntax correction.
 
 # Home navigation and accessibility settings regression coverage is included in this build.
+
+# Validate the final font scaling and fixed 27-category study list.
