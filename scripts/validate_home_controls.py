@@ -30,7 +30,7 @@ expected=["start","cpuStartHome","studyStart","settingsHome"]
 assert p.buttons==expected,f"Home buttons incorrect: {p.buttons}"
 assert all(p.ids.get(x)==1 for x in ["home","languageToggleHome","start","cpuStartHome","studyStart","settingsHome","study","game","modal"])
 duplicates={k:v for k,v in p.ids.items() if v>1};assert not duplicates,f"Duplicate IDs: {duplicates}"
-for action in ["run('start'", "run('cpuStartHome'", "run('studyStart'", "run('settingsHome'")]: assert action in BOOT, f"Missing handler {action}"
+for action in ("run('start'", "run('cpuStartHome'", "run('studyStart'", "run('settingsHome'"): assert action in BOOT, f"Missing handler {action}"
 assert "await action();" in BOOT and "reportError(id,err)" in BOOT
 assert "async function cpuSetup()" in CPU and "window.DentistasCPU={open:cpuSetup};" in CPU
 assert "window.DentistasSettings={open,apply" in SETTINGS
