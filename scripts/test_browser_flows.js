@@ -83,7 +83,27 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
     await page.locator('.specialtyCard[data-specialty="general"]:not(.disabled)').click();
     await page.locator('#spDifficulty').selectOption('mix');
     await page.locator('#spStartGame').click();
-    await page.waitForFunction(()=>!document.querySelector('#game').classList.contains('hidden'),{timeout:45000});
+    try {
+      await page.waitForFunction(()=>!document.querySelector('#game').classList.contains('hidden'),{timeout:45000});
+    } catch (error) {
+      const diagnostic=await page.evaluate(()=>({
+        gameClass:document.querySelector('#game')?.className,
+        homeClass:document.querySelector('#home')?.className,
+        modalClass:document.querySelector('#modal')?.className,
+        modalText:document.querySelector('#modalContent')?.innerText,
+        specialty:typeof specialtySelected!=='undefined'?specialtySelected:null,
+        difficulty:typeof specialtyDifficulty!=='undefined'?specialtyDifficulty:null,
+        ready:typeof questionPoolReady!=='undefined'?questionPoolReady:null,
+        poolSize:typeof questionPool!=='undefined'?questionPool.length:null,
+        filteredSize:typeof spFilteredBank==='function'?spFilteredBank(specialtySelected).length:null,
+        selectedQuestions:typeof questions!=='undefined'?questions.length:null,
+        phase:typeof phase!=='undefined'?phase:null,
+        lastHomeAction:window.DentistasHomeControls?.lastAction
+      }));
+      console.error('GAME START DIAGNOSTICS:',JSON.stringify(diagnostic));
+      console.error('PAGE ERRORS BEFORE GAME START:',JSON.stringify(errors));
+      throw error;
+    }
     await page.waitForFunction(()=>document.querySelectorAll('#answers .answer').length>0);
     await page.locator('#answers .answer').first().click();
     const bank=Number((await page.locator('#bank').innerText()).trim());
