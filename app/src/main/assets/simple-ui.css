@@ -563,3 +563,15 @@ button:focus-visible{outline:3px solid #d58ab5;outline-offset:2px}
   z-index:30!important;
 }
 #home .homeActions{position:relative!important;z-index:10!important}
+
+/* Cuatro accesos principales de inicio. */
+#home .homeActions{grid-template-columns:repeat(2,minmax(0,1fr))!important;width:min(100%,820px)!important;gap:clamp(10px,1.5vw,18px)!important}
+#home .homeActions button{min-height:clamp(58px,8vh,78px)!important}
+#home .homeActions #cpuStartHome{border-color:#c9d9ec;background:#fff;color:#293247}
+#home .homeActions #studyStart{border-color:#d8c4d4;background:#fff;color:#510333}
+#home .homeActions #settingsHome{border-color:#d8dce5;background:#f8f9fc;color:#293247}
+@media(max-width:760px){#home .homeActions{grid-template-columns:1fr!important;max-width:520px!important}}
+:root{--app-font-scale:1;--app-font-family:Arial,Helvetica,sans-serif}
+html,body,button,input,select,textarea{font-family:var(--app-font-family)!important}
+body{font-size:calc(16px * var(--app-font-scale))}
+#question,.studyCard h3,.studyHeader h1,.modalCard h2{font-size:calc(1em * var(--app-font-scale))}
