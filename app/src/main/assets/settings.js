@@ -4,7 +4,7 @@
  let prefs={...defaults};try{prefs={...prefs,...JSON.parse(localStorage.getItem(KEY)||'{}')};}catch(_){}
  const $=s=>document.querySelector(s);
  const families=[['Arial','Arial, Helvetica, sans-serif'],['Verdana','Verdana, Geneva, sans-serif'],['Tahoma','Tahoma, Geneva, sans-serif'],['Trebuchet MS','"Trebuchet MS", sans-serif'],['Georgia','Georgia, serif'],['Times New Roman','"Times New Roman", serif'],['Courier New','"Courier New", monospace'],['system-ui','system-ui, sans-serif']];
- function apply(){document.documentElement.style.setProperty('--app-font-scale',String(prefs.fontScale||1));document.documentElement.style.setProperty('--app-font-family',prefs.fontFamily||defaults.fontFamily);}
+ function apply(){const scale=Number(prefs.fontScale)||1;document.documentElement.style.setProperty('--app-font-scale',String(scale));document.documentElement.style.setProperty('--app-font-family',prefs.fontFamily||defaults.fontFamily);document.documentElement.dataset.fontScale=String(scale);document.documentElement.classList.toggle('largeText',scale>1.05);if(document.body)document.body.style.fontSize=(16*scale)+'px';}
  function labels(){const en=window.DentistasBilingual?.isEnglish();const set=(id,es,eng)=>{const el=$(id);if(el)el.textContent=en?eng:es;};set('#settingsTitle','Configuración','Settings');set('#settingsLanguageLabel','Idioma','Language');set('#settingsFontSizeLabel','Tamaño de texto','Text size');set('#settingsFontFamilyLabel','Tipo de letra','Font family');set('#settingsTimerLabel','Tiempo por respuesta','Time per answer');set('#settingsSave','Guardar cambios','Save changes');set('#settingsCancel','Cancelar','Cancel');}
  function open(){
   const timer=typeof v2TimerSeconds==='number'?v2TimerSeconds:30;
