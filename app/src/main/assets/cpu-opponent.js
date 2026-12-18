@@ -170,7 +170,7 @@ if(cpuNormalStart){
   cpuNormalStart.onclick=()=>{cpuDeactivate();if(typeof spShowTeamSetup==='function')spShowTeamSetup();else if(typeof oldNormal==='function')oldNormal();};
 }
 
-async function cpuSetup(){
+async async function cpuSetup(){
   if(window.DentistasQuestionsReady) await window.DentistasQuestionsReady;
   if(window.DentistasQuestionsError) throw new Error(window.DentistasQuestionsError);
   cpuDeactivate();
