@@ -49,8 +49,15 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
     await page.locator('#studyStart').click();
     await page.waitForFunction(()=>!document.querySelector('#study').classList.contains('hidden'));
     await page.waitForFunction(()=>document.querySelectorAll('#studyList .studyCard').length>0);
+    assert.ok(await page.locator('#studyCategory option').count()>1,'Study mode did not populate category filters');
+    await page.locator('#studyCategory').selectOption({index:1});
+    await page.waitForFunction(()=>document.querySelectorAll('#studyList .studyCard').length>0);
+    const firstQuestion=(await page.locator('#studyList .studyCard h3').first().innerText()).trim();
+    await page.locator('#studySearch').fill(firstQuestion.slice(0,Math.min(18,firstQuestion.length)));
+    await page.waitForFunction(()=>document.querySelectorAll('#studyList .studyCard').length>0);
+    await page.locator('#studySearch').fill('');
     const cards=await page.locator('#studyList .studyCard').count();
-    assert.ok(cards>0,'Study mode did not render questions');
+    assert.ok(cards>0 && cards<100,'Category filter did not narrow the study bank');
     await page.locator('#studyExpand').click();
     assert.equal(await page.locator('#studyList details[open]').count(),cards,'Expand-all did not open every answer');
     await page.locator('#studyBack').click();
