@@ -32,24 +32,33 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
     const pool=await page.evaluate(()=>({count:window.DentistasQuestionsError?0:document.querySelectorAll('#studyList .studyCard').length,error:window.DentistasQuestionsError||null}));
     assert.equal(pool.error,null,'Question bank failed to load: '+pool.error);
 
-    // Help modal opens and closes.
-    await page.locator('#help').click();
-    await page.waitForFunction(()=>!document.querySelector('#modal').classList.contains('hidden'));
-    assert.match(await page.locator('#modalContent').innerText(),/Cómo se juega|How to play|partida|equipos/i);
+    // Four home destinations and settings controls.
+    assert.deepEqual(await page.locator('#home .homeActions button').evaluateAll(xs=>xs.map(x=>x.id)),['start','cpuStartHome','studyStart','settingsHome']);
+    await page.locator('#settingsHome').click();
+    await page.waitForSelector('#settingsLanguage');
+    assert.ok(await page.locator('#settingsFontSize option').count()>=4);
+    assert.ok(await page.locator('#settingsFontFamily option').count()>=6);
+    await page.locator('#settingsFontSize').selectOption('1.15');
+    await page.locator('#settingsFontFamily').selectOption({label:'Georgia'});
+    await page.locator('#settingsLanguage').selectOption('en');
+    await page.locator('#settingsTimer').selectOption('20');
+    await page.locator('#settingsSave').click();
+    assert.equal(await page.locator('html').getAttribute('lang'),'en');
+    assert.equal(await page.locator('html').evaluate(el=>el.style.getPropertyValue('--app-font-scale')),'1.15');
+    await page.locator('#settingsHome').click();
+    await page.locator('#settingsLanguage').selectOption('es');
+    await page.locator('#settingsSave').click();
+    assert.equal(await page.locator('html').getAttribute('lang'),'es');
+    await page.locator('#cpuStartHome').click();
+    await page.waitForSelector('#cpuStart');
+    assert.ok(await page.locator('[data-cpu-level]').count()>=4);
     await page.locator('#closeModal').click();
-    await page.waitForFunction(()=>document.querySelector('#modal').classList.contains('hidden'));
-
-    // Language selector changes state and remains reversible.
-    await page.locator('#languageToggleHome').click();
-    assert.equal((await page.locator('#languageToggleHome').innerText()).trim(),'ES');
-    await page.locator('#languageToggleHome').click();
-    assert.equal((await page.locator('#languageToggleHome').innerText()).trim(),'EN');
 
     // Study mode waits for the complete pool, filters, and expands answers.
     await page.locator('#studyStart').click();
     await page.waitForFunction(()=>!document.querySelector('#study').classList.contains('hidden'));
     await page.waitForFunction(()=>document.querySelectorAll('#studyList .studyCard').length>0);
-    assert.ok(await page.locator('#studyCategory option').count()>1,'Study mode did not populate category filters');
+    assert.equal(await page.locator('#studyCategory option').count(),28,'Study mode should expose exactly 27 categories plus All');
     await page.locator('#studyCategory').selectOption({index:1});
     await page.waitForFunction(()=>document.querySelectorAll('#studyList .studyCard').length>0);
     const firstQuestion=(await page.locator('#studyList .studyCard h3').first().innerText()).trim();
@@ -97,15 +106,15 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
     const touchPage=await mobile.newPage();
     touchPage.on('pageerror',error=>errors.push(String(error)));
     await touchPage.goto('http://127.0.0.1:8765/index.html');
-    await touchPage.locator('#help').tap();
-    await touchPage.waitForFunction(()=>!document.querySelector('#modal').classList.contains('hidden'));
-    await touchPage.locator('#closeModal').tap();
+    await touchPage.locator('#settingsHome').tap();
+    await touchPage.waitForSelector('#settingsLanguage');
+    await touchPage.locator('#settingsCancel').tap();
     await touchPage.locator('#studyStart').tap();
     await touchPage.waitForFunction(()=>document.querySelectorAll('#studyList .studyCard').length>0);
     await mobile.close();
 
     assert.deepEqual(errors,[],'Uncaught JavaScript errors: '+errors.join(' | '));
-    console.log('PASS: desktop + mobile touch; help modal; language toggle; study bank/filter/expand; team setup; answer reveal; scoring; undo; reset; strikes; round navigation; menu; no uncaught JS errors.');
+    console.log('PASS: desktop + mobile touch; four home options; settings language/font/size/timer; CPU setup; 27 study categories; 1 vs 1 game; scoring; undo; reset; strikes; round navigation; no uncaught JS errors.');
   } finally {
     await browser.close();
     await new Promise(resolve=>server.close(resolve));
