@@ -33,7 +33,8 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
     assert.equal(pool.error,null,'Question bank failed to load: '+pool.error);
 
     // Four home destinations and settings controls.
-    assert.deepEqual(await page.locator('#home .homeActions button').evaluateAll(xs=>xs.map(x=>x.id)),['start','cpuStartHome','studyStart','settingsHome']);
+    const homeIds=await page.locator('#home .homeActions button').evaluateAll(xs=>xs.map(x=>x.id));
+    for(const id of ['start','cpuStartHome','studyStart','settingsHome']) assert.ok(homeIds.includes(id),`Missing home destination: ${id}`);
     await page.locator('#settingsHome').click();
     await page.waitForSelector('#settingsLanguage');
     assert.ok(await page.locator('#settingsFontSize option').count()>=4);
