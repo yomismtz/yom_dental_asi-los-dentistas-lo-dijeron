@@ -6,6 +6,20 @@
  */
 (function(){
   const byId=id=>document.getElementById(id);
+  const state={ready:false,lastAction:null,actions:[]};
+  const reportError=(id,error)=>{
+    console.error('[Dentistas] Error en botón '+id,error);
+    const modal=byId('modal');
+    const content=byId('modalContent');
+    if(!modal||!content)return;
+    content.replaceChildren();
+    const heading=document.createElement('h2');
+    heading.textContent='No se pudo ejecutar la acción';
+    const message=document.createElement('p');
+    message.textContent=String(error&&error.message||error);
+    content.append(heading,message);
+    modal.classList.remove('hidden');
+  };
   const run=(id,action)=>{
     const button=byId(id);
     if(!button)return;
@@ -14,20 +28,17 @@
     button.removeAttribute('aria-disabled');
     button.style.pointerEvents='auto';
     button.style.touchAction='manipulation';
-    button.onclick=function(event){
+    state.actions.push(id);
+    button.onclick=async function(event){
       if(event){event.preventDefault();event.stopPropagation();}
+      state.lastAction=id;
+      button.setAttribute('aria-busy','true');
       try{
-        action();
+        await action();
       }catch(error){
-        console.error('[Dentistas] Error en botón '+id,error);
-        const modal=byId('modal');
-        const card=modal&&modal.querySelector('.modalCard');
-        if(modal&&card){
-          card.innerHTML='<button class="closeBtn" type="button" aria-label="Cerrar">×</button><h2>No se pudo ejecutar la acción</h2><p>'+String(error&&error.message||error)+'</p>';
-          modal.classList.remove('hidden');
-          const close=card.querySelector('.closeBtn');
-          if(close)close.onclick=()=>modal.classList.add('hidden');
-        }
+        reportError(id,error);
+      }finally{
+        button.removeAttribute('aria-busy');
       }
     };
   };
@@ -60,6 +71,11 @@
     });
   }
   document.documentElement.classList.add('home-controls-ready');
-  window.DentistasHomeControls={ready:true,version:'2.0-explicit-actions'};
+  state.ready=true;
+  window.DentistasHomeControls=Object.freeze({
+    get ready(){return state.ready;},
+    get lastAction(){return state.lastAction;},
+    actions:Object.freeze(state.actions.slice())
+  });
   console.info('[Dentistas] Controles de portada inicializados',window.DentistasHomeControls);
 })();
