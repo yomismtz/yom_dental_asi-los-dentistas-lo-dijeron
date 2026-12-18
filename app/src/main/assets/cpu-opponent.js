@@ -188,6 +188,11 @@ async function cpuSetup(){
     <label class="settingRow">Especialidad<select id="cpuSpecialty">${defs.map(d=>`<option value="${v2Escape(d.id)}">${v2Escape(d.name)}</option>`).join('')}</select></label>
     <label class="settingRow">Dificultad<select id="cpuDifficulty"><option value="mix">🎲 Mezcla adaptativa</option><option value="basic">🌱 Básica</option><option value="intermediate">🦷 Intermedia</option><option value="advanced">🔥 Extra difícil</option></select></label>
     <button id="cpuStart" class="setupStart">COMENZAR PRÁCTICA 🤖</button>`);
+  // El diálogo de configuración debe poder cerrarse siempre, sin heredar bloqueos de otros careos.
+  const cpuCloseButton=$('#closeModal');
+  if(cpuCloseButton){cpuCloseButton.classList.remove('careoNoClose');cpuCloseButton.disabled=false;cpuCloseButton.onclick=()=>closeModal(false);}
+  const cpuModal=$('#modal');
+  if(cpuModal)cpuModal.onclick=e=>{if(e.target===cpuModal)closeModal(false);};
   if(typeof setupCharacterCards==='function')setupCharacterCards(0,$('#cpuStudentChars'));
   $('#cpuSpecialty').value=typeof specialtySelected==='string'?specialtySelected:'general';
   // La práctica contra CPU inicia con dificultad mezclada para evitar filtros guardados sin 8 preguntas.
