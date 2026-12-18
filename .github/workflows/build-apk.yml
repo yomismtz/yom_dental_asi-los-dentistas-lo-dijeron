@@ -447,6 +447,7 @@ jobs:
       - name: Regresión de controles de portada Android
         run: |
           python3 scripts/validate_home_controls.py
+          node scripts/test_home_controls.js
 
       - name: Set up JDK 17
         uses: actions/setup-java@v5
