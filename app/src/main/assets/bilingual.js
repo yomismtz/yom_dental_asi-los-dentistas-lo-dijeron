@@ -126,12 +126,12 @@
     const homeTitle=document.querySelector('.homeTitle');if(homeTitle)homeTitle.innerHTML=english?'Knowledge that <span>smiles</span>':'Conocimiento que <span>sonríe</span>';
     const homeSubtitle=document.querySelector('.homeSubtitle');if(homeSubtitle)homeSubtitle.textContent=english?'DENTISTRY EDUCATIONAL PLATFORM':'PLATAFORMA EDUCATIVA DE ODONTOLOGÍA';
     const labels=english?{
-      '#start':'TEAM GAME','#studyStart':'STUDY MODE · QUESTIONS AND ANSWERS','#help':'HOW TO PLAY',
+      '#start':'1 VS 1','#cpuStartHome':'1 VS COMPUTER','#studyStart':'STUDY MODE · 27 CATEGORIES','#settingsHome':'SETTINGS',
       '#prev':'Previous round','#next':'Next round','#menu':'Menu','#buzz':'✖ STRIKE',
       '#undo':'Undo last award','#resetRound':'↻ RESET ROUND','#timerLabel':'TIME','#bankLabel':'BANK',
       '#studyBack':'← Home','#studyExpand':'Show all answers','#studySearch':'Search questions or answers…'
     }:{
-      '#start':'PARTIDA EN EQUIPO','#studyStart':'MODO ESTUDIO · PREGUNTAS Y RESPUESTAS','#help':'¿CÓMO SE JUEGA?',
+      '#start':'1 VS 1','#cpuStartHome':'1 VS COMPUTADORA','#studyStart':'MODO ESTUDIO · 27 CATEGORÍAS','#settingsHome':'CONFIGURACIÓN',
       '#prev':'Ronda anterior','#next':'Ronda siguiente','#menu':'Menú','#buzz':'✖ ERROR',
       '#undo':'Deshacer última asignación','#resetRound':'↻ RONDA','#timerLabel':'TIEMPO','#bankLabel':'BANCO',
       '#studyBack':'← Portada','#studyExpand':'Mostrar todas las respuestas','#studySearch':'Buscar pregunta o respuesta…'
