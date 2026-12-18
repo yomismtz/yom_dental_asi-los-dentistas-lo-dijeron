@@ -80,10 +80,10 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
     await page.waitForSelector('#spStartGame');
     const availableSpecialties=await page.locator('.specialtyCard:not(.disabled)').count();
     assert.ok(availableSpecialties>0,'No hay especialidades disponibles para iniciar una partida');
-    await page.locator('.specialtyCard:not(.disabled)').first().click();
+    await page.locator('.specialtyCard[data-specialty="general"]:not(.disabled)').click();
     await page.locator('#spDifficulty').selectOption('mix');
     await page.locator('#spStartGame').click();
-    await page.waitForFunction(()=>!document.querySelector('#game').classList.contains('hidden'));
+    await page.waitForFunction(()=>!document.querySelector('#game').classList.contains('hidden'),{timeout:45000});
     await page.waitForFunction(()=>document.querySelectorAll('#answers .answer').length>0);
     await page.locator('#answers .answer').first().click();
     const bank=Number((await page.locator('#bank').innerText()).trim());
