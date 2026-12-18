@@ -111,8 +111,25 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
       throw error;
     }
     await page.waitForFunction(()=>document.querySelectorAll('#answers .answer').length>0);
+    // El modo Careo bloquea intencionalmente el tablero hasta que un equipo
+    // pulsa primero y resuelve la pregunta oral. Completar ese flujo real.
+    const careoBuzzer=page.locator('#careoBuzz1');
+    if(await careoBuzzer.count() && await careoBuzzer.first().isVisible()){
+      await careoBuzzer.first().click();
+      await page.waitForSelector('#careoInput',{timeout:10000});
+      const careoAnswer=await page.evaluate(()=>{
+        const q=questions?.[roundIndex];
+        return q?.a?.[0]?.[0] || '';
+      });
+      assert.ok(careoAnswer,'Careo no tiene una respuesta de referencia para la prueba');
+      await page.locator('#careoInput').fill(String(careoAnswer));
+      await page.locator('#careoSubmit').click();
+      await page.waitForFunction(()=>!document.querySelector('#game').classList.contains('careoLocked'),{timeout:10000});
+    }
+    await page.locator('#answers .answer').first().click({timeout:10000});
     try {
-      await page.locator('#answers .answer').first().click({timeout:10000});
+      // El tablero debe estar visible después de resolver el careo.
+      await page.waitForFunction(()=>getComputedStyle(document.querySelector('.board')).visibility==='visible');
     } catch (error) {
       const diagnostic=await page.evaluate(()=>{
         const nodes=['#game','.board','#answers','#answers .answer','.topbar','.scorebar','#modal','#strikeFlash'];
