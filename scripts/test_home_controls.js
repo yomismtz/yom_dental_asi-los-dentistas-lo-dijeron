@@ -1,0 +1,43 @@
+'use strict';
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const vm = require('node:vm');
+
+function element(id) {
+  return {
+    id, type:'', disabled:false, style:{}, attributes:{}, onclick:null,
+    setAttribute(name,value){this.attributes[name]=value;},
+    removeAttribute(name){delete this.attributes[name];}
+  };
+}
+
+(async()=>{
+  const ids=['start','studyStart','help','languageToggleHome'];
+  const buttons=Object.fromEntries(ids.map(id=>[id,element(id)]));
+  const home={
+    style:{},
+    querySelectorAll(selector){assert.equal(selector,'button');return Object.values(buttons);}
+  };
+  const document={
+    getElementById(id){return id==='home'?home:(buttons[id]||null);},
+    documentElement:{classList:{values:[],add(value){this.values.push(value);}}}
+  };
+  const calls=[];
+  const window={
+    DentistasCharacterActions:{setup(){calls.push('start');}},
+    DentistasStudy:{async open(){await Promise.resolve();calls.push('study');}},
+    DentistasGameActions:{help(){calls.push('help');}},
+    DentistasBilingual:{toggle(){calls.push('language');}}
+  };
+  const context={window,document,console,Promise};
+  vm.runInNewContext(fs.readFileSync('app/src/main/assets/home-bootstrap.js','utf8'),context);
+  assert.equal(window.DentistasHomeControls.ready,true);
+  assert.deepEqual(Array.from(window.DentistasHomeControls.actions),ids);
+  for(const [id,expected] of ids.map((id,i)=>[id,['start','study','help','language'][i]])){
+    await buttons[id].onclick({preventDefault(){},stopPropagation(){}});
+    assert.equal(calls.at(-1),expected,`Button ${id} did not invoke its real action`);
+    assert.equal(buttons[id].attributes['aria-busy'],undefined);
+  }
+  assert.equal(window.DentistasHomeControls.lastAction,'language');
+  console.log('PASS: all four home controls invoke their actual actions; async action completes; busy state clears.');
+})().catch(error=>{console.error(error);process.exitCode=1;});
