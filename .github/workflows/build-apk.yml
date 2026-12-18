@@ -531,3 +531,5 @@ jobs:
 # Release build trigger: compile current main after completed app changes.
 
 # Build includes animal mascot themes, sound assets, and syntax correction.
+
+# Home navigation and accessibility settings regression coverage is included in this build.
