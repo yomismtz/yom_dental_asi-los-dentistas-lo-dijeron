@@ -83,6 +83,12 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
     await page.locator('.specialtyCard[data-specialty="general"]:not(.disabled)').click();
     await page.locator('#spDifficulty').selectOption('mix');
     await page.locator('#spStartGame').click();
+    // En navegador sin audio habilitado se presenta una confirmación de audio
+    // antes de continuar; aceptarla reproduce el flujo real de primera ejecución.
+    const audioContinue=page.locator('#modalContent button').filter({hasText:/SE ESCUCHA.*COMENZAR/i});
+    if(await audioContinue.count() && await audioContinue.first().isVisible()){
+      await audioContinue.first().click();
+    }
     try {
       await page.waitForFunction(()=>!document.querySelector('#game').classList.contains('hidden'),{timeout:45000});
     } catch (error) {
