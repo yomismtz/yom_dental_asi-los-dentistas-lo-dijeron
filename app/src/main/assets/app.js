@@ -46,6 +46,9 @@ const BANK_FILES = [
 ];
 
 let questionPool = [];
+let questionPoolReady = false;
+let questionPoolError = null;
+let questionPoolPromise = null;
 let questions = [];
 let roundIndex = 0;
 let revealed = [];
@@ -365,9 +368,12 @@ function resetRound() {
   showRound(true);
 }
 
-function startNewGame() {
-  if (!questionPool.length) {
-    openModal('<h2>Base no disponible</h2><p>Las preguntas todavía no se han cargado.</p>');
+async function startNewGame() {
+  // The setup screen can be opened before all local Android assets finish loading.
+  // Wait here instead of starting an empty game or silently doing nothing.
+  if (!questionPoolReady && questionPoolPromise) await questionPoolPromise;
+  if (!questionPoolReady || !questionPool.length) {
+    openModal(`<h2>Base no disponible</h2><p>No fue posible cargar el banco completo de preguntas.</p><p>${String(questionPoolError || 'Comprueba los recursos locales de la aplicación.')}</p>`);
     return;
   }
 
@@ -541,16 +547,26 @@ async function loadQuestionPool() {
       return true;
     });
     if(window.DentistasBilingual) questionPool=window.DentistasBilingual.preparePool(questionPool);
+    questionPoolReady = questionPool.length > 0;
+    questionPoolError = questionPoolReady ? null : 'Los archivos se leyeron, pero no contienen preguntas válidas.';
+    window.DentistasQuestionsError = questionPoolError;
     updateScoreUI();
+    document.dispatchEvent(new CustomEvent('dentistas-questions-ready', {detail:{count:questionPool.length, ready:questionPoolReady}}));
+    console.info('[Dentistas] Banco de preguntas listo:', questionPool.length);
   } catch (err) {
-    openModal(`<h2>Error</h2><p>No se pudo cargar la base completa de preguntas.</p><p>${String(err.message || err)}</p>`);
+    questionPoolReady = false;
+    questionPoolError = String(err && err.message || err);
+    window.DentistasQuestionsError = questionPoolError;
+    console.error('[Dentistas] Error cargando el banco de preguntas:', err);
+    document.dispatchEvent(new CustomEvent('dentistas-questions-ready', {detail:{count:0, ready:false, error:questionPoolError}}));
   }
 }
 
 const ENGLISH_TRANSLATOR_ROUTES = ['DentistasEnglishAutoTranslate','DentistasEnglishAutoTranslate1318','DentistasEnglishAutoTranslate1924','DentistasEnglishAutoTranslate2530','DentistasEnglishAutoTranslate31','DentistasEnglishAutoTranslate3245'];
 
 loadState();
-loadQuestionPool();
+questionPoolPromise = loadQuestionPool();
+window.DentistasQuestionsReady = questionPoolPromise;
 updateTimerUI();
 
 $('#start').onclick = startNewGame;
