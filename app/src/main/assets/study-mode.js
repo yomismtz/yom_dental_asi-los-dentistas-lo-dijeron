@@ -28,19 +28,33 @@
     $('#studyCount').textContent=window.DentistasBilingual?.isEnglish()?filtered.length+' of '+(questionPool||[]).length+' questions':filtered.length+' de '+(questionPool||[]).length+' preguntas';
     list.innerHTML=filtered.map((q,i)=>'<article class="studyCard"><div class="studyMeta"><span>'+escapeHtml(q.cat||q.category||'Sin categoría')+'</span><span>'+escapeHtml(labelDifficulty(q.difficulty))+'</span></div><h3>'+escapeHtml(window.DentistasBilingual?window.DentistasBilingual.question(q):(q.q||q.open_q||'Pregunta sin texto'))+'</h3><details '+(expandedAll?'open':'')+'><summary>'+(window.DentistasBilingual?.isEnglish()?'Show answers (':'Ver respuestas (')+(q.a||[]).length+')</summary><ol>'+answersHtml(q)+'</ol>'+(q.source?'<p class="studySource">'+(window.DentistasBilingual?.isEnglish()?'Source: ':'Fuente: ')+escapeHtml(q.source)+'</p>':'')+'</details></article>').join('') || '<p class="studyEmpty">'+(window.DentistasBilingual?.isEnglish()?'No questions match these filters.':'No hay preguntas que coincidan con estos filtros.')+'</p>';
   }
-  function openStudy(){
+  async function openStudy(){
     $('#home').classList.add('hidden');
     $('#game').classList.add('hidden');
     $('#study').classList.remove('hidden');
-    const cats=[...new Set((questionPool||[]).map(q=>q.cat||q.category||'Sin categoría'))].sort((a,b)=>a.localeCompare(b,'es'));
-    $('#studyCategory').innerHTML='<option value="">Todas las categorías</option>'+cats.map(c=>'<option value="'+escapeHtml(c)+'">'+escapeHtml(c)+'</option>').join('');
+    $('#studyList').innerHTML='<p class="studyEmpty">'+(window.DentistasBilingual?.isEnglish()?'Loading the question bank…':'Cargando el banco de preguntas…')+'</p>';
+    $('#studyCount').textContent=window.DentistasBilingual?.isEnglish()?'Loading…':'Cargando…';
     $('#studySearch').value='';
     $('#studyDifficulty').value='';
     expandedAll=false;
+    // Android assets are read asynchronously through the native WebView bridge.
+    // Wait for the same validated pool used by the team game before rendering filters.
+    if(window.DentistasQuestionsReady) await window.DentistasQuestionsReady;
+    if(window.DentistasQuestionsError){
+      $('#studyCount').textContent=window.DentistasBilingual?.isEnglish()?'Bank unavailable':'Banco no disponible';
+      $('#studyList').innerHTML='<p class="studyEmpty">'+escapeHtml(window.DentistasQuestionsError)+'</p>';
+      return;
+    }
+    const cats=[...new Set((questionPool||[]).map(q=>q.cat||q.category||'Sin categoría'))].sort((a,b)=>a.localeCompare(b,'es'));
+    const allLabel=window.DentistasBilingual?.isEnglish()?'All categories':'Todas las categorías';
+    $('#studyCategory').innerHTML='<option value="">'+allLabel+'</option>'+cats.map(c=>'<option value="'+escapeHtml(c)+'">'+escapeHtml(c)+'</option>').join('');
     render();
   }
   function closeStudy(){ $('#study').classList.add('hidden'); $('#home').classList.remove('hidden'); }
   document.addEventListener('dentistas-language-change',render);
+  document.addEventListener('dentistas-questions-ready',()=>{
+    if(!$('#study').classList.contains('hidden')) render();
+  });
   // study-mode.js se incluye al final de index.html; no esperar a DOMContentLoaded.
   // Exponer acciones explícitas para el controlador único de portada.
   window.DentistasStudy={open:openStudy,close:closeStudy,render};
