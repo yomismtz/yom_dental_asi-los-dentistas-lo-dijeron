@@ -39,7 +39,7 @@ assert "async function openStudy()" in STUDY and "await window.DentistasQuestion
 assert "window.DentistasStudy={open:openStudy,close:closeStudy,render};" in STUDY
 assert "window.DentistasQuestionsReady = questionPoolPromise;" in APP and "async function startNewGame()" in APP
 assert "window.DentistasBilingual={" in BILINGUAL
-scripts=re.findall(r'<script[^>]+src=["\\']([^"\\']+\\.js)["\\']',HTML)
+scripts=re.findall(r"<script[^>]+src=['\"]([^'\"]+\\.js)['\"]",HTML)
 for required in ["app.js","study-mode.js","characters.js","bilingual.js","cpu-opponent.js","settings.js","home-bootstrap.js"]:assert required in scripts,f"Missing script {required}"
 assert scripts[-1]=="home-bootstrap.js"
 assert "#home .homeActions" in CSS and "grid-template-columns:repeat(2" in CSS
