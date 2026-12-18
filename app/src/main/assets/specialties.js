@@ -319,17 +319,19 @@ function spShowSpecialties(){
     specialtySelected=card.dataset.specialty;
     document.querySelectorAll('.specialtyCard').forEach(x=>x.classList.toggle('selected',x.dataset.specialty===specialtySelected));
   });
-  $('#spStartGame').onclick=()=>{
+  $('#spStartGame').onclick=async()=>{
     specialtyDifficulty=$('#spDifficulty').value;
-    let pool=spFilteredBank(specialtySelected);
+    if(!questionPoolReady&&questionPoolPromise) await questionPoolPromise;
+    const pool=spFilteredBank(specialtySelected);
     if(pool.length<GAME_SIZE){
-      alert('Con esta dificultad todavía no hay 8 preguntas verificadas. Elige Mezcla u otra especialidad.');
+      openModal('<h2>BANCO EN CONSTRUCCIÓN</h2><p>Esta selección no tiene 8 preguntas disponibles con la dificultad elegida. Selecciona otra especialidad o usa Mezcla.</p><button id="backSpecialties" class="setupStart">VOLVER A ESPECIALIDADES</button>');
+      $('#backSpecialties').onclick=spShowSpecialties;
       return;
     }
     localStorage.setItem(SPECIALTY_PREF_KEY,JSON.stringify({specialty:specialtySelected,difficulty:specialtyDifficulty}));
     closeModal(false);
     if(typeof v2RoundHistory!=='undefined')v2RoundHistory=[];
-    startNewGame();
+    await startNewGame();
   };
 }
 
