@@ -111,7 +111,24 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
       throw error;
     }
     await page.waitForFunction(()=>document.querySelectorAll('#answers .answer').length>0);
-    await page.locator('#answers .answer').first().click();
+    try {
+      await page.locator('#answers .answer').first().click({timeout:10000});
+    } catch (error) {
+      const diagnostic=await page.evaluate(()=>{
+        const nodes=['#game','.board','#answers','#answers .answer','.topbar','.scorebar','#modal','#strikeFlash'];
+        const describe=selector=>{
+          const el=document.querySelector(selector);if(!el)return null;
+          const cs=getComputedStyle(el),r=el.getBoundingClientRect();
+          return {selector,tag:el.tagName,className:el.className,display:cs.display,visibility:cs.visibility,opacity:cs.opacity,position:cs.position,width:r.width,height:r.height,top:r.top,left:r.left,overflow:cs.overflow};
+        };
+        const chain=[];let el=document.querySelector('#answers .answer');
+        while(el&&chain.length<8){const cs=getComputedStyle(el),r=el.getBoundingClientRect();chain.push({tag:el.tagName,id:el.id,className:el.className,display:cs.display,visibility:cs.visibility,opacity:cs.opacity,width:r.width,height:r.height,top:r.top,left:r.left});el=el.parentElement;}
+        return {viewport:{width:innerWidth,height:innerHeight},nodes:nodes.map(describe),chain,answers:document.querySelectorAll('#answers .answer').length,modalText:document.querySelector('#modalContent')?.innerText,bodyClass:document.body.className};
+      });
+      console.error('ANSWER VISIBILITY DIAGNOSTICS:',JSON.stringify(diagnostic));
+      console.error('PAGE ERRORS BEFORE ANSWER TAP:',JSON.stringify(errors));
+      throw error;
+    }
     const bank=Number((await page.locator('#bank').innerText()).trim());
     assert.ok(bank>0,'Answer tap did not add points to the bank');
     await page.locator('.award').first().click();
