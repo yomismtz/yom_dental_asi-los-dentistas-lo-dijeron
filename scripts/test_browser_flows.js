@@ -111,41 +111,54 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
       throw error;
     }
     await page.waitForFunction(()=>document.querySelectorAll('#answers .answer').length>0);
-    // El modo Careo bloquea intencionalmente el tablero hasta que un equipo
-    // pulsa primero y resuelve la pregunta oral. Completar ese flujo real.
+    // Careo bloquea el tablero hasta que el equipo gana el pulsador y responde.
+    // No continuar si los pulsadores no aparecieron: eso sería saltarse el flujo real.
     const careoBuzzer=page.locator('#careoBuzz1');
-    if(await careoBuzzer.count() && await careoBuzzer.first().isVisible()){
-      await careoBuzzer.first().click();
-      await page.waitForSelector('#careoInput',{timeout:10000});
-      const careoAnswer=await page.evaluate(()=>{
-        const q=questions?.[roundIndex];
-        return q?.a?.[0]?.[0] || '';
-      });
-      assert.ok(careoAnswer,'Careo no tiene una respuesta de referencia para la prueba');
-      await page.locator('#careoInput').fill(String(careoAnswer));
-      await page.locator('#careoSubmit').click();
-      await page.waitForFunction(()=>!document.querySelector('#game').classList.contains('careoLocked'),{timeout:10000});
-    }
-    await page.locator('#answers .answer').first().click({timeout:10000});
+    await careoBuzzer.waitFor({state:'visible',timeout:15000});
+    await careoBuzzer.click();
+    await page.locator('#careoInput').waitFor({state:'visible',timeout:10000});
+    const careoAnswer=await page.evaluate(()=>{
+      const q=questions?.[roundIndex];
+      const answer=q?.a?.[0]?.[0] || '';
+      const match=typeof v2Match==='function'?v2Match(answer,q):null;
+      return {answer,score:match?.score,index:match?.idx};
+    });
+    assert.ok(careoAnswer.answer,'Careo no tiene una respuesta de referencia para la prueba');
+    assert.ok(careoAnswer.score>=.84,'La respuesta de referencia no supera el umbral de Careo: '+JSON.stringify(careoAnswer));
+    await page.locator('#careoInput').fill(String(careoAnswer.answer));
+    await page.locator('#careoSubmit').click();
+
+    // careoCorrect cierra el modal, libera el tablero y revela la respuesta
+    // ganadora automáticamente. Esperar las tres condiciones antes de tocar
+    // una segunda casilla que siga cubierta.
     try {
-      // El tablero debe estar visible después de resolver el careo.
-      await page.waitForFunction(()=>getComputedStyle(document.querySelector('.board')).visibility==='visible');
-    } catch (error) {
-      const diagnostic=await page.evaluate(()=>{
-        const nodes=['#game','.board','#answers','#answers .answer','.topbar','.scorebar','#modal','#strikeFlash'];
-        const describe=selector=>{
-          const el=document.querySelector(selector);if(!el)return null;
-          const cs=getComputedStyle(el),r=el.getBoundingClientRect();
-          return {selector,tag:el.tagName,className:el.className,display:cs.display,visibility:cs.visibility,opacity:cs.opacity,position:cs.position,width:r.width,height:r.height,top:r.top,left:r.left,overflow:cs.overflow};
-        };
-        const chain=[];let el=document.querySelector('#answers .answer');
-        while(el&&chain.length<8){const cs=getComputedStyle(el),r=el.getBoundingClientRect();chain.push({tag:el.tagName,id:el.id,className:el.className,display:cs.display,visibility:cs.visibility,opacity:cs.opacity,width:r.width,height:r.height,top:r.top,left:r.left});el=el.parentElement;}
-        return {viewport:{width:innerWidth,height:innerHeight},nodes:nodes.map(describe),chain,answers:document.querySelectorAll('#answers .answer').length,modalText:document.querySelector('#modalContent')?.innerText,bodyClass:document.body.className};
-      });
-      console.error('ANSWER VISIBILITY DIAGNOSTICS:',JSON.stringify(diagnostic));
-      console.error('PAGE ERRORS BEFORE ANSWER TAP:',JSON.stringify(errors));
+      await page.waitForFunction(()=>{
+        const game=document.querySelector('#game');
+        const board=document.querySelector('.board');
+        const modal=document.querySelector('#modal');
+        return game && !game.classList.contains('careoLocked') &&
+          board && getComputedStyle(board).visibility==='visible' &&
+          modal && modal.classList.contains('hidden');
+      },{timeout:12000});
+    } catch(error) {
+      const diagnostic=await page.evaluate(()=>({
+        gameClass:document.querySelector('#game')?.className,
+        boardVisibility:document.querySelector('.board')?getComputedStyle(document.querySelector('.board')).visibility:null,
+        boardRect:(()=>{const r=document.querySelector('.board')?.getBoundingClientRect();return r?{width:r.width,height:r.height,top:r.top,left:r.left}:null;})(),
+        modalClass:document.querySelector('#modal')?.className,
+        modalText:document.querySelector('#modalContent')?.innerText,
+        careoInput:document.querySelector('#careoInput')?.value,
+        careoState:typeof careoState!=='undefined'?careoState:null,
+        answerClasses:[...document.querySelectorAll('#answers .answer')].map(x=>x.className),
+        phase:typeof phase!=='undefined'?phase:null,
+        pageErrors:errors
+      }));
+      console.error('CAREO UNLOCK DIAGNOSTICS:',JSON.stringify(diagnostic));
       throw error;
     }
+    const nextAnswer=page.locator('#answers .answer.covered').first();
+    await nextAnswer.waitFor({state:'visible',timeout:10000});
+    await nextAnswer.click();
     const bank=Number((await page.locator('#bank').innerText()).trim());
     assert.ok(bank>0,'Answer tap did not add points to the bank');
     await page.locator('.award').first().click();
