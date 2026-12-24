@@ -151,7 +151,7 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
         careoState:typeof careoState!=='undefined'?careoState:null,
         answerClasses:[...document.querySelectorAll('#answers .answer')].map(x=>x.className),
         phase:typeof phase!=='undefined'?phase:null,
-        pageErrors:errors
+        pageErrors:[]
       }));
       console.error('CAREO UNLOCK DIAGNOSTICS:',JSON.stringify(diagnostic));
       throw error;
@@ -180,7 +180,7 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
         currentTeam:typeof currentTeam!=='undefined'?currentTeam:null,
         awardHistory:typeof awardHistory!=='undefined'?awardHistory:null,
         awardButtons:[...document.querySelectorAll('.award')].map(b=>({text:b.innerText,disabled:b.disabled,cls:b.className})),
-        pageErrors:errors
+        pageErrors:[]
       }));
       console.error('AWARD BANK DIAGNOSTICS:',JSON.stringify(diagnostic));
       throw error;
