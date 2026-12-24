@@ -45,7 +45,7 @@
   .roundReviewPrompt{bottom:17.5%}
 }
 
-.answer.covered{pointer-events:none}
+.answer.covered{pointer-events:auto;cursor:pointer}
 
 /* Revelado sincronizado con la locución de respuestas faltantes */
 .answer.spokenReveal{animation:spokenAnswerReveal .7s cubic-bezier(.18,.82,.2,1)}
