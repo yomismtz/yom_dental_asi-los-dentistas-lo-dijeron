@@ -179,7 +179,7 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
         phase:typeof phase!=='undefined'?phase:null,
         currentTeam:typeof currentTeam!=='undefined'?currentTeam:null,
         awardHistory:typeof awardHistory!=='undefined'?awardHistory:null,
-        awardButtons:[...document.querySelectorAll('.award')].map(b=>({text:b.innerText,disabled:b.disabled,cls:b.className})),
+        awardButtons:[...document.querySelectorAll('.award')].map(b=>{const r=b.getBoundingClientRect();const hit=document.elementFromPoint(r.left+r.width/2,r.top+r.height/2);return {text:b.innerText,disabled:b.disabled,cls:b.className,rect:{x:r.x,y:r.y,w:r.width,h:r.height},onclick:String(b.onclick),hit:hit?.outerHTML?.slice(0,300),html:b.outerHTML};}),
         pageErrors:[]
       }));
       console.error('AWARD BANK DIAGNOSTICS:',JSON.stringify(diagnostic));
