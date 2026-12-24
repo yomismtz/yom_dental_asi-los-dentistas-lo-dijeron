@@ -161,8 +161,13 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
     await nextAnswer.click();
     const bank=Number((await page.locator('#bank').innerText()).trim());
     assert.ok(bank>0,'Answer tap did not add points to the bank');
-    await page.locator('.award').first().click();
-    await page.waitForFunction(()=>!document.querySelector('#modal').classList.contains('hidden'));
+    await page.locator('.teamOne .award').click();
+    await page.waitForFunction(()=>{
+      const score=Number(document.querySelector('#s1')?.textContent?.trim()||0);
+      const remaining=Number(document.querySelector('#bank')?.textContent?.trim()||0);
+      const modal=document.querySelector('#modal');
+      return score>0 && remaining===0 && modal && !modal.classList.contains('hidden') && /BANCO ASIGNADO/i.test(document.querySelector('#modalContent')?.innerText||'');
+    },{timeout:10000});
     const awarded=Number((await page.locator('#s1').innerText()).trim());
     assert.ok(awarded>0,'Award bank did not update the score');
     await page.locator('#closeModal').click();
