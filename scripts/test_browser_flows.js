@@ -162,12 +162,29 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
     const bank=Number((await page.locator('#bank').innerText()).trim());
     assert.ok(bank>0,'Answer tap did not add points to the bank');
     await page.locator('.teamOne .award').click();
-    await page.waitForFunction(()=>{
-      const score=Number(document.querySelector('#s1')?.textContent?.trim()||0);
-      const remaining=Number(document.querySelector('#bank')?.textContent?.trim()||0);
-      const modal=document.querySelector('#modal');
-      return score>0 && remaining===0 && modal && !modal.classList.contains('hidden') && /BANCO ASIGNADO/i.test(document.querySelector('#modalContent')?.innerText||'');
-    },{timeout:10000});
+    try {
+      await page.waitForFunction(()=>{
+        const score=Number(document.querySelector('#s1')?.textContent?.trim()||0);
+        const remaining=Number(document.querySelector('#bank')?.textContent?.trim()||0);
+        const modal=document.querySelector('#modal');
+        return score>0 && remaining===0 && modal && !modal.classList.contains('hidden') && /BANCO ASIGNADO/i.test(document.querySelector('#modalContent')?.innerText||'');
+      },{timeout:10000});
+    } catch(error) {
+      const diagnostic=await page.evaluate(()=>({
+        score1:document.querySelector('#s1')?.innerText,
+        score2:document.querySelector('#s2')?.innerText,
+        bank:document.querySelector('#bank')?.innerText,
+        modalClass:document.querySelector('#modal')?.className,
+        modalText:document.querySelector('#modalContent')?.innerText,
+        phase:typeof phase!=='undefined'?phase:null,
+        currentTeam:typeof currentTeam!=='undefined'?currentTeam:null,
+        awardHistory:typeof awardHistory!=='undefined'?awardHistory:null,
+        awardButtons:[...document.querySelectorAll('.award')].map(b=>({text:b.innerText,disabled:b.disabled,cls:b.className})),
+        pageErrors:errors
+      }));
+      console.error('AWARD BANK DIAGNOSTICS:',JSON.stringify(diagnostic));
+      throw error;
+    }
     const awarded=Number((await page.locator('#s1').innerText()).trim());
     assert.ok(awarded>0,'Award bank did not update the score');
     await page.locator('#closeModal').click();
