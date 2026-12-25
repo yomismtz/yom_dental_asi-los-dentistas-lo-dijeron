@@ -2,21 +2,26 @@
 (() => {
   const bindAwardButtons = () => {
     document.querySelectorAll('button.award[data-team]').forEach((button) => {
-      if (button.dataset.awardBound === 'true') return;
+      const team = Number(button.dataset.team);
+      if ((team !== 1 && team !== 2) || button.dataset.awardBound === 'true') return;
       button.dataset.awardBound = 'true';
-      button.addEventListener('click', (event) => {
+      // Use the button's native activation property: the action is explicit,
+      // directly inspectable by the browser E2E test, and survives bubbling
+      // handlers elsewhere in the game.
+      button.onclick = (event) => {
         event.preventDefault();
-        event.stopImmediatePropagation();
-        const team = Number(button.dataset.team);
-        if ((team !== 1 && team !== 2) || typeof window.DentistasAwardBank !== 'function') {
-          console.error('[Dentistas] No se pudo asignar el banco: acción no disponible.', {team});
+        const action = window.DentistasAwardBank;
+        if (typeof action !== 'function') {
+          console.error('[Dentistas] La acción de asignar banco no está disponible.');
           return;
         }
-        window.DentistasAwardBank(team);
-      }, true);
+        action(team);
+      };
     });
   };
   bindAwardButtons();
   document.addEventListener('DOMContentLoaded', bindAwardButtons, {once:true});
+  const observer = new MutationObserver(bindAwardButtons);
+  observer.observe(document.documentElement, {childList:true,subtree:true});
   window.addEventListener('pageshow', bindAwardButtons);
 })();
