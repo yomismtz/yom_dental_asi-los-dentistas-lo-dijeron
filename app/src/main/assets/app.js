@@ -581,7 +581,11 @@ $('#closeModal').onclick = () => closeModal(true);
 $('#modal').addEventListener('click', (e) => {
   if (e.target === $('#modal')) closeModal(true);
 });
-document.querySelectorAll('.award').forEach(b => b.onclick = () => awardBank(Number(b.dataset.team)));
+document.addEventListener('click', (event) => {
+  const awardButton = event.target.closest('.award');
+  if (!awardButton || awardButton.disabled) return;
+  awardBank(Number(awardButton.dataset.team));
+});
 document.querySelectorAll('.teamName').forEach(b => b.onclick = () => renameTeam(Number(b.dataset.team)));
 
 
