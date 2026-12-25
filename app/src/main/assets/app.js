@@ -347,6 +347,8 @@ function awardBank(team) {
   );
 }
 
+window.DentistasAwardBank = awardBank;
+
 function undoAward() {
   const last = awardHistory.pop();
   if (!last) return;
