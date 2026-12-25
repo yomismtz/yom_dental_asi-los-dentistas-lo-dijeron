@@ -581,11 +581,17 @@ $('#closeModal').onclick = () => closeModal(true);
 $('#modal').addEventListener('click', (e) => {
   if (e.target === $('#modal')) closeModal(true);
 });
-document.addEventListener('click', (event) => {
-  const awardButton = event.target.closest('.award');
+// Capture the award action at the window level so nested game handlers
+// cannot swallow the click before the score assignment is processed.
+window.addEventListener('click', (event) => {
+  const target = event.target instanceof Element ? event.target : event.target?.parentElement;
+  const awardButton = target?.closest('.award');
   if (!awardButton || awardButton.disabled) return;
-  awardBank(Number(awardButton.dataset.team));
-});
+  const team = Number(awardButton.dataset.team);
+  if (team !== 1 && team !== 2) return;
+  event.preventDefault();
+  awardBank(team);
+}, true);
 document.querySelectorAll('.teamName').forEach(b => b.onclick = () => renameTeam(Number(b.dataset.team)));
 
 
