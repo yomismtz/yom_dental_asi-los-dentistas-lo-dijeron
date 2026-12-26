@@ -14,6 +14,19 @@
         action();
       };
     }
+    const reset = document.getElementById('resetRound');
+    if (reset && reset.dataset.resetBound !== 'true') {
+      reset.dataset.resetBound = 'true';
+      reset.onclick = (event) => {
+        event.preventDefault();
+        const action = window.DentistasResetRound;
+        if (typeof action !== 'function') {
+          console.error('[Dentistas] La acción de reiniciar ronda no está disponible.');
+          return;
+        }
+        action();
+      };
+    }
     document.querySelectorAll('button.award[data-team]').forEach((button) => {
       const team = Number(button.dataset.team);
       if ((team !== 1 && team !== 2) || button.dataset.awardBound === 'true') return;
