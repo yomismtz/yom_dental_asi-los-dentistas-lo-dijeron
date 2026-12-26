@@ -231,12 +231,29 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
     },{timeout:12000});
     // Wait for each state transition: the strike flash and timer updates can
     // overlap rapid synthetic clicks even though the physical control is correct.
+    // Allow the Careo modal/board transition to finish before activating the
+    // main-game control, then verify each real click changed the game state.
+    await page.waitForTimeout(450);
     for (let expectedStrike = 1; expectedStrike <= 3; expectedStrike += 1) {
-      await page.locator('#buzz').click();
-      await page.waitForFunction(expected => {
-        const marks = (document.querySelector('#strikes')?.textContent || '').match(/✖/g) || [];
-        return marks.length === expected || (expected === 3 && document.querySelector('#modal:not(.hidden)'));
-      }, expectedStrike, {timeout:5000});
+      await page.locator('#buzz').click({timeout:5000});
+      try {
+        await page.waitForFunction(expected => {
+          const marks = (document.querySelector('#strikes')?.textContent || '').match(/✖/g) || [];
+          return marks.length === expected || (expected === 3 && !!document.querySelector('#modal:not(.hidden)'));
+        }, expectedStrike, {timeout:5000});
+      } catch (error) {
+        const state = await page.evaluate(() => ({
+          phase: typeof phase !== 'undefined' ? phase : null,
+          strikes: typeof strikes !== 'undefined' ? strikes : null,
+          strikeText: document.querySelector('#strikes')?.textContent,
+          gameClass: document.querySelector('#game')?.className,
+          buzz: (() => { const b=document.querySelector('#buzz'),s=b&&getComputedStyle(b),r=b?.getBoundingClientRect();return b?{disabled:b.disabled,display:s.display,visibility:s.visibility,pointerEvents:s.pointerEvents,rect:{x:r.x,y:r.y,w:r.width,h:r.height},onclick:String(b.onclick)}:null; })(),
+          modalClass: document.querySelector('#modal')?.className,
+          modalText: document.querySelector('#modalContent')?.innerText
+        }));
+        console.error('STRIKE E2E DIAGNOSTICS:', JSON.stringify({expectedStrike,state}));
+        throw error;
+      }
     }
     await page.waitForSelector('#modal:not(.hidden)', {timeout:5000});
     assert.match(await page.locator('#modalContent').innerText(), /3 ERRORES.*CAMBIO DE TURNO/i,
