@@ -229,10 +229,18 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
       return game && !game.classList.contains('careoLocked') && modal?.classList.contains('hidden') &&
         typeof phase!=='undefined' && phase==='play';
     },{timeout:12000});
-    await page.locator('#buzz').click();
-    await page.locator('#buzz').click();
-    await page.locator('#buzz').click();
-    assert.ok(await page.locator('#modal:not(.hidden)').count(),'Third strike did not open the turn-change dialog');
+    // Wait for each state transition: the strike flash and timer updates can
+    // overlap rapid synthetic clicks even though the physical control is correct.
+    for (let expectedStrike = 1; expectedStrike <= 3; expectedStrike += 1) {
+      await page.locator('#buzz').click();
+      await page.waitForFunction(expected => {
+        const marks = (document.querySelector('#strikes')?.textContent || '').match(/✖/g) || [];
+        return marks.length === expected || (expected === 3 && document.querySelector('#modal:not(.hidden)'));
+      }, expectedStrike, {timeout:5000});
+    }
+    await page.waitForSelector('#modal:not(.hidden)', {timeout:5000});
+    assert.match(await page.locator('#modalContent').innerText(), /3 ERRORES.*CAMBIO DE TURNO/i,
+      'Third strike did not show the turn-change dialog');
     await page.locator('#closeModal').click();
     await page.locator('#next').click();
     assert.match(await page.locator('#progress').innerText(),/2\s*\/\s*8/);
