@@ -1,6 +1,19 @@
 'use strict';
 (() => {
   const bindAwardButtons = () => {
+    const buzz = document.getElementById('buzz');
+    if (buzz && buzz.dataset.strikeBound !== 'true') {
+      buzz.dataset.strikeBound = 'true';
+      buzz.onclick = (event) => {
+        event.preventDefault();
+        const action = window.DentistasAddStrike;
+        if (typeof action !== 'function') {
+          console.error('[Dentistas] La acción de strike no está disponible.');
+          return;
+        }
+        action('manual');
+      };
+    }
     const undo = document.getElementById('undo');
     if (undo && undo.dataset.undoBound !== 'true') {
       undo.dataset.undoBound = 'true';
@@ -45,6 +58,8 @@
       };
     });
   };
+  // This script loads after the game extensions, so it calls the final wrapped action.
+  window.DentistasAddStrike = (reason) => addStrike(reason || 'manual');
   bindAwardButtons();
   document.addEventListener('DOMContentLoaded', bindAwardButtons, {once:true});
   const observer = new MutationObserver(bindAwardButtons);
