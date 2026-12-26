@@ -234,6 +234,10 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
     // Allow the Careo modal/board transition to finish before activating the
     // main-game control, then verify each real click changed the game state.
     await page.waitForTimeout(450);
+    // El robo solo existe si hay puntos acumulados. Tras resetear la ronda,
+    // revelar una respuesta vuelve a crear el banco antes de probar los tres errores.
+    await page.locator('#answers .answer.covered').first().click();
+    await page.waitForFunction(() => Number(document.querySelector('#bank')?.textContent?.trim() || 0) > 0, {timeout:5000});
     for (let expectedStrike = 1; expectedStrike <= 3; expectedStrike += 1) {
       await page.locator('#buzz').click({timeout:5000});
       try {
