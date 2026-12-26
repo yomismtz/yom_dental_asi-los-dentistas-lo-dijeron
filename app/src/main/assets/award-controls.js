@@ -1,6 +1,19 @@
 'use strict';
 (() => {
   const bindAwardButtons = () => {
+    const undo = document.getElementById('undo');
+    if (undo && undo.dataset.undoBound !== 'true') {
+      undo.dataset.undoBound = 'true';
+      undo.onclick = (event) => {
+        event.preventDefault();
+        const action = window.DentistasUndoAward;
+        if (typeof action !== 'function') {
+          console.error('[Dentistas] La acción de deshacer no está disponible.');
+          return;
+        }
+        action();
+      };
+    }
     document.querySelectorAll('button.award[data-team]').forEach((button) => {
       const team = Number(button.dataset.team);
       if ((team !== 1 && team !== 2) || button.dataset.awardBound === 'true') return;
