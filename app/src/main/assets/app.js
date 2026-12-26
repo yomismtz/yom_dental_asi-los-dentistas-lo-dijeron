@@ -366,6 +366,8 @@ function undoAward() {
   startTimer();
 }
 
+window.DentistasUndoAward = undoAward;
+
 function resetRound() {
   showRound(true);
 }
