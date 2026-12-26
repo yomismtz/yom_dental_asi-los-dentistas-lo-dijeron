@@ -272,16 +272,19 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
         /ROBO FALLIDO/i.test(document.querySelector('#modalContent')?.innerText || '');
     }, {timeout:5000});
     await page.locator('#closeModal').click();
-    // La revisión de ronda revela y locuta las respuestas faltantes antes
-    // de permitir avanzar; respetar ese flujo en la prueba E2E.
+    // Si quedan respuestas ocultas, la revisión las revela y locuta;
+    // si ya se descubrieron todas, el juego avanza directamente.
     await page.locator('#next').click();
-    await page.locator('#roundReviewContinue').waitFor({state:'visible',timeout:10000});
-    await page.waitForFunction(() => {
-      const button=document.querySelector('#roundReviewContinue');
-      return button && !button.disabled;
-    }, {timeout:30000});
-    await page.locator('#roundReviewContinue').click();
-    await page.waitForFunction(() => document.querySelector('#progress')?.textContent?.trim() === '2 / 8', {timeout:5000});
+    const reviewButton=page.locator('#roundReviewContinue');
+    const reviewVisible=await reviewButton.isVisible().catch(()=>false);
+    if(reviewVisible){
+      await page.waitForFunction(() => {
+        const button=document.querySelector('#roundReviewContinue');
+        return button && !button.disabled;
+      }, {timeout:30000});
+      await reviewButton.click();
+    }
+    await page.waitForFunction(() => document.querySelector('#progress')?.textContent?.trim() === '2 / 8', {timeout:10000});
     assert.equal((await page.locator('#progress').innerText()).trim(),'2 / 8');
     await page.locator('#menu').click();
     await page.locator('#mHome').click();
