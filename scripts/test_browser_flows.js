@@ -193,6 +193,24 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
     assert.ok(Number((await page.locator('#bank').innerText()).trim())>0,'Undo did not restore the bank');
     await page.locator('#resetRound').click();
     assert.equal(Number((await page.locator('#bank').innerText()).trim()),0,'Reset round did not clear the bank');
+    const postResetBuzz = await page.evaluate(() => {
+      const b=document.querySelector('#buzz'), g=document.querySelector('#game'), p=b?.parentElement;
+      const rect=b?.getBoundingClientRect(), style=b?getComputedStyle(b):null;
+      return {
+        gameClass:g?.className, gameDisplay:g?getComputedStyle(g).display:null,
+        homeClass:document.querySelector('#home')?.className,
+        buzzClass:b?.className, disabled:b?.disabled,
+        buzzStyle:style?{display:style.display,visibility:style.visibility,opacity:style.opacity}:null,
+        rect:rect?{x:rect.x,y:rect.y,width:rect.width,height:rect.height}:null,
+        parentClass:p?.className,parentDisplay:p?getComputedStyle(p).display:null,
+        modalClass:document.querySelector('#modal')?.className,
+        flashClass:document.querySelector('#strikeFlash')?.className,
+        phase:typeof phase!=='undefined'?phase:null,
+        strikes:typeof strikes!=='undefined'?strikes:null,
+        bank:document.querySelector('#bank')?.innerText
+      };
+    });
+    console.error('POST RESET BUZZ DIAGNOSTICS:',JSON.stringify(postResetBuzz));
     await page.locator('#buzz').click();
     await page.locator('#buzz').click();
     await page.locator('#buzz').click();
