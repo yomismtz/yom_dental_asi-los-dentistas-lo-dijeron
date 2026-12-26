@@ -372,6 +372,8 @@ function resetRound() {
   showRound(true);
 }
 
+window.DentistasResetRound = resetRound;
+
 async function startNewGame() {
   // The setup screen can be opened before all local Android assets finish loading.
   // Wait here instead of starting an empty game or silently doing nothing.
