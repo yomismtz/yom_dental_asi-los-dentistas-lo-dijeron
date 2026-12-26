@@ -2,6 +2,8 @@ name: Build Android Release
 
 on:
   push:
+    branches: [ main, ui/simple-functional-interface ]
+  pull_request:
     branches: [ main ]
   workflow_dispatch:
 
@@ -27,15 +29,434 @@ jobs:
           python3 scripts/validate_main_question_bank.py
 
 
+      - name: Validar categoría 10 — enfermedades sistémicas
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          p = Path("app/src/main/assets/category_10_enfermedades_sistemicas_odontologia.json")
+          q = json.loads(p.read_text(encoding="utf-8"))
+          assert len(q) == 50, f"Se esperaban 50 preguntas; hay {len(q)}"
+          ids = [x["id"] for x in q]
+          assert len(set(ids)) == 50, "Hay identificadores duplicados"
+          for x in q:
+              assert x.get("q") and x.get("q_en"), f"Falta traducción en {x.get('id')}"
+              assert len(x.get("a", [])) == 3 and len(x.get("a_en", [])) == 3, f"Opciones incompletas en {x.get('id')}"
+              assert sum(a[1] for a in x["a"]) == 100, f"Puntuación incorrecta en {x['id']}"
+              assert x.get("review_status") == "requires_revision", f"Estado inesperado en {x['id']}"
+          print("Categoría 10: 50 preguntas, IDs únicos, bilingüe, 3 opciones y 100 puntos.")
+          PY
+
+      - name: Validar categoría 11 — farmacología en odontología
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          p = Path("app/src/main/assets/category_11_farmacologia_odontologia.json")
+          q = json.loads(p.read_text(encoding="utf-8"))
+          assert len(q) == 50, f"Se esperaban 50 preguntas; hay {len(q)}"
+          ids = [x["id"] for x in q]
+          assert len(set(ids)) == 50, "Hay identificadores duplicados"
+          assert set(ids) == {f"FARM-{i:03d}" for i in range(1, 51)}, "IDs fuera de secuencia"
+          for x in q:
+              assert x.get("cat") == "Farmacología en odontología", f"Categoría incorrecta en {x.get('id')}"
+              assert x.get("q") and x.get("q_en"), f"Falta pregunta bilingüe en {x.get('id')}"
+              assert len(x.get("a", [])) == 3 and len(x.get("a_en", [])) == 3, f"Opciones incompletas en {x.get('id')}"
+              assert [a[1] for a in x["a"]] == [40, 35, 25], f"Puntuación incorrecta en {x['id']}"
+              assert sum(a[1] for a in x["a"]) == 100, f"Total incorrecto en {x['id']}"
+              assert len(x.get("a_aliases_en", [])) == 3, f"Alias incompletos en {x['id']}"
+              assert x.get("source"), f"Falta referencia en {x['id']}"
+              assert x.get("translation_status") == "complete", f"Traducción pendiente en {x['id']}"
+              assert x.get("review_status") == "requires_revision", f"Estado académico inesperado en {x['id']}"
+          print("Categoría 11: 50 reactivos, IDs únicos, bilingües, 3 respuestas, 100 puntos y referencias.")
+          PY
+
+
+
+
+
+
+
+
+      - name: Validar categoría 19 — odontopediatría
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          q = json.loads(Path("app/src/main/assets/category_19_odontopediatria.json").read_text(encoding="utf-8"))
+          assert len(q) == 50
+          ids = [x["id"] for x in q]
+          assert len(set(ids)) == 50 and set(ids) == {f"ODP-{i:03d}" for i in range(1,51)}
+          for x in q:
+              assert x.get("cat") == "Odontopediatría" and x.get("q") and x.get("q_en")
+              assert len(x.get("a",[])) == 3 and len(x.get("a_en",[])) == 3
+              assert [a[1] for a in x["a"]] == [40,35,25] and sum(a[1] for a in x["a"]) == 100
+              assert len(x.get("a_aliases_en",[])) == 3 and x.get("source")
+              assert x.get("translation_status") == "complete"
+              assert x.get("review_status") == "requires_revision"
+          print("Categoría 19: 50 reactivos bilingües validados.")
+          PY
+
+      - name: Validar categoría 18 — oclusión
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          q = json.loads(Path("app/src/main/assets/category_18_oclusion.json").read_text(encoding="utf-8"))
+          assert len(q) == 50
+          ids = [x["id"] for x in q]
+          assert len(set(ids)) == 50 and set(ids) == {f"OCL-{i:03d}" for i in range(1,51)}
+          for x in q:
+              assert x.get("cat") == "Oclusión" and x.get("q") and x.get("q_en")
+              assert len(x.get("a",[])) == 3 and len(x.get("a_en",[])) == 3
+              assert [a[1] for a in x["a"]] == [40,35,25] and sum(a[1] for a in x["a"]) == 100
+              assert len(x.get("a_aliases_en",[])) == 3 and x.get("source")
+              assert x.get("translation_status") == "complete"
+              assert x.get("review_status") == "requires_revision"
+          print("Categoría 18: 50 reactivos bilingües validados.")
+          PY
+
+      - name: Validar categoría 17 — nomenclatura
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          p = Path("app/src/main/assets/category_17_nomenclatura.json")
+          q = json.loads(p.read_text(encoding="utf-8"))
+          assert len(q) == 50
+          ids = [x["id"] for x in q]
+          assert len(set(ids)) == 50
+          assert set(ids) == {f"NOM-{i:03d}" for i in range(1, 51)}
+          for x in q:
+              assert x.get("cat") == "Nomenclatura"
+              assert x.get("q") and x.get("q_en")
+              assert len(x.get("a", [])) == 3 and len(x.get("a_en", [])) == 3
+              assert [a[1] for a in x["a"]] == [40, 35, 25]
+              assert sum(a[1] for a in x["a"]) == 100
+              assert len(x.get("a_aliases_en", [])) == 3 and x.get("source")
+              assert x.get("translation_status") == "complete"
+              assert x.get("review_status") == "requires_revision"
+          print("Categoría 17: 50 reactivos bilingües validados.")
+          PY
+
+      - name: Validar categoría 16 — microbiología oral
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          p = Path("app/src/main/assets/category_16_microbiologia_oral.json")
+          q = json.loads(p.read_text(encoding="utf-8"))
+          assert len(q) == 50
+          ids = [x["id"] for x in q]
+          assert len(set(ids)) == 50
+          assert set(ids) == {f"MIO-{i:03d}" for i in range(1, 51)}
+          for x in q:
+              assert x.get("cat") == "Microbiología oral"
+              assert x.get("q") and x.get("q_en")
+              assert len(x.get("a", [])) == 3 and len(x.get("a_en", [])) == 3
+              assert [a[1] for a in x["a"]] == [40, 35, 25]
+              assert sum(a[1] for a in x["a"]) == 100
+              assert len(x.get("a_aliases_en", [])) == 3 and x.get("source")
+              assert x.get("translation_status") == "complete"
+              assert x.get("review_status") == "requires_revision"
+          print("Categoría 16: 50 reactivos bilingües validados.")
+          PY
+
+      - name: Validar categoría 15 — materiales dentales
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          p = Path("app/src/main/assets/category_15_materiales_dentales.json")
+          q = json.loads(p.read_text(encoding="utf-8"))
+          assert len(q) == 50
+          ids = [x["id"] for x in q]
+          assert len(set(ids)) == 50
+          assert set(ids) == {f"MAT-{i:03d}" for i in range(1, 51)}
+          for x in q:
+              assert x.get("cat") == "Materiales dentales"
+              assert x.get("q") and x.get("q_en")
+              assert len(x.get("a", [])) == 3 and len(x.get("a_en", [])) == 3
+              assert [a[1] for a in x["a"]] == [40, 35, 25]
+              assert sum(a[1] for a in x["a"]) == 100
+              assert len(x.get("a_aliases_en", [])) == 3 and x.get("source")
+              assert x.get("translation_status") == "complete"
+              assert x.get("review_status") == "requires_revision"
+          print("Categoría 15: 50 reactivos bilingües validados.")
+          PY
+
+      - name: Validar categoría 14 — laboratorio de ortodoncia y ortopedia
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          p = Path("app/src/main/assets/category_14_laboratorio_ortodoncia_ortopedia.json")
+          q = json.loads(p.read_text(encoding="utf-8"))
+          assert len(q) == 50
+          ids = [x["id"] for x in q]
+          assert len(set(ids)) == 50
+          assert set(ids) == {f"LAB14-{i:03d}" for i in range(1, 51)}
+          for x in q:
+              assert x.get("cat") == "Laboratorio de ortodoncia y ortopedia"
+              assert x.get("q") and x.get("q_en")
+              assert len(x.get("a", [])) == 3 and len(x.get("a_en", [])) == 3
+              assert [a[1] for a in x["a"]] == [40, 35, 25]
+              assert sum(a[1] for a in x["a"]) == 100
+              assert len(x.get("a_aliases_en", [])) == 3 and x.get("source")
+              assert x.get("translation_status") == "requires_revision"
+              assert x.get("review_status") == "requires_revision"
+          print("Categoría 14: 50 reactivos bilingües validados.")
+          PY
+
+      - name: Validar categoría 13 — historia de la odontología
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          p = Path("app/src/main/assets/category_13_historia_odontologia.json")
+          q = json.loads(p.read_text(encoding="utf-8"))
+          assert len(q) == 50
+          ids = [x["id"] for x in q]
+          assert len(set(ids)) == 50
+          assert set(ids) == {f"HIST-{i:03d}" for i in range(1, 51)}
+          for x in q:
+              assert x.get("cat") == "Historia de la odontología"
+              assert x.get("q") and x.get("q_en")
+              assert len(x.get("a", [])) == 3 and len(x.get("a_en", [])) == 3
+              assert [a[1] for a in x["a"]] == [40, 35, 25]
+              assert sum(a[1] for a in x["a"]) == 100
+              assert len(x.get("a_aliases_en", [])) == 3 and x.get("source")
+              assert x.get("translation_status") == "complete"
+              assert x.get("review_status") == "requires_revision"
+          print("Categoría 13: 50 reactivos bilingües validados.")
+          PY
+
+      - name: Validar categoría 12 — fisiología oral
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          p = Path("app/src/main/assets/category_12_fisiologia_oral.json")
+          q = json.loads(p.read_text(encoding="utf-8"))
+          assert len(q) == 50, f"Se esperaban 50 preguntas; hay {len(q)}"
+          ids = [x["id"] for x in q]
+          assert len(set(ids)) == 50, "Hay identificadores duplicados"
+          assert set(ids) == {f"FISO-{i:03d}" for i in range(1, 51)}, "IDs fuera de secuencia"
+          for x in q:
+              assert x.get("cat") == "Fisiología oral", f"Categoría incorrecta en {x.get('id')}"
+              assert x.get("q") and x.get("q_en"), f"Falta pregunta bilingüe en {x.get('id')}"
+              assert len(x.get("a", [])) == 3 and len(x.get("a_en", [])) == 3, f"Opciones incompletas en {x.get('id')}"
+              assert [a[1] for a in x["a"]] == [40, 35, 25], f"Puntuación incorrecta en {x['id']}"
+              assert sum(a[1] for a in x["a"]) == 100, f"Total incorrecto en {x['id']}"
+              assert len(x.get("a_aliases_en", [])) == 3, f"Alias incompletos en {x['id']}"
+              assert x.get("source"), f"Falta referencia en {x['id']}"
+              assert x.get("translation_status") == "complete", f"Traducción pendiente en {x['id']}"
+              assert x.get("review_status") == "requires_revision", f"Estado académico inesperado en {x['id']}"
+          print("Categoría 12: 50 reactivos, IDs únicos, bilingües, 3 respuestas, 100 puntos y referencias.")
+          PY
+
+      - name: Validar los 27 bancos de especialidad — 50 preguntas cada uno
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          files = sorted(Path("app/src/main/assets").glob("category_[0-9][0-9]_*.json"))
+          assert len(files) == 27, f"Se esperaban 27 bancos; hay {len(files)}"
+          for p in files:
+              data = json.loads(p.read_text(encoding="utf-8"))
+              assert isinstance(data, list) and len(data) == 50, f"{p.name}: se esperaban 50 preguntas; hay {len(data) if isinstance(data, list) else 'formato incorrecto'}"
+              ids = [q.get("id") for q in data]
+              assert len(set(ids)) == 50 and all(ids), f"{p.name}: IDs faltantes o duplicados"
+              for q in data:
+                  assert q.get("q") and q.get("q_en"), f"{p.name}: pregunta bilingüe incompleta"
+                  assert 2 <= len(q.get("a", [])) <= 5, f"{p.name}: respuestas incompletas"
+                  assert all(isinstance(a, list) and len(a) >= 2 and isinstance(a[1], (int, float)) and a[1] > 0 for a in q["a"]), f"{p.name}: ponderación incorrecta"
+                  assert sum(a[1] for a in q["a"]) == 100, f"{p.name}: puntos no suman 100"
+                  assert q.get("source"), f"{p.name}: falta referencia"
+          print("27 bancos encontrados; 50 preguntas bilingües por banco; IDs, respuestas y puntuaciones verificadas.")
+          PY
+
+      - name: Validar categoría 22 — ortodoncia interceptiva
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          q = json.loads(Path("app/src/main/assets/category_22_ortodoncia_interceptiva.json").read_text(encoding="utf-8"))
+          assert len(q) == 50
+          ids = [x["id"] for x in q]
+          assert len(set(ids)) == 50 and set(ids) == {f"OI-{i:03d}" for i in range(1, 51)}
+          for x in q:
+              assert x.get("cat") == "Ortodoncia interceptiva" and x.get("q") and x.get("q_en")
+              assert len(x.get("a", [])) == 3 and len(x.get("a_en", [])) == 3
+              assert [a[1] for a in x["a"]] == [40, 35, 25]
+              assert x.get("source") and x.get("translation_status") == "requires_revision"
+              assert x.get("review_status") == "requires_revision"
+          print("Categoría 22: 50 reactivos bilingües; traducción y revisión académica pendientes.")
+          PY
+
+      - name: Validar categoría 20 — operatoria dental
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          p = Path("app/src/main/assets/category_20_operatoria_dental.json")
+          q = json.loads(p.read_text(encoding="utf-8"))
+          assert len(q) == 50, f"Se esperaban 50 preguntas; hay {len(q)}"
+          ids = [x["id"] for x in q]
+          assert len(set(ids)) == 50, "Hay identificadores duplicados"
+          assert set(ids) == {f"OPE-{i:03d}" for i in range(1, 51)}, "IDs fuera de secuencia"
+          for x in q:
+              assert x.get("cat") == "Operatoria dental", f"Categoría incorrecta en {x.get('id')}"
+              assert x.get("q") and x.get("q_en"), f"Falta pregunta bilingüe en {x.get('id')}"
+              assert len(x.get("a", [])) == 3 and len(x.get("a_en", [])) == 3, f"Respuestas incompletas en {x.get('id')}"
+              assert [a[1] for a in x["a"]] == [40, 35, 25], f"Puntuación incorrecta en {x['id']}"
+              assert sum(a[1] for a in x["a"]) == 100, f"Total incorrecto en {x['id']}"
+              assert len(x.get("a_aliases_en", [])) == 3, f"Alias incompletos en {x['id']}"
+              assert x.get("source"), f"Falta referencia en {x['id']}"
+              assert x.get("translation_status") == "complete", f"Traducción pendiente en {x['id']}"
+              assert x.get("review_status") == "requires_revision", f"Estado académico inesperado en {x['id']}"
+          print("Categoría 20: 50 reactivos bilingües, IDs únicos, 3 respuestas, 100 puntos y referencias.")
+          PY
+
+      - name: Validar categoría 23 — ortodoncia preventiva
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          p = Path("app/src/main/assets/category_23_ortodoncia_preventiva.json")
+          q = json.loads(p.read_text(encoding="utf-8"))
+          assert len(q) == 50
+          ids = [x["id"] for x in q]
+          assert len(set(ids)) == 50 and set(ids) == {f"OPR-{i:03d}" for i in range(1, 51)}
+          for x in q:
+              assert x.get("cat") == "Ortodoncia preventiva" and x.get("q") and x.get("q_en")
+              assert len(x.get("a", [])) == 3 and len(x.get("a_en", [])) == 3
+              assert [a[1] for a in x["a"]] == [40, 35, 25] and sum(a[1] for a in x["a"]) == 100
+              assert len(x.get("a_aliases_en", [])) == 3 and x.get("source")
+              assert x.get("translation_status") == "requires_revision"
+              assert x.get("review_status") == "requires_revision"
+          print("Categoría 23: 50 reactivos, IDs únicos, puntuación y referencias; traducción y revisión pendientes.")
+          PY
+
+      - name: Validar categoría 27 — urgencias odontológicas
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          q = json.loads(Path("app/src/main/assets/category_27_urgencias_odontologicas.json").read_text(encoding="utf-8"))
+          assert len(q) == 50
+          ids = [x["id"] for x in q]
+          assert len(set(ids)) == 50 and set(ids) == {f"URG-{i:03d}" for i in range(1, 51)}
+          for x in q:
+              assert x.get("cat") == "Urgencias odontológicas" and x.get("q") and x.get("q_en")
+              assert len(x.get("a", [])) == 3 and len(x.get("a_en", [])) == 3
+              assert [a[1] for a in x["a"]] == [40, 35, 25]
+              assert x.get("source") and x.get("translation_status") == "requires_revision"
+              assert x.get("review_status") == "requires_revision"
+          print("Categoría 27: 50 reactivos; estructura, bilingüismo y puntuación verificados.")
+          PY
+
+      - name: Validar categoría 26 — prótesis dental
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          q = json.loads(Path("app/src/main/assets/category_26_protesis_dental.json").read_text(encoding="utf-8"))
+          assert len(q) == 50
+          ids = [x["id"] for x in q]
+          assert len(set(ids)) == 50 and set(ids) == {f"PRO-{i:03d}" for i in range(1, 51)}
+          for x in q:
+              assert x.get("cat") == "Prótesis dental" and x.get("q") and x.get("q_en")
+              assert len(x.get("a", [])) == 3 and len(x.get("a_en", [])) == 3
+              assert [a[1] for a in x["a"]] == [40, 35, 25]
+              assert x.get("source") and x.get("translation_status") == "requires_revision"
+              assert x.get("review_status") == "requires_revision"
+          print("Categoría 26: 50 reactivos; IDs, bilingüismo, puntuación y referencias verificadas.")
+          PY
+
+      - name: Validar categoría 25 — periodoncia
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          q = json.loads(Path("app/src/main/assets/category_25_periodoncia.json").read_text(encoding="utf-8"))
+          assert len(q) == 50
+          ids = [x["id"] for x in q]
+          assert len(set(ids)) == 50 and set(ids) == {f"PER-{i:03d}" for i in range(1, 51)}
+          for x in q:
+              assert x.get("cat") == "Periodoncia" and x.get("q") and x.get("q_en")
+              assert len(x.get("a", [])) == 3 and len(x.get("a_en", [])) == 3
+              assert [a[1] for a in x["a"]] == [40, 35, 25]
+              assert x.get("source") and x.get("translation_status") == "requires_revision"
+              assert x.get("review_status") == "requires_revision"
+          print("Categoría 25: 50 reactivos; IDs, bilingüismo, puntuación y referencias verificadas.")
+          PY
+
+      - name: Validar categoría 24 — patología oral
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          q = json.loads(Path("app/src/main/assets/category_24_patologia_oral.json").read_text(encoding="utf-8"))
+          assert len(q) == 50
+          ids = [x["id"] for x in q]
+          assert len(set(ids)) == 50 and set(ids) == {f"PO-{i:03d}" for i in range(1, 51)}
+          for x in q:
+              assert x.get("cat") == "Patología oral" and x.get("q") and x.get("q_en")
+              assert len(x.get("a", [])) == 3 and len(x.get("a_en", [])) == 3
+              assert [a[1] for a in x["a"]] == [40, 35, 25]
+              assert x.get("source") and x.get("translation_status") == "requires_revision"
+              assert x.get("review_status") == "requires_revision"
+          print("Categoría 24: 50 reactivos; estructura y puntuación verificadas.")
+          PY
+
+      - name: Validar categoría 21 — ortodoncia correctiva
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          p = Path("app/src/main/assets/category_21_ortodoncia_correctiva.json")
+          q = json.loads(p.read_text(encoding="utf-8"))
+          assert len(q) == 50, f"Se esperaban 50 preguntas; hay {len(q)}"
+          ids = [x["id"] for x in q]
+          assert len(set(ids)) == 50, "Hay identificadores duplicados"
+          assert set(ids) == {f"ORC-{i:03d}" for i in range(1, 51)}, "IDs fuera de secuencia"
+          for x in q:
+              assert x.get("cat") == "Ortodoncia correctiva", f"Categoría incorrecta en {x.get('id')}"
+              assert x.get("q") and x.get("q_en"), f"Falta pregunta bilingüe en {x.get('id')}"
+              assert len(x.get("a", [])) == 3, f"Respuestas incompletas en {x.get('id')}"
+              assert [a[1] for a in x["a"]] == [40, 35, 25], f"Puntuación incorrecta en {x['id']}"
+              assert sum(a[1] for a in x["a"]) == 100, f"Total incorrecto en {x['id']}"
+              assert len(x.get("a_aliases_en", [])) == 3, f"Alias incompletos en {x['id']}"
+              assert x.get("source"), f"Falta referencia en {x['id']}"
+              assert x.get("translation_status") == "requires_revision", f"Estado de traducción inesperado en {x['id']}"
+              assert x.get("review_status") == "requires_revision", f"Estado académico inesperado en {x['id']}"
+          print("Categoría 21: 50 reactivos, IDs únicos, respuestas puntuadas y referencias; traducción de respuestas/revisión pendientes.")
+          PY
+
       - name: Auditar traducción inglesa 1-45
         run: |
           node scripts/audit_english_translation.js
 
       - name: Validar JavaScript del juego
         run: |
-          node --check app/src/main/assets/app.js
-          node --check app/src/main/assets/characters.js
-          node --check app/src/main/assets/narrator.js
+          for file in app/src/main/assets/*.js; do
+            node --check "$file"
+          done
+
+      - name: Regresión de controles de portada Android
+        run: |
+          python3 scripts/validate_home_controls.py
+          node scripts/test_home_controls.js
+
+      - name: Instalar Chromium para pruebas funcionales
+        run: |
+          npm install --no-save --package-lock=false playwright
+          npx playwright install --with-deps chromium
+
+      - name: Pruebas end-to-end de interacción y táctiles
+        run: |
+          node scripts/test_browser_flows.js
 
       - name: Set up JDK 17
         uses: actions/setup-java@v5
@@ -108,3 +529,9 @@ jobs:
           if-no-files-found: error
 
 # Release build trigger: compile current main after completed app changes.
+
+# Build includes animal mascot themes, sound assets, and syntax correction.
+
+# Home navigation and accessibility settings regression coverage is included in this build.
+
+# Validate the final font scaling and fixed 27-category study list.

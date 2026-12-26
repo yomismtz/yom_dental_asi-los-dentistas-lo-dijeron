@@ -1,0 +1,7375 @@
+[
+  {
+    "id": "ORG13-1",
+    "cat": "Cirugía bucal",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué debe realizarse antes de una cirugía bucal»?",
+    "a": [
+      [
+        "historia clínica actualizada",
+        40,
+        []
+      ],
+      [
+        "exploración clínica",
+        25,
+        []
+      ],
+      [
+        "estudios complementarios indicados",
+        15,
+        []
+      ],
+      [
+        "evaluación del riesgo",
+        12,
+        []
+      ],
+      [
+        "plan quirúrgico individualizado",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-2",
+    "cat": "Cirugía bucal",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué datos ayudan a estimar el riesgo quirúrgico»?",
+    "a": [
+      [
+        "enfermedades sistémicas",
+        40,
+        []
+      ],
+      [
+        "medicación actual",
+        25,
+        []
+      ],
+      [
+        "antecedentes relevantes",
+        15,
+        []
+      ],
+      [
+        "evaluación del riesgo",
+        12,
+        []
+      ],
+      [
+        "plan quirúrgico individualizado",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-3",
+    "cat": "Cirugía bucal",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué debe confirmarse antes de iniciar el procedimiento»?",
+    "a": [
+      [
+        "identidad del paciente",
+        40,
+        []
+      ],
+      [
+        "procedimiento y sitio",
+        25,
+        []
+      ],
+      [
+        "consentimiento",
+        15,
+        []
+      ],
+      [
+        "evaluación del riesgo",
+        12,
+        []
+      ],
+      [
+        "plan quirúrgico individualizado",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-4",
+    "cat": "Cirugía bucal",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué puede modificar el plan quirúrgico»?",
+    "a": [
+      [
+        "hallazgos anatómicos",
+        40,
+        []
+      ],
+      [
+        "condiciones sistémicas",
+        25,
+        []
+      ],
+      [
+        "diagnóstico definitivo",
+        15,
+        []
+      ],
+      [
+        "evaluación del riesgo",
+        12,
+        []
+      ],
+      [
+        "plan quirúrgico individualizado",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-5",
+    "cat": "Cirugía bucal",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué antecedentes son especialmente relevantes en cirugía bucal»?",
+    "a": [
+      [
+        "enfermedades sistémicas",
+        40,
+        []
+      ],
+      [
+        "medicamentos",
+        25,
+        []
+      ],
+      [
+        "antecedentes hemorrágicos",
+        15,
+        []
+      ],
+      [
+        "alergias",
+        12,
+        []
+      ],
+      [
+        "hábitos relevantes",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-6",
+    "cat": "Cirugía bucal",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué información debe registrarse de los medicamentos»?",
+    "a": [
+      [
+        "nombre",
+        40,
+        []
+      ],
+      [
+        "dosis",
+        25,
+        []
+      ],
+      [
+        "frecuencia",
+        15,
+        []
+      ],
+      [
+        "alergias",
+        12,
+        []
+      ],
+      [
+        "hábitos relevantes",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-7",
+    "cat": "Cirugía bucal",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué antecedentes aumentan el riesgo de sangrado»?",
+    "a": [
+      [
+        "trastornos de coagulación",
+        40,
+        []
+      ],
+      [
+        "anticoagulantes",
+        25,
+        []
+      ],
+      [
+        "antiagregantes",
+        15,
+        []
+      ],
+      [
+        "alergias",
+        12,
+        []
+      ],
+      [
+        "hábitos relevantes",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-8",
+    "cat": "Cirugía bucal",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué debe investigarse sobre anestesias previas»?",
+    "a": [
+      [
+        "reacciones adversas",
+        40,
+        []
+      ],
+      [
+        "complicaciones",
+        25,
+        []
+      ],
+      [
+        "anestésico implicado",
+        15,
+        []
+      ],
+      [
+        "alergias",
+        12,
+        []
+      ],
+      [
+        "hábitos relevantes",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-9",
+    "cat": "Cirugía bucal",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué debe incluir el consentimiento para una cirugía»?",
+    "a": [
+      [
+        "procedimiento propuesto",
+        40,
+        []
+      ],
+      [
+        "riesgos y beneficios",
+        25,
+        []
+      ],
+      [
+        "alternativas",
+        15,
+        []
+      ],
+      [
+        "procedimiento autorizado",
+        12,
+        []
+      ],
+      [
+        "posibles complicaciones",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-10",
+    "cat": "Cirugía bucal",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué debe explicarse si existen varias opciones terapéuticas»?",
+    "a": [
+      [
+        "opciones disponibles",
+        40,
+        []
+      ],
+      [
+        "beneficios esperados",
+        25,
+        []
+      ],
+      [
+        "riesgos relevantes",
+        15,
+        []
+      ],
+      [
+        "procedimiento autorizado",
+        12,
+        []
+      ],
+      [
+        "posibles complicaciones",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-11",
+    "cat": "Cirugía bucal",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué debe comprobarse antes de comenzar»?",
+    "a": [
+      [
+        "identidad",
+        40,
+        []
+      ],
+      [
+        "procedimiento",
+        25,
+        []
+      ],
+      [
+        "consentimiento",
+        15,
+        []
+      ],
+      [
+        "procedimiento autorizado",
+        12,
+        []
+      ],
+      [
+        "posibles complicaciones",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-12",
+    "cat": "Cirugía bucal",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué debe documentarse sobre el consentimiento»?",
+    "a": [
+      [
+        "información proporcionada",
+        40,
+        []
+      ],
+      [
+        "aceptación",
+        25,
+        []
+      ],
+      [
+        "procedimiento autorizado",
+        15,
+        []
+      ],
+      [
+        "procedimiento autorizado",
+        12,
+        []
+      ],
+      [
+        "posibles complicaciones",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-13",
+    "cat": "Cirugía bucal",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué medidas reducen la contaminación durante una cirugía»?",
+    "a": [
+      [
+        "higiene de manos",
+        40,
+        []
+      ],
+      [
+        "equipo de protección",
+        25,
+        []
+      ],
+      [
+        "instrumental esterilizado",
+        15,
+        []
+      ],
+      [
+        "desinfección de superficies",
+        12,
+        []
+      ],
+      [
+        "manejo de residuos",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-14",
+    "cat": "Cirugía bucal",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué debe hacerse con instrumental reutilizable»?",
+    "a": [
+      [
+        "limpieza",
+        40,
+        []
+      ],
+      [
+        "empaque",
+        25,
+        []
+      ],
+      [
+        "esterilización",
+        15,
+        []
+      ],
+      [
+        "desinfección de superficies",
+        12,
+        []
+      ],
+      [
+        "manejo de residuos",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-15",
+    "cat": "Cirugía bucal",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué principio es esencial durante la técnica aséptica»?",
+    "a": [
+      [
+        "evitar contaminación cruzada",
+        40,
+        []
+      ],
+      [
+        "mantener el campo limpio",
+        25,
+        []
+      ],
+      [
+        "manipular correctamente el instrumental",
+        15,
+        []
+      ],
+      [
+        "desinfección de superficies",
+        12,
+        []
+      ],
+      [
+        "manejo de residuos",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-16",
+    "cat": "Cirugía bucal",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué forma parte del control de infecciones»?",
+    "a": [
+      [
+        "higiene de manos",
+        40,
+        []
+      ],
+      [
+        "barreras de protección",
+        25,
+        []
+      ],
+      [
+        "esterilización",
+        15,
+        []
+      ],
+      [
+        "desinfección de superficies",
+        12,
+        []
+      ],
+      [
+        "manejo de residuos",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-17",
+    "cat": "Cirugía bucal",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué factores influyen en la selección del anestésico local»?",
+    "a": [
+      [
+        "procedimiento",
+        40,
+        []
+      ],
+      [
+        "duración",
+        25,
+        []
+      ],
+      [
+        "condiciones del paciente",
+        15,
+        []
+      ],
+      [
+        "vasoconstrictor cuando esté indicado",
+        12,
+        []
+      ],
+      [
+        "peso del paciente",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-18",
+    "cat": "Cirugía bucal",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué debe verificarse antes de administrarlo»?",
+    "a": [
+      [
+        "alergias",
+        40,
+        []
+      ],
+      [
+        "antecedentes médicos",
+        25,
+        []
+      ],
+      [
+        "dosis calculada",
+        15,
+        []
+      ],
+      [
+        "vasoconstrictor cuando esté indicado",
+        12,
+        []
+      ],
+      [
+        "peso del paciente",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-19",
+    "cat": "Cirugía bucal",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué manifestaciones pueden indicar toxicidad sistémica»?",
+    "a": [
+      [
+        "síntomas neurológicos",
+        40,
+        []
+      ],
+      [
+        "alteraciones cardiovasculares",
+        25,
+        []
+      ],
+      [
+        "progresión clínica",
+        15,
+        []
+      ],
+      [
+        "vasoconstrictor cuando esté indicado",
+        12,
+        []
+      ],
+      [
+        "peso del paciente",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-20",
+    "cat": "Cirugía bucal",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué favorece una administración segura»?",
+    "a": [
+      [
+        "dosis apropiada",
+        40,
+        []
+      ],
+      [
+        "aspiración cuando está indicada",
+        25,
+        []
+      ],
+      [
+        "inyección lenta",
+        15,
+        []
+      ],
+      [
+        "vasoconstrictor cuando esté indicado",
+        12,
+        []
+      ],
+      [
+        "peso del paciente",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-21",
+    "cat": "Cirugía bucal",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué principios son importantes durante una exodoncia simple»?",
+    "a": [
+      [
+        "luxación controlada",
+        40,
+        []
+      ],
+      [
+        "fuerza adecuada",
+        25,
+        []
+      ],
+      [
+        "protección de tejidos",
+        15,
+        []
+      ],
+      [
+        "movilidad dental",
+        12,
+        []
+      ],
+      [
+        "estado de tejidos blandos",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-22",
+    "cat": "Cirugía bucal",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué instrumentos pueden utilizarse»?",
+    "a": [
+      [
+        "elevadores",
+        40,
+        []
+      ],
+      [
+        "fórceps",
+        25,
+        []
+      ],
+      [
+        "curetas cuando están indicadas",
+        15,
+        []
+      ],
+      [
+        "movilidad dental",
+        12,
+        []
+      ],
+      [
+        "estado de tejidos blandos",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-23",
+    "cat": "Cirugía bucal",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué debe valorarse antes de extraer un diente»?",
+    "a": [
+      [
+        "morfología radicular",
+        40,
+        []
+      ],
+      [
+        "soporte óseo",
+        25,
+        []
+      ],
+      [
+        "relaciones anatómicas",
+        15,
+        []
+      ],
+      [
+        "movilidad dental",
+        12,
+        []
+      ],
+      [
+        "estado de tejidos blandos",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-24",
+    "cat": "Cirugía bucal",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «cuál es el objetivo de la luxación»?",
+    "a": [
+      [
+        "expandir progresivamente el alveolo",
+        40,
+        []
+      ],
+      [
+        "seccionar fibras periodontales",
+        25,
+        []
+      ],
+      [
+        "movilizar el diente",
+        15,
+        []
+      ],
+      [
+        "movilidad dental",
+        12,
+        []
+      ],
+      [
+        "estado de tejidos blandos",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-25",
+    "cat": "Cirugía bucal",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «cuándo puede requerirse una exodoncia quirúrgica»?",
+    "a": [
+      [
+        "acceso insuficiente",
+        40,
+        []
+      ],
+      [
+        "raíces complejas",
+        25,
+        []
+      ],
+      [
+        "diente parcialmente incluido",
+        15,
+        []
+      ],
+      [
+        "separación radicular",
+        12,
+        []
+      ],
+      [
+        "irrigación del campo",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-26",
+    "cat": "Cirugía bucal",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué puede formar parte de una exodoncia quirúrgica»?",
+    "a": [
+      [
+        "colgajo",
+        40,
+        []
+      ],
+      [
+        "osteotomía indicada",
+        25,
+        []
+      ],
+      [
+        "odontosección indicada",
+        15,
+        []
+      ],
+      [
+        "separación radicular",
+        12,
+        []
+      ],
+      [
+        "irrigación del campo",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-27",
+    "cat": "Cirugía bucal",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué debe considerarse para realizar una odontosección»?",
+    "a": [
+      [
+        "morfología radicular",
+        40,
+        []
+      ],
+      [
+        "acceso",
+        25,
+        []
+      ],
+      [
+        "estructuras vecinas",
+        15,
+        []
+      ],
+      [
+        "separación radicular",
+        12,
+        []
+      ],
+      [
+        "irrigación del campo",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-28",
+    "cat": "Cirugía bucal",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué objetivo tiene una osteotomía limitada»?",
+    "a": [
+      [
+        "facilitar acceso",
+        40,
+        []
+      ],
+      [
+        "reducir fuerzas",
+        25,
+        []
+      ],
+      [
+        "preservar hueso",
+        15,
+        []
+      ],
+      [
+        "separación radicular",
+        12,
+        []
+      ],
+      [
+        "irrigación del campo",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-29",
+    "cat": "Cirugía bucal",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué debe valorarse en un tercer molar»?",
+    "a": [
+      [
+        "posición",
+        40,
+        []
+      ],
+      [
+        "relaciones anatómicas",
+        25,
+        []
+      ],
+      [
+        "patología asociada",
+        15,
+        []
+      ],
+      [
+        "estado periodontal",
+        12,
+        []
+      ],
+      [
+        "síntomas",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-30",
+    "cat": "Cirugía bucal",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué hallazgos pueden justificar valoración quirúrgica»?",
+    "a": [
+      [
+        "pericoronitis recurrente",
+        40,
+        []
+      ],
+      [
+        "caries no restaurable",
+        25,
+        []
+      ],
+      [
+        "patología asociada",
+        15,
+        []
+      ],
+      [
+        "estado periodontal",
+        12,
+        []
+      ],
+      [
+        "síntomas",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-31",
+    "cat": "Cirugía bucal",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué estructura es crítica al valorar un tercer molar inferior»?",
+    "a": [
+      [
+        "conducto mandibular",
+        40,
+        []
+      ],
+      [
+        "segundo molar",
+        25,
+        []
+      ],
+      [
+        "cortical lingual",
+        15,
+        []
+      ],
+      [
+        "estado periodontal",
+        12,
+        []
+      ],
+      [
+        "síntomas",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-32",
+    "cat": "Cirugía bucal",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué estudios pueden emplearse según la complejidad»?",
+    "a": [
+      [
+        "panorámica",
+        40,
+        []
+      ],
+      [
+        "radiografía intraoral cuando procede",
+        25,
+        []
+      ],
+      [
+        "CBCT indicada clínicamente",
+        15,
+        []
+      ],
+      [
+        "estado periodontal",
+        12,
+        []
+      ],
+      [
+        "síntomas",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-33",
+    "cat": "Cirugía bucal",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué factores se valoran en un diente incluido»?",
+    "a": [
+      [
+        "posición",
+        40,
+        []
+      ],
+      [
+        "profundidad",
+        25,
+        []
+      ],
+      [
+        "relación anatómica",
+        15,
+        []
+      ],
+      [
+        "angulación",
+        12,
+        []
+      ],
+      [
+        "espacio disponible",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-34",
+    "cat": "Cirugía bucal",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué complicaciones pueden asociarse con dientes retenidos»?",
+    "a": [
+      [
+        "reabsorción radicular",
+        40,
+        []
+      ],
+      [
+        "quistes",
+        25,
+        []
+      ],
+      [
+        "infección",
+        15,
+        []
+      ],
+      [
+        "angulación",
+        12,
+        []
+      ],
+      [
+        "espacio disponible",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-35",
+    "cat": "Cirugía bucal",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué objetivos puede tener el tratamiento»?",
+    "a": [
+      [
+        "eliminar patología",
+        40,
+        []
+      ],
+      [
+        "facilitar erupción cuando es viable",
+        25,
+        []
+      ],
+      [
+        "preservar estructuras",
+        15,
+        []
+      ],
+      [
+        "angulación",
+        12,
+        []
+      ],
+      [
+        "espacio disponible",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-36",
+    "cat": "Cirugía bucal",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué información radiográfica es útil»?",
+    "a": [
+      [
+        "localización",
+        40,
+        []
+      ],
+      [
+        "relación con raíces",
+        25,
+        []
+      ],
+      [
+        "relación con estructuras vecinas",
+        15,
+        []
+      ],
+      [
+        "angulación",
+        12,
+        []
+      ],
+      [
+        "espacio disponible",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-37",
+    "cat": "Cirugía bucal",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué características debe tener un colgajo adecuado»?",
+    "a": [
+      [
+        "base vascularizada",
+        40,
+        []
+      ],
+      [
+        "acceso suficiente",
+        25,
+        []
+      ],
+      [
+        "cierre sin tensión",
+        15,
+        []
+      ],
+      [
+        "edad dental",
+        12,
+        []
+      ],
+      [
+        "desarrollo radicular",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-38",
+    "cat": "Cirugía bucal",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué debe evitarse al diseñarlo»?",
+    "a": [
+      [
+        "base demasiado estrecha",
+        40,
+        []
+      ],
+      [
+        "tensión excesiva",
+        25,
+        []
+      ],
+      [
+        "lesión innecesaria",
+        15,
+        []
+      ],
+      [
+        "edad dental",
+        12,
+        []
+      ],
+      [
+        "desarrollo radicular",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-39",
+    "cat": "Cirugía bucal",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué favorece su cicatrización»?",
+    "a": [
+      [
+        "aporte sanguíneo",
+        40,
+        []
+      ],
+      [
+        "manejo cuidadoso",
+        25,
+        []
+      ],
+      [
+        "cierre estable",
+        15,
+        []
+      ],
+      [
+        "edad dental",
+        12,
+        []
+      ],
+      [
+        "desarrollo radicular",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-40",
+    "cat": "Cirugía bucal",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué influye en su diseño»?",
+    "a": [
+      [
+        "acceso",
+        40,
+        []
+      ],
+      [
+        "anatomía",
+        25,
+        []
+      ],
+      [
+        "procedimiento",
+        15,
+        []
+      ],
+      [
+        "edad dental",
+        12,
+        []
+      ],
+      [
+        "desarrollo radicular",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-41",
+    "cat": "Cirugía bucal",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué objetivos tienen las suturas»?",
+    "a": [
+      [
+        "aproximar tejidos",
+        40,
+        []
+      ],
+      [
+        "estabilizar la herida",
+        25,
+        []
+      ],
+      [
+        "favorecer cicatrización",
+        15,
+        []
+      ],
+      [
+        "material absorbible",
+        12,
+        []
+      ],
+      [
+        "material no absorbible",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-42",
+    "cat": "Cirugía bucal",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué características debe tener una sutura»?",
+    "a": [
+      [
+        "resistencia suficiente",
+        40,
+        []
+      ],
+      [
+        "manejo adecuado",
+        25,
+        []
+      ],
+      [
+        "baja reacción tisular",
+        15,
+        []
+      ],
+      [
+        "material absorbible",
+        12,
+        []
+      ],
+      [
+        "material no absorbible",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-43",
+    "cat": "Cirugía bucal",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué debe considerarse al elegir el material»?",
+    "a": [
+      [
+        "procedimiento",
+        40,
+        []
+      ],
+      [
+        "tejido",
+        25,
+        []
+      ],
+      [
+        "necesidad de retiro",
+        15,
+        []
+      ],
+      [
+        "material absorbible",
+        12,
+        []
+      ],
+      [
+        "material no absorbible",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-44",
+    "cat": "Cirugía bucal",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué puede producir una sutura demasiado tensa»?",
+    "a": [
+      [
+        "isquemia",
+        40,
+        []
+      ],
+      [
+        "dehiscencia",
+        25,
+        []
+      ],
+      [
+        "alteración de cicatrización",
+        15,
+        []
+      ],
+      [
+        "material absorbible",
+        12,
+        []
+      ],
+      [
+        "material no absorbible",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-45",
+    "cat": "Cirugía bucal",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué medidas ayudan a controlar un sangrado local»?",
+    "a": [
+      [
+        "presión directa",
+        40,
+        []
+      ],
+      [
+        "agentes hemostáticos indicados",
+        25,
+        []
+      ],
+      [
+        "sutura",
+        15,
+        []
+      ],
+      [
+        "coágulo estable",
+        12,
+        []
+      ],
+      [
+        "revisión de factores sistémicos",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-46",
+    "cat": "Cirugía bucal",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué debe evaluarse ante sangrado persistente»?",
+    "a": [
+      [
+        "sitio de sangrado",
+        40,
+        []
+      ],
+      [
+        "estado sistémico",
+        25,
+        []
+      ],
+      [
+        "medicación",
+        15,
+        []
+      ],
+      [
+        "coágulo estable",
+        12,
+        []
+      ],
+      [
+        "revisión de factores sistémicos",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-47",
+    "cat": "Cirugía bucal",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué medida es fundamental inicialmente en un alveolo»?",
+    "a": [
+      [
+        "presión con gasa",
+        40,
+        []
+      ],
+      [
+        "estabilización del coágulo",
+        25,
+        []
+      ],
+      [
+        "reevaluación",
+        15,
+        []
+      ],
+      [
+        "coágulo estable",
+        12,
+        []
+      ],
+      [
+        "revisión de factores sistémicos",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-48",
+    "cat": "Cirugía bucal",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué factores pueden favorecer hemorragia postoperatoria»?",
+    "a": [
+      [
+        "trastornos de coagulación",
+        40,
+        []
+      ],
+      [
+        "medicación antitrombótica",
+        25,
+        []
+      ],
+      [
+        "traumatismo local",
+        15,
+        []
+      ],
+      [
+        "coágulo estable",
+        12,
+        []
+      ],
+      [
+        "revisión de factores sistémicos",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-49",
+    "cat": "Cirugía bucal",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué etapas participan en la cicatrización»?",
+    "a": [
+      [
+        "hemostasia",
+        40,
+        []
+      ],
+      [
+        "inflamación",
+        25,
+        []
+      ],
+      [
+        "proliferación y remodelación",
+        15,
+        []
+      ],
+      [
+        "formación de coágulo",
+        12,
+        []
+      ],
+      [
+        "formación de tejido de granulación",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-50",
+    "cat": "Cirugía bucal",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué células predominan tempranamente en la inflamación»?",
+    "a": [
+      [
+        "neutrófilos",
+        40,
+        []
+      ],
+      [
+        "macrófagos",
+        25,
+        []
+      ],
+      [
+        "células inflamatorias",
+        15,
+        []
+      ],
+      [
+        "formación de coágulo",
+        12,
+        []
+      ],
+      [
+        "formación de tejido de granulación",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-51",
+    "cat": "Cirugía bucal",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué caracteriza la fase proliferativa»?",
+    "a": [
+      [
+        "tejido de granulación",
+        40,
+        []
+      ],
+      [
+        "angiogénesis",
+        25,
+        []
+      ],
+      [
+        "deposición de matriz",
+        15,
+        []
+      ],
+      [
+        "formación de coágulo",
+        12,
+        []
+      ],
+      [
+        "formación de tejido de granulación",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-52",
+    "cat": "Cirugía bucal",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué ocurre durante la remodelación»?",
+    "a": [
+      [
+        "reorganización del colágeno",
+        40,
+        []
+      ],
+      [
+        "maduración tisular",
+        25,
+        []
+      ],
+      [
+        "aumento de resistencia",
+        15,
+        []
+      ],
+      [
+        "formación de coágulo",
+        12,
+        []
+      ],
+      [
+        "formación de tejido de granulación",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-53",
+    "cat": "Cirugía bucal",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué cuadro es típico de alveolitis seca»?",
+    "a": [
+      [
+        "dolor postextracción intenso",
+        40,
+        []
+      ],
+      [
+        "pérdida del coágulo",
+        25,
+        []
+      ],
+      [
+        "inicio diferido",
+        15,
+        []
+      ],
+      [
+        "dolor",
+        12,
+        []
+      ],
+      [
+        "mal olor o sabor",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-54",
+    "cat": "Cirugía bucal",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué factores se asocian con mayor riesgo»?",
+    "a": [
+      [
+        "tabaquismo",
+        40,
+        []
+      ],
+      [
+        "extracción difícil",
+        25,
+        []
+      ],
+      [
+        "antecedente de alveolitis",
+        15,
+        []
+      ],
+      [
+        "dolor",
+        12,
+        []
+      ],
+      [
+        "mal olor o sabor",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-55",
+    "cat": "Cirugía bucal",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué medidas forman parte del manejo»?",
+    "a": [
+      [
+        "irrigación cuidadosa indicada",
+        40,
+        []
+      ],
+      [
+        "analgesia",
+        25,
+        []
+      ],
+      [
+        "curación local",
+        15,
+        []
+      ],
+      [
+        "dolor",
+        12,
+        []
+      ],
+      [
+        "mal olor o sabor",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-56",
+    "cat": "Cirugía bucal",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué hallazgo caracteriza mejor la alveolitis»?",
+    "a": [
+      [
+        "dolor intenso",
+        40,
+        []
+      ],
+      [
+        "alveolo sin coágulo adecuado",
+        25,
+        []
+      ],
+      [
+        "ausencia de una colección purulenta como hallazgo principal",
+        15,
+        []
+      ],
+      [
+        "dolor",
+        12,
+        []
+      ],
+      [
+        "mal olor o sabor",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-57",
+    "cat": "Cirugía bucal",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué signos sugieren propagación de una infección»?",
+    "a": [
+      [
+        "aumento de volumen progresivo",
+        40,
+        []
+      ],
+      [
+        "fiebre o compromiso sistémico",
+        25,
+        []
+      ],
+      [
+        "disfagia o dificultad respiratoria",
+        15,
+        []
+      ],
+      [
+        "cultivo cuando esté indicado",
+        12,
+        []
+      ],
+      [
+        "drenaje",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-58",
+    "cat": "Cirugía bucal",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «cuál es un principio central ante una colección purulenta»?",
+    "a": [
+      [
+        "control del foco",
+        40,
+        []
+      ],
+      [
+        "drenaje indicado",
+        25,
+        []
+      ],
+      [
+        "tratamiento del diente causal",
+        15,
+        []
+      ],
+      [
+        "cultivo cuando esté indicado",
+        12,
+        []
+      ],
+      [
+        "drenaje",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-59",
+    "cat": "Cirugía bucal",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «cuándo puede requerirse atención urgente»?",
+    "a": [
+      [
+        "compromiso de vía aérea",
+        40,
+        []
+      ],
+      [
+        "diseminación rápida",
+        25,
+        []
+      ],
+      [
+        "signos sistémicos importantes",
+        15,
+        []
+      ],
+      [
+        "cultivo cuando esté indicado",
+        12,
+        []
+      ],
+      [
+        "drenaje",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-60",
+    "cat": "Cirugía bucal",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué papel tienen los antibióticos»?",
+    "a": [
+      [
+        "son complemento cuando están indicados",
+        40,
+        []
+      ],
+      [
+        "no sustituyen el control del foco",
+        25,
+        []
+      ],
+      [
+        "deben seleccionarse según el cuadro",
+        15,
+        []
+      ],
+      [
+        "cultivo cuando esté indicado",
+        12,
+        []
+      ],
+      [
+        "drenaje",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-61",
+    "cat": "Cirugía bucal",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué estructura puede lesionarse al extraer molares superiores»?",
+    "a": [
+      [
+        "seno maxilar",
+        40,
+        []
+      ],
+      [
+        "membrana sinusal",
+        25,
+        []
+      ],
+      [
+        "tejidos alveolares",
+        15,
+        []
+      ],
+      [
+        "protección sinusal",
+        12,
+        []
+      ],
+      [
+        "instrucciones postoperatorias",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-62",
+    "cat": "Cirugía bucal",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué puede sugerir una comunicación oroantral»?",
+    "a": [
+      [
+        "paso de aire o líquidos",
+        40,
+        []
+      ],
+      [
+        "comunicación visible",
+        25,
+        []
+      ],
+      [
+        "síntomas sinusales",
+        15,
+        []
+      ],
+      [
+        "protección sinusal",
+        12,
+        []
+      ],
+      [
+        "instrucciones postoperatorias",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-63",
+    "cat": "Cirugía bucal",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué factores aumentan su riesgo»?",
+    "a": [
+      [
+        "raíces próximas al seno",
+        40,
+        []
+      ],
+      [
+        "anatomía sinusal",
+        25,
+        []
+      ],
+      [
+        "extracción traumática",
+        15,
+        []
+      ],
+      [
+        "protección sinusal",
+        12,
+        []
+      ],
+      [
+        "instrucciones postoperatorias",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-64",
+    "cat": "Cirugía bucal",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué debe hacerse si se sospecha»?",
+    "a": [
+      [
+        "valorar tamaño y localización",
+        40,
+        []
+      ],
+      [
+        "proteger tejidos",
+        25,
+        []
+      ],
+      [
+        "planificar cierre o referencia",
+        15,
+        []
+      ],
+      [
+        "protección sinusal",
+        12,
+        []
+      ],
+      [
+        "instrucciones postoperatorias",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-65",
+    "cat": "Cirugía bucal",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué estructura se relaciona con raíces de terceros molares inferiores»?",
+    "a": [
+      [
+        "nervio alveolar inferior",
+        40,
+        []
+      ],
+      [
+        "conducto mandibular",
+        25,
+        []
+      ],
+      [
+        "cortical mandibular",
+        15,
+        []
+      ],
+      [
+        "distancia al conducto",
+        12,
+        []
+      ],
+      [
+        "signos neurosensoriales",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-66",
+    "cat": "Cirugía bucal",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué alteraciones pueden indicar lesión nerviosa»?",
+    "a": [
+      [
+        "parestesia",
+        40,
+        []
+      ],
+      [
+        "hipoestesia",
+        25,
+        []
+      ],
+      [
+        "disestesia",
+        15,
+        []
+      ],
+      [
+        "distancia al conducto",
+        12,
+        []
+      ],
+      [
+        "signos neurosensoriales",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-67",
+    "cat": "Cirugía bucal",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué estudio aporta información tridimensional cuando está indicado»?",
+    "a": [
+      [
+        "CBCT",
+        40,
+        []
+      ],
+      [
+        "panorámica inicial",
+        25,
+        []
+      ],
+      [
+        "otras proyecciones según el caso",
+        15,
+        []
+      ],
+      [
+        "distancia al conducto",
+        12,
+        []
+      ],
+      [
+        "signos neurosensoriales",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-68",
+    "cat": "Cirugía bucal",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué ayuda a reducir el riesgo de lesión»?",
+    "a": [
+      [
+        "evaluación radiográfica",
+        40,
+        []
+      ],
+      [
+        "planificación",
+        25,
+        []
+      ],
+      [
+        "técnica atraumática",
+        15,
+        []
+      ],
+      [
+        "distancia al conducto",
+        12,
+        []
+      ],
+      [
+        "signos neurosensoriales",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-69",
+    "cat": "Cirugía bucal",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué territorios tienen sensibilidad general del nervio lingual»?",
+    "a": [
+      [
+        "mucosa lingual anterior",
+        40,
+        []
+      ],
+      [
+        "encía lingual mandibular",
+        25,
+        []
+      ],
+      [
+        "dos tercios anteriores de la lengua",
+        15,
+        []
+      ],
+      [
+        "gusto de los dos tercios anteriores",
+        12,
+        []
+      ],
+      [
+        "sensibilidad de mucosa",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-70",
+    "cat": "Cirugía bucal",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué alteraciones pueden aparecer tras una lesión»?",
+    "a": [
+      [
+        "parestesia",
+        40,
+        []
+      ],
+      [
+        "hipoestesia",
+        25,
+        []
+      ],
+      [
+        "disestesia",
+        15,
+        []
+      ],
+      [
+        "gusto de los dos tercios anteriores",
+        12,
+        []
+      ],
+      [
+        "sensibilidad de mucosa",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-71",
+    "cat": "Cirugía bucal",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué procedimientos presentan riesgo para el nervio lingual»?",
+    "a": [
+      [
+        "cirugía de terceros molares inferiores",
+        40,
+        []
+      ],
+      [
+        "incisiones linguales profundas",
+        25,
+        []
+      ],
+      [
+        "procedimientos próximos a su trayecto",
+        15,
+        []
+      ],
+      [
+        "gusto de los dos tercios anteriores",
+        12,
+        []
+      ],
+      [
+        "sensibilidad de mucosa",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-72",
+    "cat": "Cirugía bucal",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué debe documentarse ante una alteración sensitiva»?",
+    "a": [
+      [
+        "distribución",
+        40,
+        []
+      ],
+      [
+        "inicio y evolución",
+        25,
+        []
+      ],
+      [
+        "exploración neurosensorial",
+        15,
+        []
+      ],
+      [
+        "gusto de los dos tercios anteriores",
+        12,
+        []
+      ],
+      [
+        "sensibilidad de mucosa",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-73",
+    "cat": "Cirugía bucal",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «cuándo puede estar indicada una biopsia oral»?",
+    "a": [
+      [
+        "lesión persistente sin diagnóstico",
+        40,
+        []
+      ],
+      [
+        "lesión sospechosa",
+        25,
+        []
+      ],
+      [
+        "lesión que requiere histopatología",
+        15,
+        []
+      ],
+      [
+        "fijación de la muestra",
+        12,
+        []
+      ],
+      [
+        "orientación cuando sea necesaria",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-74",
+    "cat": "Cirugía bucal",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué debe acompañar una muestra»?",
+    "a": [
+      [
+        "identificación del paciente",
+        40,
+        []
+      ],
+      [
+        "sitio de la lesión",
+        25,
+        []
+      ],
+      [
+        "datos clínicos",
+        15,
+        []
+      ],
+      [
+        "fijación de la muestra",
+        12,
+        []
+      ],
+      [
+        "orientación cuando sea necesaria",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-75",
+    "cat": "Cirugía bucal",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué debe evitarse al tomar una biopsia»?",
+    "a": [
+      [
+        "traumatizar la muestra",
+        40,
+        []
+      ],
+      [
+        "medio de conservación incorrecto",
+        25,
+        []
+      ],
+      [
+        "omitir datos clínicos",
+        15,
+        []
+      ],
+      [
+        "fijación de la muestra",
+        12,
+        []
+      ],
+      [
+        "orientación cuando sea necesaria",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-76",
+    "cat": "Cirugía bucal",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué tipos generales de biopsia se utilizan»?",
+    "a": [
+      [
+        "incisional",
+        40,
+        []
+      ],
+      [
+        "excisional",
+        25,
+        []
+      ],
+      [
+        "técnicas específicas según la lesión",
+        15,
+        []
+      ],
+      [
+        "fijación de la muestra",
+        12,
+        []
+      ],
+      [
+        "orientación cuando sea necesaria",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-77",
+    "cat": "Cirugía bucal",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué características deben evaluarse en una lesión oral»?",
+    "a": [
+      [
+        "localización",
+        40,
+        []
+      ],
+      [
+        "tamaño",
+        25,
+        []
+      ],
+      [
+        "color y superficie",
+        15,
+        []
+      ],
+      [
+        "consistencia",
+        12,
+        []
+      ],
+      [
+        "bordes",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-78",
+    "cat": "Cirugía bucal",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué hallazgos aumentan la sospecha de malignidad»?",
+    "a": [
+      [
+        "induración",
+        40,
+        []
+      ],
+      [
+        "ulceración persistente",
+        25,
+        []
+      ],
+      [
+        "crecimiento progresivo",
+        15,
+        []
+      ],
+      [
+        "consistencia",
+        12,
+        []
+      ],
+      [
+        "bordes",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-79",
+    "cat": "Cirugía bucal",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué conducta es apropiada ante una lesión persistente sin causa clara»?",
+    "a": [
+      [
+        "reevaluación",
+        40,
+        []
+      ],
+      [
+        "eliminar irritantes cuando procede",
+        25,
+        []
+      ],
+      [
+        "biopsia o referencia indicada",
+        15,
+        []
+      ],
+      [
+        "consistencia",
+        12,
+        []
+      ],
+      [
+        "bordes",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-80",
+    "cat": "Cirugía bucal",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué debe registrarse para vigilar una lesión»?",
+    "a": [
+      [
+        "dimensiones",
+        40,
+        []
+      ],
+      [
+        "localización",
+        25,
+        []
+      ],
+      [
+        "evolución",
+        15,
+        []
+      ],
+      [
+        "consistencia",
+        12,
+        []
+      ],
+      [
+        "bordes",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-81",
+    "cat": "Cirugía bucal",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué estudios ayudan a valorar un quiste odontogénico»?",
+    "a": [
+      [
+        "exploración",
+        40,
+        []
+      ],
+      [
+        "imagen",
+        25,
+        []
+      ],
+      [
+        "histopatología indicada",
+        15,
+        []
+      ],
+      [
+        "contenido de la lesión",
+        12,
+        []
+      ],
+      [
+        "efecto sobre estructuras vecinas",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-82",
+    "cat": "Cirugía bucal",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué características pueden observarse»?",
+    "a": [
+      [
+        "radiolucidez delimitada",
+        40,
+        []
+      ],
+      [
+        "relación con un diente",
+        25,
+        []
+      ],
+      [
+        "expansión",
+        15,
+        []
+      ],
+      [
+        "contenido de la lesión",
+        12,
+        []
+      ],
+      [
+        "efecto sobre estructuras vecinas",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-83",
+    "cat": "Cirugía bucal",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué determina el tratamiento»?",
+    "a": [
+      [
+        "tipo de lesión",
+        40,
+        []
+      ],
+      [
+        "tamaño y localización",
+        25,
+        []
+      ],
+      [
+        "relación anatómica",
+        15,
+        []
+      ],
+      [
+        "contenido de la lesión",
+        12,
+        []
+      ],
+      [
+        "efecto sobre estructuras vecinas",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-84",
+    "cat": "Cirugía bucal",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «por qué puede requerirse histopatología»?",
+    "a": [
+      [
+        "confirmar diagnóstico",
+        40,
+        []
+      ],
+      [
+        "diferenciar entidades",
+        25,
+        []
+      ],
+      [
+        "caracterizar la lesión",
+        15,
+        []
+      ],
+      [
+        "contenido de la lesión",
+        12,
+        []
+      ],
+      [
+        "efecto sobre estructuras vecinas",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-85",
+    "cat": "Cirugía bucal",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué debe evaluarse ante un trauma dentoalveolar»?",
+    "a": [
+      [
+        "diente y periodonto",
+        40,
+        []
+      ],
+      [
+        "tejidos blandos",
+        25,
+        []
+      ],
+      [
+        "hueso alveolar",
+        15,
+        []
+      ],
+      [
+        "lesión periodontal",
+        12,
+        []
+      ],
+      [
+        "oclusión",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-86",
+    "cat": "Cirugía bucal",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué hallazgos pueden acompañar una luxación»?",
+    "a": [
+      [
+        "movilidad alterada",
+        40,
+        []
+      ],
+      [
+        "cambio de posición",
+        25,
+        []
+      ],
+      [
+        "dolor a la percusión",
+        15,
+        []
+      ],
+      [
+        "lesión periodontal",
+        12,
+        []
+      ],
+      [
+        "oclusión",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-87",
+    "cat": "Cirugía bucal",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué estudios pueden ser útiles»?",
+    "a": [
+      [
+        "radiografías",
+        40,
+        []
+      ],
+      [
+        "exploración clínica",
+        25,
+        []
+      ],
+      [
+        "CBCT indicada",
+        15,
+        []
+      ],
+      [
+        "lesión periodontal",
+        12,
+        []
+      ],
+      [
+        "oclusión",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-88",
+    "cat": "Cirugía bucal",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué objetivos tiene el manejo inicial»?",
+    "a": [
+      [
+        "reposición indicada",
+        40,
+        []
+      ],
+      [
+        "estabilización",
+        25,
+        []
+      ],
+      [
+        "seguimiento",
+        15,
+        []
+      ],
+      [
+        "lesión periodontal",
+        12,
+        []
+      ],
+      [
+        "oclusión",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-89",
+    "cat": "Cirugía bucal",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué complicaciones pueden aparecer tras cirugía bucal»?",
+    "a": [
+      [
+        "dolor",
+        40,
+        []
+      ],
+      [
+        "edema",
+        25,
+        []
+      ],
+      [
+        "sangrado",
+        15,
+        []
+      ],
+      [
+        "vitalidad pulpar",
+        12,
+        []
+      ],
+      [
+        "ferulización cuando esté indicada",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-90",
+    "cat": "Cirugía bucal",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué hallazgos requieren valoración urgente»?",
+    "a": [
+      [
+        "dificultad respiratoria",
+        40,
+        []
+      ],
+      [
+        "sangrado no controlado",
+        25,
+        []
+      ],
+      [
+        "deterioro sistémico",
+        15,
+        []
+      ],
+      [
+        "vitalidad pulpar",
+        12,
+        []
+      ],
+      [
+        "ferulización cuando esté indicada",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-91",
+    "cat": "Cirugía bucal",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué factores pueden favorecer complicaciones»?",
+    "a": [
+      [
+        "técnica traumática",
+        40,
+        []
+      ],
+      [
+        "higiene deficiente",
+        25,
+        []
+      ],
+      [
+        "factores sistémicos",
+        15,
+        []
+      ],
+      [
+        "vitalidad pulpar",
+        12,
+        []
+      ],
+      [
+        "ferulización cuando esté indicada",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-92",
+    "cat": "Cirugía bucal",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué debe incluir la valoración de una complicación»?",
+    "a": [
+      [
+        "historia del procedimiento",
+        40,
+        []
+      ],
+      [
+        "exploración",
+        25,
+        []
+      ],
+      [
+        "estudios indicados",
+        15,
+        []
+      ],
+      [
+        "vitalidad pulpar",
+        12,
+        []
+      ],
+      [
+        "ferulización cuando esté indicada",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-93",
+    "cat": "Cirugía bucal",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué debe determinarse antes de indicar cirugía»?",
+    "a": [
+      [
+        "diagnóstico",
+        40,
+        []
+      ],
+      [
+        "beneficio esperado",
+        25,
+        []
+      ],
+      [
+        "riesgos y alternativas",
+        15,
+        []
+      ],
+      [
+        "infección",
+        12,
+        []
+      ],
+      [
+        "dehiscencia",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-94",
+    "cat": "Cirugía bucal",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué situación puede justificar posponer una cirugía electiva»?",
+    "a": [
+      [
+        "condición sistémica no controlada",
+        40,
+        []
+      ],
+      [
+        "enfermedad aguda relevante",
+        25,
+        []
+      ],
+      [
+        "condiciones inseguras",
+        15,
+        []
+      ],
+      [
+        "infección",
+        12,
+        []
+      ],
+      [
+        "dehiscencia",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-95",
+    "cat": "Cirugía bucal",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué principio guía una contraindicación relativa»?",
+    "a": [
+      [
+        "valoración individual del riesgo",
+        40,
+        []
+      ],
+      [
+        "modificación del plan",
+        25,
+        []
+      ],
+      [
+        "consulta médica indicada",
+        15,
+        []
+      ],
+      [
+        "infección",
+        12,
+        []
+      ],
+      [
+        "dehiscencia",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-96",
+    "cat": "Cirugía bucal",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué puede aumentar la prioridad de un procedimiento»?",
+    "a": [
+      [
+        "dolor no controlado",
+        40,
+        []
+      ],
+      [
+        "infección progresiva",
+        25,
+        []
+      ],
+      [
+        "compromiso funcional",
+        15,
+        []
+      ],
+      [
+        "infección",
+        12,
+        []
+      ],
+      [
+        "dehiscencia",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-97",
+    "cat": "Cirugía bucal",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué integra una planificación quirúrgica adecuada»?",
+    "a": [
+      [
+        "diagnóstico",
+        40,
+        []
+      ],
+      [
+        "objetivos",
+        25,
+        []
+      ],
+      [
+        "manejo de complicaciones previsibles",
+        15,
+        []
+      ],
+      [
+        "estado médico",
+        12,
+        []
+      ],
+      [
+        "necesidad de tratamiento",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-98",
+    "cat": "Cirugía bucal",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué anatomía debe revisarse antes de cirugía compleja»?",
+    "a": [
+      [
+        "nervios",
+        40,
+        []
+      ],
+      [
+        "cavidades anatómicas",
+        25,
+        []
+      ],
+      [
+        "relaciones radiculares",
+        15,
+        []
+      ],
+      [
+        "estado médico",
+        12,
+        []
+      ],
+      [
+        "necesidad de tratamiento",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-99",
+    "cat": "Cirugía bucal",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué debe considerarse al planear una extracción compleja»?",
+    "a": [
+      [
+        "acceso",
+        40,
+        []
+      ],
+      [
+        "instrumental",
+        25,
+        []
+      ],
+      [
+        "odontosección u osteotomía indicadas",
+        15,
+        []
+      ],
+      [
+        "estado médico",
+        12,
+        []
+      ],
+      [
+        "necesidad de tratamiento",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG13-100",
+    "cat": "Cirugía bucal",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cinco aspectos clave para responder al tema «qué permite una buena planificación»?",
+    "a": [
+      [
+        "reducir riesgos",
+        40,
+        []
+      ],
+      [
+        "seleccionar técnica",
+        25,
+        []
+      ],
+      [
+        "preparar contingencias",
+        15,
+        []
+      ],
+      [
+        "estado médico",
+        12,
+        []
+      ],
+      [
+        "necesidad de tratamiento",
+        8,
+        []
+      ]
+    ],
+    "source": "Guías clínicas de cirugía bucal y literatura indexada; SECIB Clinical Practice Guideline sobre terceros molares (2024) y literatura quirúrgica oral reciente."
+  },
+  {
+    "id": "ORG14-1",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué integra una evaluación periodontal completa»?",
+    "a": [
+      [
+        "historia clínica",
+        40,
+        []
+      ],
+      [
+        "periodontograma",
+        25,
+        []
+      ],
+      [
+        "sondaje periodontal",
+        20,
+        []
+      ],
+      [
+        "radiografías indicadas",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-2",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué hallazgos apoyan periodontitis»?",
+    "a": [
+      [
+        "pérdida de inserción",
+        40,
+        []
+      ],
+      [
+        "pérdida ósea radiográfica",
+        25,
+        []
+      ],
+      [
+        "bolsas",
+        20,
+        []
+      ],
+      [
+        "inflamación",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-3",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué ayuda al pronóstico periodontal»?",
+    "a": [
+      [
+        "severidad",
+        40,
+        []
+      ],
+      [
+        "progresión",
+        25,
+        []
+      ],
+      [
+        "biofilm",
+        20,
+        []
+      ],
+      [
+        "factores de riesgo",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-4",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué registros permiten vigilar evolución»?",
+    "a": [
+      [
+        "profundidad de sondaje",
+        40,
+        []
+      ],
+      [
+        "sangrado",
+        25,
+        []
+      ],
+      [
+        "nivel de inserción",
+        20,
+        []
+      ],
+      [
+        "movilidad",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-5",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué es el biofilm dental»?",
+    "a": [
+      [
+        "comunidad microbiana adherida",
+        40,
+        []
+      ],
+      [
+        "matriz extracelular",
+        25,
+        []
+      ],
+      [
+        "microorganismos organizados",
+        20,
+        []
+      ],
+      [
+        "superficie colonizada",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-6",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué favorece acumulación de biofilm»?",
+    "a": [
+      [
+        "higiene insuficiente",
+        40,
+        []
+      ],
+      [
+        "anatomía retentiva",
+        25,
+        []
+      ],
+      [
+        "restauraciones desbordantes",
+        20,
+        []
+      ],
+      [
+        "apiñamiento",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-7",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué reduce el biofilm supragingival»?",
+    "a": [
+      [
+        "cepillado",
+        40,
+        []
+      ],
+      [
+        "limpieza interdental",
+        25,
+        []
+      ],
+      [
+        "dentífrico fluorado",
+        20,
+        []
+      ],
+      [
+        "control profesional",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-8",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué caracteriza el biofilm asociado a periodontitis»?",
+    "a": [
+      [
+        "disbiosis",
+        40,
+        []
+      ],
+      [
+        "respuesta inflamatoria",
+        25,
+        []
+      ],
+      [
+        "microorganismos asociados a enfermedad",
+        20,
+        []
+      ],
+      [
+        "persistencia",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-9",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué caracteriza la gingivitis inducida por biofilm»?",
+    "a": [
+      [
+        "inflamación",
+        40,
+        []
+      ],
+      [
+        "eritema",
+        25,
+        []
+      ],
+      [
+        "edema",
+        20,
+        []
+      ],
+      [
+        "sangrado al sondaje",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-10",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué factores modifican la gingivitis»?",
+    "a": [
+      [
+        "hormonas",
+        40,
+        []
+      ],
+      [
+        "tabaquismo",
+        25,
+        []
+      ],
+      [
+        "medicamentos",
+        20,
+        []
+      ],
+      [
+        "hiperglucemia",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-11",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué ayuda a estimar el grado de periodontitis»?",
+    "a": [
+      [
+        "progresión documentada",
+        40,
+        []
+      ],
+      [
+        "pérdida ósea relacionada con edad",
+        25,
+        []
+      ],
+      [
+        "tabaquismo",
+        20,
+        []
+      ],
+      [
+        "diabetes",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-12",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué puede sugerir progresión rápida»?",
+    "a": [
+      [
+        "pérdida de inserción acelerada",
+        40,
+        []
+      ],
+      [
+        "pérdida ósea desproporcionada",
+        25,
+        []
+      ],
+      [
+        "progresión previa",
+        20,
+        []
+      ],
+      [
+        "alta susceptibilidad",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-13",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué factores modifican el grado»?",
+    "a": [
+      [
+        "tabaquismo",
+        40,
+        []
+      ],
+      [
+        "control glucémico",
+        25,
+        []
+      ],
+      [
+        "progresión previa",
+        20,
+        []
+      ],
+      [
+        "factores sistémicos",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-14",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué diferencia estadio y grado»?",
+    "a": [
+      [
+        "estadio describe severidad",
+        40,
+        []
+      ],
+      [
+        "estadio describe complejidad",
+        25,
+        []
+      ],
+      [
+        "grado estima progresión",
+        20,
+        []
+      ],
+      [
+        "grado integra riesgo",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-15",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué permite medir el sondaje periodontal»?",
+    "a": [
+      [
+        "profundidad de sondaje",
+        40,
+        []
+      ],
+      [
+        "sangrado",
+        25,
+        []
+      ],
+      [
+        "posición del margen",
+        20,
+        []
+      ],
+      [
+        "nivel de inserción",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-16",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué factores afectan la profundidad de sondaje»?",
+    "a": [
+      [
+        "inflamación",
+        40,
+        []
+      ],
+      [
+        "margen gingival",
+        25,
+        []
+      ],
+      [
+        "fuerza aplicada",
+        20,
+        []
+      ],
+      [
+        "anatomía radicular",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-17",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué caracteriza un sondaje reproducible»?",
+    "a": [
+      [
+        "sonda calibrada",
+        40,
+        []
+      ],
+      [
+        "fuerza controlada",
+        25,
+        []
+      ],
+      [
+        "registro sistemático",
+        20,
+        []
+      ],
+      [
+        "sitios estandarizados",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-18",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué puede indicar sangrado al sondaje»?",
+    "a": [
+      [
+        "inflamación",
+        40,
+        []
+      ],
+      [
+        "actividad inflamatoria",
+        25,
+        []
+      ],
+      [
+        "necesidad de reevaluación",
+        20,
+        []
+      ],
+      [
+        "respuesta al tratamiento cuando disminuye",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-19",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «cómo se determina el nivel de inserción»?",
+    "a": [
+      [
+        "profundidad de sondaje",
+        40,
+        []
+      ],
+      [
+        "posición del margen",
+        25,
+        []
+      ],
+      [
+        "unión amelocementaria",
+        20,
+        []
+      ],
+      [
+        "medición periodontal",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-20",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «por qué es útil el nivel de inserción»?",
+    "a": [
+      [
+        "cuantifica pérdida de soporte",
+        40,
+        []
+      ],
+      [
+        "compara progresión",
+        25,
+        []
+      ],
+      [
+        "apoya diagnóstico",
+        20,
+        []
+      ],
+      [
+        "permite seguimiento",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-21",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué puede alterar su interpretación»?",
+    "a": [
+      [
+        "recesión",
+        40,
+        []
+      ],
+      [
+        "agrandamiento gingival",
+        25,
+        []
+      ],
+      [
+        "posición de la unión amelocementaria",
+        20,
+        []
+      ],
+      [
+        "error de medición",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-22",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué combinación interpreta mejor pérdida periodontal»?",
+    "a": [
+      [
+        "nivel de inserción",
+        40,
+        []
+      ],
+      [
+        "profundidad de sondaje",
+        25,
+        []
+      ],
+      [
+        "margen gingival",
+        20,
+        []
+      ],
+      [
+        "radiografía",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-23",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué puede causar recesión gingival»?",
+    "a": [
+      [
+        "trauma de cepillado",
+        40,
+        []
+      ],
+      [
+        "biotipo fino",
+        25,
+        []
+      ],
+      [
+        "posición dental",
+        20,
+        []
+      ],
+      [
+        "factores anatómicos",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-24",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué debe evaluarse en una recesión»?",
+    "a": [
+      [
+        "profundidad",
+        40,
+        []
+      ],
+      [
+        "tejido queratinizado",
+        25,
+        []
+      ],
+      [
+        "posición dental",
+        20,
+        []
+      ],
+      [
+        "sensibilidad",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-25",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué objetivos puede tener su tratamiento»?",
+    "a": [
+      [
+        "control de causa",
+        40,
+        []
+      ],
+      [
+        "manejo de sensibilidad",
+        25,
+        []
+      ],
+      [
+        "cobertura radicular indicada",
+        20,
+        []
+      ],
+      [
+        "facilitar higiene",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-26",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué influye en cobertura radicular»?",
+    "a": [
+      [
+        "morfología del defecto",
+        40,
+        []
+      ],
+      [
+        "tejido interproximal",
+        25,
+        []
+      ],
+      [
+        "control de biofilm",
+        20,
+        []
+      ],
+      [
+        "tabaquismo",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-27",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué aumenta la movilidad dental»?",
+    "a": [
+      [
+        "pérdida de soporte",
+        40,
+        []
+      ],
+      [
+        "inflamación",
+        25,
+        []
+      ],
+      [
+        "trauma oclusal",
+        20,
+        []
+      ],
+      [
+        "pérdida ósea",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-28",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «cómo se evalúa la movilidad»?",
+    "a": [
+      [
+        "instrumentos adecuados",
+        40,
+        []
+      ],
+      [
+        "dirección horizontal",
+        25,
+        []
+      ],
+      [
+        "componente vertical",
+        20,
+        []
+      ],
+      [
+        "comparación entre visitas",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-29",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué puede mantener movilidad tras tratamiento»?",
+    "a": [
+      [
+        "pérdida avanzada de soporte",
+        40,
+        []
+      ],
+      [
+        "trauma oclusal",
+        25,
+        []
+      ],
+      [
+        "inflamación residual",
+        20,
+        []
+      ],
+      [
+        "anatomía radicular",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-30",
+    "cat": "Periodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué puede considerarse ante movilidad avanzada»?",
+    "a": [
+      [
+        "control de inflamación",
+        40,
+        []
+      ],
+      [
+        "manejo oclusal indicado",
+        25,
+        []
+      ],
+      [
+        "ferulización selectiva",
+        20,
+        []
+      ],
+      [
+        "tratamiento periodontal",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-31",
+    "cat": "Periodoncia",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué dientes presentan furcaciones»?",
+    "a": [
+      [
+        "molares",
+        40,
+        []
+      ],
+      [
+        "algunos premolares superiores",
+        25,
+        []
+      ],
+      [
+        "dientes multirradiculares",
+        20,
+        []
+      ],
+      [
+        "molares mandibulares",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-32",
+    "cat": "Periodoncia",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué favorece compromiso de furcación»?",
+    "a": [
+      [
+        "pérdida ósea horizontal",
+        40,
+        []
+      ],
+      [
+        "anatomía radicular",
+        25,
+        []
+      ],
+      [
+        "periodontitis",
+        20,
+        []
+      ],
+      [
+        "cálculo subgingival",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-33",
+    "cat": "Periodoncia",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «cómo se evalúa una furcación»?",
+    "a": [
+      [
+        "sonda de Nabers",
+        40,
+        []
+      ],
+      [
+        "entrada horizontal",
+        25,
+        []
+      ],
+      [
+        "grado",
+        20,
+        []
+      ],
+      [
+        "radiografías",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-34",
+    "cat": "Periodoncia",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué influye en su tratamiento»?",
+    "a": [
+      [
+        "grado",
+        40,
+        []
+      ],
+      [
+        "anatomía radicular",
+        25,
+        []
+      ],
+      [
+        "higiene",
+        20,
+        []
+      ],
+      [
+        "acceso al área",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-35",
+    "cat": "Periodoncia",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué caracteriza al cálculo dental»?",
+    "a": [
+      [
+        "depósito mineralizado",
+        40,
+        []
+      ],
+      [
+        "matriz de biofilm mineralizada",
+        25,
+        []
+      ],
+      [
+        "adherencia dental",
+        20,
+        []
+      ],
+      [
+        "componente subgingival o supragingival",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-36",
+    "cat": "Periodoncia",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué diferencia al cálculo subgingival»?",
+    "a": [
+      [
+        "ubicación apical al margen",
+        40,
+        []
+      ],
+      [
+        "color frecuentemente oscuro",
+        25,
+        []
+      ],
+      [
+        "relación con fluido crevicular",
+        20,
+        []
+      ],
+      [
+        "difícil visualización",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-37",
+    "cat": "Periodoncia",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «por qué se elimina el cálculo»?",
+    "a": [
+      [
+        "retiene biofilm",
+        40,
+        []
+      ],
+      [
+        "dificulta higiene",
+        25,
+        []
+      ],
+      [
+        "perpetúa inflamación",
+        20,
+        []
+      ],
+      [
+        "dificulta instrumentación",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-38",
+    "cat": "Periodoncia",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué instrumentos pueden eliminarlo»?",
+    "a": [
+      [
+        "curetas",
+        40,
+        []
+      ],
+      [
+        "ultrasónicos",
+        25,
+        []
+      ],
+      [
+        "sónicos",
+        20,
+        []
+      ],
+      [
+        "instrumentos manuales",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-39",
+    "cat": "Periodoncia",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué integra la terapia periodontal inicial»?",
+    "a": [
+      [
+        "instrucción de higiene",
+        40,
+        []
+      ],
+      [
+        "control profesional de biofilm",
+        25,
+        []
+      ],
+      [
+        "instrumentación subgingival",
+        20,
+        []
+      ],
+      [
+        "control de factores de riesgo",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-40",
+    "cat": "Periodoncia",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué objetivos tiene la instrumentación subgingival»?",
+    "a": [
+      [
+        "reducir cálculo",
+        40,
+        []
+      ],
+      [
+        "reducir biofilm",
+        25,
+        []
+      ],
+      [
+        "alterar ambiente periodontal",
+        20,
+        []
+      ],
+      [
+        "disminuir inflamación",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-41",
+    "cat": "Periodoncia",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «cuándo debe reevaluarse»?",
+    "a": [
+      [
+        "tras la fase inicial",
+        40,
+        []
+      ],
+      [
+        "después de cicatrización",
+        25,
+        []
+      ],
+      [
+        "antes de terapia adicional",
+        20,
+        []
+      ],
+      [
+        "según respuesta clínica",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-42",
+    "cat": "Periodoncia",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué determina tratamiento adicional»?",
+    "a": [
+      [
+        "bolsas residuales",
+        40,
+        []
+      ],
+      [
+        "sangrado persistente",
+        25,
+        []
+      ],
+      [
+        "defectos complejos",
+        20,
+        []
+      ],
+      [
+        "respuesta al tratamiento",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-43",
+    "cat": "Periodoncia",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «cuándo pueden considerarse antibióticos sistémicos»?",
+    "a": [
+      [
+        "casos seleccionados de periodontitis",
+        40,
+        []
+      ],
+      [
+        "infecciones agudas con compromiso sistémico",
+        25,
+        []
+      ],
+      [
+        "situaciones específicas como complemento",
+        20,
+        []
+      ],
+      [
+        "indicación basada en riesgo-beneficio",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-44",
+    "cat": "Periodoncia",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué guía su uso»?",
+    "a": [
+      [
+        "indicación clínica",
+        40,
+        []
+      ],
+      [
+        "selección apropiada",
+        25,
+        []
+      ],
+      [
+        "duración adecuada",
+        20,
+        []
+      ],
+      [
+        "consideración de resistencia",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-45",
+    "cat": "Periodoncia",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué revisar antes de prescribir»?",
+    "a": [
+      [
+        "alergias",
+        40,
+        []
+      ],
+      [
+        "interacciones",
+        25,
+        []
+      ],
+      [
+        "antecedentes médicos",
+        20,
+        []
+      ],
+      [
+        "función renal o hepática cuando corresponda",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-46",
+    "cat": "Periodoncia",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «por qué no son rutinarios»?",
+    "a": [
+      [
+        "beneficio limitado en muchos casos",
+        40,
+        []
+      ],
+      [
+        "resistencia",
+        25,
+        []
+      ],
+      [
+        "efectos adversos",
+        20,
+        []
+      ],
+      [
+        "necesidad de control mecánico",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-47",
+    "cat": "Periodoncia",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué aporta un antiséptico oral»?",
+    "a": [
+      [
+        "reducción temporal de biofilm",
+        40,
+        []
+      ],
+      [
+        "apoyo a higiene",
+        25,
+        []
+      ],
+      [
+        "control químico complementario",
+        20,
+        []
+      ],
+      [
+        "uso postoperatorio indicado",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-48",
+    "cat": "Periodoncia",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué considerar antes de indicarlo»?",
+    "a": [
+      [
+        "indicación",
+        40,
+        []
+      ],
+      [
+        "duración",
+        25,
+        []
+      ],
+      [
+        "efectos adversos",
+        20,
+        []
+      ],
+      [
+        "interacciones",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-49",
+    "cat": "Periodoncia",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «por qué no sustituye al cepillado»?",
+    "a": [
+      [
+        "no elimina todos los depósitos",
+        40,
+        []
+      ],
+      [
+        "efecto dependiente del producto",
+        25,
+        []
+      ],
+      [
+        "uso limitado",
+        20,
+        []
+      ],
+      [
+        "necesidad de control mecánico",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-50",
+    "cat": "Periodoncia",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué efectos adversos pueden aparecer»?",
+    "a": [
+      [
+        "pigmentación",
+        40,
+        []
+      ],
+      [
+        "alteración del gusto",
+        25,
+        []
+      ],
+      [
+        "irritación",
+        20,
+        []
+      ],
+      [
+        "aumento de depósitos",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-51",
+    "cat": "Periodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «cuándo puede considerarse cirugía periodontal»?",
+    "a": [
+      [
+        "bolsas residuales",
+        40,
+        []
+      ],
+      [
+        "acceso insuficiente",
+        25,
+        []
+      ],
+      [
+        "defectos complejos",
+        20,
+        []
+      ],
+      [
+        "objetivos mucogingivales",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-52",
+    "cat": "Periodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué objetivos puede tener»?",
+    "a": [
+      [
+        "acceso para descontaminación",
+        40,
+        []
+      ],
+      [
+        "reducción de bolsas",
+        25,
+        []
+      ],
+      [
+        "regeneración",
+        20,
+        []
+      ],
+      [
+        "corrección de defectos",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-53",
+    "cat": "Periodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué debe evaluarse antes»?",
+    "a": [
+      [
+        "control de biofilm",
+        40,
+        []
+      ],
+      [
+        "tabaquismo",
+        25,
+        []
+      ],
+      [
+        "salud sistémica",
+        20,
+        []
+      ],
+      [
+        "anatomía del defecto",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-54",
+    "cat": "Periodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué favorece la cicatrización»?",
+    "a": [
+      [
+        "control de biofilm",
+        40,
+        []
+      ],
+      [
+        "manejo tisular cuidadoso",
+        25,
+        []
+      ],
+      [
+        "estabilidad del colgajo",
+        20,
+        []
+      ],
+      [
+        "control de factores de riesgo",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-55",
+    "cat": "Periodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué objetivos tiene cirugía resectiva»?",
+    "a": [
+      [
+        "reducir bolsas",
+        40,
+        []
+      ],
+      [
+        "facilitar higiene",
+        25,
+        []
+      ],
+      [
+        "crear arquitectura favorable",
+        20,
+        []
+      ],
+      [
+        "mejorar acceso",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-56",
+    "cat": "Periodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué procedimientos pueden ser resectivos»?",
+    "a": [
+      [
+        "cirugía de acceso",
+        40,
+        []
+      ],
+      [
+        "odontoplastia",
+        25,
+        []
+      ],
+      [
+        "osteoplastia",
+        20,
+        []
+      ],
+      [
+        "ostectomía",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-57",
+    "cat": "Periodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué limita una cirugía resectiva»?",
+    "a": [
+      [
+        "soporte restante",
+        40,
+        []
+      ],
+      [
+        "estética",
+        25,
+        []
+      ],
+      [
+        "anatomía radicular",
+        20,
+        []
+      ],
+      [
+        "relación corona-raíz",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-58",
+    "cat": "Periodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué debe evaluarse antes de resecar»?",
+    "a": [
+      [
+        "arquitectura ósea",
+        40,
+        []
+      ],
+      [
+        "anatomía dental",
+        25,
+        []
+      ],
+      [
+        "estética",
+        20,
+        []
+      ],
+      [
+        "función",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-59",
+    "cat": "Periodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué tejidos busca regenerar la terapia periodontal»?",
+    "a": [
+      [
+        "cemento radicular",
+        40,
+        []
+      ],
+      [
+        "ligamento periodontal",
+        25,
+        []
+      ],
+      [
+        "hueso alveolar",
+        20,
+        []
+      ],
+      [
+        "inserción periodontal",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-60",
+    "cat": "Periodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué defectos pueden tener mayor potencial regenerativo»?",
+    "a": [
+      [
+        "defectos intraóseos contenidos",
+        40,
+        []
+      ],
+      [
+        "paredes óseas favorables",
+        25,
+        []
+      ],
+      [
+        "defectos profundos",
+        20,
+        []
+      ],
+      [
+        "defectos estrechos",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-61",
+    "cat": "Periodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué materiales pueden emplearse»?",
+    "a": [
+      [
+        "membranas",
+        40,
+        []
+      ],
+      [
+        "injertos óseos",
+        25,
+        []
+      ],
+      [
+        "derivados de matriz del esmalte",
+        20,
+        []
+      ],
+      [
+        "materiales bioactivos seleccionados",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-62",
+    "cat": "Periodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué favorece resultados regenerativos»?",
+    "a": [
+      [
+        "control de biofilm",
+        40,
+        []
+      ],
+      [
+        "estabilidad de la herida",
+        25,
+        []
+      ],
+      [
+        "selección del defecto",
+        20,
+        []
+      ],
+      [
+        "mantenimiento periodontal",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-63",
+    "cat": "Periodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué integra el mantenimiento periodontal»?",
+    "a": [
+      [
+        "reevaluación",
+        40,
+        []
+      ],
+      [
+        "control de biofilm",
+        25,
+        []
+      ],
+      [
+        "refuerzo de higiene",
+        20,
+        []
+      ],
+      [
+        "control de factores de riesgo",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-64",
+    "cat": "Periodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué influye en su frecuencia»?",
+    "a": [
+      [
+        "riesgo periodontal",
+        40,
+        []
+      ],
+      [
+        "progresión previa",
+        25,
+        []
+      ],
+      [
+        "control de biofilm",
+        20,
+        []
+      ],
+      [
+        "tabaquismo",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-65",
+    "cat": "Periodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué debe revisarse durante mantenimiento»?",
+    "a": [
+      [
+        "profundidades de sondaje",
+        40,
+        []
+      ],
+      [
+        "sangrado",
+        25,
+        []
+      ],
+      [
+        "nivel de inserción",
+        20,
+        []
+      ],
+      [
+        "biofilm",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-66",
+    "cat": "Periodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «por qué es importante»?",
+    "a": [
+      [
+        "reduce recurrencia",
+        40,
+        []
+      ],
+      [
+        "detecta progresión",
+        25,
+        []
+      ],
+      [
+        "refuerza higiene",
+        20,
+        []
+      ],
+      [
+        "permite tratamiento temprano",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-67",
+    "cat": "Periodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «cómo afecta el tabaquismo a la periodontitis»?",
+    "a": [
+      [
+        "aumenta riesgo",
+        40,
+        []
+      ],
+      [
+        "favorece progresión",
+        25,
+        []
+      ],
+      [
+        "altera respuesta del huésped",
+        20,
+        []
+      ],
+      [
+        "reduce respuesta al tratamiento",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-68",
+    "cat": "Periodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué debe hacerse con el tabaquismo»?",
+    "a": [
+      [
+        "documentarlo",
+        40,
+        []
+      ],
+      [
+        "asesorar abandono",
+        25,
+        []
+      ],
+      [
+        "evaluar dependencia",
+        20,
+        []
+      ],
+      [
+        "intervenir conductualmente",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-69",
+    "cat": "Periodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué aporta dejar de fumar»?",
+    "a": [
+      [
+        "reduce riesgo periodontal",
+        40,
+        []
+      ],
+      [
+        "mejora respuesta",
+        25,
+        []
+      ],
+      [
+        "disminuye progresión",
+        20,
+        []
+      ],
+      [
+        "favorece mantenimiento",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-70",
+    "cat": "Periodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué debe considerarse al interpretar sangrado en fumadores»?",
+    "a": [
+      [
+        "puede reducir sangrado aparente",
+        40,
+        []
+      ],
+      [
+        "no elimina la enfermedad",
+        25,
+        []
+      ],
+      [
+        "debe integrarse con otros hallazgos",
+        20,
+        []
+      ],
+      [
+        "requiere evaluación completa",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-71",
+    "cat": "Periodoncia",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué relación existe entre diabetes y periodontitis»?",
+    "a": [
+      [
+        "son enfermedades relacionadas",
+        40,
+        []
+      ],
+      [
+        "diabetes no controlada aumenta riesgo",
+        25,
+        []
+      ],
+      [
+        "periodontitis puede dificultar control metabólico",
+        20,
+        []
+      ],
+      [
+        "inflamación es relevante",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-72",
+    "cat": "Periodoncia",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué considerar en diabetes»?",
+    "a": [
+      [
+        "control glucémico",
+        40,
+        []
+      ],
+      [
+        "medicación",
+        25,
+        []
+      ],
+      [
+        "complicaciones",
+        20,
+        []
+      ],
+      [
+        "adherencia",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-73",
+    "cat": "Periodoncia",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué puede ocurrir con diabetes no controlada»?",
+    "a": [
+      [
+        "mayor inflamación",
+        40,
+        []
+      ],
+      [
+        "mayor progresión",
+        25,
+        []
+      ],
+      [
+        "respuesta menos favorable",
+        20,
+        []
+      ],
+      [
+        "mayor riesgo de complicaciones",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-74",
+    "cat": "Periodoncia",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué integra el manejo»?",
+    "a": [
+      [
+        "tratamiento periodontal",
+        40,
+        []
+      ],
+      [
+        "control de biofilm",
+        25,
+        []
+      ],
+      [
+        "control glucémico",
+        20,
+        []
+      ],
+      [
+        "educación",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-75",
+    "cat": "Periodoncia",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué modifica la respuesta gingival durante embarazo»?",
+    "a": [
+      [
+        "cambios hormonales",
+        40,
+        []
+      ],
+      [
+        "respuesta inflamatoria",
+        25,
+        []
+      ],
+      [
+        "modificación vascular",
+        20,
+        []
+      ],
+      [
+        "biofilm",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-76",
+    "cat": "Periodoncia",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué atención periodontal puede realizarse durante embarazo»?",
+    "a": [
+      [
+        "educación de higiene",
+        40,
+        []
+      ],
+      [
+        "control de biofilm",
+        25,
+        []
+      ],
+      [
+        "tratamiento necesario",
+        20,
+        []
+      ],
+      [
+        "mantenimiento",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-77",
+    "cat": "Periodoncia",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué considerar al planificarla»?",
+    "a": [
+      [
+        "etapa gestacional",
+        40,
+        []
+      ],
+      [
+        "necesidad clínica",
+        25,
+        []
+      ],
+      [
+        "medicación",
+        20,
+        []
+      ],
+      [
+        "coordinación médica cuando corresponda",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-78",
+    "cat": "Periodoncia",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué objetivo tiene»?",
+    "a": [
+      [
+        "controlar inflamación",
+        40,
+        []
+      ],
+      [
+        "mantener salud gingival",
+        25,
+        []
+      ],
+      [
+        "tratar enfermedad activa",
+        20,
+        []
+      ],
+      [
+        "prevenir progresión",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-79",
+    "cat": "Periodoncia",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué ayuda a diferenciar lesión endodóntica de periodontal»?",
+    "a": [
+      [
+        "pruebas de vitalidad",
+        40,
+        []
+      ],
+      [
+        "patrón de sondaje",
+        25,
+        []
+      ],
+      [
+        "radiografía",
+        20,
+        []
+      ],
+      [
+        "historia dental",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-80",
+    "cat": "Periodoncia",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué sugiere origen endodóntico»?",
+    "a": [
+      [
+        "pulpa no vital",
+        40,
+        []
+      ],
+      [
+        "lesión periapical",
+        25,
+        []
+      ],
+      [
+        "trayecto fistuloso",
+        20,
+        []
+      ],
+      [
+        "dolor pulpar previo",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-81",
+    "cat": "Periodoncia",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué favorece origen periodontal»?",
+    "a": [
+      [
+        "bolsas generalizadas",
+        40,
+        []
+      ],
+      [
+        "pérdida ósea marginal",
+        25,
+        []
+      ],
+      [
+        "cálculo",
+        20,
+        []
+      ],
+      [
+        "sangrado periodontal",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-82",
+    "cat": "Periodoncia",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué requiere una lesión endoperiodontal»?",
+    "a": [
+      [
+        "diagnóstico diferencial",
+        40,
+        []
+      ],
+      [
+        "tratamiento causal",
+        25,
+        []
+      ],
+      [
+        "reevaluación",
+        20,
+        []
+      ],
+      [
+        "manejo endodóntico o periodontal según origen",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-83",
+    "cat": "Periodoncia",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué puede ser una urgencia periodontal»?",
+    "a": [
+      [
+        "absceso periodontal",
+        40,
+        []
+      ],
+      [
+        "gingivitis ulceronecrosante",
+        25,
+        []
+      ],
+      [
+        "periodontitis ulceronecrosante",
+        20,
+        []
+      ],
+      [
+        "dolor periodontal agudo",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-84",
+    "cat": "Periodoncia",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué signos acompañan un absceso periodontal»?",
+    "a": [
+      [
+        "dolor",
+        40,
+        []
+      ],
+      [
+        "tumefacción",
+        25,
+        []
+      ],
+      [
+        "supuración",
+        20,
+        []
+      ],
+      [
+        "profundidad localizada",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-85",
+    "cat": "Periodoncia",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué orienta su manejo»?",
+    "a": [
+      [
+        "drenaje indicado",
+        40,
+        []
+      ],
+      [
+        "control del biofilm",
+        25,
+        []
+      ],
+      [
+        "tratamiento periodontal",
+        20,
+        []
+      ],
+      [
+        "analgesia",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-86",
+    "cat": "Periodoncia",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué signos requieren atención urgente»?",
+    "a": [
+      [
+        "fiebre",
+        40,
+        []
+      ],
+      [
+        "mal estado general",
+        25,
+        []
+      ],
+      [
+        "disfagia",
+        20,
+        []
+      ],
+      [
+        "dificultad respiratoria",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG14-87",
+    "cat": "Periodoncia",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos clave para responder al tema «qué objetivo tiene el mantenimiento periodontal»?",
+    "a": [
+      [
+        "reducir recurrencia",
+        40,
+        []
+      ],
+      [
+        "detectar progresión",
+        25,
+        []
+      ],
+      [
+        "reforzar higiene",
+        20,
+        []
+      ],
+      [
+        "permitir tratamiento temprano",
+        15,
+        []
+      ]
+    ],
+    "source": "EFP S3 clinical practice guideline; World Workshop periodontal classification; indexed periodontal literature."
+  },
+  {
+    "id": "ORG15-1",
+    "cat": "Implantología",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la indicación de un implante dental?",
+    "a": [
+      [
+        "estado sistémico y médico",
+        45,
+        []
+      ],
+      [
+        "volumen y calidad ósea",
+        30,
+        []
+      ],
+      [
+        "condición periodontal",
+        15,
+        []
+      ],
+      [
+        "objetivo restaurador",
+        10,
+        []
+      ]
+    ],
+    "source": "Consensos ITI/AAID; literatura implantológica indexada y guías clínicas contemporáneas."
+  },
+  {
+    "id": "ORG15-5",
+    "cat": "Implantología",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en las situaciones que pueden contraindicar o modificar la planificación?",
+    "a": [
+      [
+        "enfermedad sistémica no controlada",
+        45,
+        []
+      ],
+      [
+        "infección activa en el sitio",
+        30,
+        []
+      ],
+      [
+        "higiene oral insuficiente",
+        15,
+        []
+      ],
+      [
+        "expectativas incompatibles con el tratamiento",
+        10,
+        []
+      ]
+    ],
+    "source": "Consensos ITI/AAID; literatura implantológica indexada y guías clínicas contemporáneas."
+  },
+  {
+    "id": "ORG15-9",
+    "cat": "Implantología",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la información médica previa a una cirugía de implantes?",
+    "a": [
+      [
+        "enfermedades sistémicas",
+        45,
+        []
+      ],
+      [
+        "medicación habitual",
+        30,
+        []
+      ],
+      [
+        "antecedentes quirúrgicos",
+        15,
+        []
+      ],
+      [
+        "hábitos como tabaquismo",
+        10,
+        []
+      ]
+    ],
+    "source": "Consensos ITI/AAID; literatura implantológica indexada y guías clínicas contemporáneas."
+  },
+  {
+    "id": "ORG15-13",
+    "cat": "Implantología",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la planificación protésica previa a la colocación del implante?",
+    "a": [
+      [
+        "posición protésica prevista",
+        45,
+        []
+      ],
+      [
+        "espacio interoclusal",
+        30,
+        []
+      ],
+      [
+        "emergencia de la restauración",
+        15,
+        []
+      ],
+      [
+        "necesidades estéticas y funcionales",
+        10,
+        []
+      ]
+    ],
+    "source": "Consensos ITI/AAID; literatura implantológica indexada y guías clínicas contemporáneas."
+  },
+  {
+    "id": "ORG15-17",
+    "cat": "Implantología",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la evaluación del hueso disponible?",
+    "a": [
+      [
+        "altura disponible",
+        45,
+        []
+      ],
+      [
+        "anchura disponible",
+        30,
+        []
+      ],
+      [
+        "densidad o calidad ósea",
+        15,
+        []
+      ],
+      [
+        "anatomía de estructuras vecinas",
+        10,
+        []
+      ]
+    ],
+    "source": "Consensos ITI/AAID; literatura implantológica indexada y guías clínicas contemporáneas."
+  },
+  {
+    "id": "ORG15-21",
+    "cat": "Implantología",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la utilidad de la CBCT en la planificación implantaria?",
+    "a": [
+      [
+        "dimensiones tridimensionales del reborde",
+        45,
+        []
+      ],
+      [
+        "localización del conducto mandibular",
+        30,
+        []
+      ],
+      [
+        "relación con el seno maxilar",
+        15,
+        []
+      ],
+      [
+        "anatomía cortical y trabecular",
+        10,
+        []
+      ]
+    ],
+    "source": "Consensos ITI/AAID; literatura implantológica indexada y guías clínicas contemporáneas."
+  },
+  {
+    "id": "ORG15-25",
+    "cat": "Implantología",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en las estructuras anatómicas que pueden condicionar la cirugía?",
+    "a": [
+      [
+        "conducto mandibular",
+        45,
+        []
+      ],
+      [
+        "foramen mentoniano",
+        30,
+        []
+      ],
+      [
+        "seno maxilar",
+        15,
+        []
+      ],
+      [
+        "fosa nasal o conducto nasopalatino",
+        10,
+        []
+      ]
+    ],
+    "source": "Consensos ITI/AAID; literatura implantológica indexada y guías clínicas contemporáneas."
+  },
+  {
+    "id": "ORG15-29",
+    "cat": "Implantología",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en los procesos relacionados con la integración biológica?",
+    "a": [
+      [
+        "formación de hueso en contacto con la superficie",
+        45,
+        []
+      ],
+      [
+        "respuesta celular al implante",
+        30,
+        []
+      ],
+      [
+        "remodelado óseo",
+        15,
+        []
+      ],
+      [
+        "estabilidad biológica de la interfaz",
+        10,
+        []
+      ]
+    ],
+    "source": "Consensos ITI/AAID; literatura implantológica indexada y guías clínicas contemporáneas."
+  },
+  {
+    "id": "ORG15-33",
+    "cat": "Implantología",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en los factores que influyen en la estabilidad primaria?",
+    "a": [
+      [
+        "calidad ósea",
+        45,
+        []
+      ],
+      [
+        "diseño y geometría del implante",
+        30,
+        []
+      ],
+      [
+        "preparación del lecho",
+        15,
+        []
+      ],
+      [
+        "ajuste del implante al hueso",
+        10,
+        []
+      ]
+    ],
+    "source": "Consensos ITI/AAID; literatura implantológica indexada y guías clínicas contemporáneas."
+  },
+  {
+    "id": "ORG15-37",
+    "cat": "Implantología",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en las características de la superficie que pueden influir en la respuesta ósea?",
+    "a": [
+      [
+        "topografía",
+        45,
+        []
+      ],
+      [
+        "humectabilidad",
+        30,
+        []
+      ],
+      [
+        "composición superficial",
+        15,
+        []
+      ],
+      [
+        "micro y nanotextura",
+        10,
+        []
+      ]
+    ],
+    "source": "Consensos ITI/AAID; literatura implantológica indexada y guías clínicas contemporáneas."
+  },
+  {
+    "id": "ORG15-41",
+    "cat": "Implantología",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en los criterios para considerar la colocación inmediata tras una extracción?",
+    "a": [
+      [
+        "integridad de las paredes alveolares",
+        45,
+        []
+      ],
+      [
+        "control de la infección",
+        30,
+        []
+      ],
+      [
+        "posición tridimensional planificada",
+        15,
+        []
+      ],
+      [
+        "estabilidad primaria alcanzable",
+        10,
+        []
+      ]
+    ],
+    "source": "Consensos ITI/AAID; literatura implantológica indexada y guías clínicas contemporáneas."
+  },
+  {
+    "id": "ORG15-45",
+    "cat": "Implantología",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en las condiciones relevantes para considerar carga inmediata?",
+    "a": [
+      [
+        "estabilidad primaria adecuada",
+        45,
+        []
+      ],
+      [
+        "control de la carga funcional",
+        30,
+        []
+      ],
+      [
+        "selección apropiada del caso",
+        15,
+        []
+      ],
+      [
+        "diseño restaurador que limite sobrecarga",
+        10,
+        []
+      ]
+    ],
+    "source": "Consensos ITI/AAID; literatura implantológica indexada y guías clínicas contemporáneas."
+  },
+  {
+    "id": "ORG15-49",
+    "cat": "Implantología",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en los principios de una cirugía implantaria segura?",
+    "a": [
+      [
+        "planificación tridimensional",
+        45,
+        []
+      ],
+      [
+        "asepsia y control de contaminación",
+        30,
+        []
+      ],
+      [
+        "manejo cuidadoso de tejidos",
+        15,
+        []
+      ],
+      [
+        "protección de estructuras anatómicas",
+        10,
+        []
+      ]
+    ],
+    "source": "Consensos ITI/AAID; literatura implantológica indexada y guías clínicas contemporáneas."
+  },
+  {
+    "id": "ORG15-53",
+    "cat": "Implantología",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en los objetivos de la preparación del lecho implantario?",
+    "a": [
+      [
+        "crear la geometría indicada",
+        45,
+        []
+      ],
+      [
+        "respetar el eje planificado",
+        30,
+        []
+      ],
+      [
+        "evitar daño térmico excesivo",
+        15,
+        []
+      ],
+      [
+        "permitir estabilidad primaria adecuada",
+        10,
+        []
+      ]
+    ],
+    "source": "Consensos ITI/AAID; literatura implantológica indexada y guías clínicas contemporáneas."
+  },
+  {
+    "id": "ORG15-57",
+    "cat": "Implantología",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en las dimensiones de la posición tridimensional del implante?",
+    "a": [
+      [
+        "mesiodistal",
+        45,
+        []
+      ],
+      [
+        "vestibulolingual o palatina",
+        30,
+        []
+      ],
+      [
+        "apicocoronal",
+        15,
+        []
+      ],
+      [
+        "angulación",
+        10,
+        []
+      ]
+    ],
+    "source": "Consensos ITI/AAID; literatura implantológica indexada y guías clínicas contemporáneas."
+  },
+  {
+    "id": "ORG15-61",
+    "cat": "Implantología",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en los factores importantes para la estabilidad de los tejidos blandos periimplantarios?",
+    "a": [
+      [
+        "espesor del tejido",
+        45,
+        []
+      ],
+      [
+        "posición del implante",
+        30,
+        []
+      ],
+      [
+        "contorno protésico",
+        15,
+        []
+      ],
+      [
+        "control de inflamación",
+        10,
+        []
+      ]
+    ],
+    "source": "Consensos ITI/AAID; literatura implantológica indexada y guías clínicas contemporáneas."
+  },
+  {
+    "id": "ORG15-65",
+    "cat": "Implantología",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en los objetivos de un perfil de emergencia correctamente diseñado?",
+    "a": [
+      [
+        "facilitar higiene",
+        45,
+        []
+      ],
+      [
+        "favorecer estabilidad de tejidos",
+        30,
+        []
+      ],
+      [
+        "reproducir una anatomía natural",
+        15,
+        []
+      ],
+      [
+        "evitar sobrecontorno",
+        10,
+        []
+      ]
+    ],
+    "source": "Consensos ITI/AAID; literatura implantológica indexada y guías clínicas contemporáneas."
+  },
+  {
+    "id": "ORG15-69",
+    "cat": "Implantología",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en los elementos de una restauración implantosoportada?",
+    "a": [
+      [
+        "implante",
+        45,
+        []
+      ],
+      [
+        "pilar",
+        30,
+        []
+      ],
+      [
+        "corona o prótesis",
+        15,
+        []
+      ],
+      [
+        "tornillo protésico",
+        10,
+        []
+      ]
+    ],
+    "source": "Consensos ITI/AAID; literatura implantológica indexada y guías clínicas contemporáneas."
+  },
+  {
+    "id": "ORG15-73",
+    "cat": "Implantología",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la información necesaria para registrar digitalmente una posición implantaria?",
+    "a": [
+      [
+        "posición tridimensional del implante",
+        45,
+        []
+      ],
+      [
+        "relación entre implantes",
+        30,
+        []
+      ],
+      [
+        "tejidos y referencias protésicas",
+        15,
+        []
+      ],
+      [
+        "oclusión cuando sea necesaria",
+        10,
+        []
+      ]
+    ],
+    "source": "Consensos ITI/AAID; literatura implantológica indexada y guías clínicas contemporáneas."
+  },
+  {
+    "id": "ORG15-77",
+    "cat": "Implantología",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en los aspectos que deben controlarse en la oclusión implantosoportada?",
+    "a": [
+      [
+        "contactos estáticos",
+        45,
+        []
+      ],
+      [
+        "contactos dinámicos",
+        30,
+        []
+      ],
+      [
+        "fuerzas parafuncionales",
+        15,
+        []
+      ],
+      [
+        "estabilidad de la restauración",
+        10,
+        []
+      ]
+    ],
+    "source": "Consensos ITI/AAID; literatura implantológica indexada y guías clínicas contemporáneas."
+  },
+  {
+    "id": "ORG15-81",
+    "cat": "Implantología",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en los hallazgos compatibles con mucositis periimplantaria?",
+    "a": [
+      [
+        "inflamación de tejidos blandos",
+        45,
+        []
+      ],
+      [
+        "sangrado al sondaje",
+        30,
+        []
+      ],
+      [
+        "ausencia de pérdida ósea progresiva atribuible a periimplantitis",
+        15,
+        []
+      ],
+      [
+        "presencia de biofilm como factor etiológico principal",
+        10,
+        []
+      ]
+    ],
+    "source": "Consensos ITI/AAID; literatura implantológica indexada y guías clínicas contemporáneas."
+  },
+  {
+    "id": "ORG15-85",
+    "cat": "Implantología",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en los hallazgos que pueden apoyar el diagnóstico de periimplantitis?",
+    "a": [
+      [
+        "inflamación periimplantaria",
+        45,
+        []
+      ],
+      [
+        "sangrado o supuración al sondaje",
+        30,
+        []
+      ],
+      [
+        "pérdida ósea progresiva",
+        15,
+        []
+      ],
+      [
+        "profundidad de sondaje aumentada en contexto compatible",
+        10,
+        []
+      ]
+    ],
+    "source": "Consensos ITI/AAID; literatura implantológica indexada y guías clínicas contemporáneas."
+  },
+  {
+    "id": "ORG15-89",
+    "cat": "Implantología",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en los componentes del mantenimiento periimplantario?",
+    "a": [
+      [
+        "control de biofilm",
+        45,
+        []
+      ],
+      [
+        "evaluación clínica",
+        30,
+        []
+      ],
+      [
+        "seguimiento radiográfico cuando esté indicado",
+        15,
+        []
+      ],
+      [
+        "refuerzo de higiene y control de factores de riesgo",
+        10,
+        []
+      ]
+    ],
+    "source": "Consensos ITI/AAID; literatura implantológica indexada y guías clínicas contemporáneas."
+  },
+  {
+    "id": "ORG15-93",
+    "cat": "Implantología",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en las complicaciones que pueden aparecer alrededor de implantes o restauraciones?",
+    "a": [
+      [
+        "aflojamiento de tornillos",
+        45,
+        []
+      ],
+      [
+        "fractura de componentes",
+        30,
+        []
+      ],
+      [
+        "mucositis o periimplantitis",
+        15,
+        []
+      ],
+      [
+        "pérdida de integración",
+        10,
+        []
+      ]
+    ],
+    "source": "Consensos ITI/AAID; literatura implantológica indexada y guías clínicas contemporáneas."
+  },
+  {
+    "id": "ORG15-97",
+    "cat": "Implantología",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en los objetivos de un procedimiento de aumento o regeneración ósea?",
+    "a": [
+      [
+        "aumentar volumen óseo",
+        45,
+        []
+      ],
+      [
+        "reconstruir defectos del reborde",
+        30,
+        []
+      ],
+      [
+        "permitir una posición implantaria protésicamente adecuada",
+        15,
+        []
+      ],
+      [
+        "mejorar el soporte del implante",
+        10,
+        []
+      ]
+    ],
+    "source": "Consensos ITI/AAID; literatura implantológica indexada y guías clínicas contemporáneas."
+  },
+  {
+    "id": "ORG16-1",
+    "cat": "Embriología dental",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro elementos que caracterizan el origen embrionario de los tejidos dentales?",
+    "a": [
+      [
+        "epitelio oral ectodérmico",
+        45,
+        []
+      ],
+      [
+        "mesénquima derivado de cresta neural",
+        30,
+        []
+      ],
+      [
+        "interacciones epitelio-mesénquima",
+        15,
+        []
+      ],
+      [
+        "primer arco faríngeo",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica indexada sobre odontogénesis, embriología dental y biología del desarrollo."
+  },
+  {
+    "id": "ORG16-5",
+    "cat": "Embriología dental",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro elementos que caracterizan la formación y función de la lámina dental?",
+    "a": [
+      [
+        "engrosamiento del epitelio oral",
+        45,
+        []
+      ],
+      [
+        "inicio de los gérmenes dentarios",
+        30,
+        []
+      ],
+      [
+        "interacción con el ectomesénquima",
+        15,
+        []
+      ],
+      [
+        "patrón de desarrollo de la dentición",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica indexada sobre odontogénesis, embriología dental y biología del desarrollo."
+  },
+  {
+    "id": "ORG16-9",
+    "cat": "Embriología dental",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro elementos que caracterizan el desarrollo de la lámina vestibular?",
+    "a": [
+      [
+        "proliferación epitelial",
+        45,
+        []
+      ],
+      [
+        "formación del futuro vestíbulo oral",
+        30,
+        []
+      ],
+      [
+        "degeneración celular central",
+        15,
+        []
+      ],
+      [
+        "separación entre labios o mejillas y arcadas",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica indexada sobre odontogénesis, embriología dental y biología del desarrollo."
+  },
+  {
+    "id": "ORG16-13",
+    "cat": "Embriología dental",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro elementos que caracterizan la etapa de brote?",
+    "a": [
+      [
+        "proliferación del epitelio dental",
+        45,
+        []
+      ],
+      [
+        "invaginación hacia el ectomesénquima",
+        30,
+        []
+      ],
+      [
+        "escasa diferenciación morfológica",
+        15,
+        []
+      ],
+      [
+        "condensación del ectomesénquima circundante",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica indexada sobre odontogénesis, embriología dental y biología del desarrollo."
+  },
+  {
+    "id": "ORG16-17",
+    "cat": "Embriología dental",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro elementos que caracterizan la etapa de casquete?",
+    "a": [
+      [
+        "formación del órgano del esmalte",
+        45,
+        []
+      ],
+      [
+        "aparición de la papila dental",
+        30,
+        []
+      ],
+      [
+        "aparición del folículo o saco dental",
+        15,
+        []
+      ],
+      [
+        "mayor organización del germen",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica indexada sobre odontogénesis, embriología dental y biología del desarrollo."
+  },
+  {
+    "id": "ORG16-21",
+    "cat": "Embriología dental",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro elementos que caracterizan los cambios propios de la etapa de campana?",
+    "a": [
+      [
+        "morfodiferenciación",
+        45,
+        []
+      ],
+      [
+        "histodiferenciación",
+        30,
+        []
+      ],
+      [
+        "diferenciación de ameloblastos y odontoblastos",
+        15,
+        []
+      ],
+      [
+        "determinación de la forma de la corona",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica indexada sobre odontogénesis, embriología dental y biología del desarrollo."
+  },
+  {
+    "id": "ORG16-25",
+    "cat": "Embriología dental",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro elementos que caracterizan las estructuras derivadas del órgano del esmalte?",
+    "a": [
+      [
+        "ameloblastos",
+        45,
+        []
+      ],
+      [
+        "retículo estrellado",
+        30,
+        []
+      ],
+      [
+        "estrato intermedio",
+        15,
+        []
+      ],
+      [
+        "epitelios externo e interno del esmalte",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica indexada sobre odontogénesis, embriología dental y biología del desarrollo."
+  },
+  {
+    "id": "ORG16-29",
+    "cat": "Embriología dental",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro elementos que caracterizan los derivados principales de la papila dental?",
+    "a": [
+      [
+        "odontoblastos",
+        45,
+        []
+      ],
+      [
+        "dentina",
+        30,
+        []
+      ],
+      [
+        "pulpa dental",
+        15,
+        []
+      ],
+      [
+        "tejido ectomesenquimatoso pulpar",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica indexada sobre odontogénesis, embriología dental y biología del desarrollo."
+  },
+  {
+    "id": "ORG16-33",
+    "cat": "Embriología dental",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro elementos que caracterizan los tejidos relacionados con el folículo dental?",
+    "a": [
+      [
+        "cemento",
+        45,
+        []
+      ],
+      [
+        "ligamento periodontal",
+        30,
+        []
+      ],
+      [
+        "hueso alveolar",
+        15,
+        []
+      ],
+      [
+        "tejidos de soporte del diente",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica indexada sobre odontogénesis, embriología dental y biología del desarrollo."
+  },
+  {
+    "id": "ORG16-37",
+    "cat": "Embriología dental",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro elementos que caracterizan la función del epitelio interno del órgano del esmalte?",
+    "a": [
+      [
+        "diferenciación de ameloblastos",
+        45,
+        []
+      ],
+      [
+        "determinación de la forma de la corona",
+        30,
+        []
+      ],
+      [
+        "señalización hacia el mesénquima",
+        15,
+        []
+      ],
+      [
+        "participación en la formación del esmalte",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica indexada sobre odontogénesis, embriología dental y biología del desarrollo."
+  },
+  {
+    "id": "ORG16-41",
+    "cat": "Embriología dental",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro elementos que caracterizan la función del epitelio externo del órgano del esmalte?",
+    "a": [
+      [
+        "delimitación externa del órgano",
+        45,
+        []
+      ],
+      [
+        "intercambio y soporte del tejido",
+        30,
+        []
+      ],
+      [
+        "continuidad con el epitelio interno en el asa cervical",
+        15,
+        []
+      ],
+      [
+        "participación en la organización del órgano del esmalte",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica indexada sobre odontogénesis, embriología dental y biología del desarrollo."
+  },
+  {
+    "id": "ORG16-45",
+    "cat": "Embriología dental",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro elementos que caracterizan el retículo estrellado?",
+    "a": [
+      [
+        "células con prolongaciones",
+        45,
+        []
+      ],
+      [
+        "matriz extracelular rica en agua",
+        30,
+        []
+      ],
+      [
+        "amortiguación del órgano del esmalte",
+        15,
+        []
+      ],
+      [
+        "soporte durante el desarrollo de la corona",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica indexada sobre odontogénesis, embriología dental y biología del desarrollo."
+  },
+  {
+    "id": "ORG16-49",
+    "cat": "Embriología dental",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro elementos que caracterizan la importancia del estrato intermedio?",
+    "a": [
+      [
+        "apoyo funcional a los ameloblastos",
+        45,
+        []
+      ],
+      [
+        "actividad relacionada con el metabolismo del esmalte",
+        30,
+        []
+      ],
+      [
+        "ubicación entre ameloblastos y retículo estrellado",
+        15,
+        []
+      ],
+      [
+        "participación en la mineralización del esmalte",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica indexada sobre odontogénesis, embriología dental y biología del desarrollo."
+  },
+  {
+    "id": "ORG16-53",
+    "cat": "Embriología dental",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro elementos que caracterizan la función del nudo del esmalte?",
+    "a": [
+      [
+        "centro de señalización",
+        45,
+        []
+      ],
+      [
+        "regulación de la forma de la corona",
+        30,
+        []
+      ],
+      [
+        "expresión de BMP, FGF, SHH y Wnt",
+        15,
+        []
+      ],
+      [
+        "relación con la formación de cúspides",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica indexada sobre odontogénesis, embriología dental y biología del desarrollo."
+  },
+  {
+    "id": "ORG16-57",
+    "cat": "Embriología dental",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro elementos que caracterizan la función de los ameloblastos?",
+    "a": [
+      [
+        "formación del esmalte",
+        45,
+        []
+      ],
+      [
+        "secreción de proteínas de matriz del esmalte",
+        30,
+        []
+      ],
+      [
+        "modulación de la mineralización",
+        15,
+        []
+      ],
+      [
+        "pérdida de la mayoría de estas células tras la erupción",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica indexada sobre odontogénesis, embriología dental y biología del desarrollo."
+  },
+  {
+    "id": "ORG16-61",
+    "cat": "Embriología dental",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro elementos que caracterizan la función de los odontoblastos durante la odontogénesis?",
+    "a": [
+      [
+        "formación de predentina",
+        45,
+        []
+      ],
+      [
+        "formación posterior de dentina mineralizada",
+        30,
+        []
+      ],
+      [
+        "polarización celular",
+        15,
+        []
+      ],
+      [
+        "relación inductiva con el epitelio dental",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica indexada sobre odontogénesis, embriología dental y biología del desarrollo."
+  },
+  {
+    "id": "ORG16-65",
+    "cat": "Embriología dental",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro elementos que caracterizan la secuencia básica de formación de dentina y esmalte?",
+    "a": [
+      [
+        "diferenciación inicial de odontoblastos",
+        45,
+        []
+      ],
+      [
+        "formación de predentina",
+        30,
+        []
+      ],
+      [
+        "diferenciación funcional de ameloblastos",
+        15,
+        []
+      ],
+      [
+        "deposición y mineralización del esmalte",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica indexada sobre odontogénesis, embriología dental y biología del desarrollo."
+  },
+  {
+    "id": "ORG16-69",
+    "cat": "Embriología dental",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro elementos que caracterizan la función de la vaina epitelial de Hertwig?",
+    "a": [
+      [
+        "determinación de la forma de la raíz",
+        45,
+        []
+      ],
+      [
+        "regulación de la proliferación radicular",
+        30,
+        []
+      ],
+      [
+        "interacción con células del ectomesénquima dental",
+        15,
+        []
+      ],
+      [
+        "orientación del desarrollo radicular",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica indexada sobre odontogénesis, embriología dental y biología del desarrollo."
+  },
+  {
+    "id": "ORG16-73",
+    "cat": "Embriología dental",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro elementos que caracterizan el origen y formación del cemento radicular?",
+    "a": [
+      [
+        "cementoblastos",
+        45,
+        []
+      ],
+      [
+        "superficie radicular",
+        30,
+        []
+      ],
+      [
+        "matriz de cemento",
+        15,
+        []
+      ],
+      [
+        "anclaje de fibras periodontales",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica indexada sobre odontogénesis, embriología dental y biología del desarrollo."
+  },
+  {
+    "id": "ORG16-77",
+    "cat": "Embriología dental",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro elementos que caracterizan el desarrollo del ligamento periodontal?",
+    "a": [
+      [
+        "células del folículo dental",
+        45,
+        []
+      ],
+      [
+        "fibras colágenas",
+        30,
+        []
+      ],
+      [
+        "conexión entre cemento y hueso alveolar",
+        15,
+        []
+      ],
+      [
+        "función de soporte y mecanorrecepción",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica indexada sobre odontogénesis, embriología dental y biología del desarrollo."
+  },
+  {
+    "id": "ORG16-81",
+    "cat": "Embriología dental",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro elementos que caracterizan la relación entre desarrollo dental y hueso alveolar?",
+    "a": [
+      [
+        "formación del proceso alveolar asociada al desarrollo dentario",
+        45,
+        []
+      ],
+      [
+        "remodelado óseo",
+        30,
+        []
+      ],
+      [
+        "soporte de las raíces",
+        15,
+        []
+      ],
+      [
+        "relación con el ligamento periodontal",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica indexada sobre odontogénesis, embriología dental y biología del desarrollo."
+  },
+  {
+    "id": "ORG16-85",
+    "cat": "Embriología dental",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro elementos que caracterizan las vías de señalización que participan en la odontogénesis?",
+    "a": [
+      [
+        "Wnt",
+        45,
+        []
+      ],
+      [
+        "BMP",
+        30,
+        []
+      ],
+      [
+        "FGF",
+        15,
+        []
+      ],
+      [
+        "SHH",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica indexada sobre odontogénesis, embriología dental y biología del desarrollo."
+  },
+  {
+    "id": "ORG16-89",
+    "cat": "Embriología dental",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro elementos que caracterizan los genes relacionados con la formación y número de dientes?",
+    "a": [
+      [
+        "PAX9",
+        45,
+        []
+      ],
+      [
+        "MSX1",
+        30,
+        []
+      ],
+      [
+        "WNT10A",
+        15,
+        []
+      ],
+      [
+        "AXIN2",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica indexada sobre odontogénesis, embriología dental y biología del desarrollo."
+  },
+  {
+    "id": "ORG16-93",
+    "cat": "Embriología dental",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro elementos que caracterizan las alteraciones que pueden originarse durante la odontogénesis?",
+    "a": [
+      [
+        "agenesia o hipodoncia",
+        45,
+        []
+      ],
+      [
+        "dientes supernumerarios",
+        30,
+        []
+      ],
+      [
+        "alteraciones de forma",
+        15,
+        []
+      ],
+      [
+        "defectos de esmalte o dentina",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica indexada sobre odontogénesis, embriología dental y biología del desarrollo."
+  },
+  {
+    "id": "ORG16-97",
+    "cat": "Embriología dental",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro elementos que caracterizan la importancia de la interacción epitelio-mesénquima en la odontogénesis?",
+    "a": [
+      [
+        "inducción recíproca",
+        45,
+        []
+      ],
+      [
+        "diferenciación celular",
+        30,
+        []
+      ],
+      [
+        "morfogénesis de la corona",
+        15,
+        []
+      ],
+      [
+        "regulación mediante señales moleculares",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica indexada sobre odontogénesis, embriología dental y biología del desarrollo."
+  }
+]

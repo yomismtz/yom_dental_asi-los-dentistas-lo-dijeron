@@ -170,7 +170,9 @@ if(cpuNormalStart){
   cpuNormalStart.onclick=()=>{cpuDeactivate();if(typeof spShowTeamSetup==='function')spShowTeamSetup();else if(typeof oldNormal==='function')oldNormal();};
 }
 
-function cpuSetup(){
+async function cpuSetup(){
+  if(window.DentistasQuestionsReady) await window.DentistasQuestionsReady;
+  if(window.DentistasQuestionsError) throw new Error(window.DentistasQuestionsError);
   cpuDeactivate();
   if(typeof teamCharacters!=='undefined'){
     if(teamCharacters[0]===7)teamCharacters[1]=6;else teamCharacters[1]=7;
@@ -186,9 +188,17 @@ function cpuSetup(){
     <label class="settingRow">Especialidad<select id="cpuSpecialty">${defs.map(d=>`<option value="${v2Escape(d.id)}">${v2Escape(d.name)}</option>`).join('')}</select></label>
     <label class="settingRow">Dificultad<select id="cpuDifficulty"><option value="mix">🎲 Mezcla adaptativa</option><option value="basic">🌱 Básica</option><option value="intermediate">🦷 Intermedia</option><option value="advanced">🔥 Extra difícil</option></select></label>
     <button id="cpuStart" class="setupStart">COMENZAR PRÁCTICA 🤖</button>`);
+  // El diálogo de configuración debe poder cerrarse siempre, sin heredar bloqueos de otros careos.
+  const cpuCloseButton=$('#closeModal');
+  if(cpuCloseButton){cpuCloseButton.classList.remove('careoNoClose');cpuCloseButton.disabled=false;cpuCloseButton.onclick=()=>closeModal(false);}
+  const cpuModal=$('#modal');
+  if(cpuModal)cpuModal.onclick=e=>{if(e.target===cpuModal)closeModal(false);};
   if(typeof setupCharacterCards==='function')setupCharacterCards(0,$('#cpuStudentChars'));
   $('#cpuSpecialty').value=typeof specialtySelected==='string'?specialtySelected:'general';
-  $('#cpuDifficulty').value=typeof specialtyDifficulty==='string'?specialtyDifficulty:'mix';
+  // La práctica contra CPU inicia con dificultad mezclada para evitar filtros guardados sin 8 preguntas.
+  $('#cpuDifficulty').value='mix';
+  const status=document.createElement('p');status.id='cpuSetupStatus';status.className='cpuFairNote';status.setAttribute('aria-live','polite');
+  $('#cpuStart').before(status);
   document.querySelectorAll('[data-cpu-level]').forEach(b=>b.onclick=()=>{
     cpuLevel=b.dataset.cpuLevel;
     document.querySelectorAll('[data-cpu-level]').forEach(x=>x.classList.toggle('selected',x===b));
@@ -196,8 +206,29 @@ function cpuSetup(){
   $('#cpuStart').onclick=()=>{
     specialtySelected=$('#cpuSpecialty').value;
     specialtyDifficulty=$('#cpuDifficulty').value;
-    const pool=typeof spFilteredBank==='function'?spFilteredBank(specialtySelected):questionPool;
-    if(pool.length<GAME_SIZE){alert('Este filtro necesita al menos 8 preguntas.');return;}
+    let pool=typeof spFilteredBank==='function'?spFilteredBank(specialtySelected):questionPool;
+    let adjusted=false;
+    if(pool.length<GAME_SIZE && specialtyDifficulty!=='mix'){
+      specialtyDifficulty='mix';
+      $('#cpuDifficulty').value='mix';
+      pool=typeof spFilteredBank==='function'?spFilteredBank(specialtySelected):questionPool;
+      adjusted=true;
+    }
+    if(pool.length<GAME_SIZE && specialtySelected!=='general'){
+      specialtySelected='general';
+      $('#cpuSpecialty').value='general';
+      specialtyDifficulty='mix';
+      $('#cpuDifficulty').value='mix';
+      pool=typeof spFilteredBank==='function'?spFilteredBank('general'):questionPool;
+      adjusted=true;
+    }
+    if(pool.length<GAME_SIZE){
+      const status=$('#cpuSetupStatus');
+      if(status)status.textContent='Aún se están cargando las preguntas. Espera unos segundos y vuelve a intentarlo.';
+      return;
+    }
+    const status=$('#cpuSetupStatus');
+    if(status)status.textContent=adjusted?'Se ajustó el filtro para usar un banco con al menos 8 preguntas.':'Configuración lista. La práctica comenzará.';
     const student=($('#cpuStudentName').value||'ESTUDIANTE').trim().toUpperCase().slice(0,18)||'ESTUDIANTE';
     if(typeof teamCharacters!=='undefined'){
       if(teamCharacters[1]===teamCharacters[0])teamCharacters[1]=teamCharacters[0]===7?6:7;
@@ -337,3 +368,5 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden)cpuClear();
     const quick=$('#quickStreakBtn');h.insertBefore(b,quick||$('#help'));
   }
 })();
+
+window.DentistasCPU={open:cpuSetup};

@@ -4,56 +4,51 @@ const $ = (s) => document.querySelector(s);
 const GAME_SIZE = 8;
 const TURN_SECONDS = 30;
 const BANK_FILES = [
-  'bank44_original_01.json',
-  'bank44_original_02.json',
-  'bank44_original_03.json',
-  'bank44_original_04.json',
-  'bank44_original_05.json',
-  'bank44_original_06.json',
-  'bank44_original_07.json',
-  'bank44_original_08.json',
-  'bank44_original_09.json',
-  'bank44_original_10.json',
-  'bank44_original_11.json',
-  'bank44_original_12.json',
-  'bank44_original_13.json',
-  'bank44_original_14.json',
-  'bank44_original_15.json',
-  'bank44_original_16.json',
-  'bank44_original_17.json',
-  'bank44_original_18.json',
-  'bank44_original_19.json',
-  'bank44_original_20.json',
-  'bank44_original_21.json',
-  'bank44_original_22.json',
-  'bank44_original_23.json',
-  'bank44_original_24.json',
-  'bank44_original_25.json',
-  'bank44_original_26.json',
-  'bank44_original_27.json',
-  'bank44_original_28.json',
-  'bank44_original_29.json',
-  'bank44_original_30.json',
-  'bank44_original_31.json',
-  'bank44_original_32.json',
-  'bank44_original_33.json',
-  'bank44_original_34.json',
-  'bank44_original_35.json',
-  'bank44_original_36.json',
-  'bank44_original_37.json',
-  'bank44_original_38.json',
-  'bank44_original_39.json',
-  'bank44_original_40.json',
-  'bank44_original_41.json',
-  'bank44_original_42.json',
-  'bank44_original_43.json',
-  'bank44_original_44.json',
-  'bank44_original_45.json',
-  'nomenclatura_etimologia_300.json',
-  'laboratorio_ortodoncia_ortopedia_300.json'
+  'category_01_anatomia_cabeza_cuello.json',
+  'category_02_anatomia_dental.json',
+  'category_03_anestesia_dental.json',
+  'category_04_aparatos_dentomaxilares.json',
+  'category_05_cariologia.json',
+  'category_06_cirugia_oral.json',
+  'category_07_datos_curiosos_odontologia.json',
+  'category_08_desarrollo_craneofacial_oclusion_embrionaria.json',
+  'category_09_endodoncia.json',
+  'category_10_enfermedades_sistemicas_odontologia.json',
+  'category_11_farmacologia_odontologia.json',
+  'category_12_fisiologia_oral.json',
+  'category_13_historia_odontologia.json',
+  'category_14_laboratorio_ortodoncia_ortopedia.json',
+  'category_15_materiales_dentales.json',
+  'category_16_microbiologia_oral.json',
+  'category_17_nomenclatura.json',
+  'category_18_oclusion.json',
+  'category_19_odontopediatria.json',
+  'category_20_operatoria_dental.json',
+  'category_21_ortodoncia_correctiva.json',
+  'category_22_ortodoncia_interceptiva.json',
+  'category_23_ortodoncia_preventiva.json',
+  'category_24_patologia_oral.json',
+  'category_25_periodoncia.json',
+  'category_26_protesis_dental.json',
+  'category_27_urgencias_odontologicas.json',
+  'cleaned_bank_01.json',
+  'cleaned_bank_02.json',
+  'cleaned_bank_03.json',
+  'cleaned_bank_04.json',
+  'cleaned_bank_05.json',
+  'cleaned_bank_06.json',
+  'cleaned_bank_07.json',
+  'cleaned_bank_08.json',
+  'cleaned_bank_09.json',
+  'cleaned_bank_10.json',
+  'cleaned_bank_11.json',
+  'cleaned_bank_12.json'
 ];
 
 let questionPool = [];
+let questionPoolReady = false;
+let questionPoolError = null;
+let questionPoolPromise = null;
 let questions = [];
 let roundIndex = 0;
 let revealed = [];
@@ -176,13 +171,13 @@ function updateTurnUI() {
   });
 
   if (phase === 'steal') {
-    turn.textContent = `ROBO: ${teamNames[currentTeam]}`;
+    turn.textContent = window.DentistasBilingual?.isEnglish() ? `STEAL: ${teamNames[currentTeam]}` : `ROBO: ${teamNames[currentTeam]}`;
     $('#buzz').textContent = '✖ FALLÓ ROBO';
   } else if (phase === 'over') {
-    turn.textContent = 'RONDA TERMINADA';
+    turn.textContent = window.DentistasBilingual?.isEnglish() ? 'ROUND OVER' : 'RONDA TERMINADA';
     $('#buzz').textContent = '✖ ERROR';
   } else {
-    turn.textContent = `TURNO: ${teamNames[currentTeam]}`;
+    turn.textContent = window.DentistasBilingual?.isEnglish() ? `TURN: ${teamNames[currentTeam]}` : `TURNO: ${teamNames[currentTeam]}`;
     $('#buzz').textContent = '✖ ERROR';
   }
 
@@ -206,9 +201,9 @@ function showRound(reset = true) {
 
   const q = questions[roundIndex];
   const mult = roundMultiplier();
-  $('#round').textContent = `RONDA ${roundIndex + 1} · ×${mult}`;
+  $('#round').textContent = `${window.DentistasBilingual?.isEnglish() ? 'ROUND' : 'RONDA'} ${roundIndex + 1} · ×${mult}`;
   $('#progress').textContent = `${roundIndex + 1} / ${questions.length}`;
-  $('#question').textContent = q.q;
+  $('#question').textContent = window.DentistasBilingual ? window.DentistasBilingual.question(q) : q.q;
 
   updateStrikesUI();
   updateBankUI();
@@ -218,8 +213,9 @@ function showRound(reset = true) {
   q.a.forEach((answer, idx) => {
     const btn = document.createElement('button');
     btn.className = 'answer covered';
-    const displayLabel=(typeof v2ShortLabel==='function')?v2ShortLabel(answer[0]):answer[0];
-    btn.innerHTML = `<span class="num">${idx + 1}</span><span class="txt" title="${String(answer[0]).replace(/"/g,'&quot;')}">${displayLabel}</span><span class="pts">${answer[1]}</span>`;
+    const answerText=window.DentistasBilingual ? window.DentistasBilingual.answer(q,idx) : answer[0];
+    const displayLabel=(typeof v2ShortLabel==='function')?v2ShortLabel(answerText):answerText;
+    btn.innerHTML = `<span class="num">${idx + 1}</span><span class="txt" title="${String(answerText).replace(/"/g,'&quot;')}">${displayLabel}</span><span class="pts">${answer[1]}</span>`;
     btn.addEventListener('click', () => revealAnswer(idx, btn));
     box.appendChild(btn);
   });
@@ -351,6 +347,8 @@ function awardBank(team) {
   );
 }
 
+window.DentistasAwardBank = awardBank;
+
 function undoAward() {
   const last = awardHistory.pop();
   if (!last) return;
@@ -368,13 +366,20 @@ function undoAward() {
   startTimer();
 }
 
+window.DentistasUndoAward = undoAward;
+
 function resetRound() {
   showRound(true);
 }
 
-function startNewGame() {
-  if (!questionPool.length) {
-    openModal('<h2>Base no disponible</h2><p>Las preguntas todavía no se han cargado.</p>');
+window.DentistasResetRound = resetRound;
+
+async function startNewGame() {
+  // The setup screen can be opened before all local Android assets finish loading.
+  // Wait here instead of starting an empty game or silently doing nothing.
+  if (!questionPoolReady && questionPoolPromise) await questionPoolPromise;
+  if (!questionPoolReady || !questionPool.length) {
+    openModal(`<h2>Base no disponible</h2><p>No fue posible cargar el banco completo de preguntas.</p><p>${String(questionPoolError || 'Comprueba los recursos locales de la aplicación.')}</p>`);
     return;
   }
 
@@ -539,7 +544,7 @@ async function loadQuestionPool() {
       if (accepted.length < 3 || accepted.length > 7 || weights.length !== accepted.length ||
           weights.some(v => !Number.isFinite(v) || v <= 0) || weights.reduce((a,b)=>a+b,0) !== 100) return null;
       return {...q, q:q.open_q || q.q, a:accepted.map((answer,i)=>[answer,weights[i]])};
-    }).filter(q => q && q.q && Array.isArray(q.a) && q.a.length >= 3 && q.a.length <= 7);
+    }).filter(q => q && q.q && Array.isArray(q.a) && q.a.length >= 2 && q.a.length <= 5);
     const seen = new Set();
     questionPool = combined.filter(q => {
       const key = String(q.q || '').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\s+/g,' ').trim();
@@ -547,16 +552,27 @@ async function loadQuestionPool() {
       seen.add(key);
       return true;
     });
+    if(window.DentistasBilingual) questionPool=window.DentistasBilingual.preparePool(questionPool);
+    questionPoolReady = questionPool.length > 0;
+    questionPoolError = questionPoolReady ? null : 'Los archivos se leyeron, pero no contienen preguntas válidas.';
+    window.DentistasQuestionsError = questionPoolError;
     updateScoreUI();
+    document.dispatchEvent(new CustomEvent('dentistas-questions-ready', {detail:{count:questionPool.length, ready:questionPoolReady}}));
+    console.info('[Dentistas] Banco de preguntas listo:', questionPool.length);
   } catch (err) {
-    openModal(`<h2>Error</h2><p>No se pudo cargar la base completa de preguntas.</p><p>${String(err.message || err)}</p>`);
+    questionPoolReady = false;
+    questionPoolError = String(err && err.message || err);
+    window.DentistasQuestionsError = questionPoolError;
+    console.error('[Dentistas] Error cargando el banco de preguntas:', err);
+    document.dispatchEvent(new CustomEvent('dentistas-questions-ready', {detail:{count:0, ready:false, error:questionPoolError}}));
   }
 }
 
 const ENGLISH_TRANSLATOR_ROUTES = ['DentistasEnglishAutoTranslate','DentistasEnglishAutoTranslate1318','DentistasEnglishAutoTranslate1924','DentistasEnglishAutoTranslate2530','DentistasEnglishAutoTranslate31','DentistasEnglishAutoTranslate3245'];
 
 loadState();
-loadQuestionPool();
+questionPoolPromise = loadQuestionPool();
+window.DentistasQuestionsReady = questionPoolPromise;
 updateTimerUI();
 
 $('#start').onclick = startNewGame;
@@ -571,5 +587,36 @@ $('#closeModal').onclick = () => closeModal(true);
 $('#modal').addEventListener('click', (e) => {
   if (e.target === $('#modal')) closeModal(true);
 });
-document.querySelectorAll('.award').forEach(b => b.onclick = () => awardBank(Number(b.dataset.team)));
+// Capture the award action at the window level so nested game handlers
+// cannot swallow the click before the score assignment is processed.
+window.addEventListener('click', (event) => {
+  const target = event.target instanceof Element ? event.target : event.target?.parentElement;
+  const awardButton = target?.closest('.award');
+  if (!awardButton || awardButton.disabled) return;
+  const team = Number(awardButton.dataset.team);
+  if (team !== 1 && team !== 2) return;
+  event.preventDefault();
+  awardBank(team);
+}, true);
 document.querySelectorAll('.teamName').forEach(b => b.onclick = () => renameTeam(Number(b.dataset.team)));
+
+
+document.addEventListener('dentistas-language-change',function(){
+  if(!Array.isArray(questions)||!questions.length)return;
+  const q=questions[roundIndex];if(!q)return;
+  if(window.DentistasBilingual){
+    $('#question').textContent=window.DentistasBilingual.question(q);
+    document.querySelectorAll('#answers .answer').forEach((button,index)=>{
+      const answer=q.a[index];if(!answer)return;
+      const value=window.DentistasBilingual.answer(q,index);
+      const label=button.querySelector('.txt');
+      if(label){label.textContent=typeof v2ShortLabel==='function'?v2ShortLabel(value):value;label.title=value;}
+    });
+    $('#round').textContent=`${window.DentistasBilingual.isEnglish()?'ROUND':'RONDA'} ${roundIndex+1} · ×${roundMultiplier()}`;
+  }
+  updateTurnUI();
+});
+
+
+// Public API consumed by the Android home-screen controller.
+window.DentistasGameActions = { start: startNewGame, help: showHelp };

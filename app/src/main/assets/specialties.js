@@ -2,24 +2,39 @@
 
 // 100 Dentistas Dijeron · Bancos por especialidad
 const SPECIALTY_VERSION = '3.0.14-full-bank-random-sampling';
-const SPECIALTY_TARGET = 100;
+const SPECIALTY_TARGET = 50;
 const SPECIALTY_HISTORY_KEY = 'dentistas-specialty-history-v1';
 const SPECIALTY_PREF_KEY = 'dentistas-specialty-preferences-v1';
 
 const SPECIALTY_DEFS = [
-  {id:'general', name:'TODAS LAS ESPECIALIDADES', icon:'🦷', desc:'Mezcla preguntas de todas las áreas', always:true},
-  {id:'operatoria', name:'OPERATORIA DENTAL', icon:'🦷', desc:'Cariología, adhesión, restauraciones y materiales'},
-  {id:'anestesia', name:'ANESTESIA DENTAL', icon:'💉', desc:'Anestésicos, técnicas, bloqueos y complicaciones'},
-  {id:'ortopedia', name:'ORTOPEDIA DENTAL', icon:'🦴', desc:'Crecimiento, función y ortopedia dentofacial'},
-  {id:'ortho_preventiva', name:'ORTODONCIA PREVENTIVA', icon:'🛡️', desc:'Hábitos, prevención y conservación del desarrollo'},
-  {id:'ortho_interceptiva', name:'ORTODONCIA INTERCEPTIVA', icon:'🚦', desc:'Problemas tempranos durante el crecimiento'},
-  {id:'ortho_correctiva', name:'ORTODONCIA CORRECTIVA', icon:'😁', desc:'Diagnóstico, cefalometría y aparatología'},
-  {id:'odontopediatria', name:'ODONTOPEDIATRÍA', icon:'👶', desc:'Prevención, conducta, pulpa temporal y espacio'},
-  {id:'cirugia', name:'CIRUGÍA BUCAL Y MAXILOFACIAL', icon:'🩺', desc:'Extracciones, cirugía y diagnóstico quirúrgico'},
-  {id:'periodoncia', name:'PERIODONCIA', icon:'🩸', desc:'Encía, periodonto, diagnóstico y tratamiento'},
-  {id:'protesis', name:'PRÓTESIS BUCAL', icon:'🦷', desc:'Fija, removible, total, oclusión e implantes'},
-  {id:'endodoncia', name:'ENDODONCIA', icon:'🔬', desc:'Diagnóstico pulpar, conductos, irrigación y complicaciones'},
-  {id:'anatomia', name:'ANATOMÍA DENTAL', icon:'🧠', desc:'Diente, periodonto, músculos, nervios y ATM'}
+  {id:'general', name:'TODAS LAS ESPECIALIDADES', icon:'🦷', desc:'Mezcla preguntas de los 27 bancos', always:true},
+  {id:'c01', name:'ANATOMÍA DE CABEZA Y CUELLO', icon:'🧠', desc:'Huesos, músculos, nervios y regiones', cat:'Anatomía de cabeza y cuello'},
+  {id:'c02', name:'ANATOMÍA DENTAL', icon:'🦷', desc:'Morfología, tejidos y denticiones', cat:'Anatomía dental'},
+  {id:'c03', name:'ANESTESIA DENTAL', icon:'💉', desc:'Anestésicos, técnicas y complicaciones', cat:'Anestesia dental'},
+  {id:'c04', name:'APARATOS DENTOMAXILARES', icon:'🦴', desc:'Aparatos, función y desarrollo', cat:'Aparatos dentomaxilares'},
+  {id:'c05', name:'CARIOLOGÍA', icon:'🔬', desc:'Biofilm, riesgo, diagnóstico y caries', cat:'Cariología'},
+  {id:'c06', name:'CIRUGÍA ORAL', icon:'🩺', desc:'Evaluación, técnicas y cuidados quirúrgicos', cat:'Cirugía oral'},
+  {id:'c07', name:'DATOS CURIOSOS DE ODONTOLOGÍA', icon:'💡', desc:'Historia, ciencia y cultura dental', cat:'Datos curiosos de odontología'},
+  {id:'c08', name:'DESARROLLO CRANEOFACIAL Y OCLUSIÓN EMBRIONARIA', icon:'🧬', desc:'Embriología y morfogénesis', cat:'Desarrollo craneofacial y de la oclusión en etapa embrionaria'},
+  {id:'c09', name:'ENDODONCIA', icon:'🦷', desc:'Diagnóstico pulpar y tratamiento de conductos', cat:'Endodoncia'},
+  {id:'c10', name:'ENFERMEDADES SISTÉMICAS Y ODONTOLOGÍA', icon:'🫀', desc:'Interacciones médicas y atención dental', cat:'Enfermedades sistémicas y su relación con odontología'},
+  {id:'c11', name:'FARMACOLOGÍA EN ODONTOLOGÍA', icon:'💊', desc:'Fármacos, dosis y seguridad', cat:'Farmacología en odontología'},
+  {id:'c12', name:'FISIOLOGÍA ORAL', icon:'⚙️', desc:'Saliva, masticación y funciones orales', cat:'Fisiología oral'},
+  {id:'c13', name:'HISTORIA DE LA ODONTOLOGÍA', icon:'📜', desc:'Evolución de la práctica dental', cat:'Historia de la odontología'},
+  {id:'c14', name:'LABORATORIO DE ORTODONCIA Y ORTOPEDIA', icon:'🛠️', desc:'Materiales, aparatos y procedimientos de laboratorio', cat:'Laboratorio de ortodoncia y ortopedia'},
+  {id:'c15', name:'MATERIALES DENTALES', icon:'🧪', desc:'Propiedades, selección y manipulación', cat:'Materiales dentales'},
+  {id:'c16', name:'MICROBIOLOGÍA ORAL', icon:'🦠', desc:'Microbiota, biofilm e infecciones', cat:'Microbiología oral'},
+  {id:'c17', name:'NOMENCLATURA', icon:'🔢', desc:'Sistemas de identificación dental', cat:'Nomenclatura'},
+  {id:'c18', name:'OCLUSIÓN', icon:'😁', desc:'Relaciones oclusales y función', cat:'Oclusión'},
+  {id:'c19', name:'ODONTOPEDIATRÍA', icon:'👶', desc:'Atención infantil y dentición temporal', cat:'Odontopediatría'},
+  {id:'c20', name:'OPERATORIA DENTAL', icon:'🪥', desc:'Adhesión, restauraciones y materiales', cat:'Operatoria dental'},
+  {id:'c21', name:'ORTODONCIA CORRECTIVA', icon:'😁', desc:'Diagnóstico y corrección de maloclusiones', cat:'Ortodoncia correctiva'},
+  {id:'c22', name:'ORTODONCIA INTERCEPTIVA', icon:'🚦', desc:'Intervención temprana y dentición en desarrollo', cat:'Ortodoncia interceptiva'},
+  {id:'c23', name:'ORTODONCIA PREVENTIVA', icon:'🛡️', desc:'Hábitos, prevención y desarrollo', cat:'Ortodoncia preventiva'},
+  {id:'c24', name:'PATOLOGÍA ORAL', icon:'🔎', desc:'Lesiones, diagnóstico y enfermedades', cat:'Patología oral'},
+  {id:'c25', name:'PERIODONCIA', icon:'🩸', desc:'Encía, periodonto y tratamiento', cat:'Periodoncia'},
+  {id:'c26', name:'PRÓTESIS DENTAL', icon:'🦷', desc:'Rehabilitación fija, removible e implantosoportada', cat:'Prótesis dental'},
+  {id:'c27', name:'URGENCIAS ODONTOLÓGICAS', icon:'🚑', desc:'Triaje, urgencias y atención inicial', cat:'Urgencias odontológicas'}
 ];
 
 let specialtySelected = 'general';
@@ -82,7 +97,9 @@ function spPrimaryTag(q){
 
 function spBank(id){
   if(id==='general') return [...questionPool];
-  return questionPool.filter(q=>spTagsForQuestion(q).includes(id));
+  const def=SPECIALTY_DEFS.find(x=>x.id===id);
+  if(!def) return [];
+  return questionPool.filter(q=>String(q?.cat||q?.category||'').trim()===def.cat);
 }
 
 function spDifficultyOf(q){
@@ -103,7 +120,7 @@ function spStats(){
   const result={};
   SPECIALTY_DEFS.forEach(d=>{
     const n=spBank(d.id).length;
-    result[d.id]={count:n,ready:d.id==='general'||n>=GAME_SIZE,complete:d.id!=='general'&&n>=SPECIALTY_TARGET};
+    result[d.id]={count:n,ready:d.id==='general'||n>=GAME_SIZE,complete:d.id!=='general'&&n===SPECIALTY_TARGET};
   });
   specialtyStatsCache=result;
   return result;
@@ -229,10 +246,10 @@ chooseGameQuestions=function(){
 };
 
 function spBadgeText(stat,id){
-  if(id==='general') return questionPool.length+' disponibles';
-  if(stat.complete) return '✓ 100/100 COMPLETO';
-  if(stat.ready) return stat.count+'/100 verificadas';
-  return stat.count+'/100 · faltan '+Math.max(0,GAME_SIZE-stat.count)+' para jugar';
+  if(id==='general') return questionPool.length+' preguntas disponibles';
+  if(stat.complete) return '✓ 50/50 PREGUNTAS';
+  if(stat.ready) return stat.count+'/50 preguntas';
+  return stat.count+'/50 · faltan '+Math.max(0,GAME_SIZE-stat.count)+' para jugar';
 }
 
 function spShowTeamSetup(){
@@ -302,17 +319,19 @@ function spShowSpecialties(){
     specialtySelected=card.dataset.specialty;
     document.querySelectorAll('.specialtyCard').forEach(x=>x.classList.toggle('selected',x.dataset.specialty===specialtySelected));
   });
-  $('#spStartGame').onclick=()=>{
+  $('#spStartGame').onclick=async()=>{
     specialtyDifficulty=$('#spDifficulty').value;
-    let pool=spFilteredBank(specialtySelected);
+    if(!questionPoolReady&&questionPoolPromise) await questionPoolPromise;
+    const pool=spFilteredBank(specialtySelected);
     if(pool.length<GAME_SIZE){
-      alert('Con esta dificultad todavía no hay 8 preguntas verificadas. Elige Mezcla u otra especialidad.');
+      openModal('<h2>BANCO EN CONSTRUCCIÓN</h2><p>Esta selección no tiene 8 preguntas disponibles con la dificultad elegida. Selecciona otra especialidad o usa Mezcla.</p><button id="backSpecialties" class="setupStart">VOLVER A ESPECIALIDADES</button>');
+      $('#backSpecialties').onclick=spShowSpecialties;
       return;
     }
     localStorage.setItem(SPECIALTY_PREF_KEY,JSON.stringify({specialty:specialtySelected,difficulty:specialtyDifficulty}));
     closeModal(false);
     if(typeof v2RoundHistory!=='undefined')v2RoundHistory=[];
-    startNewGame();
+    await startNewGame();
   };
 }
 
@@ -332,14 +351,17 @@ showRound=function(reset=true){
 };
 
 const spOrigStartNew=startNewGame;
-startNewGame=function(){
+startNewGame=async function(){
+  // La selección de especialidad puede ejecutarse mientras el banco termina de hidratarse.
+  // Esperar aquí evita interpretar una carga pendiente como una especialidad sin preguntas.
+  if(!questionPoolReady&&questionPoolPromise) await questionPoolPromise;
   const pool=spFilteredBank(specialtySelected);
   if(pool.length<GAME_SIZE){
     openModal(`<h2>BANCO EN CONSTRUCCIÓN</h2><p><b>${spSpecialtyName()}</b> tiene ${pool.length} preguntas verificadas disponibles con este filtro.</p><p>Se necesitan al menos <b>8</b> para jugar y la meta es <b>100</b>.</p><button id="backSpecialties" class="setupStart">ELEGIR OTRA ESPECIALIDAD</button>`);
     $('#backSpecialties').onclick=spShowSpecialties;
     return;
   }
-  spOrigStartNew();
+  await spOrigStartNew();
 };
 
 function spResetHistory(id=specialtySelected){

@@ -1,0 +1,2237 @@
+[
+  {
+    "id": "DAA-001",
+    "cat": "Anestesia dental",
+    "difficulty": "facil",
+    "q": "¿Qué objetivos persigue la anestesia local en odontología?",
+    "a": [
+      [
+        "Interrumpir temporalmente la conducción nerviosa",
+        25,
+        []
+      ],
+      [
+        "Controlar el dolor durante el procedimiento",
+        25,
+        []
+      ],
+      [
+        "Mantener al paciente consciente",
+        25,
+        []
+      ],
+      [
+        "Lograr anestesia reversible cuando se usa correctamente",
+        25,
+        []
+      ]
+    ],
+    "source": "Malamed SF. Handbook of Local Anesthesia, 7th ed. Elsevier.",
+    "q_en": "What are the goals of local anesthesia in dentistry?",
+    "a_en": [
+      "Temporarily block nerve conduction",
+      "Control pain during the procedure",
+      "Keep the patient conscious",
+      "Achieve reversible anesthesia when used correctly"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-002",
+    "cat": "Anestesia dental",
+    "difficulty": "medio",
+    "q": "¿Qué componentes estructurales comparten los anestésicos locales tipo amida?",
+    "a": [
+      [
+        "Un anillo aromático lipofílico",
+        34,
+        []
+      ],
+      [
+        "Una cadena intermedia con enlace amida",
+        33,
+        []
+      ],
+      [
+        "Un grupo amino hidrofílico",
+        33,
+        []
+      ]
+    ],
+    "source": "Malamed SF. Handbook of Local Anesthesia, 7th ed.; Becker DE, Reed KL. Essentials of Local Anesthetic Pharmacology.",
+    "q_en": "Which structural components are shared by amide local anesthetics?",
+    "a_en": [
+      "A lipophilic aromatic ring",
+      "An intermediate chain with an amide linkage",
+      "A hydrophilic amino group"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-003",
+    "cat": "Anestesia dental",
+    "difficulty": "dificil",
+    "q": "¿Qué características describen a los anestésicos locales tipo éster?",
+    "a": [
+      [
+        "Contienen un enlace éster",
+        25,
+        []
+      ],
+      [
+        "Se metabolizan principalmente por seudocolinesterasa plasmática",
+        25,
+        []
+      ],
+      [
+        "Pueden generar metabolitos relacionados con PABA",
+        25,
+        []
+      ],
+      [
+        "Incluyen procaína y benzocaína",
+        25,
+        []
+      ]
+    ],
+    "source": "Malamed SF. Handbook of Local Anesthesia, 7th ed.; current product labeling.",
+    "q_en": "Which characteristics describe ester-type local anesthetics?",
+    "a_en": [
+      "Contain an ester linkage",
+      "Are primarily metabolized by plasma pseudocholinesterase",
+      "May produce PABA-related metabolites",
+      "Include procaine and benzocaine"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-004",
+    "cat": "Anestesia dental",
+    "difficulty": "facil",
+    "q": "¿Qué factores influyen en la velocidad de inicio de un anestésico local?",
+    "a": [
+      [
+        "pKa del anestésico",
+        25,
+        []
+      ],
+      [
+        "pH del tejido",
+        25,
+        []
+      ],
+      [
+        "Difusión hasta el nervio",
+        25,
+        []
+      ],
+      [
+        "Concentración y formulación del fármaco",
+        25,
+        []
+      ]
+    ],
+    "source": "Malamed SF. Handbook of Local Anesthesia, 7th ed.; ADA clinical guidance.",
+    "q_en": "Which factors influence the onset of a local anesthetic?",
+    "a_en": [
+      "The anesthetic's pKa",
+      "Tissue pH",
+      "Diffusion to the nerve",
+      "Drug concentration and formulation"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-005",
+    "cat": "Anestesia dental",
+    "difficulty": "medio",
+    "q": "¿Qué efecto produce la inflamación sobre la eficacia de la anestesia local?",
+    "a": [
+      [
+        "Puede disminuir el pH tisular",
+        25,
+        []
+      ],
+      [
+        "Aumenta la fracción ionizada del anestésico",
+        25,
+        []
+      ],
+      [
+        "Dificulta la penetración de la membrana nerviosa",
+        25,
+        []
+      ],
+      [
+        "Puede reducir el éxito anestésico",
+        25,
+        []
+      ]
+    ],
+    "source": "AAPD. Use of Local Anesthesia for Pediatric Dental Patients, latest revision.",
+    "q_en": "What effect does inflammation have on local anesthetic effectiveness?",
+    "a_en": [
+      "It may lower tissue pH",
+      "It increases the ionized fraction of the anesthetic",
+      "It hinders penetration across the nerve membrane",
+      "It may reduce anesthetic success"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-006",
+    "cat": "Anestesia dental",
+    "difficulty": "dificil",
+    "q": "¿Qué mecanismos explican el bloqueo nervioso por anestésicos locales?",
+    "a": [
+      [
+        "Unión a canales de sodio dependientes de voltaje",
+        34,
+        []
+      ],
+      [
+        "Disminución de la permeabilidad al sodio",
+        33,
+        []
+      ],
+      [
+        "Interrupción de la propagación del potencial de acción",
+        33,
+        []
+      ]
+    ],
+    "source": "ASRA. Local Anesthetic Systemic Toxicity Checklist, current version.",
+    "q_en": "Which mechanisms explain nerve blockade by local anesthetics?",
+    "a_en": [
+      "Binding to voltage-gated sodium channels",
+      "Reduced sodium permeability",
+      "Interruption of action-potential propagation"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-007",
+    "cat": "Anestesia dental",
+    "difficulty": "facil",
+    "q": "¿Qué características corresponden a la lidocaína?",
+    "a": [
+      [
+        "Es un anestésico local tipo amida",
+        25,
+        []
+      ],
+      [
+        "Se utiliza en concentraciones odontológicas habituales de 2%",
+        25,
+        []
+      ],
+      [
+        "Puede combinarse con epinefrina",
+        25,
+        []
+      ],
+      [
+        "Su metabolismo es principalmente hepático",
+        25,
+        []
+      ]
+    ],
+    "source": "CDC. Guidelines for Infection Control in Dental Health-Care Settings.",
+    "q_en": "Which characteristics apply to lidocaine?",
+    "a_en": [
+      "It is an amide local anesthetic",
+      "Common dental formulations use 2%",
+      "It may be combined with epinephrine",
+      "It is primarily metabolized in the liver"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-008",
+    "cat": "Anestesia dental",
+    "difficulty": "medio",
+    "q": "¿Qué características corresponden a la articaína?",
+    "a": [
+      [
+        "Es un anestésico tipo amida",
+        25,
+        []
+      ],
+      [
+        "Contiene además un grupo éster",
+        25,
+        []
+      ],
+      [
+        "Presenta metabolismo plasmático importante por esterasas",
+        25,
+        []
+      ],
+      [
+        "Se comercializa comúnmente al 4%",
+        25,
+        []
+      ]
+    ],
+    "source": "ACOG. Oral Health Care During Pregnancy and Through the Lifespan.",
+    "q_en": "Which characteristics apply to articaine?",
+    "a_en": [
+      "It is an amide anesthetic",
+      "It also contains an ester group",
+      "It undergoes substantial plasma esterase metabolism",
+      "It is commonly marketed at 4%"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-009",
+    "cat": "Anestesia dental",
+    "difficulty": "dificil",
+    "q": "¿Qué características corresponden a la mepivacaína?",
+    "a": [
+      [
+        "Es un anestésico tipo amida",
+        25,
+        []
+      ],
+      [
+        "Tiene menor actividad vasodilatadora que algunos anestésicos locales",
+        25,
+        []
+      ],
+      [
+        "Puede presentarse sin vasoconstrictor",
+        25,
+        []
+      ],
+      [
+        "Su metabolismo es principalmente hepático",
+        25,
+        []
+      ]
+    ],
+    "source": "Hargreaves KM, Berman LH. Cohen's Pathways of the Pulp, 12th ed.",
+    "q_en": "Which characteristics apply to mepivacaine?",
+    "a_en": [
+      "It is an amide anesthetic",
+      "It has less vasodilating activity than some local anesthetics",
+      "It may be supplied without a vasoconstrictor",
+      "It is primarily metabolized in the liver"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-010",
+    "cat": "Anestesia dental",
+    "difficulty": "facil",
+    "q": "¿Qué características corresponden a la prilocaína?",
+    "a": [
+      [
+        "Es un anestésico tipo amida",
+        25,
+        []
+      ],
+      [
+        "Su metabolismo puede producir o-toluidina",
+        25,
+        []
+      ],
+      [
+        "Se asocia con riesgo de metahemoglobinemia",
+        25,
+        []
+      ],
+      [
+        "Puede formularse con felipresina en algunos países",
+        25,
+        []
+      ]
+    ],
+    "source": "Malamed SF. Handbook of Local Anesthesia, 7th ed. Elsevier.",
+    "q_en": "Which characteristics apply to prilocaine?",
+    "a_en": [
+      "It is an amide anesthetic",
+      "Its metabolism can produce o-toluidine",
+      "It is associated with methemoglobinemia risk",
+      "It may be formulated with felypressin in some countries"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-011",
+    "cat": "Anestesia dental",
+    "difficulty": "medio",
+    "q": "¿Qué características farmacológicas tiene la bupivacaína?",
+    "a": [
+      [
+        "Es un anestésico local tipo amida",
+        25,
+        []
+      ],
+      [
+        "Tiene duración relativamente prolongada",
+        25,
+        []
+      ],
+      [
+        "Presenta mayor potencial de cardiotoxicidad que lidocaína",
+        25,
+        []
+      ],
+      [
+        "Se utiliza en formulaciones odontológicas de larga duración",
+        25,
+        []
+      ]
+    ],
+    "source": "Malamed SF. Handbook of Local Anesthesia, 7th ed.; Becker DE, Reed KL. Essentials of Local Anesthetic Pharmacology.",
+    "q_en": "What pharmacological characteristics does bupivacaine have?",
+    "a_en": [
+      "It is an amide local anesthetic",
+      "It has a relatively long duration",
+      "It has greater cardiotoxic potential than lidocaine",
+      "It is used in long-acting dental formulations"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-012",
+    "cat": "Anestesia dental",
+    "difficulty": "dificil",
+    "q": "¿Qué funciones puede cumplir la epinefrina en una solución anestésica?",
+    "a": [
+      [
+        "Produce vasoconstricción local",
+        25,
+        []
+      ],
+      [
+        "Disminuye la absorción sistémica del anestésico",
+        25,
+        []
+      ],
+      [
+        "Puede prolongar la duración anestésica",
+        25,
+        []
+      ],
+      [
+        "Puede reducir el sangrado local",
+        25,
+        []
+      ]
+    ],
+    "source": "Malamed SF. Handbook of Local Anesthesia, 7th ed.; current product labeling.",
+    "q_en": "What functions can epinephrine serve in an anesthetic solution?",
+    "a_en": [
+      "It produces local vasoconstriction",
+      "It reduces systemic absorption of the anesthetic",
+      "It may prolong anesthetic duration",
+      "It may reduce local bleeding"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-013",
+    "cat": "Anestesia dental",
+    "difficulty": "facil",
+    "q": "¿Qué aspectos deben revisarse antes de administrar un anestésico local?",
+    "a": [
+      [
+        "Historia médica y medicamentos",
+        20,
+        []
+      ],
+      [
+        "Alergias y reacciones previas",
+        20,
+        []
+      ],
+      [
+        "Peso cuando se calcula la dosis máxima",
+        20,
+        []
+      ],
+      [
+        "Signos vitales y condición clínica pertinente",
+        20,
+        []
+      ],
+      [
+        "Tipo y duración del procedimiento",
+        20,
+        []
+      ]
+    ],
+    "source": "Malamed SF. Handbook of Local Anesthesia, 7th ed.; ADA clinical guidance.",
+    "q_en": "What should be reviewed before administering a local anesthetic?",
+    "a_en": [
+      "Medical history and medications",
+      "Allergies and previous reactions",
+      "Weight when calculating maximum dose",
+      "Vital signs and relevant clinical condition",
+      "Procedure type and duration"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-014",
+    "cat": "Anestesia dental",
+    "difficulty": "medio",
+    "q": "¿Qué medidas reducen el riesgo de inyección intravascular accidental?",
+    "a": [
+      [
+        "Aspirar antes de depositar la solución",
+        25,
+        []
+      ],
+      [
+        "Inyectar lentamente",
+        25,
+        []
+      ],
+      [
+        "Mantener control de la aguja y del cartucho",
+        25,
+        []
+      ],
+      [
+        "Repetir la aspiración cuando se reposiciona la aguja",
+        25,
+        []
+      ]
+    ],
+    "source": "AAPD. Use of Local Anesthesia for Pediatric Dental Patients, latest revision.",
+    "q_en": "Which measures reduce the risk of accidental intravascular injection?",
+    "a_en": [
+      "Aspirate before depositing the solution",
+      "Inject slowly",
+      "Maintain control of the needle and cartridge",
+      "Repeat aspiration after repositioning the needle"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-015",
+    "cat": "Anestesia dental",
+    "difficulty": "dificil",
+    "q": "¿Qué prácticas forman parte de una técnica segura de inyección?",
+    "a": [
+      [
+        "Usar aguja estéril y de un solo uso",
+        20,
+        []
+      ],
+      [
+        "Verificar integridad y caducidad del cartucho",
+        20,
+        []
+      ],
+      [
+        "Aplicar antiséptico tópico cuando esté indicado",
+        20,
+        []
+      ],
+      [
+        "Evitar doblar o insertar la aguja hasta el cono",
+        20,
+        []
+      ],
+      [
+        "Desechar punzocortantes en contenedor adecuado",
+        20,
+        []
+      ]
+    ],
+    "source": "ASRA. Local Anesthetic Systemic Toxicity Checklist, current version.",
+    "q_en": "Which practices are part of a safe injection technique?",
+    "a_en": [
+      "Use a sterile single-use needle",
+      "Check cartridge integrity and expiration",
+      "Apply topical antiseptic when indicated",
+      "Avoid bending or inserting the needle to the hub",
+      "Dispose of sharps in an appropriate container"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-016",
+    "cat": "Anestesia dental",
+    "difficulty": "facil",
+    "q": "¿Qué referencias anatómicas orientan el bloqueo del nervio alveolar inferior?",
+    "a": [
+      [
+        "Escotadura coronoidea",
+        25,
+        []
+      ],
+      [
+        "Rafe pterigomandibular",
+        25,
+        []
+      ],
+      [
+        "Plano oclusal mandibular",
+        25,
+        []
+      ],
+      [
+        "Língula mandibular como referencia ósea profunda",
+        25,
+        []
+      ]
+    ],
+    "source": "CDC. Guidelines for Infection Control in Dental Health-Care Settings.",
+    "q_en": "Which anatomical landmarks guide an inferior alveolar nerve block?",
+    "a_en": [
+      "Coronoid notch",
+      "Pterygomandibular raphe",
+      "Mandibular occlusal plane",
+      "Mandibular lingula as a deep bony landmark"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-017",
+    "cat": "Anestesia dental",
+    "difficulty": "medio",
+    "q": "¿Qué territorios suele anestesiar el bloqueo convencional del nervio alveolar inferior?",
+    "a": [
+      [
+        "Dientes mandibulares ipsilaterales hasta la línea media",
+        25,
+        []
+      ],
+      [
+        "Hueso y tejidos blandos asociados por ramas del nervio",
+        25,
+        []
+      ],
+      [
+        "Labio inferior ipsilateral mediante el nervio mentoniano",
+        25,
+        []
+      ],
+      [
+        "Piel del mentón ipsilateral",
+        25,
+        []
+      ]
+    ],
+    "source": "ACOG. Oral Health Care During Pregnancy and Through the Lifespan.",
+    "q_en": "Which territories are usually anesthetized by a conventional inferior alveolar nerve block?",
+    "a_en": [
+      "Ipsilateral mandibular teeth to the midline",
+      "Associated bone and soft tissues supplied by the nerve branches",
+      "Ipsilateral lower lip via the mental nerve",
+      "Ipsilateral chin skin"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-018",
+    "cat": "Anestesia dental",
+    "difficulty": "dificil",
+    "q": "¿Qué nervios se anestesian habitualmente con el bloqueo del nervio bucal largo?",
+    "a": [
+      [
+        "Ramas sensitivas del nervio bucal largo",
+        34,
+        []
+      ],
+      [
+        "Mucosa vestibular de la región molar mandibular",
+        33,
+        []
+      ],
+      [
+        "Encía bucal de molares mandibulares",
+        33,
+        []
+      ]
+    ],
+    "source": "Hargreaves KM, Berman LH. Cohen's Pathways of the Pulp, 12th ed.",
+    "q_en": "Which nerves are typically anesthetized with a long buccal nerve block?",
+    "a_en": [
+      "Sensory branches of the long buccal nerve",
+      "Buccal mucosa in the mandibular molar region",
+      "Buccal gingiva of mandibular molars"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-019",
+    "cat": "Anestesia dental",
+    "difficulty": "facil",
+    "q": "¿Qué estructuras se anestesian con el bloqueo del nervio mentoniano?",
+    "a": [
+      [
+        "Labio inferior ipsilateral",
+        34,
+        []
+      ],
+      [
+        "Piel del mentón ipsilateral",
+        33,
+        []
+      ],
+      [
+        "Mucosa y tejidos blandos vestibulares anteriores al foramen mentoniano",
+        33,
+        []
+      ]
+    ],
+    "source": "Malamed SF. Handbook of Local Anesthesia, 7th ed. Elsevier.",
+    "q_en": "Which structures are anesthetized with a mental nerve block?",
+    "a_en": [
+      "Ipsilateral lower lip",
+      "Ipsilateral chin skin",
+      "Mucosa and buccal soft tissues anterior to the mental foramen"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-020",
+    "cat": "Anestesia dental",
+    "difficulty": "medio",
+    "q": "¿Qué caracteriza al bloqueo incisivo mandibular?",
+    "a": [
+      [
+        "Se deposita solución en la región del foramen mentoniano",
+        25,
+        []
+      ],
+      [
+        "Busca anestesiar pulpas de dientes anteriores mandibulares",
+        25,
+        []
+      ],
+      [
+        "Puede anestesiar tejidos blandos vestibulares mediante difusión",
+        25,
+        []
+      ],
+      [
+        "Requiere presión digital externa para favorecer la difusión",
+        25,
+        []
+      ]
+    ],
+    "source": "Malamed SF. Handbook of Local Anesthesia, 7th ed.; Becker DE, Reed KL. Essentials of Local Anesthetic Pharmacology.",
+    "q_en": "What characterizes a mandibular incisive nerve block?",
+    "a_en": [
+      "Solution is deposited in the mental foramen region",
+      "It aims to anesthetize pulps of mandibular anterior teeth",
+      "It may anesthetize buccal soft tissues by diffusion",
+      "External digital pressure may help promote diffusion"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-021",
+    "cat": "Anestesia dental",
+    "difficulty": "dificil",
+    "q": "¿Qué territorios cubre el bloqueo del nervio alveolar superior posterior?",
+    "a": [
+      [
+        "La mayoría de los molares maxilares del lado infiltrado",
+        34,
+        []
+      ],
+      [
+        "Hueso alveolar vestibular de esa región",
+        33,
+        []
+      ],
+      [
+        "Tejidos blandos vestibulares posteriores asociados",
+        33,
+        []
+      ]
+    ],
+    "source": "Malamed SF. Handbook of Local Anesthesia, 7th ed.; current product labeling.",
+    "q_en": "Which territories are covered by a posterior superior alveolar nerve block?",
+    "a_en": [
+      "Most maxillary molars on the injected side",
+      "Buccal alveolar bone in that region",
+      "Associated posterior buccal soft tissues"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-022",
+    "cat": "Anestesia dental",
+    "difficulty": "facil",
+    "q": "¿Qué estructuras anestesia el bloqueo del nervio infraorbitario?",
+    "a": [
+      [
+        "Incisivos y canino maxilares del lado infiltrado, con variabilidad",
+        25,
+        []
+      ],
+      [
+        "Premolares maxilares con variabilidad anatómica",
+        25,
+        []
+      ],
+      [
+        "Labio superior ipsilateral",
+        25,
+        []
+      ],
+      [
+        "Ala nasal y párpado inferior ipsilaterales",
+        25,
+        []
+      ]
+    ],
+    "source": "Malamed SF. Handbook of Local Anesthesia, 7th ed.; ADA clinical guidance.",
+    "q_en": "Which structures are anesthetized by an infraorbital nerve block?",
+    "a_en": [
+      "Ipsilateral maxillary incisors and canine, with variability",
+      "Maxillary premolars with anatomical variability",
+      "Ipsilateral upper lip",
+      "Ipsilateral ala of the nose and lower eyelid"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-023",
+    "cat": "Anestesia dental",
+    "difficulty": "medio",
+    "q": "¿Qué nervios participan en la inervación sensitiva del paladar?",
+    "a": [
+      [
+        "Nervio palatino mayor",
+        34,
+        []
+      ],
+      [
+        "Nervio nasopalatino",
+        33,
+        []
+      ],
+      [
+        "Ramas palatinas del nervio maxilar",
+        33,
+        []
+      ]
+    ],
+    "source": "AAPD. Use of Local Anesthesia for Pediatric Dental Patients, latest revision.",
+    "q_en": "Which nerves contribute to sensory innervation of the palate?",
+    "a_en": [
+      "Greater palatine nerve",
+      "Nasopalatine nerve",
+      "Palatine branches of the maxillary nerve"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-024",
+    "cat": "Anestesia dental",
+    "difficulty": "dificil",
+    "q": "¿Qué región anestesia el bloqueo del nervio palatino mayor?",
+    "a": [
+      [
+        "Mucoperiostio palatino posterior ipsilateral",
+        34,
+        []
+      ],
+      [
+        "Paladar duro posterior al área de incisivos",
+        33,
+        []
+      ],
+      [
+        "Tejidos palatinos próximos a molares y premolares",
+        33,
+        []
+      ]
+    ],
+    "source": "ASRA. Local Anesthetic Systemic Toxicity Checklist, current version.",
+    "q_en": "Which region is anesthetized by a greater palatine nerve block?",
+    "a_en": [
+      "Ipsilateral posterior palatal mucoperiosteum",
+      "Hard palate posterior to the incisor area",
+      "Palatal tissues near molars and premolars"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-025",
+    "cat": "Anestesia dental",
+    "difficulty": "facil",
+    "q": "¿Qué región anestesia el bloqueo nasopalatino?",
+    "a": [
+      [
+        "Mucoperiostio del paladar anterior",
+        34,
+        []
+      ],
+      [
+        "Región palatina de canino a canino, con variación",
+        33,
+        []
+      ],
+      [
+        "Tejidos alrededor de la papila incisiva",
+        33,
+        []
+      ]
+    ],
+    "source": "CDC. Guidelines for Infection Control in Dental Health-Care Settings.",
+    "q_en": "Which region is anesthetized by a nasopalatine nerve block?",
+    "a_en": [
+      "Anterior palatal mucoperiosteum",
+      "Palatal region from canine to canine, with variation",
+      "Tissues around the incisive papilla"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-026",
+    "cat": "Anestesia dental",
+    "difficulty": "medio",
+    "q": "¿Qué ventajas ofrece la técnica de infiltración supraperióstica?",
+    "a": [
+      [
+        "Es útil para anestesia pulpar de dientes maxilares",
+        25,
+        []
+      ],
+      [
+        "Permite depositar solución cerca del ápice",
+        25,
+        []
+      ],
+      [
+        "Es relativamente sencilla en zonas con cortical porosa",
+        25,
+        []
+      ],
+      [
+        "Puede emplearse como complemento de otras técnicas",
+        25,
+        []
+      ]
+    ],
+    "source": "ACOG. Oral Health Care During Pregnancy and Through the Lifespan.",
+    "q_en": "What advantages does the supraperiosteal infiltration technique offer?",
+    "a_en": [
+      "It is useful for pulpal anesthesia of maxillary teeth",
+      "It allows deposition near the apex",
+      "It is relatively simple in areas with porous cortical bone",
+      "It can supplement other techniques"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-027",
+    "cat": "Anestesia dental",
+    "difficulty": "dificil",
+    "q": "¿Qué factores pueden reducir el éxito de una infiltración supraperióstica?",
+    "a": [
+      [
+        "Cortical ósea gruesa",
+        25,
+        []
+      ],
+      [
+        "Infección o inflamación local",
+        25,
+        []
+      ],
+      [
+        "Variaciones anatómicas",
+        25,
+        []
+      ],
+      [
+        "Depósito alejado del ápice o volumen insuficiente",
+        25,
+        []
+      ]
+    ],
+    "source": "Hargreaves KM, Berman LH. Cohen's Pathways of the Pulp, 12th ed.",
+    "q_en": "Which factors may reduce the success of supraperiosteal infiltration?",
+    "a_en": [
+      "Thick cortical bone",
+      "Local infection or inflammation",
+      "Anatomical variations",
+      "Deposition far from the apex or insufficient volume"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-028",
+    "cat": "Anestesia dental",
+    "difficulty": "facil",
+    "q": "¿Qué caracteriza a la técnica intraligamentaria?",
+    "a": [
+      [
+        "Deposita solución en el espacio del ligamento periodontal",
+        25,
+        []
+      ],
+      [
+        "Utiliza presión para facilitar la difusión",
+        25,
+        []
+      ],
+      [
+        "Puede proporcionar anestesia localizada de uno o pocos dientes",
+        25,
+        []
+      ],
+      [
+        "Puede producir molestias posoperatorias transitorias",
+        25,
+        []
+      ]
+    ],
+    "source": "Malamed SF. Handbook of Local Anesthesia, 7th ed. Elsevier.",
+    "q_en": "What characterizes the intraligamentary technique?",
+    "a_en": [
+      "It deposits solution in the periodontal ligament space",
+      "It uses pressure to facilitate diffusion",
+      "It may provide localized anesthesia of one or a few teeth",
+      "It may cause transient postoperative discomfort"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-029",
+    "cat": "Anestesia dental",
+    "difficulty": "medio",
+    "q": "¿Qué caracteriza a la técnica intraósea?",
+    "a": [
+      [
+        "La solución se deposita directamente en hueso esponjoso",
+        25,
+        []
+      ],
+      [
+        "Requiere perforación de la cortical",
+        25,
+        []
+      ],
+      [
+        "Puede producir inicio rápido de anestesia",
+        25,
+        []
+      ],
+      [
+        "Puede provocar aumento transitorio de la frecuencia cardiaca si contiene vasoconstrictor",
+        25,
+        []
+      ]
+    ],
+    "source": "Malamed SF. Handbook of Local Anesthesia, 7th ed.; Becker DE, Reed KL. Essentials of Local Anesthetic Pharmacology.",
+    "q_en": "What characterizes the intraosseous technique?",
+    "a_en": [
+      "Solution is deposited directly into cancellous bone",
+      "It requires perforation of the cortical plate",
+      "It may produce rapid anesthetic onset",
+      "It may cause a transient increase in heart rate when a vasoconstrictor is present"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-030",
+    "cat": "Anestesia dental",
+    "difficulty": "dificil",
+    "q": "¿Qué caracteriza a la anestesia intrapulpar?",
+    "a": [
+      [
+        "Se administra directamente en tejido pulpar expuesto",
+        25,
+        []
+      ],
+      [
+        "La presión durante la inyección contribuye al efecto",
+        25,
+        []
+      ],
+      [
+        "Se utiliza como técnica complementaria",
+        25,
+        []
+      ],
+      [
+        "Puede causar dolor breve durante la deposición",
+        25,
+        []
+      ]
+    ],
+    "source": "Malamed SF. Handbook of Local Anesthesia, 7th ed.; current product labeling.",
+    "q_en": "What characterizes intrapulpal anesthesia?",
+    "a_en": [
+      "It is administered directly into exposed pulp tissue",
+      "Injection pressure contributes to its effect",
+      "It is used as a supplemental technique",
+      "It may cause brief pain during deposition"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-031",
+    "cat": "Anestesia dental",
+    "difficulty": "facil",
+    "q": "¿Qué signos pueden indicar anestesia adecuada del nervio alveolar inferior?",
+    "a": [
+      [
+        "Sensación de adormecimiento del labio inferior",
+        25,
+        []
+      ],
+      [
+        "Disminución o ausencia de sensibilidad pulpar en dientes objetivo",
+        25,
+        []
+      ],
+      [
+        "Adormecimiento de tejidos blandos linguales si se bloquea el nervio lingual",
+        25,
+        []
+      ],
+      [
+        "Confirmación clínica antes de iniciar el procedimiento",
+        25,
+        []
+      ]
+    ],
+    "source": "Malamed SF. Handbook of Local Anesthesia, 7th ed.; ADA clinical guidance.",
+    "q_en": "Which signs may indicate adequate inferior alveolar nerve anesthesia?",
+    "a_en": [
+      "Numbness of the lower lip",
+      "Reduced or absent pulpal sensitivity in target teeth",
+      "Numbness of lingual soft tissues if the lingual nerve is blocked",
+      "Clinical confirmation before starting the procedure"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-032",
+    "cat": "Anestesia dental",
+    "difficulty": "medio",
+    "q": "¿Qué situaciones pueden causar fracaso de un bloqueo mandibular?",
+    "a": [
+      [
+        "Depósito demasiado bajo o anterior",
+        20,
+        []
+      ],
+      [
+        "Variaciones anatómicas del foramen mandibular",
+        20,
+        []
+      ],
+      [
+        "Inervación accesoria",
+        20,
+        []
+      ],
+      [
+        "Infección o inflamación que altera la respuesta",
+        20,
+        []
+      ],
+      [
+        "Tiempo de latencia insuficiente",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Use of Local Anesthesia for Pediatric Dental Patients, latest revision.",
+    "q_en": "Which situations may cause failure of a mandibular block?",
+    "a_en": [
+      "Deposition that is too low or anterior",
+      "Anatomical variations of the mandibular foramen",
+      "Accessory innervation",
+      "Infection or inflammation altering response",
+      "Insufficient onset time"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-033",
+    "cat": "Anestesia dental",
+    "difficulty": "dificil",
+    "q": "¿Qué complicaciones locales pueden aparecer tras una inyección anestésica?",
+    "a": [
+      [
+        "Hematoma",
+        20,
+        []
+      ],
+      [
+        "Trismo",
+        20,
+        []
+      ],
+      [
+        "Dolor o ardor en el sitio de punción",
+        20,
+        []
+      ],
+      [
+        "Lesión nerviosa o parestesia",
+        20,
+        []
+      ],
+      [
+        "Infección por contaminación",
+        20,
+        []
+      ]
+    ],
+    "source": "ASRA. Local Anesthetic Systemic Toxicity Checklist, current version.",
+    "q_en": "Which local complications may occur after an anesthetic injection?",
+    "a_en": [
+      "Hematoma",
+      "Trismus",
+      "Pain or burning at the injection site",
+      "Nerve injury or paresthesia",
+      "Infection due to contamination"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-034",
+    "cat": "Anestesia dental",
+    "difficulty": "facil",
+    "q": "¿Qué manifestaciones pueden aparecer en una reacción psicógena durante la anestesia?",
+    "a": [
+      [
+        "Palidez",
+        20,
+        []
+      ],
+      [
+        "Sudoración",
+        20,
+        []
+      ],
+      [
+        "Náusea",
+        20,
+        []
+      ],
+      [
+        "Bradicardia o hipotensión en síncope vasovagal",
+        20,
+        []
+      ],
+      [
+        "Sensación de mareo o desvanecimiento",
+        20,
+        []
+      ]
+    ],
+    "source": "CDC. Guidelines for Infection Control in Dental Health-Care Settings.",
+    "q_en": "Which manifestations may occur in a psychogenic reaction during anesthesia?",
+    "a_en": [
+      "Pallor",
+      "Sweating",
+      "Nausea",
+      "Bradycardia or hypotension in vasovagal syncope",
+      "Dizziness or faintness"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-035",
+    "cat": "Anestesia dental",
+    "difficulty": "medio",
+    "q": "¿Qué signos pueden sugerir toxicidad sistémica por anestésicos locales?",
+    "a": [
+      [
+        "Sabor metálico o parestesia perioral",
+        20,
+        []
+      ],
+      [
+        "Tinnitus o alteraciones auditivas",
+        20,
+        []
+      ],
+      [
+        "Agitación, confusión o convulsiones",
+        20,
+        []
+      ],
+      [
+        "Depresión del sistema nervioso central",
+        20,
+        []
+      ],
+      [
+        "Arritmias o compromiso cardiovascular",
+        20,
+        []
+      ]
+    ],
+    "source": "ACOG. Oral Health Care During Pregnancy and Through the Lifespan.",
+    "q_en": "Which signs may suggest local anesthetic systemic toxicity?",
+    "a_en": [
+      "Metallic taste or perioral numbness",
+      "Tinnitus or auditory disturbances",
+      "Agitation, confusion, or seizures",
+      "Central nervous system depression",
+      "Arrhythmias or cardiovascular compromise"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-036",
+    "cat": "Anestesia dental",
+    "difficulty": "dificil",
+    "q": "¿Qué medidas iniciales forman parte de la respuesta ante toxicidad sistémica grave?",
+    "a": [
+      [
+        "Suspender la administración del anestésico",
+        20,
+        []
+      ],
+      [
+        "Solicitar ayuda y activar el protocolo de emergencia",
+        20,
+        []
+      ],
+      [
+        "Asegurar vía aérea y oxigenación",
+        20,
+        []
+      ],
+      [
+        "Tratar convulsiones según protocolo",
+        20,
+        []
+      ],
+      [
+        "Considerar emulsión lipídica intravenosa según guía vigente",
+        20,
+        []
+      ]
+    ],
+    "source": "Hargreaves KM, Berman LH. Cohen's Pathways of the Pulp, 12th ed.",
+    "q_en": "Which initial measures are part of responding to severe systemic toxicity?",
+    "a_en": [
+      "Stop administration of the anesthetic",
+      "Call for help and activate the emergency protocol",
+      "Secure airway and oxygenation",
+      "Treat seizures according to protocol",
+      "Consider intravenous lipid emulsion according to current guidance"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-037",
+    "cat": "Anestesia dental",
+    "difficulty": "facil",
+    "q": "¿Qué datos son relevantes para calcular una dosis máxima de anestésico local?",
+    "a": [
+      [
+        "Peso del paciente cuando la dosis se expresa en mg/kg",
+        20,
+        []
+      ],
+      [
+        "Concentración del anestésico en mg/mL",
+        20,
+        []
+      ],
+      [
+        "Volumen de cada cartucho",
+        20,
+        []
+      ],
+      [
+        "Número total de cartuchos administrados",
+        20,
+        []
+      ],
+      [
+        "Límite absoluto indicado por ficha técnica",
+        20,
+        []
+      ]
+    ],
+    "source": "Malamed SF. Handbook of Local Anesthesia, 7th ed. Elsevier.",
+    "q_en": "Which data are relevant to calculating a maximum local anesthetic dose?",
+    "a_en": [
+      "Patient weight when the dose is expressed in mg/kg",
+      "Anesthetic concentration in mg/mL",
+      "Volume of each cartridge",
+      "Total number of cartridges administered",
+      "Absolute limit stated in product labeling"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-038",
+    "cat": "Anestesia dental",
+    "difficulty": "medio",
+    "q": "¿Cómo se expresa habitualmente la concentración porcentual de un anestésico local?",
+    "a": [
+      [
+        "Porcentaje peso/volumen",
+        25,
+        []
+      ],
+      [
+        "Un 1% equivale a 10 mg/mL",
+        25,
+        []
+      ],
+      [
+        "Un 2% equivale a 20 mg/mL",
+        25,
+        []
+      ],
+      [
+        "Un 4% equivale a 40 mg/mL",
+        25,
+        []
+      ]
+    ],
+    "source": "Malamed SF. Handbook of Local Anesthesia, 7th ed.; Becker DE, Reed KL. Essentials of Local Anesthetic Pharmacology.",
+    "q_en": "How is the percentage concentration of a local anesthetic commonly expressed?",
+    "a_en": [
+      "Weight/volume percentage",
+      "1% equals 10 mg/mL",
+      "2% equals 20 mg/mL",
+      "4% equals 40 mg/mL"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-039",
+    "cat": "Anestesia dental",
+    "difficulty": "dificil",
+    "q": "¿Qué precauciones se consideran en pacientes con enfermedad cardiovascular al usar vasoconstrictores?",
+    "a": [
+      [
+        "Evaluar estabilidad y control de la enfermedad",
+        20,
+        []
+      ],
+      [
+        "Revisar medicamentos e interacciones",
+        20,
+        []
+      ],
+      [
+        "Usar la menor dosis eficaz cuando esté indicado",
+        20,
+        []
+      ],
+      [
+        "Aspirar e inyectar lentamente",
+        20,
+        []
+      ],
+      [
+        "Individualizar la decisión clínica",
+        20,
+        []
+      ]
+    ],
+    "source": "Malamed SF. Handbook of Local Anesthesia, 7th ed.; current product labeling.",
+    "q_en": "What precautions are considered in patients with cardiovascular disease when using vasoconstrictors?",
+    "a_en": [
+      "Assess disease stability and control",
+      "Review medications and interactions",
+      "Use the lowest effective dose when indicated",
+      "Aspirate and inject slowly",
+      "Individualize the clinical decision"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-040",
+    "cat": "Anestesia dental",
+    "difficulty": "facil",
+    "q": "¿Qué consideraciones aplican al uso de anestesia local durante el embarazo?",
+    "a": [
+      [
+        "Valorar necesidad clínica y etapa gestacional",
+        25,
+        []
+      ],
+      [
+        "Lidocaína con epinefrina tiene amplia experiencia de uso odontológico",
+        25,
+        []
+      ],
+      [
+        "Evitar dosis excesivas y administrar con técnica segura",
+        25,
+        []
+      ],
+      [
+        "Consultar al equipo obstétrico cuando el riesgo clínico lo requiera",
+        25,
+        []
+      ]
+    ],
+    "source": "Malamed SF. Handbook of Local Anesthesia, 7th ed.; ADA clinical guidance.",
+    "q_en": "What considerations apply to local anesthesia during pregnancy?",
+    "a_en": [
+      "Assess clinical need and gestational stage",
+      "Lidocaine with epinephrine has extensive dental-use experience",
+      "Avoid excessive doses and use safe technique",
+      "Consult the obstetric team when clinical risk warrants it"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-041",
+    "cat": "Anestesia dental",
+    "difficulty": "medio",
+    "q": "¿Qué consideraciones son importantes en pacientes pediátricos?",
+    "a": [
+      [
+        "Calcular la dosis según peso y ficha técnica",
+        20,
+        []
+      ],
+      [
+        "Considerar el riesgo de mordedura de tejidos blandos",
+        20,
+        []
+      ],
+      [
+        "Seleccionar técnica y volumen apropiados a la edad y anatomía",
+        20,
+        []
+      ],
+      [
+        "Registrar el anestésico y la dosis total",
+        20,
+        []
+      ],
+      [
+        "Mantener vigilancia durante y después del procedimiento",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Use of Local Anesthesia for Pediatric Dental Patients, latest revision.",
+    "q_en": "Which considerations are important in pediatric patients?",
+    "a_en": [
+      "Calculate dose by weight and product labeling",
+      "Consider the risk of soft-tissue biting",
+      "Select technique and volume appropriate to age and anatomy",
+      "Record the anesthetic and total dose",
+      "Monitor during and after the procedure"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-042",
+    "cat": "Anestesia dental",
+    "difficulty": "dificil",
+    "q": "¿Qué situaciones requieren precaución especial con prilocaína?",
+    "a": [
+      [
+        "Antecedente de metahemoglobinemia",
+        25,
+        []
+      ],
+      [
+        "Trastornos que reducen la capacidad de transporte de oxígeno",
+        25,
+        []
+      ],
+      [
+        "Uso concomitante de fármacos oxidantes",
+        25,
+        []
+      ],
+      [
+        "Lactantes y pacientes susceptibles según ficha técnica",
+        25,
+        []
+      ]
+    ],
+    "source": "ASRA. Local Anesthetic Systemic Toxicity Checklist, current version.",
+    "q_en": "Which situations require special caution with prilocaine?",
+    "a_en": [
+      "History of methemoglobinemia",
+      "Disorders reducing oxygen-carrying capacity",
+      "Concomitant use of oxidizing drugs",
+      "Infants and susceptible patients according to product labeling"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-043",
+    "cat": "Anestesia dental",
+    "difficulty": "facil",
+    "q": "¿Qué elementos deben documentarse después de administrar anestesia local?",
+    "a": [
+      [
+        "Nombre y concentración del anestésico",
+        20,
+        []
+      ],
+      [
+        "Vasoconstrictor y concentración, si se utilizó",
+        20,
+        []
+      ],
+      [
+        "Cantidad o número de cartuchos",
+        20,
+        []
+      ],
+      [
+        "Técnica y sitio de administración",
+        20,
+        []
+      ],
+      [
+        "Respuesta del paciente y cualquier evento adverso",
+        20,
+        []
+      ]
+    ],
+    "source": "CDC. Guidelines for Infection Control in Dental Health-Care Settings.",
+    "q_en": "Which elements should be documented after administering local anesthesia?",
+    "a_en": [
+      "Name and concentration of the anesthetic",
+      "Vasoconstrictor and concentration, if used",
+      "Amount or number of cartridges",
+      "Technique and site of administration",
+      "Patient response and any adverse event"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-044",
+    "cat": "Anestesia dental",
+    "difficulty": "medio",
+    "q": "¿Qué afirmaciones describen correctamente una alergia verdadera a anestésicos locales?",
+    "a": [
+      [
+        "Las reacciones alérgicas verdaderas a amidas son poco frecuentes",
+        25,
+        []
+      ],
+      [
+        "Una reacción vasovagal no equivale a alergia",
+        25,
+        []
+      ],
+      [
+        "La toxicidad sistémica no es una alergia",
+        25,
+        []
+      ],
+      [
+        "Los conservadores o sulfitos pueden ser responsables de algunas reacciones",
+        25,
+        []
+      ]
+    ],
+    "source": "ACOG. Oral Health Care During Pregnancy and Through the Lifespan.",
+    "q_en": "Which statements correctly describe a true allergy to local anesthetics?",
+    "a_en": [
+      "True allergic reactions to amides are uncommon",
+      "A vasovagal reaction is not an allergy",
+      "Systemic toxicity is not an allergy",
+      "Preservatives or sulfites may be responsible for some reactions"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-045",
+    "cat": "Anestesia dental",
+    "difficulty": "dificil",
+    "q": "¿Qué factores aumentan la absorción sistémica de un anestésico local?",
+    "a": [
+      [
+        "Mayor vascularidad del sitio de inyección",
+        25,
+        []
+      ],
+      [
+        "Mayor dosis total administrada",
+        25,
+        []
+      ],
+      [
+        "Inyección intravascular accidental",
+        25,
+        []
+      ],
+      [
+        "Ausencia de vasoconstrictor cuando este sería apropiado",
+        25,
+        []
+      ]
+    ],
+    "source": "Hargreaves KM, Berman LH. Cohen's Pathways of the Pulp, 12th ed.",
+    "q_en": "Which factors increase systemic absorption of a local anesthetic?",
+    "a_en": [
+      "Greater vascularity of the injection site",
+      "Higher total administered dose",
+      "Accidental intravascular injection",
+      "Absence of a vasoconstrictor when one would be appropriate"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-046",
+    "cat": "Anestesia dental",
+    "difficulty": "facil",
+    "q": "¿Qué características debe tener una aguja dental para una inyección segura?",
+    "a": [
+      [
+        "Esterilidad y empaque íntegro",
+        25,
+        []
+      ],
+      [
+        "Calibre y longitud adecuados a la técnica",
+        25,
+        []
+      ],
+      [
+        "Bisel en buenas condiciones",
+        25,
+        []
+      ],
+      [
+        "Conexión segura con la jeringa aspirante",
+        25,
+        []
+      ]
+    ],
+    "source": "Malamed SF. Handbook of Local Anesthesia, 7th ed. Elsevier.",
+    "q_en": "What characteristics should a dental needle have for safe injection?",
+    "a_en": [
+      "Sterility and intact packaging",
+      "Gauge and length appropriate for the technique",
+      "Intact bevel",
+      "Secure connection to the aspirating syringe"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-047",
+    "cat": "Anestesia dental",
+    "difficulty": "medio",
+    "q": "¿Qué principios rigen el manejo de cartuchos anestésicos dentales?",
+    "a": [
+      [
+        "Inspeccionar solución, vidrio y tapón",
+        20,
+        []
+      ],
+      [
+        "Verificar concentración y fecha de caducidad",
+        20,
+        []
+      ],
+      [
+        "No reutilizar cartuchos",
+        20,
+        []
+      ],
+      [
+        "Almacenar según indicaciones del fabricante",
+        20,
+        []
+      ],
+      [
+        "Desechar cartuchos dañados o contaminados",
+        20,
+        []
+      ]
+    ],
+    "source": "Malamed SF. Handbook of Local Anesthesia, 7th ed.; Becker DE, Reed KL. Essentials of Local Anesthetic Pharmacology.",
+    "q_en": "Which principles govern handling dental anesthetic cartridges?",
+    "a_en": [
+      "Inspect solution, glass, and stopper",
+      "Check concentration and expiration date",
+      "Do not reuse cartridges",
+      "Store according to manufacturer instructions",
+      "Discard damaged or contaminated cartridges"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-048",
+    "cat": "Anestesia dental",
+    "difficulty": "dificil",
+    "q": "¿Qué diferencias generales existen entre anestesia tópica y anestesia inyectable?",
+    "a": [
+      [
+        "La tópica actúa principalmente en tejidos superficiales",
+        25,
+        []
+      ],
+      [
+        "La inyectable puede bloquear nervios o anestesiar tejidos profundos",
+        25,
+        []
+      ],
+      [
+        "La tópica puede disminuir la molestia de la punción",
+        25,
+        []
+      ],
+      [
+        "La tópica no sustituye de forma general un bloqueo pulpar profundo",
+        25,
+        []
+      ]
+    ],
+    "source": "Malamed SF. Handbook of Local Anesthesia, 7th ed.; current product labeling.",
+    "q_en": "What general differences exist between topical and injectable anesthesia?",
+    "a_en": [
+      "Topical anesthesia acts mainly on superficial tissues",
+      "Injectable anesthesia can block nerves or anesthetize deep tissues",
+      "Topical anesthesia may reduce needle-puncture discomfort",
+      "Topical anesthesia does not generally replace a deep pulpal block"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-049",
+    "cat": "Anestesia dental",
+    "difficulty": "facil",
+    "q": "¿Qué variables determinan la duración clínica de la anestesia local?",
+    "a": [
+      [
+        "Propiedades del anestésico",
+        20,
+        []
+      ],
+      [
+        "Presencia y concentración de vasoconstrictor",
+        20,
+        []
+      ],
+      [
+        "Vascularidad del sitio",
+        20,
+        []
+      ],
+      [
+        "Dosis y técnica de administración",
+        20,
+        []
+      ],
+      [
+        "Variabilidad individual del paciente",
+        20,
+        []
+      ]
+    ],
+    "source": "Malamed SF. Handbook of Local Anesthesia, 7th ed.; ADA clinical guidance.",
+    "q_en": "Which variables determine the clinical duration of local anesthesia?",
+    "a_en": [
+      "Properties of the anesthetic",
+      "Presence and concentration of vasoconstrictor",
+      "Vascularity of the site",
+      "Dose and administration technique",
+      "Individual patient variability"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DAA-050",
+    "cat": "Anestesia dental",
+    "difficulty": "medio",
+    "q": "¿Qué medidas ayudan a prevenir lesiones por mordedura después de anestesiar tejidos blandos?",
+    "a": [
+      [
+        "Advertir al paciente que evite morder labio o mejilla",
+        25,
+        []
+      ],
+      [
+        "Explicar que la sensibilidad puede tardar en regresar",
+        25,
+        []
+      ],
+      [
+        "Vigilar especialmente a niños",
+        25,
+        []
+      ],
+      [
+        "Dar instrucciones claras al cuidador",
+        25,
+        []
+      ]
+    ],
+    "source": "AAPD. Use of Local Anesthesia for Pediatric Dental Patients, latest revision.",
+    "q_en": "Which measures help prevent bite injuries after soft-tissue anesthesia?",
+    "a_en": [
+      "Warn the patient to avoid biting the lip or cheek",
+      "Explain that sensation may take time to return",
+      "Pay special attention to children",
+      "Give clear instructions to the caregiver"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  }
+]

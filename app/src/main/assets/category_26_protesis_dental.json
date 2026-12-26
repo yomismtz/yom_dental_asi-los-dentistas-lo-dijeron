@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "PRO-001",
+    "cat": "Prótesis dental",
+    "difficulty": "facil",
+    "q": "¿Qué describe correctamente evaluación protésica integral?",
+    "q_en": "Which statement correctly describes comprehensive prosthodontic assessment?",
+    "a": [
+      [
+        "Integra historia médica y dental, examen clínico, análisis oclusal, tejidos de soporte, expectativas y factores de riesgo.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: integra historia médica y dental, examen clínico, análisis oclusal, tejidos de soporte, expectativas y factores de riesgo.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que integra historia médica y dental, examen clínico, análisis oclusal, tejidos de soporte, expectativas y factores de riesgo.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Integrates medical and dental history, clinical examination, occlusal analysis, supporting tissues, expectations, and risk factors.",
+      "In prosthodontic practice: integrates medical and dental history, clinical examination, occlusal analysis, supporting tissues, expectations, and risk factors.",
+      "The main clinical consideration is that integrates medical and dental history, clinical examination, occlusal analysis, supporting tissues, expectations, and risk factors."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-002",
+    "cat": "Prótesis dental",
+    "difficulty": "facil",
+    "q": "¿Qué describe correctamente plan de tratamiento protésico?",
+    "q_en": "Which statement correctly describes prosthodontic treatment planning?",
+    "a": [
+      [
+        "Define objetivos funcionales y estéticos, alternativas, secuencia clínica, mantenimiento y consentimiento informado.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: define objetivos funcionales y estéticos, alternativas, secuencia clínica, mantenimiento y consentimiento informado.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que define objetivos funcionales y estéticos, alternativas, secuencia clínica, mantenimiento y consentimiento informado.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Defines functional and esthetic goals, alternatives, clinical sequence, maintenance, and informed consent.",
+      "In prosthodontic practice: defines functional and esthetic goals, alternatives, clinical sequence, maintenance, and informed consent.",
+      "The main clinical consideration is that defines functional and esthetic goals, alternatives, clinical sequence, maintenance, and informed consent."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-003",
+    "cat": "Prótesis dental",
+    "difficulty": "facil",
+    "q": "¿Qué describe correctamente impresión preliminar?",
+    "q_en": "Which statement correctly describes preliminary impression?",
+    "a": [
+      [
+        "Registra la anatomía general para elaborar modelos de estudio o cubetas individuales, según la técnica.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: registra la anatomía general para elaborar modelos de estudio o cubetas individuales, según la técnica.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que registra la anatomía general para elaborar modelos de estudio o cubetas individuales, según la técnica.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Records general anatomy to produce diagnostic casts or custom trays, depending on the technique.",
+      "In prosthodontic practice: records general anatomy to produce diagnostic casts or custom trays, depending on the technique.",
+      "The main clinical consideration is that records general anatomy to produce diagnostic casts or custom trays, depending on the technique."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-004",
+    "cat": "Prótesis dental",
+    "difficulty": "facil",
+    "q": "¿Qué describe correctamente impresión definitiva?",
+    "q_en": "Which statement correctly describes final impression?",
+    "a": [
+      [
+        "Registra con precisión las superficies de soporte y límites funcionales requeridos por la restauración.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: registra con precisión las superficies de soporte y límites funcionales requeridos por la restauración.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que registra con precisión las superficies de soporte y límites funcionales requeridos por la restauración.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Accurately records the supporting surfaces and functional borders required by the restoration.",
+      "In prosthodontic practice: accurately records the supporting surfaces and functional borders required by the restoration.",
+      "The main clinical consideration is that accurately records the supporting surfaces and functional borders required by the restoration."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-005",
+    "cat": "Prótesis dental",
+    "difficulty": "facil",
+    "q": "¿Qué describe correctamente modelos de estudio?",
+    "q_en": "Which statement correctly describes diagnostic casts?",
+    "a": [
+      [
+        "Permiten analizar relaciones intermaxilares, espacios, anatomía, oclusión y planificar el tratamiento.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: permiten analizar relaciones intermaxilares, espacios, anatomía, oclusión y planificar el tratamiento.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que permiten analizar relaciones intermaxilares, espacios, anatomía, oclusión y planificar el tratamiento.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Allow analysis of interarch relationships, spaces, anatomy, occlusion, and treatment planning.",
+      "In prosthodontic practice: allow analysis of interarch relationships, spaces, anatomy, occlusion, and treatment planning.",
+      "The main clinical consideration is that allow analysis of interarch relationships, spaces, anatomy, occlusion, and treatment planning."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-006",
+    "cat": "Prótesis dental",
+    "difficulty": "facil",
+    "q": "¿Qué describe correctamente registro intermaxilar?",
+    "q_en": "Which statement correctly describes interocclusal record?",
+    "a": [
+      [
+        "Registra la relación maxilomandibular seleccionada para montar modelos o transferir relaciones al laboratorio.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: registra la relación maxilomandibular seleccionada para montar modelos o transferir relaciones al laboratorio.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que registra la relación maxilomandibular seleccionada para montar modelos o transferir relaciones al laboratorio.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Records the selected maxillomandibular relationship for mounting casts or transferring relationships to the laboratory.",
+      "In prosthodontic practice: records the selected maxillomandibular relationship for mounting casts or transferring relationships to the laboratory.",
+      "The main clinical consideration is that records the selected maxillomandibular relationship for mounting casts or transferring relationships to the laboratory."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-007",
+    "cat": "Prótesis dental",
+    "difficulty": "facil",
+    "q": "¿Qué describe correctamente articulador dental?",
+    "q_en": "Which statement correctly describes dental articulator?",
+    "a": [
+      [
+        "Dispositivo mecánico que simula de forma aproximada relaciones y movimientos mandibulares para análisis y fabricación.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: dispositivo mecánico que simula de forma aproximada relaciones y movimientos mandibulares para análisis y fabricación.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que dispositivo mecánico que simula de forma aproximada relaciones y movimientos mandibulares para análisis y fabricación.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "A mechanical device that approximates mandibular relationships and movements for analysis and fabrication.",
+      "In prosthodontic practice: a mechanical device that approximates mandibular relationships and movements for analysis and fabrication.",
+      "The main clinical consideration is that a mechanical device that approximates mandibular relationships and movements for analysis and fabrication."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-008",
+    "cat": "Prótesis dental",
+    "difficulty": "facil",
+    "q": "¿Qué describe correctamente dimensión vertical oclusal?",
+    "q_en": "Which statement correctly describes occlusal vertical dimension?",
+    "a": [
+      [
+        "Es la distancia entre dos puntos faciales cuando los dientes o las prótesis están en máxima intercuspidación.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: es la distancia entre dos puntos faciales cuando los dientes o las prótesis están en máxima intercuspidación.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que es la distancia entre dos puntos faciales cuando los dientes o las prótesis están en máxima intercuspidación.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "The distance between two facial points when teeth or prostheses are in maximum intercuspation.",
+      "In prosthodontic practice: the distance between two facial points when teeth or prostheses are in maximum intercuspation.",
+      "The main clinical consideration is that the distance between two facial points when teeth or prostheses are in maximum intercuspation."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-009",
+    "cat": "Prótesis dental",
+    "difficulty": "facil",
+    "q": "¿Qué describe correctamente dimensión vertical de reposo?",
+    "q_en": "Which statement correctly describes rest vertical dimension?",
+    "a": [
+      [
+        "Se mide con la mandíbula en posición postural de reposo y suele ser mayor que la dimensión vertical oclusal.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: se mide con la mandíbula en posición postural de reposo y suele ser mayor que la dimensión vertical oclusal.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que se mide con la mandíbula en posición postural de reposo y suele ser mayor que la dimensión vertical oclusal.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Measured with the mandible in postural rest and usually greater than occlusal vertical dimension.",
+      "In prosthodontic practice: measured with the mandible in postural rest and usually greater than occlusal vertical dimension.",
+      "The main clinical consideration is that measured with the mandible in postural rest and usually greater than occlusal vertical dimension."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-010",
+    "cat": "Prótesis dental",
+    "difficulty": "facil",
+    "q": "¿Qué describe correctamente espacio interoclusal libre?",
+    "q_en": "Which statement correctly describes interocclusal rest space?",
+    "a": [
+      [
+        "Es la diferencia entre dimensión vertical de reposo y dimensión vertical oclusal.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: es la diferencia entre dimensión vertical de reposo y dimensión vertical oclusal.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que es la diferencia entre dimensión vertical de reposo y dimensión vertical oclusal.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "The difference between rest vertical dimension and occlusal vertical dimension.",
+      "In prosthodontic practice: the difference between rest vertical dimension and occlusal vertical dimension.",
+      "The main clinical consideration is that the difference between rest vertical dimension and occlusal vertical dimension."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-011",
+    "cat": "Prótesis dental",
+    "difficulty": "facil",
+    "q": "¿Qué describe correctamente relación céntrica?",
+    "q_en": "Which statement correctly describes centric relation?",
+    "a": [
+      [
+        "Es una relación maxilomandibular independiente del contacto dentario, reproducible y clínicamente registrable.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: es una relación maxilomandibular independiente del contacto dentario, reproducible y clínicamente registrable.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que es una relación maxilomandibular independiente del contacto dentario, reproducible y clínicamente registrable.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "A tooth-contact-independent maxillomandibular relationship that is reproducible and clinically recordable.",
+      "In prosthodontic practice: a tooth-contact-independent maxillomandibular relationship that is reproducible and clinically recordable.",
+      "The main clinical consideration is that a tooth-contact-independent maxillomandibular relationship that is reproducible and clinically recordable."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-012",
+    "cat": "Prótesis dental",
+    "difficulty": "facil",
+    "q": "¿Qué describe correctamente máxima intercuspidación?",
+    "q_en": "Which statement correctly describes maximum intercuspation?",
+    "a": [
+      [
+        "Es la posición determinada por el mayor engranaje intercuspídeo entre dientes, sin definir por sí misma la posición condilar.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: es la posición determinada por el mayor engranaje intercuspídeo entre dientes, sin definir por sí misma la posición condilar.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que es la posición determinada por el mayor engranaje intercuspídeo entre dientes, sin definir por sí misma la posición condilar.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "The position determined by maximum intercuspation of the teeth, not by itself defining condylar position.",
+      "In prosthodontic practice: the position determined by maximum intercuspation of the teeth, not by itself defining condylar position.",
+      "The main clinical consideration is that the position determined by maximum intercuspation of the teeth, not by itself defining condylar position."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-013",
+    "cat": "Prótesis dental",
+    "difficulty": "facil",
+    "q": "¿Qué describe correctamente oclusión mutuamente protegida?",
+    "q_en": "Which statement correctly describes mutually protected occlusion?",
+    "a": [
+      [
+        "Busca contactos posteriores estables en cierre y guía anterior que desocluya posteriores en excursiones, cuando está indicada.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: busca contactos posteriores estables en cierre y guía anterior que desocluya posteriores en excursiones, cuando está indicada.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que busca contactos posteriores estables en cierre y guía anterior que desocluya posteriores en excursiones, cuando está indicada.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Aims for stable posterior contacts in closure and anterior guidance that discludes posteriors in excursions, when indicated.",
+      "In prosthodontic practice: aims for stable posterior contacts in closure and anterior guidance that discludes posteriors in excursions, when indicated.",
+      "The main clinical consideration is that aims for stable posterior contacts in closure and anterior guidance that discludes posteriors in excursions, when indicated."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-014",
+    "cat": "Prótesis dental",
+    "difficulty": "facil",
+    "q": "¿Qué describe correctamente guía anterior?",
+    "q_en": "Which statement correctly describes anterior guidance?",
+    "a": [
+      [
+        "La relación de los dientes anteriores durante excursiones puede contribuir a desocluir dientes posteriores.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: la relación de los dientes anteriores durante excursiones puede contribuir a desocluir dientes posteriores.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que la relación de los dientes anteriores durante excursiones puede contribuir a desocluir dientes posteriores.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "The relationship of anterior teeth during excursions may contribute to posterior disclusion.",
+      "In prosthodontic practice: the relationship of anterior teeth during excursions may contribute to posterior disclusion.",
+      "The main clinical consideration is that the relationship of anterior teeth during excursions may contribute to posterior disclusion."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-015",
+    "cat": "Prótesis dental",
+    "difficulty": "facil",
+    "q": "¿Qué describe correctamente preparación dentaria para corona?",
+    "q_en": "Which statement correctly describes tooth preparation for a crown?",
+    "a": [
+      [
+        "Debe proporcionar espacio restaurador, retención y resistencia, preservando tejido dental y respetando la pulpa y periodonto.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: debe proporcionar espacio restaurador, retención y resistencia, preservando tejido dental y respetando la pulpa y periodonto.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que debe proporcionar espacio restaurador, retención y resistencia, preservando tejido dental y respetando la pulpa y periodonto.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Must provide restorative space, retention, and resistance while preserving tooth structure and respecting the pulp and periodontium.",
+      "In prosthodontic practice: must provide restorative space, retention, and resistance while preserving tooth structure and respecting the pulp and periodontium.",
+      "The main clinical consideration is that must provide restorative space, retention, and resistance while preserving tooth structure and respecting the pulp and periodontium."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-016",
+    "cat": "Prótesis dental",
+    "difficulty": "media",
+    "q": "¿Qué describe correctamente línea de terminación?",
+    "q_en": "Which statement correctly describes finish line?",
+    "a": [
+      [
+        "Su diseño y ubicación deben permitir adaptación marginal, conservación de tejidos y material restaurador adecuado.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: su diseño y ubicación deben permitir adaptación marginal, conservación de tejidos y material restaurador adecuado.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que su diseño y ubicación deben permitir adaptación marginal, conservación de tejidos y material restaurador adecuado.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Its design and location should permit marginal adaptation, tissue preservation, and compatibility with the restorative material.",
+      "In prosthodontic practice: its design and location should permit marginal adaptation, tissue preservation, and compatibility with the restorative material.",
+      "The main clinical consideration is that its design and location should permit marginal adaptation, tissue preservation, and compatibility with the restorative material."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-017",
+    "cat": "Prótesis dental",
+    "difficulty": "media",
+    "q": "¿Qué describe correctamente retención y resistencia?",
+    "q_en": "Which statement correctly describes retention and resistance?",
+    "a": [
+      [
+        "La retención se opone a la remoción de la restauración; la resistencia limita su desplazamiento bajo fuerzas oblicuas.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: la retención se opone a la remoción de la restauración; la resistencia limita su desplazamiento bajo fuerzas oblicuas.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que la retención se opone a la remoción de la restauración; la resistencia limita su desplazamiento bajo fuerzas oblicuas.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Retention opposes removal of the restoration; resistance limits displacement under oblique forces.",
+      "In prosthodontic practice: retention opposes removal of the restoration; resistance limits displacement under oblique forces.",
+      "The main clinical consideration is that retention opposes removal of the restoration; resistance limits displacement under oblique forces."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-018",
+    "cat": "Prótesis dental",
+    "difficulty": "media",
+    "q": "¿Qué describe correctamente corona metal-cerámica?",
+    "q_en": "Which statement correctly describes metal-ceramic crown?",
+    "a": [
+      [
+        "Combina una subestructura metálica con recubrimiento cerámico para aportar resistencia y apariencia.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: combina una subestructura metálica con recubrimiento cerámico para aportar resistencia y apariencia.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que combina una subestructura metálica con recubrimiento cerámico para aportar resistencia y apariencia.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Combines a metal substructure with ceramic veneering to provide strength and appearance.",
+      "In prosthodontic practice: combines a metal substructure with ceramic veneering to provide strength and appearance.",
+      "The main clinical consideration is that combines a metal substructure with ceramic veneering to provide strength and appearance."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-019",
+    "cat": "Prótesis dental",
+    "difficulty": "media",
+    "q": "¿Qué describe correctamente corona totalmente cerámica?",
+    "q_en": "Which statement correctly describes all-ceramic crown?",
+    "a": [
+      [
+        "Su selección depende de propiedades del material, espesor disponible, adhesión, oclusión y demanda estética.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: su selección depende de propiedades del material, espesor disponible, adhesión, oclusión y demanda estética.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que su selección depende de propiedades del material, espesor disponible, adhesión, oclusión y demanda estética.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Its selection depends on material properties, available thickness, bonding, occlusion, and esthetic demand.",
+      "In prosthodontic practice: its selection depends on material properties, available thickness, bonding, occlusion, and esthetic demand.",
+      "The main clinical consideration is that its selection depends on material properties, available thickness, bonding, occlusion, and esthetic demand."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-020",
+    "cat": "Prótesis dental",
+    "difficulty": "media",
+    "q": "¿Qué describe correctamente restauración provisional?",
+    "q_en": "Which statement correctly describes provisional restoration?",
+    "a": [
+      [
+        "Protege el diente preparado, mantiene función y estética y permite evaluar contornos y respuesta tisular.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: protege el diente preparado, mantiene función y estética y permite evaluar contornos y respuesta tisular.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que protege el diente preparado, mantiene función y estética y permite evaluar contornos y respuesta tisular.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Protects the prepared tooth, maintains function and esthetics, and allows evaluation of contours and tissue response.",
+      "In prosthodontic practice: protects the prepared tooth, maintains function and esthetics, and allows evaluation of contours and tissue response.",
+      "The main clinical consideration is that protects the prepared tooth, maintains function and esthetics, and allows evaluation of contours and tissue response."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-021",
+    "cat": "Prótesis dental",
+    "difficulty": "media",
+    "q": "¿Qué describe correctamente cementación convencional?",
+    "q_en": "Which statement correctly describes conventional cementation?",
+    "a": [
+      [
+        "Utiliza cementos cuya retención depende principalmente de la geometría de preparación y propiedades del cemento.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: utiliza cementos cuya retención depende principalmente de la geometría de preparación y propiedades del cemento.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que utiliza cementos cuya retención depende principalmente de la geometría de preparación y propiedades del cemento.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Uses cements whose retention depends mainly on preparation geometry and cement properties.",
+      "In prosthodontic practice: uses cements whose retention depends mainly on preparation geometry and cement properties.",
+      "The main clinical consideration is that uses cements whose retention depends mainly on preparation geometry and cement properties."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-022",
+    "cat": "Prótesis dental",
+    "difficulty": "media",
+    "q": "¿Qué describe correctamente cementación adhesiva?",
+    "q_en": "Which statement correctly describes adhesive cementation?",
+    "a": [
+      [
+        "Requiere acondicionamiento compatible del sustrato dental y restaurador, aislamiento y protocolo del sistema elegido.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: requiere acondicionamiento compatible del sustrato dental y restaurador, aislamiento y protocolo del sistema elegido.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que requiere acondicionamiento compatible del sustrato dental y restaurador, aislamiento y protocolo del sistema elegido.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Requires compatible conditioning of tooth and restorative substrates, isolation, and the selected system's protocol.",
+      "In prosthodontic practice: requires compatible conditioning of tooth and restorative substrates, isolation, and the selected system's protocol.",
+      "The main clinical consideration is that requires compatible conditioning of tooth and restorative substrates, isolation, and the selected system's protocol."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-023",
+    "cat": "Prótesis dental",
+    "difficulty": "media",
+    "q": "¿Qué describe correctamente prótesis parcial fija?",
+    "q_en": "Which statement correctly describes fixed partial denture?",
+    "a": [
+      [
+        "Reemplaza uno o más dientes ausentes mediante pónticos unidos a retenedores soportados por pilares.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: reemplaza uno o más dientes ausentes mediante pónticos unidos a retenedores soportados por pilares.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que reemplaza uno o más dientes ausentes mediante pónticos unidos a retenedores soportados por pilares.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Replaces one or more missing teeth with pontics connected to retainers supported by abutments.",
+      "In prosthodontic practice: replaces one or more missing teeth with pontics connected to retainers supported by abutments.",
+      "The main clinical consideration is that replaces one or more missing teeth with pontics connected to retainers supported by abutments."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-024",
+    "cat": "Prótesis dental",
+    "difficulty": "media",
+    "q": "¿Qué describe correctamente póntico?",
+    "q_en": "Which statement correctly describes pontic?",
+    "a": [
+      [
+        "Es el elemento de una prótesis fija que sustituye el diente ausente y debe permitir higiene y perfil tisular apropiados.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: es el elemento de una prótesis fija que sustituye el diente ausente y debe permitir higiene y perfil tisular apropiados.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que es el elemento de una prótesis fija que sustituye el diente ausente y debe permitir higiene y perfil tisular apropiados.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "The component of a fixed prosthesis that replaces a missing tooth and should permit hygiene and an appropriate tissue profile.",
+      "In prosthodontic practice: the component of a fixed prosthesis that replaces a missing tooth and should permit hygiene and an appropriate tissue profile.",
+      "The main clinical consideration is that the component of a fixed prosthesis that replaces a missing tooth and should permit hygiene and an appropriate tissue profile."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-025",
+    "cat": "Prótesis dental",
+    "difficulty": "media",
+    "q": "¿Qué describe correctamente pilar protésico?",
+    "q_en": "Which statement correctly describes prosthodontic abutment?",
+    "a": [
+      [
+        "Diente o implante que proporciona soporte y retención a una prótesis.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: diente o implante que proporciona soporte y retención a una prótesis.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que diente o implante que proporciona soporte y retención a una prótesis.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "A tooth or implant that provides support and retention for a prosthesis.",
+      "In prosthodontic practice: a tooth or implant that provides support and retention for a prosthesis.",
+      "The main clinical consideration is that a tooth or implant that provides support and retention for a prosthesis."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-026",
+    "cat": "Prótesis dental",
+    "difficulty": "media",
+    "q": "¿Qué describe correctamente prótesis parcial removible?",
+    "q_en": "Which statement correctly describes removable partial denture?",
+    "a": [
+      [
+        "Reemplaza dientes ausentes y se apoya y retiene en dientes remanentes y tejidos, según su diseño.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: reemplaza dientes ausentes y se apoya y retiene en dientes remanentes y tejidos, según su diseño.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que reemplaza dientes ausentes y se apoya y retiene en dientes remanentes y tejidos, según su diseño.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Replaces missing teeth and is supported and retained by remaining teeth and tissues, according to its design.",
+      "In prosthodontic practice: replaces missing teeth and is supported and retained by remaining teeth and tissues, according to its design.",
+      "The main clinical consideration is that replaces missing teeth and is supported and retained by remaining teeth and tissues, according to its design."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-027",
+    "cat": "Prótesis dental",
+    "difficulty": "media",
+    "q": "¿Qué describe correctamente conector mayor?",
+    "q_en": "Which statement correctly describes major connector?",
+    "a": [
+      [
+        "Une los componentes de una prótesis parcial removible y distribuye fuerzas entre sus elementos.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: une los componentes de una prótesis parcial removible y distribuye fuerzas entre sus elementos.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que une los componentes de una prótesis parcial removible y distribuye fuerzas entre sus elementos.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Joins the components of a removable partial denture and distributes forces among them.",
+      "In prosthodontic practice: joins the components of a removable partial denture and distributes forces among them.",
+      "The main clinical consideration is that joins the components of a removable partial denture and distributes forces among them."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-028",
+    "cat": "Prótesis dental",
+    "difficulty": "media",
+    "q": "¿Qué describe correctamente conector menor?",
+    "q_en": "Which statement correctly describes minor connector?",
+    "a": [
+      [
+        "Une apoyos, retenedores y bases con el conector mayor y transmite fuerzas entre componentes.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: une apoyos, retenedores y bases con el conector mayor y transmite fuerzas entre componentes.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que une apoyos, retenedores y bases con el conector mayor y transmite fuerzas entre componentes.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Connects rests, clasps, and bases to the major connector and transmits forces between components.",
+      "In prosthodontic practice: connects rests, clasps, and bases to the major connector and transmits forces between components.",
+      "The main clinical consideration is that connects rests, clasps, and bases to the major connector and transmits forces between components."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-029",
+    "cat": "Prótesis dental",
+    "difficulty": "media",
+    "q": "¿Qué describe correctamente apoyo oclusal?",
+    "q_en": "Which statement correctly describes occlusal rest?",
+    "a": [
+      [
+        "Proporciona soporte vertical a la prótesis parcial removible y ayuda a dirigir las fuerzas al pilar.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: proporciona soporte vertical a la prótesis parcial removible y ayuda a dirigir las fuerzas al pilar.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que proporciona soporte vertical a la prótesis parcial removible y ayuda a dirigir las fuerzas al pilar.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Provides vertical support for a removable partial denture and helps direct forces to the abutment.",
+      "In prosthodontic practice: provides vertical support for a removable partial denture and helps direct forces to the abutment.",
+      "The main clinical consideration is that provides vertical support for a removable partial denture and helps direct forces to the abutment."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-030",
+    "cat": "Prótesis dental",
+    "difficulty": "media",
+    "q": "¿Qué describe correctamente retenedor directo?",
+    "q_en": "Which statement correctly describes direct retainer?",
+    "a": [
+      [
+        "Resiste el desplazamiento de la prótesis fuera de su asentamiento mediante elementos retentivos diseñados.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: resiste el desplazamiento de la prótesis fuera de su asentamiento mediante elementos retentivos diseñados.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que resiste el desplazamiento de la prótesis fuera de su asentamiento mediante elementos retentivos diseñados.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Resists displacement of the denture away from its seat through designed retentive components.",
+      "In prosthodontic practice: resists displacement of the denture away from its seat through designed retentive components.",
+      "The main clinical consideration is that resists displacement of the denture away from its seat through designed retentive components."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-031",
+    "cat": "Prótesis dental",
+    "difficulty": "media",
+    "q": "¿Qué describe correctamente retenedor indirecto?",
+    "q_en": "Which statement correctly describes indirect retainer?",
+    "a": [
+      [
+        "Ayuda a resistir la rotación de una prótesis de extensión distal alrededor de su línea de fulcro.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: ayuda a resistir la rotación de una prótesis de extensión distal alrededor de su línea de fulcro.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que ayuda a resistir la rotación de una prótesis de extensión distal alrededor de su línea de fulcro.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Helps resist rotation of a distal-extension denture around its fulcrum line.",
+      "In prosthodontic practice: helps resist rotation of a distal-extension denture around its fulcrum line.",
+      "The main clinical consideration is that helps resist rotation of a distal-extension denture around its fulcrum line."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-032",
+    "cat": "Prótesis dental",
+    "difficulty": "media",
+    "q": "¿Qué describe correctamente clasificación de kennedy?",
+    "q_en": "Which statement correctly describes kennedy classification?",
+    "a": [
+      [
+        "Describe parcialmente edéntulos según la localización de las áreas edéntulas y orienta el diseño protésico.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: describe parcialmente edéntulos según la localización de las áreas edéntulas y orienta el diseño protésico.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que describe parcialmente edéntulos según la localización de las áreas edéntulas y orienta el diseño protésico.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Describes partially edentulous arches according to the location of edentulous areas and guides prosthesis design.",
+      "In prosthodontic practice: describes partially edentulous arches according to the location of edentulous areas and guides prosthesis design.",
+      "The main clinical consideration is that describes partially edentulous arches according to the location of edentulous areas and guides prosthesis design."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-033",
+    "cat": "Prótesis dental",
+    "difficulty": "media",
+    "q": "¿Qué describe correctamente prótesis completa?",
+    "q_en": "Which statement correctly describes complete denture?",
+    "a": [
+      [
+        "Reemplaza todos los dientes de una arcada y obtiene soporte de los tejidos de soporte disponibles.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: reemplaza todos los dientes de una arcada y obtiene soporte de los tejidos de soporte disponibles.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que reemplaza todos los dientes de una arcada y obtiene soporte de los tejidos de soporte disponibles.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Replaces all teeth in an arch and obtains support from the available supporting tissues.",
+      "In prosthodontic practice: replaces all teeth in an arch and obtains support from the available supporting tissues.",
+      "The main clinical consideration is that replaces all teeth in an arch and obtains support from the available supporting tissues."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-034",
+    "cat": "Prótesis dental",
+    "difficulty": "media",
+    "q": "¿Qué describe correctamente sellado periférico?",
+    "q_en": "Which statement correctly describes peripheral seal?",
+    "a": [
+      [
+        "El contacto funcional de los bordes de la prótesis completa con los tejidos contribuye a su retención.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: el contacto funcional de los bordes de la prótesis completa con los tejidos contribuye a su retención.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que el contacto funcional de los bordes de la prótesis completa con los tejidos contribuye a su retención.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Functional contact of complete denture borders with tissues contributes to retention.",
+      "In prosthodontic practice: functional contact of complete denture borders with tissues contributes to retention.",
+      "The main clinical consideration is that functional contact of complete denture borders with tissues contributes to retention."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-035",
+    "cat": "Prótesis dental",
+    "difficulty": "media",
+    "q": "¿Qué describe correctamente estabilidad de prótesis completa?",
+    "q_en": "Which statement correctly describes complete denture stability?",
+    "a": [
+      [
+        "Es la resistencia al desplazamiento horizontal o rotacional durante la función.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: es la resistencia al desplazamiento horizontal o rotacional durante la función.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que es la resistencia al desplazamiento horizontal o rotacional durante la función.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Resistance to horizontal or rotational displacement during function.",
+      "In prosthodontic practice: resistance to horizontal or rotational displacement during function.",
+      "The main clinical consideration is that resistance to horizontal or rotational displacement during function."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-036",
+    "cat": "Prótesis dental",
+    "difficulty": "media",
+    "q": "¿Qué describe correctamente soporte de prótesis completa?",
+    "q_en": "Which statement correctly describes complete denture support?",
+    "a": [
+      [
+        "Es la resistencia de los tejidos de soporte al desplazamiento de la prótesis hacia ellos.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: es la resistencia de los tejidos de soporte al desplazamiento de la prótesis hacia ellos.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que es la resistencia de los tejidos de soporte al desplazamiento de la prótesis hacia ellos.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "The resistance of supporting tissues to displacement of the denture toward them.",
+      "In prosthodontic practice: the resistance of supporting tissues to displacement of the denture toward them.",
+      "The main clinical consideration is that the resistance of supporting tissues to displacement of the denture toward them."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-037",
+    "cat": "Prótesis dental",
+    "difficulty": "media",
+    "q": "¿Qué describe correctamente rebase protésico?",
+    "q_en": "Which statement correctly describes denture reline?",
+    "a": [
+      [
+        "Renueva la superficie interna de la base para mejorar adaptación a los tejidos de soporte.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: renueva la superficie interna de la base para mejorar adaptación a los tejidos de soporte.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que renueva la superficie interna de la base para mejorar adaptación a los tejidos de soporte.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Renews the intaglio surface of the base to improve adaptation to supporting tissues.",
+      "In prosthodontic practice: renews the intaglio surface of the base to improve adaptation to supporting tissues.",
+      "The main clinical consideration is that renews the intaglio surface of the base to improve adaptation to supporting tissues."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-038",
+    "cat": "Prótesis dental",
+    "difficulty": "media",
+    "q": "¿Qué describe correctamente reparación de prótesis?",
+    "q_en": "Which statement correctly describes denture repair?",
+    "a": [
+      [
+        "Restablece la integridad de una prótesis fracturada o dañada tras identificar y corregir la causa cuando sea posible.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: restablece la integridad de una prótesis fracturada o dañada tras identificar y corregir la causa cuando sea posible.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que restablece la integridad de una prótesis fracturada o dañada tras identificar y corregir la causa cuando sea posible.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Restores the integrity of a fractured or damaged prosthesis after identifying and correcting the cause when possible.",
+      "In prosthodontic practice: restores the integrity of a fractured or damaged prosthesis after identifying and correcting the cause when possible.",
+      "The main clinical consideration is that restores the integrity of a fractured or damaged prosthesis after identifying and correcting the cause when possible."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-039",
+    "cat": "Prótesis dental",
+    "difficulty": "dificil",
+    "q": "¿Qué describe correctamente sobredentadura?",
+    "q_en": "Which statement correctly describes overdenture?",
+    "a": [
+      [
+        "Prótesis removible que cubre y se apoya en dientes, raíces o implantes conservados.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: prótesis removible que cubre y se apoya en dientes, raíces o implantes conservados.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que prótesis removible que cubre y se apoya en dientes, raíces o implantes conservados.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "A removable prosthesis that covers and is supported by retained teeth, roots, or implants.",
+      "In prosthodontic practice: a removable prosthesis that covers and is supported by retained teeth, roots, or implants.",
+      "The main clinical consideration is that a removable prosthesis that covers and is supported by retained teeth, roots, or implants."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-040",
+    "cat": "Prótesis dental",
+    "difficulty": "dificil",
+    "q": "¿Qué describe correctamente prótesis implantosoportada?",
+    "q_en": "Which statement correctly describes implant-supported prosthesis?",
+    "a": [
+      [
+        "Transmite las cargas principalmente a implantes osteointegrados, mediante conexiones y componentes protésicos.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: transmite las cargas principalmente a implantes osteointegrados, mediante conexiones y componentes protésicos.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que transmite las cargas principalmente a implantes osteointegrados, mediante conexiones y componentes protésicos.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Transfers loads primarily to osseointegrated implants through prosthetic connections and components.",
+      "In prosthodontic practice: transfers loads primarily to osseointegrated implants through prosthetic connections and components.",
+      "The main clinical consideration is that transfers loads primarily to osseointegrated implants through prosthetic connections and components."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-041",
+    "cat": "Prótesis dental",
+    "difficulty": "dificil",
+    "q": "¿Qué describe correctamente prótesis implantorretenida?",
+    "q_en": "Which statement correctly describes implant-retained prosthesis?",
+    "a": [
+      [
+        "Utiliza aditamentos implantarios para mejorar retención, aunque el soporte puede incluir tejidos mucosos.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: utiliza aditamentos implantarios para mejorar retención, aunque el soporte puede incluir tejidos mucosos.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que utiliza aditamentos implantarios para mejorar retención, aunque el soporte puede incluir tejidos mucosos.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Uses implant attachments to improve retention, although support may also include mucosal tissues.",
+      "In prosthodontic practice: uses implant attachments to improve retention, although support may also include mucosal tissues.",
+      "The main clinical consideration is that uses implant attachments to improve retention, although support may also include mucosal tissues."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-042",
+    "cat": "Prótesis dental",
+    "difficulty": "dificil",
+    "q": "¿Qué describe correctamente pilar de implante?",
+    "q_en": "Which statement correctly describes implant abutment?",
+    "a": [
+      [
+        "Conecta el implante con la restauración protésica y debe ser compatible con el sistema y el diseño.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: conecta el implante con la restauración protésica y debe ser compatible con el sistema y el diseño.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que conecta el implante con la restauración protésica y debe ser compatible con el sistema y el diseño.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Connects the implant to the prosthetic restoration and must be compatible with the system and design.",
+      "In prosthodontic practice: connects the implant to the prosthetic restoration and must be compatible with the system and design.",
+      "The main clinical consideration is that connects the implant to the prosthetic restoration and must be compatible with the system and design."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-043",
+    "cat": "Prótesis dental",
+    "difficulty": "dificil",
+    "q": "¿Qué describe correctamente emergencia protésica?",
+    "q_en": "Which statement correctly describes prosthetic emergence profile?",
+    "a": [
+      [
+        "Describe el contorno de la restauración desde la plataforma o margen hacia la corona y debe facilitar salud tisular e higiene.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: describe el contorno de la restauración desde la plataforma o margen hacia la corona y debe facilitar salud tisular e higiene.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que describe el contorno de la restauración desde la plataforma o margen hacia la corona y debe facilitar salud tisular e higiene.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Describes the restoration contour from the platform or margin toward the crown and should support tissue health and hygiene.",
+      "In prosthodontic practice: describes the restoration contour from the platform or margin toward the crown and should support tissue health and hygiene.",
+      "The main clinical consideration is that describes the restoration contour from the platform or margin toward the crown and should support tissue health and hygiene."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-044",
+    "cat": "Prótesis dental",
+    "difficulty": "dificil",
+    "q": "¿Qué describe correctamente pasividad de estructura implantaria?",
+    "q_en": "Which statement correctly describes passive fit of an implant framework?",
+    "a": [
+      [
+        "Busca minimizar tensiones inducidas al conectar la estructura a los implantes; su evaluación clínica tiene limitaciones.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: busca minimizar tensiones inducidas al conectar la estructura a los implantes; su evaluación clínica tiene limitaciones.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que busca minimizar tensiones inducidas al conectar la estructura a los implantes; su evaluación clínica tiene limitaciones.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Aims to minimize strain when connecting the framework to implants; clinical assessment has limitations.",
+      "In prosthodontic practice: aims to minimize strain when connecting the framework to implants; clinical assessment has limitations.",
+      "The main clinical consideration is that aims to minimize strain when connecting the framework to implants; clinical assessment has limitations."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-045",
+    "cat": "Prótesis dental",
+    "difficulty": "dificil",
+    "q": "¿Qué describe correctamente mantenimiento de prótesis implantaria?",
+    "q_en": "Which statement correctly describes implant prosthesis maintenance?",
+    "a": [
+      [
+        "Incluye control de biofilm, tejidos periimplantarios, componentes, oclusión y acceso a higiene.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: incluye control de biofilm, tejidos periimplantarios, componentes, oclusión y acceso a higiene.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que incluye control de biofilm, tejidos periimplantarios, componentes, oclusión y acceso a higiene.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Includes control of biofilm, peri-implant tissues, components, occlusion, and access for hygiene.",
+      "In prosthodontic practice: includes control of biofilm, peri-implant tissues, components, occlusion, and access for hygiene.",
+      "The main clinical consideration is that includes control of biofilm, peri-implant tissues, components, occlusion, and access for hygiene."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-046",
+    "cat": "Prótesis dental",
+    "difficulty": "dificil",
+    "q": "¿Qué describe correctamente estomatitis protésica?",
+    "q_en": "Which statement correctly describes denture stomatitis?",
+    "a": [
+      [
+        "Inflamación de mucosa bajo una prótesis, asociada a factores como biofilm, uso continuo y Candida en algunos casos.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: inflamación de mucosa bajo una prótesis, asociada a factores como biofilm, uso continuo y Candida en algunos casos.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que inflamación de mucosa bajo una prótesis, asociada a factores como biofilm, uso continuo y Candida en algunos casos.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Inflammation of mucosa beneath a denture, associated with factors such as biofilm, continuous wear, and Candida in some cases.",
+      "In prosthodontic practice: inflammation of mucosa beneath a denture, associated with factors such as biofilm, continuous wear, and Candida in some cases.",
+      "The main clinical consideration is that inflammation of mucosa beneath a denture, associated with factors such as biofilm, continuous wear, and Candida in some cases."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-047",
+    "cat": "Prótesis dental",
+    "difficulty": "dificil",
+    "q": "¿Qué describe correctamente hiperplasia fibrosa por prótesis?",
+    "q_en": "Which statement correctly describes denture-induced fibrous hyperplasia?",
+    "a": [
+      [
+        "Crecimiento reactivo relacionado con irritación crónica por bordes o prótesis mal adaptados.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: crecimiento reactivo relacionado con irritación crónica por bordes o prótesis mal adaptados.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que crecimiento reactivo relacionado con irritación crónica por bordes o prótesis mal adaptados.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Reactive overgrowth related to chronic irritation from overextended borders or ill-fitting dentures.",
+      "In prosthodontic practice: reactive overgrowth related to chronic irritation from overextended borders or ill-fitting dentures.",
+      "The main clinical consideration is that reactive overgrowth related to chronic irritation from overextended borders or ill-fitting dentures."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-048",
+    "cat": "Prótesis dental",
+    "difficulty": "dificil",
+    "q": "¿Qué describe correctamente oclusión en prótesis completa?",
+    "q_en": "Which statement correctly describes complete denture occlusion?",
+    "a": [
+      [
+        "Debe favorecer contactos estables y reducir fuerzas desestabilizadoras durante movimientos mandibulares.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: debe favorecer contactos estables y reducir fuerzas desestabilizadoras durante movimientos mandibulares.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que debe favorecer contactos estables y reducir fuerzas desestabilizadoras durante movimientos mandibulares.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Should favor stable contacts and reduce destabilizing forces during mandibular movements.",
+      "In prosthodontic practice: should favor stable contacts and reduce destabilizing forces during mandibular movements.",
+      "The main clinical consideration is that should favor stable contacts and reduce destabilizing forces during mandibular movements."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-049",
+    "cat": "Prótesis dental",
+    "difficulty": "dificil",
+    "q": "¿Qué describe correctamente selección de dientes artificiales?",
+    "q_en": "Which statement correctly describes artificial tooth selection?",
+    "a": [
+      [
+        "Considera dimensiones del espacio, relación intermaxilar, función, fonética y características estéticas del paciente.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: considera dimensiones del espacio, relación intermaxilar, función, fonética y características estéticas del paciente.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que considera dimensiones del espacio, relación intermaxilar, función, fonética y características estéticas del paciente.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Considers available space, interarch relationship, function, phonetics, and the patient's esthetic characteristics.",
+      "In prosthodontic practice: considers available space, interarch relationship, function, phonetics, and the patient's esthetic characteristics.",
+      "The main clinical consideration is that considers available space, interarch relationship, function, phonetics, and the patient's esthetic characteristics."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PRO-050",
+    "cat": "Prótesis dental",
+    "difficulty": "dificil",
+    "q": "¿Qué describe correctamente higiene y cuidado de prótesis removible?",
+    "q_en": "Which statement correctly describes removable denture hygiene and care?",
+    "a": [
+      [
+        "Requiere limpieza diaria, cuidado de mucosa y almacenamiento adecuado según material e indicaciones clínicas.",
+        40,
+        []
+      ],
+      [
+        "En la práctica protésica: requiere limpieza diaria, cuidado de mucosa y almacenamiento adecuado según material e indicaciones clínicas.",
+        35,
+        []
+      ],
+      [
+        "La consideración clínica principal es que requiere limpieza diaria, cuidado de mucosa y almacenamiento adecuado según material e indicaciones clínicas.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Requires daily cleaning, mucosal care, and appropriate storage according to material and clinical instructions.",
+      "In prosthodontic practice: requires daily cleaning, mucosal care, and appropriate storage according to material and clinical instructions.",
+      "The main clinical consideration is that requires daily cleaning, mucosal care, and appropriate storage according to material and clinical instructions."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zarb et al. Prosthodontic Treatment for Edentulous Patients, 13th ed.; Rosenstiel et al. Contemporary Fixed Prosthodontics, 6th ed.; Carr & Brown. McCracken's Removable Partial Prosthodontics, 13th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  }
+]

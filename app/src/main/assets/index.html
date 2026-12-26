@@ -17,6 +17,8 @@
   <link rel="stylesheet" href="brand.css">
   <link rel="stylesheet" href="engagement.css">
   <link rel="stylesheet" href="cpu-opponent.css">
+  <link rel="stylesheet" href="simple-ui.css">
+  <link rel="stylesheet" href="study-mode.css">
 </head>
 <body>
   <main id="home" class="screen home">
@@ -25,10 +27,28 @@
       <div class="homeTitle">Conocimiento que <span>sonríe</span></div>
       <div class="homeSubtitle">PLATAFORMA EDUCATIVA DE ODONTOLOGÍA</div>
     </div>
+    <button id="languageToggleHome" class="languageToggle" type="button">EN</button>
     <div class="homeActions">
-      <button id="start" class="primary">PARTIDA EN EQUIPO</button>
-      <button id="help">¿CÓMO SE JUEGA?</button>
+      <button id="start" class="primary">👥 1 VS 1</button>
+      <button id="cpuStartHome">🤖 1 VS COMPUTADORA</button>
+      <button id="studyStart">📚 MODO ESTUDIO · 27 CATEGORÍAS</button>
+      <button id="settingsHome">⚙️ CONFIGURACIÓN</button>
     </div>
+  </main>
+  <main id="study" class="screen hidden" aria-label="Modo Estudio">
+    <header class="studyHeader">
+      <div><h1 id="studyTitle">Modo Estudio</h1><div id="studyIntro" class="studyIntro">Consulta las preguntas y revisa las respuestas del banco completo.</div></div>
+      <div class="studyHeaderActions"><button id="languageToggleStudy" class="languageToggle" type="button">EN</button><button id="studyBack" type="button">← Portada</button></div>
+    </header>
+    <section class="studyFilters" aria-label="Filtros de preguntas">
+      <input id="studySearch" type="search" placeholder="Buscar pregunta o respuesta…" aria-label="Buscar pregunta o respuesta">
+      <select id="studyCategory" aria-label="Filtrar por categoría"><option value="">Todas las categorías</option></select>
+      <select id="studyDifficulty" aria-label="Filtrar por dificultad">
+        <option value="">Todas las dificultades</option><option value="facil">Fácil</option><option value="medio">Intermedio</option><option value="dificil">Avanzado</option>
+      </select>
+    </section>
+    <div class="studyTools"><span id="studyCount">Cargando preguntas…</span><button id="studyExpand" type="button">Mostrar todas las respuestas</button></div>
+    <section id="studyList" aria-live="polite"></section>
   </main>
   <main id="game" class="screen hidden" aria-live="polite">
     <header class="topbar">
@@ -38,6 +58,7 @@
         <span id="progress">1 / 8</span>
         <span id="turn">TURNO: EQUIPO 1</span>
       </div>
+      <button id="languageToggle" class="iconBtn languageToggle" type="button">EN</button>
       <button id="soundToggle" class="iconBtn soundToggle" aria-label="Apagar todo el sonido" title="Sonido">🔊</button>
       <button id="menu" class="iconBtn" aria-label="Menú">☰</button>
       <button id="next" class="iconBtn" aria-label="Ronda siguiente">▶</button>
@@ -46,10 +67,10 @@
       <div class="questionRow">
         <h1 id="question"></h1>
         <div class="timerBox" title="Tiempo para responder">
-          <span>TIEMPO</span>
+          <span id="timerLabel">TIEMPO</span>
           <div><strong id="timer">30</strong><small>s</small></div>
         </div>
-        <div class="bank" title="Puntos revelados en esta ronda"><span>BANCO</span><strong id="bank">0</strong></div>
+        <div class="bank" title="Puntos revelados en esta ronda"><span id="bankLabel">BANCO</span><strong id="bank">0</strong></div>
       </div>
       <div id="answers" class="answers"></div>
       <div id="strikes" class="strikes" aria-label="Errores"></div>
@@ -117,7 +138,9 @@
   <script src="english_auto_32_45.js"></script>
   <script src="english_auto_global_cleanup.js"></script>
   <script src="english_postprocess.js"></script>
+  <script src="bilingual.js"></script>
   <script src="app.js"></script>
+  <script src="study-mode.js"></script>
   <script src="characters.js"></script>
   <script src="v2.js"></script>
   <script src="v2-extras.js"></script>
@@ -136,5 +159,8 @@
   <script src="quick-streak.js"></script>
   <script src="engagement.js"></script>
   <script src="cpu-opponent.js"></script>
+  <script src="settings.js"></script>
+  <script src="award-controls.js"></script>
+  <script src="home-bootstrap.js"></script>
 </body>
 </html>

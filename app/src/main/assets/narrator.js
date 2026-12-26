@@ -1,7 +1,7 @@
 'use strict';
 
 // Narrador y efectos globales · v2.6
-const NARRATOR_VERSION = '2.6-narrator-beta';
+const NARRATOR_VERSION = '2.6.1-single-round-reader';
 const NARRATOR_SETTINGS_KEY = 'dentistas-narrator-settings-v1';
 let narratorEnabled = true;
 let narratorCurrentId = '';
@@ -38,8 +38,11 @@ function narratorStop(){
   narratorFallbackHandle=null;
   narratorReading=false;
   narratorBadge(false);
+  try{if(window.AndroidNarrator&&AndroidNarrator.stop)AndroidNarrator.stop();}catch(_){}
   try{if(window.Android&&Android.stopSpeaking)Android.stopSpeaking();}catch(_){}
   try{if(window.speechSynthesis)window.speechSynthesis.cancel();}catch(_){}
+  const pending=window.DentistasNarratorPending||{};
+  Object.keys(pending).forEach(id=>delete pending[id]);
 }
 
 function narratorFinish(id){
@@ -101,8 +104,61 @@ function narratorReadQuestion(onDone){
   const q=questions?.[roundIndex];
   if(!q){if(onDone)onDone();return;}
   stopTimer();
-  narratorRead(q.q,onDone,'🔊 ESCUCHA LA PREGUNTA…');
+  const bilingual=window.DentistasBilingual;
+  const english=!!(bilingual&&bilingual.isEnglish());
+  const text=english?(bilingual?bilingual.question(q):(q.q_en||q.q)):q.q;
+  const lang=english?'en-US':'es-MX';
+  narratorReadSegments([{text,lang}],onDone);
 }
+
+function narratorReadSegments(segments,onDone){
+  narratorStop();
+  narratorDoneCallback=typeof onDone==='function'?onDone:null;
+  if(!narratorEnabled||!segments.length){
+    const cb=narratorDoneCallback;narratorDoneCallback=null;if(cb)cb();return;
+  }
+  narratorReading=true;
+  narratorCurrentId='question_'+Date.now()+'_'+Math.floor(Math.random()*10000);
+  narratorBadge(true,window.DentistasBilingual?.isEnglish()?'🔊 READING QUESTION…':'🔊 LEYENDO PREGUNTA…');
+  if(typeof tvSfx==='function')tvSfx('listen');
+  const valid=segments.filter(part=>part&&String(part.text||'').trim());
+  const total=valid.reduce((sum,part)=>sum+String(part.text).length,0);
+  narratorFallbackHandle=setTimeout(()=>narratorFinish(narratorCurrentId),Math.min(52000,Math.max(9000,total*105)));
+  let index=0;
+  const speakNext=()=>{
+    if(!narratorReading)return;
+    if(index>=valid.length){narratorFinish(narratorCurrentId);return;}
+    const part=valid[index++];
+    const utteranceId='js-'+narratorCurrentId+'-'+index;
+    const done=()=>{if(index>=valid.length)narratorFinish(narratorCurrentId);else speakNext();};
+    try{
+      if(window.AndroidNarrator&&typeof AndroidNarrator.speakWithId==='function'){
+        window.DentistasNarratorPending=window.DentistasNarratorPending||{};
+        window.DentistasNarratorPending[utteranceId]=done;
+        AndroidNarrator.speakWithId(String(part.text),part.lang,utteranceId,.90,1.0);
+        return;
+      }
+    }catch(_){}
+    try{
+      if('speechSynthesis' in window){
+        const utterance=new SpeechSynthesisUtterance(String(part.text));
+        utterance.lang=part.lang;utterance.rate=.90;utterance.pitch=1.0;
+        utterance.onend=done;utterance.onerror=done;
+        speechSynthesis.speak(utterance);
+        return;
+      }
+    }catch(_){}
+    done();
+  };
+  speakNext();
+}
+
+window.DentistasNarrator=window.DentistasNarrator||{};
+window.DentistasNarrator.nativeFinished=function(id,ok){
+  const pending=window.DentistasNarratorPending||{};
+  const done=pending[id];if(!done)return;
+  delete pending[id];done();
+};
 
 function narratorReadAnnouncement(text,onDone,statusText='🔊 ESCUCHA…'){
   narratorRead(text,onDone,statusText);
@@ -171,3 +227,38 @@ v2Settings=function(){
     if(gameVisible()&&phase!=='over'&&phase!=='faceoff')startTimer();
   };
 };
+
+
+// La pregunta se locuta automáticamente al entrar en cada ronda.
+// El cronómetro permanece detenido hasta que termina la narración.
+let narratorRoundPending=false;
+const narratorOriginalStartTimer=startTimer;
+startTimer=function(){
+  if(narratorRoundPending){
+    stopTimer();
+    updateTimerUI();
+    return;
+  }
+  return narratorOriginalStartTimer.apply(this,arguments);
+};
+
+// Read each new round aloud only when no dedicated faceoff flow owns the
+// question presentation. careo.js already calls narratorReadQuestion() and
+// advances to the buzzers from its completion callback. Wrapping showRound
+// here as well caused two overlapping readings and competing round callbacks.
+if(typeof showRound==='function' && typeof careoQuestionScreen!=='function'){
+  const narratorOriginalShowRound=showRound;
+  showRound=function(...args){
+    narratorRoundPending=true;
+    stopTimer();
+    narratorOriginalShowRound.apply(this,args);
+    if(phase==='over'||phase==='sudden'||!gameVisible()){
+      narratorRoundPending=false;
+      return;
+    }
+    narratorReadQuestion(()=>{
+      narratorRoundPending=false;
+      if(gameVisible()&&phase!=='over'&&phase!=='sudden')startTimer();
+    });
+  };
+}
