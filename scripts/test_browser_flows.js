@@ -269,7 +269,7 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
     }, {timeout:30000});
     await page.locator('#roundReviewContinue').click();
     await page.waitForFunction(() => document.querySelector('#progress')?.textContent?.trim() === '2 / 8', {timeout:5000});
-    assert.match(await page.locator('#progress').innerText(),/2\\s*\\/\\s*8/);
+    assert.equal((await page.locator('#progress').innerText()).trim(),'2 / 8');
     await page.locator('#menu').click();
     await page.locator('#mHome').click();
     await page.waitForFunction(()=>!document.querySelector('#home').classList.contains('hidden'));
