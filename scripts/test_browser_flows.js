@@ -211,6 +211,24 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
       };
     });
     console.error('POST RESET BUZZ DIAGNOSTICS:',JSON.stringify(postResetBuzz));
+    // Reiniciar una ronda vuelve a abrir el careo; repetir el flujo real antes de probar strikes.
+    await page.locator('#careoBuzz1').waitFor({state:'visible',timeout:15000});
+    await page.locator('#careoBuzz1').click();
+    await page.locator('#careoInput').waitFor({state:'visible',timeout:10000});
+    const resetCareoAnswer=await page.evaluate(()=>{
+      const q=questions?.[roundIndex];
+      const answer=q?.a?.[0]?.[0] || '';
+      const match=typeof v2Match==='function'?v2Match(answer,q):null;
+      return {answer,score:match?.score};
+    });
+    assert.ok(resetCareoAnswer.answer && resetCareoAnswer.score>=.84,'Careo tras reinicio no tiene respuesta válida');
+    await page.locator('#careoInput').fill(String(resetCareoAnswer.answer));
+    await page.locator('#careoSubmit').click();
+    await page.waitForFunction(()=>{
+      const game=document.querySelector('#game'), modal=document.querySelector('#modal');
+      return game && !game.classList.contains('careoLocked') && modal?.classList.contains('hidden') &&
+        typeof phase!=='undefined' && phase==='play';
+    },{timeout:12000});
     await page.locator('#buzz').click();
     await page.locator('#buzz').click();
     await page.locator('#buzz').click();
