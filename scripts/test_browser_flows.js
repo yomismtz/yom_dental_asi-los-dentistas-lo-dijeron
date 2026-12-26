@@ -259,6 +259,15 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
     assert.match(await page.locator('#modalContent').innerText(), /3 ERRORES.*CAMBIO DE TURNO/i,
       'Third strike did not show the turn-change dialog');
     await page.locator('#closeModal').click();
+    // Con banco acumulado, el tercer error entrega el turno para intentar
+    // robar. La ronda solo termina después de fallar ese intento de robo.
+    await page.locator('#buzz').click();
+    await page.waitForFunction(() => {
+      const modal=document.querySelector('#modal');
+      return modal && !modal.classList.contains('hidden') &&
+        /ROBO FALLIDO/i.test(document.querySelector('#modalContent')?.innerText || '');
+    }, {timeout:5000});
+    await page.locator('#closeModal').click();
     // La revisión de ronda revela y locuta las respuestas faltantes antes
     // de permitir avanzar; respetar ese flujo en la prueba E2E.
     await page.locator('#next').click();
