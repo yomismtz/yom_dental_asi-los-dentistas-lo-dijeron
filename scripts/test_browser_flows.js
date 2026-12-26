@@ -259,33 +259,17 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
     assert.match(await page.locator('#modalContent').innerText(), /3 ERRORES.*CAMBIO DE TURNO/i,
       'Third strike did not show the turn-change dialog');
     await page.locator('#closeModal').click();
-    const nextButtonState = await page.evaluate(() => ({
-      onclick: String(document.querySelector('#next')?.onclick),
-      disabled: document.querySelector('#next')?.disabled,
-      phase: typeof phase !== 'undefined' ? phase : null,
-      roundIndex: typeof roundIndex !== 'undefined' ? roundIndex : null,
-      progress: document.querySelector('#progress')?.textContent,
-      modalClass: document.querySelector('#modal')?.className
-    }));
-    console.error('NEXT ROUND BEFORE CLICK:', JSON.stringify(nextButtonState));
+    // La revisión de ronda revela y locuta las respuestas faltantes antes
+    // de permitir avanzar; respetar ese flujo en la prueba E2E.
     await page.locator('#next').click();
-    try {
-      await page.waitForFunction(() => document.querySelector('#progress')?.textContent?.trim() === '2 / 8', {timeout:3000});
-    } catch (error) {
-      const diagnostic = await page.evaluate(() => ({
-        onclick: String(document.querySelector('#next')?.onclick),
-        disabled: document.querySelector('#next')?.disabled,
-        phase: typeof phase !== 'undefined' ? phase : null,
-        roundIndex: typeof roundIndex !== 'undefined' ? roundIndex : null,
-        progress: document.querySelector('#progress')?.textContent,
-        round: document.querySelector('#round')?.textContent,
-        modalClass: document.querySelector('#modal')?.className,
-        modalText: document.querySelector('#modalContent')?.innerText
-      }));
-      console.error('NEXT ROUND AFTER CLICK DIAGNOSTICS:', JSON.stringify(diagnostic));
-      throw error;
-    }
-    assert.match(await page.locator('#progress').innerText(),/2\s*\/\s*8/);
+    await page.locator('#roundReviewContinue').waitFor({state:'visible',timeout:10000});
+    await page.waitForFunction(() => {
+      const button=document.querySelector('#roundReviewContinue');
+      return button && !button.disabled;
+    }, {timeout:30000});
+    await page.locator('#roundReviewContinue').click();
+    await page.waitForFunction(() => document.querySelector('#progress')?.textContent?.trim() === '2 / 8', {timeout:5000});
+    assert.match(await page.locator('#progress').innerText(),/2\\s*\\/\\s*8/);
     await page.locator('#menu').click();
     await page.locator('#mHome').click();
     await page.waitForFunction(()=>!document.querySelector('#home').classList.contains('hidden'));
