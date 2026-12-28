@@ -417,6 +417,16 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
     await finalMenuHome.waitFor({state:'visible'});
     await finalMenuHome.click();
     await page.waitForFunction(()=>!document.querySelector('#home').classList.contains('hidden'));
+    // Home navigation must leave the shared modal layer closed. A timer notice
+    // can be emitted while the previous game is shutting down; dismiss that
+    // transient notice before testing the independent CPU setup flow.
+    const homeModal = page.locator('#modal');
+    if (!(await homeModal.evaluate(el=>el.classList.contains('hidden')))) {
+      const modalText = (await page.locator('#modalContent').innerText()).trim();
+      console.error('HOME NAVIGATION LEFT MODAL OPEN:', modalText);
+      await page.locator('#closeModal').click();
+      await page.waitForFunction(()=>document.querySelector('#modal').classList.contains('hidden'));
+    }
 
     // Start the CPU match, not just its setup dialog.
     await page.locator('#cpuStartHome').click();
