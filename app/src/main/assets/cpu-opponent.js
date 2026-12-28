@@ -203,7 +203,10 @@ async function cpuSetup(){
     cpuLevel=b.dataset.cpuLevel;
     document.querySelectorAll('[data-cpu-level]').forEach(x=>x.classList.toggle('selected',x===b));
   });
-  $('#cpuStart').onclick=()=>{
+  $('#cpuStart').onclick=async()=>{
+    const startButton=$('#cpuStart');
+    if(startButton){startButton.disabled=true;startButton.setAttribute('aria-busy','true');}
+    try {
     specialtySelected=$('#cpuSpecialty').value;
     specialtyDifficulty=$('#cpuDifficulty').value;
     let pool=typeof spFilteredBank==='function'?spFilteredBank(specialtySelected):questionPool;
@@ -240,7 +243,22 @@ async function cpuSetup(){
     try{localStorage.setItem(SPECIALTY_PREF_KEY,JSON.stringify({specialty:specialtySelected,difficulty:specialtyDifficulty}));}catch(_){}
     closeModal(false);
     if(typeof v2RoundHistory!=='undefined')v2RoundHistory=[];
-    startNewGame();
+    await startNewGame();
+    const game=document.querySelector('#game');
+    if(!game || game.classList.contains('hidden')) {
+      throw new Error('La partida no pudo abrirse. Comprueba que el banco tenga al menos 8 preguntas.');
+    }
+    } catch(error) {
+      cpuMode=false;window.cpuMode=false;cpuClear();
+      const status=$('#cpuSetupStatus');
+      if(status)status.textContent='No se pudo iniciar la partida: '+String(error?.message||error);
+      console.error('[Dentistas CPU] No se pudo iniciar la partida',error);
+      const button=$('#cpuStart');
+      if(button){button.disabled=false;button.removeAttribute('aria-busy');}
+    } finally {
+      const button=$('#cpuStart');
+      if(button){button.disabled=false;button.removeAttribute('aria-busy');}
+    }
   };
 }
 
