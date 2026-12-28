@@ -276,15 +276,22 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
     // si ya se descubrieron todas, el juego avanza directamente.
     await page.locator('#next').click();
     const reviewButton=page.locator('#roundReviewContinue');
-    const reviewVisible=await reviewButton.isVisible().catch(()=>false);
-    if(reviewVisible){
+    // La revisión se inserta de forma asíncrona después de cerrar el careo.
+    // Esperar a que aparezca la revisión o a que la ronda avance directamente
+    // evita saltarse el botón durante su breve demora de presentación.
+    await page.waitForFunction(() =>
+      !!document.querySelector('#roundReviewContinue') ||
+      document.querySelector('#progress')?.textContent?.trim() === '2 / 8',
+      {timeout:15000}
+    );
+    if(await reviewButton.count()){
       await page.waitForFunction(() => {
         const button=document.querySelector('#roundReviewContinue');
         return button && !button.disabled;
       }, {timeout:120000});
       await reviewButton.click();
     }
-    await page.waitForFunction(() => document.querySelector('#progress')?.textContent?.trim() === '2 / 8', {timeout:10000});
+    await page.waitForFunction(() => document.querySelector('#progress')?.textContent?.trim() === '2 / 8', {timeout:15000});
     assert.equal((await page.locator('#progress').innerText()).trim(),'2 / 8');
     await page.locator('#menu').click();
     await page.locator('#mHome').click();
