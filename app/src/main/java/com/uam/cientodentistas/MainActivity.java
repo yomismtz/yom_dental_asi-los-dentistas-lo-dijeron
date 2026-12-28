@@ -90,11 +90,19 @@ public class MainActivity extends Activity {
         }
         @JavascriptInterface public void start(String languageTag) {
             pendingVoiceLanguage = (languageTag == null || languageTag.trim().isEmpty()) ? "es-MX" : languageTag;
-            if (android.os.Build.VERSION.SDK_INT >= 23 && checkSelfPermission(Manifest.permission.RECORD_AUDIO) != PackageManager.PERMISSION_GRANTED) {
-                requestPermissions(new String[]{Manifest.permission.RECORD_AUDIO}, AUDIO_PERMISSION_REQUEST);
-                return;
-            }
-            launchVoiceRecognizer();
+            // Las solicitudes de permisos y el lanzador de reconocimiento deben ejecutarse
+            // en el hilo principal de Android, no en el hilo de JavaScript del WebView.
+            runOnUiThread(() -> {
+                if (android.os.Build.VERSION.SDK_INT >= 23
+                        && checkSelfPermission(Manifest.permission.RECORD_AUDIO) != PackageManager.PERMISSION_GRANTED) {
+                    MainActivity.this.requestPermissions(
+                            new String[]{Manifest.permission.RECORD_AUDIO},
+                            AUDIO_PERMISSION_REQUEST
+                    );
+                    return;
+                }
+                launchVoiceRecognizer();
+            });
         }
     }
 
