@@ -38,7 +38,7 @@ function narratorStop(){
   narratorFallbackHandle=null;
   narratorReading=false;
   narratorBadge(false);
-  try{if(window.Android&&Android.stopSpeaking)Android.stopSpeaking();}catch(_){}
+  try{if(window.AndroidNarrator&&typeof AndroidNarrator.stop==='function')AndroidNarrator.stop();}catch(_){}
   try{if(window.speechSynthesis)window.speechSynthesis.cancel();}catch(_){}
 }
 
@@ -75,8 +75,8 @@ function narratorRead(text,onDone,statusText='🔊 ESCUCHA LA PREGUNTA…'){
   narratorFallbackHandle=setTimeout(()=>narratorFinish(narratorCurrentId),estimated);
 
   try{
-    if(window.Android&&typeof Android.speakText==='function'){
-      Android.speakText(value,narratorCurrentId);
+    if(window.AndroidNarrator&&typeof AndroidNarrator.speak==='function'){
+      AndroidNarrator.speak(value,'es-MX');
       return;
     }
   }catch(_){}
