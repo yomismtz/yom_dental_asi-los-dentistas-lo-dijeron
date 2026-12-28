@@ -179,6 +179,21 @@ nextRound=function(){
   return rpBaseNextRound();
 };
 
+// El control principal también intercepta el avance en fase de cierre.
+ // Esto mantiene la revisión sincronizada aunque otro módulo envuelva nextRound.
+const rpNextControl=$('#next');
+if(rpNextControl){
+  rpNextControl.addEventListener('click',event=>{
+    if(phase!=='over')return;
+    if(rpReviewing&&$('#roundReviewPrompt'))return;
+    if(rpReviewing&&!$('#roundReviewPrompt'))rpReviewing=false;
+    if(!rpMissingIndices().length)return;
+    event.preventDefault();
+    event.stopImmediatePropagation();
+    rpRevealMissingBeforeAdvance();
+  },true);
+}
+
 const rpBaseResetRound=resetRound;
 resetRound=function(){
   rpRemovePrompt();
