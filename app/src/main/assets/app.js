@@ -64,6 +64,7 @@ let teamNames = ['EQUIPO 1', 'EQUIPO 2'];
 let awardHistory = [];
 let currentTeam = 0;
 let phase = 'play'; // play | steal | over
+let noBankStrikeTurns = 0;
 let timerRemaining = TURN_SECONDS;
 let timerHandle = null;
 
@@ -200,6 +201,7 @@ function showRound(reset = true) {
     revealed = Array(questions[roundIndex].a.length).fill(false);
     strikes = 0;
     bank = 0;
+    noBankStrikeTurns = 0;
     phase = 'play';
     currentTeam = roundIndex % 2;
   }
@@ -312,10 +314,21 @@ function addStrike(reason = 'manual') {
          <p><b>${teamNames[currentTeam]}</b> tiene <b>30 segundos y una sola respuesta</b> para robar el banco de <b>${bank} puntos</b>.</p>
          <p>Si acierta una respuesta todavía oculta, gana todo el banco. Si falla o se termina el tiempo, esos puntos se pierden.</p>`
       );
+    } else if (noBankStrikeTurns === 0) {
+      // El primer equipo agotó sus tres errores: el rival todavía tiene su turno.
+      noBankStrikeTurns = 1;
+      strikes = 0;
+      phase = 'play';
+      updateStrikesUI();
+      updateTurnUI();
+      openModal(
+        `<h2>3 ERRORES · ÚLTIMA OPORTUNIDAD</h2>
+         <p><b>${teamNames[previousTeam]}</b> no encontró respuestas.</p>
+         <p>Ahora juega <b>${teamNames[currentTeam]}</b>. Tiene hasta tres oportunidades para encontrar una respuesta del tablero.</p>`
+      );
     } else {
-      // Sin respuestas acertadas ni puntos en el banco: termina la ronda.
-      // round-polish.js revelará y locutará las respuestas que quedaron ocultas
-      // cuando el moderador avance a la siguiente ronda.
+      // Ambos equipos agotaron sus oportunidades sin sumar al banco.
+      // round-polish.js revelará y locutará las respuestas faltantes al avanzar.
       phase = 'over';
       updateStrikesUI();
       updateTurnUI();
