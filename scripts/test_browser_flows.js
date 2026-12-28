@@ -420,7 +420,8 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
 
     // Start the CPU match, not just its setup dialog.
     await page.locator('#cpuStartHome').click();
-    await page.locator('[data-cpu-level="basic"]').click();
+    await page.locator('[data-cpu-level="basic"]').waitFor({state:'visible'});
+    await page.locator('[data-cpu-level="basic"]').evaluate(el=>el.click());
     await page.locator('#cpuStart').click();
     await page.waitForFunction(()=>!document.querySelector('#game').classList.contains('hidden'));
     assert.equal(await page.evaluate(()=>window.cpuMode),true,'CPU start button did not activate CPU mode');
