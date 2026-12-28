@@ -78,8 +78,10 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
     const cards=await page.locator('#studyList .studyCard').count();
     assert.ok(cards>0 && cards<allStudyCards,'Category filter did not narrow the study bank');
     await page.locator('#studyDifficulty').selectOption('facil');
-    await page.waitForFunction(()=>document.querySelectorAll('#studyList .studyCard').length>0);
+    const easyCards=await page.locator('#studyList .studyCard').count();
+    assert.ok(easyCards<=cards,'Difficulty filter should not add questions');
     await page.locator('#studyDifficulty').selectOption('');
+    assert.ok(await page.locator('#studyList .studyCard').count()>0,'Clearing difficulty filter did not restore questions');
     await page.locator('#studyExpand').click();
     assert.equal(await page.locator('#studyList details[open]').count(),cards,'Expand-all did not open every answer');
     await page.locator('#studyBack').click();
