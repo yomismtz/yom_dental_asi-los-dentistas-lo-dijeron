@@ -25,7 +25,7 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
   try{
     const context=await browser.newContext({viewport:{width:1280,height:800}});
     const page=await context.newPage();
-    page.on('pageerror',error=>errors.push(String(error)));
+    page.on('pageerror',error=>errors.push(error?.stack || String(error)));
     await page.goto('http://127.0.0.1:8765/index.html');
     await page.waitForFunction(()=>window.DentistasQuestionsReady);
     await page.evaluate(()=>window.DentistasQuestionsReady);
