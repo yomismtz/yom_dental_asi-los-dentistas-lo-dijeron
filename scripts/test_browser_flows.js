@@ -352,6 +352,21 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
     },{timeout:12000});
 
     await page.locator('#menu').click();
+    try {
+      await page.waitForFunction(() => !!document.querySelector('#mHome'), {timeout:5000});
+    } catch (error) {
+      const menuDiagnostic = await page.evaluate(() => ({
+        menu: document.querySelector('#menu')?.outerHTML,
+        modalClass: document.querySelector('#modal')?.className,
+        modalText: document.querySelector('#modalContent')?.innerText,
+        homeAction: typeof window.DentistasGameActions?.menu,
+        exportedAction: typeof window.showMenu,
+        menuBound: document.querySelector('#menu')?.dataset?.dentistasMenuBound || null,
+        pageTitle: document.title
+      }));
+      console.error('MENU NAVIGATION DIAGNOSTICS:', JSON.stringify({menuDiagnostic, pageErrors: errors}));
+      throw error;
+    }
     await page.locator('#mHome').click();
     await page.waitForFunction(()=>!document.querySelector('#home').classList.contains('hidden'));
 
