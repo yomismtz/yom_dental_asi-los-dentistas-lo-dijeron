@@ -77,6 +77,9 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
     await page.locator('#studySearch').fill('');
     const cards=await page.locator('#studyList .studyCard').count();
     assert.ok(cards>0 && cards<allStudyCards,'Category filter did not narrow the study bank');
+    await page.locator('#studyDifficulty').selectOption('facil');
+    await page.waitForFunction(()=>document.querySelectorAll('#studyList .studyCard').length>0);
+    await page.locator('#studyDifficulty').selectOption('');
     await page.locator('#studyExpand').click();
     assert.equal(await page.locator('#studyList details[open]').count(),cards,'Expand-all did not open every answer');
     await page.locator('#studyBack').click();
@@ -172,6 +175,9 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
       console.error('CAREO UNLOCK DIAGNOSTICS:',JSON.stringify(diagnostic));
       throw error;
     }
+    await page.evaluate(()=>{window.prompt=()=> 'EQUIPO PRUEBA';});
+    await page.locator('.teamOne .teamName').click();
+    assert.equal((await page.locator('.teamOne .teamName').innerText()).trim(),'EQUIPO PRUEBA','Team rename button did not update the team name');
     const nextAnswer=page.locator('#answers .answer.covered').first();
     await nextAnswer.waitFor({state:'visible',timeout:10000});
     await nextAnswer.click();
@@ -323,6 +329,10 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
     }
     await page.waitForFunction(() => document.querySelector('#progress')?.textContent?.trim() === '2 / 8', {timeout:15000});
     assert.equal((await page.locator('#progress').innerText()).trim(),'2 / 8');
+    await page.locator('#prev').click();
+    await page.waitForFunction(()=>document.querySelector('#progress')?.textContent?.trim()==='1 / 8');
+    await page.locator('#next').click();
+    await page.waitForFunction(()=>document.querySelector('#progress')?.textContent?.trim()==='2 / 8');
 
     // La segunda ronda puede presentar el careo narrado o el careo clásico,
     // según el controlador activo. Completar cualquiera de los dos flujos.
