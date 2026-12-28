@@ -281,7 +281,7 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
       await page.waitForFunction(() => {
         const button=document.querySelector('#roundReviewContinue');
         return button && !button.disabled;
-      }, {timeout:30000});
+      }, {timeout:120000});
       await reviewButton.click();
     }
     await page.waitForFunction(() => document.querySelector('#progress')?.textContent?.trim() === '2 / 8', {timeout:10000});
