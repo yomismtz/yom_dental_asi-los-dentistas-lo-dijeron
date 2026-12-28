@@ -279,11 +279,25 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
     // La revisión se inserta de forma asíncrona después de cerrar el careo.
     // Esperar a que aparezca la revisión o a que la ronda avance directamente
     // evita saltarse el botón durante su breve demora de presentación.
-    await page.waitForFunction(() =>
-      !!document.querySelector('#roundReviewContinue') ||
-      document.querySelector('#progress')?.textContent?.trim() === '2 / 8',
-      {timeout:15000}
-    );
+    try {
+      await page.waitForFunction(() =>
+        !!document.querySelector('#roundReviewContinue') ||
+        document.querySelector('#progress')?.textContent?.trim() === '2 / 8',
+        {timeout:15000}
+      );
+    } catch(error) {
+      console.error('ROUND ADVANCE DIAGNOSTICS:', JSON.stringify(await page.evaluate(() => ({
+        progress: document.querySelector('#progress')?.textContent,
+        phase: typeof phase !== 'undefined' ? phase : 'unavailable',
+        roundIndex: typeof roundIndex !== 'undefined' ? roundIndex : 'unavailable',
+        review: !!document.querySelector('#roundReviewContinue'),
+        reviewPrompt: document.querySelector('#roundReviewPrompt')?.innerText || null,
+        next: {disabled:document.querySelector('#next')?.disabled, hidden:document.querySelector('#next')?.className},
+        modal: {hidden:document.querySelector('#modal')?.classList.contains('hidden'), text:document.querySelector('#modalContent')?.innerText},
+        answers: [...(document.querySelector('#answers')?.children || [])].map((el)=>({text:el.innerText,covered:el.classList.contains('covered')}))
+      }))));
+      throw error;
+    }
     if(await reviewButton.count()){
       await page.waitForFunction(() => {
         const button=document.querySelector('#roundReviewContinue');
