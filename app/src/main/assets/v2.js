@@ -587,17 +587,34 @@ function v2Beep(freq=740,dur=.08){
 }
 
 window.onSpeechResult=function(text){
-  const t=String(text||'');
+  const t=String(text||'').trim();
+  if(!t){window.onSpeechError();return;}
   if(v2VoiceTarget==='face1'&&$('#faceInput1')) $('#faceInput1').value=t;
   else if(v2VoiceTarget==='face2'&&$('#faceInput2')) $('#faceInput2').value=t;
   else if(v2VoiceTarget==='study'&&$('#studyInput')) $('#studyInput').value=t;
   else if($('#responseInput')) { $('#responseInput').value=t; v2SubmitMainResponse(); }
 };
-window.onSpeechError=function(){ v2Host('No pude escuchar con claridad. Puedes escribir la respuesta.','bad'); };
+window.onSpeechError=function(){
+  v2Host('No se reconoció la voz. Puedes volver a intentarlo o escribir la respuesta; no se registra strike.','bad');
+};
+// Adaptador: Android nativo devuelve el resultado por DentistasVoice,
+// mientras que el juego utiliza onSpeechResult/onSpeechError.
+window.DentistasVoice=window.DentistasVoice||{};
+window.DentistasVoice.nativeResult=function(text,ok){
+  if(ok&&String(text||'').trim()) window.onSpeechResult(text);
+  else window.onSpeechError();
+};
 function v2Speak(target='main'){
   v2VoiceTarget=target;
-  try{ if(window.Android&&Android.startSpeechRecognition) Android.startSpeechRecognition(); else v2Host('El reconocimiento de voz no está disponible en este dispositivo.','bad'); }
-  catch(_){v2Host('El reconocimiento de voz no está disponible.','bad');}
+  try{
+    if(window.AndroidVoice&&typeof AndroidVoice.start==='function'){
+      AndroidVoice.start('es-MX');
+    }else{
+      v2Host('No se encontró el servicio de reconocimiento de voz de Android.','bad');
+    }
+  }catch(_){
+    v2Host('No se pudo iniciar el micrófono. Revisa el permiso de audio e inténtalo de nuevo.','bad');
+  }
 }
 function v2OpenUrl(url){ try{ if(window.Android&&Android.openUrl) Android.openUrl(url); }catch(_){} }
 
