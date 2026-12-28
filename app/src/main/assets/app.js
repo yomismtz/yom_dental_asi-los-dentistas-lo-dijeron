@@ -240,8 +240,12 @@ function revealAnswer(idx, btn) {
 
   const basePoints = Number(questions[roundIndex].a[idx][1]) || 0;
   const gainedPoints = basePoints * roundMultiplier();
-  bank += gainedPoints;
-  updateBankUI();
+  // En el robo se concede únicamente el banco acumulado antes del intento.
+  // La respuesta robada se revela, pero no incrementa el banco por segunda vez.
+  if (phase !== 'steal') {
+    bank += gainedPoints;
+    updateBankUI();
+  }
   play(audio.good);
 
   if (phase === 'steal') {
@@ -396,6 +400,17 @@ function startNewGame() {
 
   stopTimer();
   chooseGameQuestions();
+  if (!Array.isArray(questions) || questions.length !== GAME_SIZE) {
+    questions = [];
+    openModal('<h2>No hay suficientes preguntas</h2><p>La selección actual no contiene 8 preguntas válidas. Regresa a especialidades y elige Mezcla u otro banco con suficientes preguntas.</p><button id="retrySpecialties" class="setupStart">VOLVER A ELEGIR</button>');
+    const retry = $('#retrySpecialties');
+    if (retry) retry.onclick = () => {
+      closeModal(false);
+      if (typeof spShowSpecialties === 'function') spShowSpecialties();
+      else $('#home').classList.remove('hidden');
+    };
+    return;
+  }
   scores = [0, 0];
   roundIndex = 0;
   awardHistory = [];
