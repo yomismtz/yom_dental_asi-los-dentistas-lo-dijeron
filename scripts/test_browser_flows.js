@@ -437,8 +437,19 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
     // The setup dialog re-renders during the start transition; dispatch the
     // click on the current button node to avoid Playwright's detached-node retry.
     await page.locator('#cpuStart').evaluate(el=>el.click());
-    await page.waitForFunction(()=>!document.querySelector('#game').classList.contains('hidden'));
-    assert.equal(await page.evaluate(()=>window.cpuMode),true,'CPU start button did not activate CPU mode');
+    await page.waitForFunction(()=>{
+      const game=document.querySelector('#game');
+      const status=document.querySelector('#cpuSetupStatus');
+      return (game && !game.classList.contains('hidden')) ||
+        (status && /^No se pudo iniciar la partida:/i.test(status.textContent.trim()));
+    },{timeout:45000});
+    const cpuStartState=await page.evaluate(()=>({
+      gameVisible:!document.querySelector('#game').classList.contains('hidden'),
+      cpuMode:window.cpuMode,
+      status:document.querySelector('#cpuSetupStatus')?.textContent||''
+    }));
+    assert.equal(cpuStartState.gameVisible,true,'CPU start failed: '+cpuStartState.status);
+    assert.equal(cpuStartState.cpuMode,true,'CPU start button did not activate CPU mode');
     await page.locator('#menu').click();
     await page.locator('#spMenuHome').waitFor({state:'visible'});
     await page.locator('#spMenuHome').evaluate(el=>el.click());
