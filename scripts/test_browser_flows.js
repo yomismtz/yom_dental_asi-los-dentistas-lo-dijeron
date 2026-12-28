@@ -352,8 +352,12 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
     },{timeout:12000});
 
     await page.locator('#menu').click();
+    // El menú de especialidades reemplaza el menú básico y usa spMenuHome.
+    // Comprobar el control que realmente se presenta al usuario, sin depender
+    // del ID del menú anterior (#mHome).
+    const menuHome = page.locator('#spMenuHome, #mHome').first();
     try {
-      await page.waitForFunction(() => !!document.querySelector('#mHome'), {timeout:5000});
+      await menuHome.waitFor({state:'visible',timeout:5000});
     } catch (error) {
       const menuDiagnostic = await page.evaluate(() => ({
         menu: document.querySelector('#menu')?.outerHTML,
@@ -361,13 +365,15 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
         modalText: document.querySelector('#modalContent')?.innerText,
         homeAction: typeof window.DentistasGameActions?.menu,
         exportedAction: typeof window.showMenu,
-        menuBound: document.querySelector('#menu')?.dataset?.dentistasMenuBound || null,
+        menuHomeButtons: [...document.querySelectorAll('#modalContent button')].map(button => ({
+          id: button.id, text: button.innerText, disabled: button.disabled
+        })),
         pageTitle: document.title
       }));
       console.error('MENU NAVIGATION DIAGNOSTICS:', JSON.stringify({menuDiagnostic, pageErrors: errors}));
       throw error;
     }
-    await page.locator('#mHome').click();
+    await menuHome.click();
     await page.waitForFunction(()=>!document.querySelector('#home').classList.contains('hidden'));
 
     // Repeat the home interactions using touch input emulation at a phone viewport.
