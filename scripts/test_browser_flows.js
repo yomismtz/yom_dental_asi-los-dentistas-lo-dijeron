@@ -376,6 +376,55 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
     await menuHome.click();
     await page.waitForFunction(()=>!document.querySelector('#home').classList.contains('hidden'));
 
+    // Audit secondary home destinations and their primary actions.
+    await page.locator('#achievementsBtn').click();
+    await page.waitForSelector('#modal:not(.hidden)');
+    assert.match(await page.locator('#modalContent').innerText(), /LOGROS ACADÉMICOS/i);
+    await page.locator('#closeModal').click();
+
+    await page.locator('#offlineModesBtn').click();
+    await page.locator('#ms').waitFor({state:'visible'});
+    await page.locator('#ms').click();
+    await page.locator('#sg').waitFor({state:'visible'});
+    await page.locator('#saveOm').click();
+    assert.ok(await page.locator('#modal').evaluate(el=>el.classList.contains('hidden')),'Offline classroom settings did not close after save');
+
+    await page.locator('#v3ResearchBtn').click();
+    await page.locator('#v3AcademicMenu').waitFor({state:'visible'});
+    await page.locator('#v3AcademicMenu').click();
+    await page.locator('#v3Quality').waitFor({state:'visible'});
+    await page.locator('#v3Quality').click();
+    await page.waitForSelector('#modal:not(.hidden)');
+    assert.match(await page.locator('#modalContent').innerText(), /CALIDAD|BANCO/i);
+    await page.locator('#closeModal').click();
+
+    await page.locator('#v3ResearchBtn').click();
+    await page.locator('#v3ShowMenuBtn').waitFor({state:'visible'});
+    await page.locator('#v3ShowMenuBtn').click();
+    await page.locator('#v3Mixer').waitFor({state:'visible'});
+    await page.locator('#v3Mixer').click();
+    await page.waitForSelector('#modal:not(.hidden)');
+    assert.ok((await page.locator('#modalContent').innerText()).length>0,'Audio mixer action did not open its settings');
+    await page.locator('#closeModal').click();
+
+    // Complete a full 10-question quick-streak run and verify its result actions.
+    await page.evaluate(()=>{window.v3MasterMuted=true;});
+    await page.locator('#quickStreakBtn').click();
+    await page.locator('#qsGo').waitFor({state:'visible'});
+    await page.locator('#qsGo').click();
+    await page.waitForFunction(()=>!document.querySelector('#quickStreak')?.classList.contains('hidden'));
+    for(let i=0;i<10;i++){
+      const answer=await page.evaluate(()=>qs.questions[qs.index].a[0][0]);
+      await page.locator('#qsInput').fill(String(answer));
+      await page.locator('#qsSubmit').click();
+      await page.locator('#qsNext').waitFor({state:'visible'});
+      await page.locator('#qsNext').click();
+    }
+    await page.locator('#qsAgain').waitFor({state:'visible'});
+    assert.match(await page.locator('#quickStreak').innerText(), /10\/10|puntos/i);
+    await page.locator('#qsHome').click();
+    await page.waitForFunction(()=>!document.querySelector('#home').classList.contains('hidden'));
+
     // Repeat the home interactions using touch input emulation at a phone viewport.
     const mobile=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true});
     const touchPage=await mobile.newPage();
