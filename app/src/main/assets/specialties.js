@@ -454,4 +454,5 @@ showMenu=function(){
   $('#spMenuNew').onclick=()=>{if(confirm('¿Terminar esta partida e iniciar otra de la misma especialidad?')){closeModal(false);v2RoundHistory=[];startNewGame();}};
   $('#spMenuHome').onclick=()=>{closeModal(false);stopTimer();$('#game').classList.add('hidden');$('#home').classList.remove('hidden');};
 };
+if(window.DentistasGameActions) window.DentistasGameActions.menu=showMenu;
 $('#menu').onclick=showMenu;
