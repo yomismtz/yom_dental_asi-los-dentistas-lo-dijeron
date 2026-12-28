@@ -1,36 +1,32 @@
 'use strict';
 
-// Captura el toque/clic antes de que otros controladores del juego puedan
-// interceptarlo. El menú debe seguir disponible durante cualquier fase.
+// El menú se atiende en captura desde window para evitar que los controladores
+// de las pantallas del juego consuman el evento antes de abrirlo.
 (() => {
   const handleMenuClick = event => {
-    const target = event.target instanceof Element ? event.target : event.target?.parentElement;
-    const button = target?.closest('#menu');
+    const path = typeof event.composedPath === 'function' ? event.composedPath() : [];
+    const button = path.find(node => node && node.id === 'menu') ||
+      (event.target instanceof Element ? event.target.closest('#menu') : null);
     if (!button) return;
 
-    const actions = window.DentistasGameActions;
-    const openMenu = actions && typeof actions.menu === 'function'
-      ? actions.menu
-      : window.showMenu;
-
-    if (typeof openMenu !== 'function') {
+    const action = window.DentistasGameActions?.menu || window.showMenu;
+    if (typeof action !== 'function') {
       console.error('[Dentistas] No está disponible la acción del menú.');
       return;
     }
 
     event.preventDefault();
     event.stopImmediatePropagation();
-    openMenu();
+    action();
   };
 
-  document.addEventListener('click', handleMenuClick, true);
-  document.addEventListener('DOMContentLoaded', () => {
+  window.addEventListener('click', handleMenuClick, true);
+  window.addEventListener('pageshow', () => {
     const button = document.getElementById('menu');
     if (button) {
       button.type = 'button';
       button.disabled = false;
       button.removeAttribute('aria-disabled');
-      button.dataset.menuBound = 'true';
     }
-  }, { once: true });
+  });
 })();
