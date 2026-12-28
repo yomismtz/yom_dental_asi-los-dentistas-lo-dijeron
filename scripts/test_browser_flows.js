@@ -119,6 +119,16 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
     await page.locator('#soundToggle').click();
     assert.notEqual(await page.locator('#soundToggle').getAttribute('aria-label'),soundBefore,'Sound toggle did not change its state');
     await page.locator('#soundToggle').click();
+    // El flujo de careo puede volver a presentar el diálogo durante la prueba.
+    // Cerrar mediante el controlador real del juego antes de probar idioma.
+    await page.evaluate(()=>{
+      const modal=document.querySelector('#modal');
+      if(modal && !modal.classList.contains('hidden')){
+        if(typeof closeModal==='function') closeModal(false);
+        else modal.classList.add('hidden');
+      }
+    });
+    await page.locator('#modal').waitFor({state:'hidden',timeout:5000});
     await page.locator('#languageToggle').click();
     assert.equal(await page.locator('html').getAttribute('lang'),'en','Game language toggle did not switch to English');
     await page.locator('#languageToggle').click();
