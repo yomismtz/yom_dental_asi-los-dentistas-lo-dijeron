@@ -1,32 +1,28 @@
 'use strict';
 
-// Bind the game menu on the button itself, in capture phase. This keeps the
-// navigation action independent from delegated handlers installed by game modes.
+// Use a document-level capture listener so the menu remains available if a
+// game mode replaces the top-bar button or installs a handler on the button.
 (() => {
-  const bindMenu = () => {
-    const button = document.getElementById('menu');
-    if (!button || button.dataset.dentistasMenuBound === 'true') return;
+  document.addEventListener('click', event => {
+    const target = event.target instanceof Element ? event.target : event.target?.parentElement;
+    const button = target?.closest('#menu');
+    if (!button) return;
 
-    button.type = 'button';
-    button.disabled = false;
-    button.removeAttribute('aria-disabled');
-    button.style.pointerEvents = 'auto';
-    button.dataset.dentistasMenuBound = 'true';
+    const action = window.DentistasGameActions?.menu || window.showMenu;
+    if (typeof action !== 'function') {
+      console.error('[Dentistas] No está disponible la acción del menú.', {
+        gameClass: document.getElementById('game')?.className,
+        button: button.outerHTML
+      });
+      return;
+    }
 
-    button.addEventListener('click', event => {
-      const action = window.DentistasGameActions?.menu || window.showMenu;
-      if (typeof action !== 'function') {
-        console.error('[Dentistas] No está disponible la acción del menú.');
-        return;
-      }
-
-      event.preventDefault();
-      event.stopImmediatePropagation();
+    event.preventDefault();
+    event.stopPropagation();
+    try {
       action();
-    }, true);
-  };
-
-  bindMenu();
-  document.addEventListener('DOMContentLoaded', bindMenu, { once: true });
-  window.addEventListener('pageshow', bindMenu);
+    } catch (error) {
+      console.error('[Dentistas] No se pudo abrir el menú.', error);
+    }
+  }, true);
 })();
