@@ -307,6 +307,31 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
     }
     await page.waitForFunction(() => document.querySelector('#progress')?.textContent?.trim() === '2 / 8', {timeout:15000});
     assert.equal((await page.locator('#progress').innerText()).trim(),'2 / 8');
+
+    // Cada ronda nueva inicia con el careo obligatorio. No intentar abrir
+    // el menú detrás del modal: completar el flujo real de lectura, pulsador
+    // y respuesta antes de probar la navegación de regreso a portada.
+    await page.locator('#careoSkipRead').waitFor({state:'visible',timeout:10000});
+    await page.locator('#careoSkipRead').click();
+    await page.locator('#careoBuzz1').waitFor({state:'visible',timeout:10000});
+    await page.locator('#careoBuzz1').click();
+    await page.locator('#careoInput').waitFor({state:'visible',timeout:10000});
+    const nextRoundCareoAnswer=await page.evaluate(()=>{
+      const q=questions?.[roundIndex];
+      const answer=q?.a?.[0]?.[0] || '';
+      const match=typeof v2Match==='function'?v2Match(answer,q):null;
+      return {answer,score:match?.score};
+    });
+    assert.ok(nextRoundCareoAnswer.answer && nextRoundCareoAnswer.score>=.84,
+      'El careo de la segunda ronda no tiene una respuesta de referencia válida');
+    await page.locator('#careoInput').fill(String(nextRoundCareoAnswer.answer));
+    await page.locator('#careoSubmit').click();
+    await page.waitForFunction(()=>{
+      const game=document.querySelector('#game'),modal=document.querySelector('#modal');
+      return game && !game.classList.contains('careoLocked') && modal?.classList.contains('hidden') &&
+        typeof phase!=='undefined' && phase==='play';
+    },{timeout:12000});
+
     await page.locator('#menu').click();
     await page.locator('#mHome').click();
     await page.waitForFunction(()=>!document.querySelector('#home').classList.contains('hidden'));
