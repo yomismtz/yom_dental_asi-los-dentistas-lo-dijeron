@@ -627,6 +627,6 @@ document.addEventListener('dentistas-language-change',function(){
 
 
 // Public API consumed by the Android home-screen controller.
-window.DentistasGameActions = { start: startNewGame, help: showHelp };
+window.DentistasGameActions = { start: startNewGame, help: showHelp, menu: showMenu };
 // Export the menu entry point explicitly for the late-loaded capture controller.
 window.showMenu = showMenu;
