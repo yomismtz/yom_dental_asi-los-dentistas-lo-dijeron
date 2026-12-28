@@ -1,19 +1,17 @@
 'use strict';
 
-// Reafirma la navegación del menú después de cargar todos los módulos.
-// La captura evita que controladores del careo o de ronda absorban el click.
+// Vincula el botón al menú después de que app.js haya publicado su API.
+// Evita interceptores de captura que pueden cancelar el flujo normal.
 (() => {
   const bindMenu = () => {
     const button = document.getElementById('menu');
-    if (!button || button.dataset.menuControlBound === 'true') return;
-    button.dataset.menuControlBound = 'true';
+    if (!button || typeof window.showMenu !== 'function') return;
     button.type = 'button';
     button.disabled = false;
-    button.addEventListener('click', event => {
+    button.onclick = event => {
       event.preventDefault();
-      event.stopImmediatePropagation();
-      if (typeof window.showMenu === 'function') window.showMenu();
-    }, true);
+      window.showMenu();
+    };
   };
   bindMenu();
   document.addEventListener('DOMContentLoaded', bindMenu, { once: true });
