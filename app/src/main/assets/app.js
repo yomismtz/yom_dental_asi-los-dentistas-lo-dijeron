@@ -313,14 +313,17 @@ function addStrike(reason = 'manual') {
          <p>Si acierta una respuesta todavía oculta, gana todo el banco. Si falla o se termina el tiempo, esos puntos se pierden.</p>`
       );
     } else {
-      strikes = 0;
-      phase = 'play';
+      // Sin respuestas acertadas ni puntos en el banco: termina la ronda.
+      // round-polish.js revelará y locutará las respuestas que quedaron ocultas
+      // cuando el moderador avance a la siguiente ronda.
+      phase = 'over';
       updateStrikesUI();
       updateTurnUI();
       openModal(
-        `<h2>3 ERRORES · CAMBIO DE TURNO</h2>
-         <p><b>${teamNames[previousTeam]}</b> pierde el turno.</p>
-         <p>Ahora juega <b>${teamNames[currentTeam]}</b> y tendrá 30 segundos para responder.</p>`
+        `<h2>RONDA SIN ACIERTOS</h2>
+         <p>Los dos equipos agotaron sus oportunidades sin encontrar una respuesta del tablero.</p>
+         <p>No se asignan puntos en esta ronda.</p>
+         <p>Pulsa ▶ para revelar todas las respuestas faltantes y continuar.</p>`
       );
     }
   } else {
