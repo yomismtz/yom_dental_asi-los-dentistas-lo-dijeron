@@ -584,8 +584,8 @@ window.DentistasQuestionsReady = questionPoolPromise;
 updateTimerUI();
 
 $('#start').onclick = startNewGame;
-const helpButton = $('#help');
-if (helpButton) helpButton.onclick = showHelp;
+const appHelpButton = $('#help');
+if (appHelpButton ) appHelpButton.onclick = showHelp;
 $('#prev').onclick = previousRound;
 $('#next').onclick = nextRound;
 $('#buzz').onclick = () => addStrike('manual');
