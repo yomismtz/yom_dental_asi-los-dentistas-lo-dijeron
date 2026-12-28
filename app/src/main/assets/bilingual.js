@@ -183,7 +183,7 @@
   };
   // El script se carga al final del documento: DOMContentLoaded ya pudo ocurrir.
   // Enlazar ahora evita que los controles queden sin respuesta en Android WebView.
-  ['#languageToggle','#languageToggleHome'].forEach(selector=>{
+  ['#languageToggle','#languageToggleHome','#languageToggleStudy'].forEach(selector=>{
     const el=document.querySelector(selector);
     if(el)el.onclick=function(event){event.preventDefault();toggle();};
   });
