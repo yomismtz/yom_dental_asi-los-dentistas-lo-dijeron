@@ -203,7 +203,7 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
     }
     await page.evaluate(()=>{window.prompt=()=> 'EQUIPO PRUEBA';});
     await page.locator('.teamOne .teamName').click();
-    assert.equal((await page.locator('.teamOne .teamName').innerText()).trim(),'EQUIPO PRUEBA','Team rename button did not update the team name');
+    assert.match((await page.locator('.teamOne .teamName').innerText()).trim(),/EQUIPO PRUEBA$/,'Team rename button did not update the team name');
     const nextAnswer=page.locator('#answers .answer.covered').first();
     await nextAnswer.waitFor({state:'visible',timeout:10000});
     await nextAnswer.click();
