@@ -113,22 +113,16 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
       else await page.keyboard.press('Escape');
       await gameModal.waitFor({state:'hidden',timeout:5000});
     }
-    await page.locator('#languageToggle').click();
-    assert.equal(await page.locator('html').getAttribute('lang'),'en','Game language toggle did not switch to English');
-    await page.locator('#languageToggle').click();
-    assert.equal(await page.locator('html').getAttribute('lang'),'es','Game language toggle did not switch back to Spanish');
-    // La traducción puede volver a mostrar el diálogo de instrucciones del careo.
-    // Asegurar que ningún modal cubra el control de sonido antes de interactuar.
-    if(await gameModal.isVisible()){
-      const closeBeforeSound=page.locator('#closeModal');
-      if(await closeBeforeSound.isVisible()) await closeBeforeSound.click();
-      else await page.keyboard.press('Escape');
-      await gameModal.waitFor({state:'hidden',timeout:5000});
-    }
+    // Probar el sonido mientras el diálogo inicial está cerrado; después cambiar
+    // el idioma al final para que la traducción no interfiera con otros controles.
     const soundBefore=await page.locator('#soundToggle').getAttribute('aria-label');
     await page.locator('#soundToggle').click();
     assert.notEqual(await page.locator('#soundToggle').getAttribute('aria-label'),soundBefore,'Sound toggle did not change its state');
     await page.locator('#soundToggle').click();
+    await page.locator('#languageToggle').click();
+    assert.equal(await page.locator('html').getAttribute('lang'),'en','Game language toggle did not switch to English');
+    await page.locator('#languageToggle').click();
+    assert.equal(await page.locator('html').getAttribute('lang'),'es','Game language toggle did not switch back to Spanish');
     } catch (error) {
       const diagnostic=await page.evaluate(()=>({
         gameClass:document.querySelector('#game')?.className,
