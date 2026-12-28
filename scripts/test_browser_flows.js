@@ -432,7 +432,10 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
     await page.locator('#cpuStartHome').click();
     await page.locator('[data-cpu-level="basic"]').waitFor({state:'visible'});
     await page.locator('[data-cpu-level="basic"]').evaluate(el=>el.click());
-    await page.locator('#cpuStart').click();
+    await page.locator('#cpuStart').waitFor({state:'visible'});
+    // The setup dialog re-renders during the start transition; dispatch the
+    // click on the current button node to avoid Playwright's detached-node retry.
+    await page.locator('#cpuStart').evaluate(el=>el.click());
     await page.waitForFunction(()=>!document.querySelector('#game').classList.contains('hidden'));
     assert.equal(await page.evaluate(()=>window.cpuMode),true,'CPU start button did not activate CPU mode');
     await page.locator('#menu').click();
