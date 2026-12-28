@@ -1,27 +1,36 @@
 'use strict';
 
-// El menú usa la API pública del juego, no una referencia global indirecta.
+// Captura el toque/clic antes de que otros controladores del juego puedan
+// interceptarlo. El menú debe seguir disponible durante cualquier fase.
 (() => {
-  const bindMenu = () => {
-    const button = document.getElementById('menu');
+  const handleMenuClick = event => {
+    const target = event.target instanceof Element ? event.target : event.target?.parentElement;
+    const button = target?.closest('#menu');
+    if (!button) return;
+
     const actions = window.DentistasGameActions;
     const openMenu = actions && typeof actions.menu === 'function'
       ? actions.menu
       : window.showMenu;
 
-    if (!button || typeof openMenu !== 'function') return;
+    if (typeof openMenu !== 'function') {
+      console.error('[Dentistas] No está disponible la acción del menú.');
+      return;
+    }
 
-    button.type = 'button';
-    button.disabled = false;
-    button.removeAttribute('aria-disabled');
-    button.onclick = event => {
-      event.preventDefault();
-      openMenu();
-    };
-    button.dataset.menuBound = 'true';
+    event.preventDefault();
+    event.stopImmediatePropagation();
+    openMenu();
   };
 
-  bindMenu();
-  document.addEventListener('DOMContentLoaded', bindMenu, { once: true });
-  window.addEventListener('pageshow', bindMenu);
+  document.addEventListener('click', handleMenuClick, true);
+  document.addEventListener('DOMContentLoaded', () => {
+    const button = document.getElementById('menu');
+    if (button) {
+      button.type = 'button';
+      button.disabled = false;
+      button.removeAttribute('aria-disabled');
+      button.dataset.menuBound = 'true';
+    }
+  }, { once: true });
 })();
