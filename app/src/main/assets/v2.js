@@ -717,8 +717,9 @@ function v2ResolveFaceoff(sudden){
 function v2GiveControl(team,sudden){
   if(sudden)return v2DeclareWinner(team,true); currentTeam=team; phase='play';closeModal(false);updateTurnUI();v2Host(`${teamNames[team]} gana el careo. ¿Jugar o pasar?`,'good');
   openModal(`<h2>${v2Escape(teamNames[team])} GANA EL CAREO</h2><p>¿Qué desean hacer?</p><div class="menuStack"><button id="facePlay">▶ JUGAR</button><button id="facePass">↪ PASAR AL RIVAL</button></div>`);
-  $('#facePlay').onclick=()=>{closeModal(false);currentTeam=team;updateTurnUI();startTimer();};
-  $('#facePass').onclick=()=>{closeModal(false);currentTeam=1-team;updateTurnUI();startTimer();};
+  const beginRound=()=>{if(typeof narratorReadQuestion==='function'&&narratorEnabled){narratorReadQuestion(()=>startTimer());}else{startTimer();}};
+  $('#facePlay').onclick=()=>{closeModal(false);currentTeam=team;updateTurnUI();beginRound();};
+  $('#facePass').onclick=()=>{closeModal(false);currentTeam=1-team;updateTurnUI();beginRound();};
 }
 
 function v2QuestionInfo(){
