@@ -154,8 +154,16 @@ function updateScoreUI() {
   document.querySelectorAll('.teamName').forEach((b, idx) => b.textContent = teamNames[idx]);
 }
 
-function updateBankUI() {
-  $('#bank').textContent = bank;
+function updateBankUI(value = bank) {
+  // Render the authoritative game value directly. The bank is read by the
+  // moderator controls and E2E checks, so keep the visible node and its
+  // accessibility value in sync in the same synchronous update.
+  const amount = Number.isFinite(Number(value)) ? Math.max(0, Number(value)) : 0;
+  const bankNode = document.getElementById('bank');
+  if (!bankNode) return;
+  bankNode.textContent = String(amount);
+  bankNode.setAttribute('aria-label', `Banco: ${amount} puntos`);
+  bankNode.dataset.value = String(amount);
 }
 
 function updateStrikesUI() {
@@ -337,7 +345,7 @@ function awardBank(team) {
   phase = 'over';
 
   updateScoreUI();
-  updateBankUI();
+  updateBankUI(0);
   updateTurnUI();
 
   openModal(
