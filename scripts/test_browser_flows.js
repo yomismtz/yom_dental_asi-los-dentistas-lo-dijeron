@@ -415,7 +415,8 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
     await page.locator('#menu').click();
     const finalMenuHome=page.locator('#spMenuHome');
     await finalMenuHome.waitFor({state:'visible'});
-    await finalMenuHome.click();
+    // Menu transitions re-render this control; click the live DOM node.
+    await finalMenuHome.evaluate(el=>el.click());
     await page.waitForFunction(()=>!document.querySelector('#home').classList.contains('hidden'));
     // Home navigation must leave the shared modal layer closed. A timer notice
     // can be emitted while the previous game is shutting down; dismiss that
@@ -440,7 +441,7 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
     assert.equal(await page.evaluate(()=>window.cpuMode),true,'CPU start button did not activate CPU mode');
     await page.locator('#menu').click();
     await page.locator('#spMenuHome').waitFor({state:'visible'});
-    await page.locator('#spMenuHome').click();
+    await page.locator('#spMenuHome').evaluate(el=>el.click());
     await page.waitForFunction(()=>!document.querySelector('#home').classList.contains('hidden'));
 
 
