@@ -1,32 +1,32 @@
 'use strict';
 
-// El menú se atiende en captura desde window para evitar que los controladores
-// de las pantallas del juego consuman el evento antes de abrirlo.
+// Bind the game menu on the button itself, in capture phase. This keeps the
+// navigation action independent from delegated handlers installed by game modes.
 (() => {
-  const handleMenuClick = event => {
-    const path = typeof event.composedPath === 'function' ? event.composedPath() : [];
-    const button = path.find(node => node && node.id === 'menu') ||
-      (event.target instanceof Element ? event.target.closest('#menu') : null);
-    if (!button) return;
+  const bindMenu = () => {
+    const button = document.getElementById('menu');
+    if (!button || button.dataset.dentistasMenuBound === 'true') return;
 
-    const action = window.DentistasGameActions?.menu || window.showMenu;
-    if (typeof action !== 'function') {
-      console.error('[Dentistas] No está disponible la acción del menú.');
-      return;
-    }
+    button.type = 'button';
+    button.disabled = false;
+    button.removeAttribute('aria-disabled');
+    button.style.pointerEvents = 'auto';
+    button.dataset.dentistasMenuBound = 'true';
 
-    event.preventDefault();
-    event.stopImmediatePropagation();
-    action();
+    button.addEventListener('click', event => {
+      const action = window.DentistasGameActions?.menu || window.showMenu;
+      if (typeof action !== 'function') {
+        console.error('[Dentistas] No está disponible la acción del menú.');
+        return;
+      }
+
+      event.preventDefault();
+      event.stopImmediatePropagation();
+      action();
+    }, true);
   };
 
-  window.addEventListener('click', handleMenuClick, true);
-  window.addEventListener('pageshow', () => {
-    const button = document.getElementById('menu');
-    if (button) {
-      button.type = 'button';
-      button.disabled = false;
-      button.removeAttribute('aria-disabled');
-    }
-  });
+  bindMenu();
+  document.addEventListener('DOMContentLoaded', bindMenu, { once: true });
+  window.addEventListener('pageshow', bindMenu);
 })();
