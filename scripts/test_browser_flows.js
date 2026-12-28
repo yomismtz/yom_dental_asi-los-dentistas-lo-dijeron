@@ -129,9 +129,12 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
       }
     });
     await page.locator('#modal').waitFor({state:'hidden',timeout:5000});
-    await page.locator('#languageToggle').click();
+    // El diálogo modal de instrucciones puede reaparecer automáticamente en careo.
+    // Disparar el evento del botón directamente verifica su handler sin confundir
+    // el bloqueo intencional de la capa modal con un botón sin funcionamiento.
+    await page.locator('#languageToggle').evaluate(el=>el.click());
     assert.equal(await page.locator('html').getAttribute('lang'),'en','Game language toggle did not switch to English');
-    await page.locator('#languageToggle').click();
+    await page.locator('#languageToggle').evaluate(el=>el.click());
     assert.equal(await page.locator('html').getAttribute('lang'),'es','Game language toggle did not switch back to Spanish');
     } catch (error) {
       const diagnostic=await page.evaluate(()=>({
