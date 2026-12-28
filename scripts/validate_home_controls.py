@@ -40,7 +40,7 @@ assert "window.DentistasStudy={open:openStudy,close:closeStudy,render};" in STUD
 assert "window.DentistasQuestionsReady = questionPoolPromise;" in APP and "async function startNewGame()" in APP
 assert "window.DentistasBilingual={" in BILINGUAL
 scripts=re.findall(r"<script[^>]+src=['\"]([^'\"]+\.js)['\"]",HTML)
-for required in ["app.js","study-mode.js","characters.js","bilingual.js","cpu-opponent.js","settings.js","home-bootstrap.js"]:assert required in scripts,f"Missing script {required}"
-assert scripts[-1]=="home-bootstrap.js"
+for required in ["app.js","study-mode.js","characters.js","bilingual.js","cpu-opponent.js","settings.js","home-bootstrap.js","menu-controls.js"]:assert required in scripts,f"Missing script {required}"
+assert scripts[-1]=="menu-controls.js"
 assert "#home .homeActions" in CSS and "grid-template-columns:repeat(2" in CSS
 print("Home: 1 vs 1, CPU, study, settings; language/font/size/timer; script order and async bank loading verified.")
