@@ -104,6 +104,15 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
     }
     try {
       await page.waitForFunction(()=>!document.querySelector('#game').classList.contains('hidden'),{timeout:45000});
+    // La pantalla de careo muestra un diálogo modal de instrucciones al iniciar.
+    // Cerrar el diálogo como lo haría el usuario antes de probar controles del tablero.
+    const gameModal=page.locator('#modal');
+    if(await gameModal.isVisible()){
+      const closeGameModal=page.locator('#closeModal');
+      if(await closeGameModal.isVisible()) await closeGameModal.click();
+      else await page.keyboard.press('Escape');
+      await gameModal.waitFor({state:'hidden',timeout:5000});
+    }
     await page.locator('#languageToggle').click();
     assert.equal(await page.locator('html').getAttribute('lang'),'en','Game language toggle did not switch to English');
     await page.locator('#languageToggle').click();
