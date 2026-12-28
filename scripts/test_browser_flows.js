@@ -373,8 +373,62 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
       console.error('MENU NAVIGATION DIAGNOSTICS:', JSON.stringify({menuDiagnostic, pageErrors: errors}));
       throw error;
     }
-    await menuHome.click();
+    // Verify the remaining specialty-menu actions: help, teacher, accessibility,
+    // answer/source lock, bank status/reset, specialty picker, new game and home.
+    await page.locator('#spMenuHelp').click();
+    await page.waitForSelector('#modal:not(.hidden)');
+    assert.match(await page.locator('#modalContent').innerText(), /CÓMO SE JUEGA/i);
+    await page.locator('#closeModal').click();
+
+    await page.locator('#menu').click();
+    await page.locator('#spMenuTeacher').click();
+    await page.locator('.teacherGrid').waitFor({state:'visible'});
+    await page.locator('#closeModal').click();
+
+    await page.locator('#menu').click();
+    await page.locator('#spMenuSettings').click();
+    await page.locator('#saveOm').waitFor({state:'visible'});
+    await page.locator('#saveOm').click();
+
+    await page.locator('#menu').click();
+    await page.locator('#spMenuInfo').click();
+    assert.match(await page.locator('#modalContent').innerText(), /RESPUESTAS BLOQUEADAS/i);
+    await page.locator('#closeModal').click();
+
+    await page.locator('#menu').click();
+    await page.locator('#spMenuBanks').click();
+    await page.locator('#spResetCurrent').waitFor({state:'visible'});
+    await page.evaluate(()=>{window.alert=()=>{};});
+    await page.locator('#spResetCurrent').click();
+    await page.locator('#closeModal').click();
+
+    await page.locator('#menu').click();
+    await page.locator('#spMenuChange').click();
+    await page.locator('.specialtyCard[data-specialty="general"]').waitFor({state:'visible'});
+    await page.locator('.specialtyCard[data-specialty="general"]').click();
+    await page.locator('#closeModal').click();
+
+    await page.evaluate(()=>{window.confirm=()=>true;});
+    await page.locator('#menu').click();
+    await page.locator('#spMenuNew').click();
+    await page.waitForFunction(()=>!document.querySelector('#game').classList.contains('hidden'));
+    await page.locator('#menu').click();
+    const finalMenuHome=page.locator('#spMenuHome');
+    await finalMenuHome.waitFor({state:'visible'});
+    await finalMenuHome.click();
     await page.waitForFunction(()=>!document.querySelector('#home').classList.contains('hidden'));
+
+    // Start the CPU match, not just its setup dialog.
+    await page.locator('#cpuStartHome').click();
+    await page.locator('[data-cpu-level="basic"]').click();
+    await page.locator('#cpuStart').click();
+    await page.waitForFunction(()=>!document.querySelector('#game').classList.contains('hidden'));
+    assert.equal(await page.evaluate(()=>window.cpuMode),true,'CPU start button did not activate CPU mode');
+    await page.locator('#menu').click();
+    await page.locator('#spMenuHome').waitFor({state:'visible'});
+    await page.locator('#spMenuHome').click();
+    await page.waitForFunction(()=>!document.querySelector('#home').classList.contains('hidden'));
+
 
     // Audit secondary home destinations and their primary actions.
     await page.locator('#achievementsBtn').click();
