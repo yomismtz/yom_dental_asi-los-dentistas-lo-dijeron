@@ -8,7 +8,7 @@
     const button = target?.closest('#menu');
     if (!button) return;
 
-    const action = window.DentistasGameActions?.menu || window.showMenu;
+    const action = window.showMenu || window.DentistasGameActions?.menu;
     if (typeof action !== 'function') {
       console.error('[Dentistas] No está disponible la acción del menú.', {
         gameClass: document.getElementById('game')?.className,
