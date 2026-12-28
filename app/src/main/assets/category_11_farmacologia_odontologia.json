@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "FARM-001",
+    "cat": "Farmacología en odontología",
+    "difficulty": "facil",
+    "q": "¿Qué estudia la farmacología?",
+    "q_en": "What does pharmacology study?",
+    "a": [
+      [
+        "Los fármacos y sus efectos en los organismos",
+        40,
+        []
+      ],
+      [
+        "La acción, usos y seguridad de los medicamentos",
+        35,
+        []
+      ],
+      [
+        "La interacción entre sustancias y sistemas biológicos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Drugs and their effects on organisms",
+      "The actions, uses, and safety of medicines",
+      "Interactions between substances and biological systems"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Rang & Dale. Pharmacology. 10th ed. Elsevier; 2023. Katzung BG. Basic & Clinical Pharmacology. 15th ed. McGraw-Hill; 2021.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-002",
+    "cat": "Farmacología en odontología",
+    "difficulty": "facil",
+    "q": "¿Qué diferencia hay entre farmacocinética y farmacodinamia?",
+    "q_en": "What is the difference between pharmacokinetics and pharmacodynamics?",
+    "a": [
+      [
+        "Lo que el organismo hace al fármaco",
+        40,
+        []
+      ],
+      [
+        "Lo que el fármaco hace al organismo",
+        35,
+        []
+      ],
+      [
+        "La disposición del fármaco frente a sus efectos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "What the body does to the drug",
+      "What the drug does to the body",
+      "Drug disposition versus its effects"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Rang & Dale. Pharmacology. 10th ed. Elsevier; 2023. Katzung BG. Basic & Clinical Pharmacology. 15th ed. McGraw-Hill; 2021.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-003",
+    "cat": "Farmacología en odontología",
+    "difficulty": "facil",
+    "q": "¿Cuáles son los procesos ADME?",
+    "q_en": "What are the ADME processes?",
+    "a": [
+      [
+        "Absorción, distribución, metabolismo y excreción",
+        40,
+        []
+      ],
+      [
+        "Entrada, reparto, biotransformación y eliminación",
+        35,
+        []
+      ],
+      [
+        "Procesos de absorción y disposición del medicamento",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Absorption, distribution, metabolism, and excretion",
+      "Entry, distribution, biotransformation, and elimination",
+      "Drug absorption and disposition processes"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Rang & Dale. Pharmacology. 10th ed. Elsevier; 2023. Katzung BG. Basic & Clinical Pharmacology. 15th ed. McGraw-Hill; 2021.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-004",
+    "cat": "Farmacología en odontología",
+    "difficulty": "facil",
+    "q": "¿Qué significa biodisponibilidad?",
+    "q_en": "What does bioavailability mean?",
+    "a": [
+      [
+        "Fracción de dosis que llega a circulación sistémica sin cambios",
+        40,
+        []
+      ],
+      [
+        "Proporción disponible en sangre para producir efecto",
+        35,
+        []
+      ],
+      [
+        "Grado y velocidad de llegada del principio activo a circulación",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Fraction of dose reaching systemic circulation unchanged",
+      "Proportion available in blood to produce an effect",
+      "Extent and rate of active ingredient reaching circulation"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Rang & Dale. Pharmacology. 10th ed. Elsevier; 2023. Katzung BG. Basic & Clinical Pharmacology. 15th ed. McGraw-Hill; 2021.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-005",
+    "cat": "Farmacología en odontología",
+    "difficulty": "facil",
+    "q": "¿Qué es la vida media de eliminación?",
+    "q_en": "What is elimination half-life?",
+    "a": [
+      [
+        "Tiempo para reducir a la mitad la concentración plasmática",
+        40,
+        []
+      ],
+      [
+        "Periodo en que disminuye 50 % la cantidad corporal",
+        35,
+        []
+      ],
+      [
+        "Tiempo de descenso de la concentración al 50 %",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Time to reduce plasma concentration by half",
+      "Period in which the body amount decreases by 50%",
+      "Time for concentration to fall to 50%"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Rang & Dale. Pharmacology. 10th ed. Elsevier; 2023. Katzung BG. Basic & Clinical Pharmacology. 15th ed. McGraw-Hill; 2021.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-006",
+    "cat": "Farmacología en odontología",
+    "difficulty": "facil",
+    "q": "¿Qué describe una dosis terapéutica?",
+    "q_en": "What does a therapeutic dose describe?",
+    "a": [
+      [
+        "Cantidad destinada a producir el efecto clínico deseado",
+        40,
+        []
+      ],
+      [
+        "Dosis que busca eficacia con riesgo aceptable",
+        35,
+        []
+      ],
+      [
+        "Cantidad dentro del rango terapéutico indicado",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Amount intended to produce the desired clinical effect",
+      "Dose intended to achieve efficacy with acceptable risk",
+      "Amount within the indicated therapeutic range"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Rang & Dale. Pharmacology. 10th ed. Elsevier; 2023. Katzung BG. Basic & Clinical Pharmacology. 15th ed. McGraw-Hill; 2021.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-007",
+    "cat": "Farmacología en odontología",
+    "difficulty": "facil",
+    "q": "¿Qué es una reacción adversa medicamentosa?",
+    "q_en": "What is an adverse drug reaction?",
+    "a": [
+      [
+        "Respuesta nociva y no intencionada a un medicamento",
+        40,
+        []
+      ],
+      [
+        "Efecto perjudicial no deseado asociado al fármaco",
+        35,
+        []
+      ],
+      [
+        "Daño relacionado con el uso de un medicamento",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "A harmful and unintended response to a medicine",
+      "Undesired harmful effect associated with a drug",
+      "Harm related to the use of a medicine"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Rang & Dale. Pharmacology. 10th ed. Elsevier; 2023. Katzung BG. Basic & Clinical Pharmacology. 15th ed. McGraw-Hill; 2021.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-008",
+    "cat": "Farmacología en odontología",
+    "difficulty": "facil",
+    "q": "¿Qué datos deben obtenerse antes de prescribir?",
+    "q_en": "What information should be obtained before prescribing?",
+    "a": [
+      [
+        "Antecedentes médicos, alergias y medicamentos actuales",
+        40,
+        []
+      ],
+      [
+        "Enfermedades, embarazo posible y reacciones previas",
+        35,
+        []
+      ],
+      [
+        "Tratamientos concomitantes y factores de riesgo",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Medical history, allergies, and current medicines",
+      "Conditions, possible pregnancy, and previous reactions",
+      "Concomitant treatments and risk factors"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Rang & Dale. Pharmacology. 10th ed. Elsevier; 2023. Katzung BG. Basic & Clinical Pharmacology. 15th ed. McGraw-Hill; 2021.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-009",
+    "cat": "Farmacología en odontología",
+    "difficulty": "facil",
+    "q": "¿Para qué sirve conciliar los medicamentos?",
+    "q_en": "What is the purpose of medication reconciliation?",
+    "a": [
+      [
+        "Identificar todos los medicamentos y evitar discrepancias",
+        40,
+        []
+      ],
+      [
+        "Detectar duplicidades, omisiones e interacciones",
+        35,
+        []
+      ],
+      [
+        "Confirmar fármacos prescritos, libres y suplementos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Identify all medicines and prevent discrepancies",
+      "Detect duplications, omissions, and interactions",
+      "Confirm prescribed, over-the-counter medicines, and supplements"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Rang & Dale. Pharmacology. 10th ed. Elsevier; 2023. Katzung BG. Basic & Clinical Pharmacology. 15th ed. McGraw-Hill; 2021.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-010",
+    "cat": "Farmacología en odontología",
+    "difficulty": "facil",
+    "q": "¿Qué caracteriza a un AINE?",
+    "q_en": "What characterizes an NSAID?",
+    "a": [
+      [
+        "Inhibe ciclooxigenasa y reduce prostaglandinas",
+        40,
+        []
+      ],
+      [
+        "Disminuye mediadores de dolor, fiebre e inflamación",
+        35,
+        []
+      ],
+      [
+        "Actúa sobre COX y limita la formación de prostanoides",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "It inhibits cyclooxygenase and reduces prostaglandins",
+      "It reduces mediators of pain, fever, and inflammation",
+      "It acts on COX and limits prostanoid formation"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ADA. Evidence-based guideline for pharmacologic management of acute dental pain. JADA; 2024. ADA Living Guideline, evidence search July 2026. FDA. Acetaminophen safety.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-011",
+    "cat": "Farmacología en odontología",
+    "difficulty": "facil",
+    "q": "¿Qué recomienda ADA como primera línea para dolor dental agudo?",
+    "q_en": "What does the ADA recommend as first-line for acute dental pain?",
+    "a": [
+      [
+        "AINE solo o combinado con paracetamol",
+        40,
+        []
+      ],
+      [
+        "Ibuprofeno o naproxeno, con o sin paracetamol",
+        35,
+        []
+      ],
+      [
+        "Analgesia no opioide basada en AINE si no está contraindicado",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "An NSAID alone or combined with acetaminophen",
+      "Ibuprofen or naproxen, with or without acetaminophen",
+      "NSAID-based non-opioid analgesia when not contraindicated"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ADA. Evidence-based guideline for pharmacologic management of acute dental pain. JADA; 2024. ADA Living Guideline, evidence search July 2026. FDA. Acetaminophen safety.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-012",
+    "cat": "Farmacología en odontología",
+    "difficulty": "facil",
+    "q": "¿Cuál es el efecto farmacológico principal del paracetamol?",
+    "q_en": "What is the main pharmacological effect of acetaminophen?",
+    "a": [
+      [
+        "Acción analgésica y antipirética predominante",
+        40,
+        []
+      ],
+      [
+        "Modulación central de vías del dolor y temperatura",
+        35,
+        []
+      ],
+      [
+        "Disminuye dolor y fiebre mediante mecanismos centrales",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Predominantly analgesic and antipyretic action",
+      "Central modulation of pain and temperature pathways",
+      "It reduces pain and fever through central mechanisms"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ADA. Evidence-based guideline for pharmacologic management of acute dental pain. JADA; 2024. ADA Living Guideline, evidence search July 2026. FDA. Acetaminophen safety.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-013",
+    "cat": "Farmacología en odontología",
+    "difficulty": "facil",
+    "q": "¿Qué riesgo implica exceder la dosis recomendada de paracetamol?",
+    "q_en": "What is the risk of exceeding the recommended acetaminophen dose?",
+    "a": [
+      [
+        "Lesión hepática grave",
+        40,
+        []
+      ],
+      [
+        "Hepatotoxicidad potencialmente mortal",
+        35,
+        []
+      ],
+      [
+        "Daño hepático por metabolitos tóxicos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Severe liver injury",
+      "Potentially life-threatening hepatotoxicity",
+      "Liver damage from toxic metabolites"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ADA. Evidence-based guideline for pharmacologic management of acute dental pain. JADA; 2024. ADA Living Guideline, evidence search July 2026. FDA. Acetaminophen safety.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-014",
+    "cat": "Farmacología en odontología",
+    "difficulty": "facil",
+    "q": "¿Cuándo debe evitarse o valorarse cuidadosamente un AINE?",
+    "q_en": "When should an NSAID be avoided or carefully assessed?",
+    "a": [
+      [
+        "Ante úlcera o hemorragia gastrointestinal activa",
+        40,
+        []
+      ],
+      [
+        "En enfermedad renal significativa o riesgo hemorrágico",
+        35,
+        []
+      ],
+      [
+        "Con antecedentes de hipersensibilidad a AINE",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "In active peptic ulcer or gastrointestinal bleeding",
+      "In significant kidney disease or bleeding risk",
+      "With a history of NSAID hypersensitivity"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ADA. Evidence-based guideline for pharmacologic management of acute dental pain. JADA; 2024. ADA Living Guideline, evidence search July 2026. FDA. Acetaminophen safety.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-015",
+    "cat": "Farmacología en odontología",
+    "difficulty": "facil",
+    "q": "¿Qué riesgo aumenta al combinar dos AINE?",
+    "q_en": "What risk increases when combining two NSAIDs?",
+    "a": [
+      [
+        "Toxicidad gastrointestinal y renal",
+        40,
+        []
+      ],
+      [
+        "Hemorragia digestiva y lesión renal aguda",
+        35,
+        []
+      ],
+      [
+        "Duplicación terapéutica y más efectos adversos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Gastrointestinal and renal toxicity",
+      "Gastrointestinal bleeding and acute kidney injury",
+      "Therapeutic duplication and more adverse effects"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ADA. Evidence-based guideline for pharmacologic management of acute dental pain. JADA; 2024. ADA Living Guideline, evidence search July 2026. FDA. Acetaminophen safety.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-016",
+    "cat": "Farmacología en odontología",
+    "difficulty": "medio",
+    "q": "¿Por qué se limita el uso de opioides para dolor dental agudo?",
+    "q_en": "Why is opioid use limited for acute dental pain?",
+    "a": [
+      [
+        "Riesgo de sedación, dependencia y sobredosis",
+        40,
+        []
+      ],
+      [
+        "Los AINE suelen ser más eficaces para dolor dental agudo",
+        35,
+        []
+      ],
+      [
+        "No son primera línea en la mayoría de los casos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Risk of sedation, dependence, and overdose",
+      "NSAIDs are often more effective for acute dental pain",
+      "They are not first-line in most cases"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ADA. Evidence-based guideline for pharmacologic management of acute dental pain. JADA; 2024. ADA Living Guideline, evidence search July 2026. FDA. Acetaminophen safety.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-017",
+    "cat": "Farmacología en odontología",
+    "difficulty": "medio",
+    "q": "¿Qué debe revisarse al indicar un producto combinado para dolor?",
+    "q_en": "What should be checked when prescribing a combination pain product?",
+    "a": [
+      [
+        "Que no duplique paracetamol u otro principio activo",
+        40,
+        []
+      ],
+      [
+        "La suma de ingredientes activos de todos los productos",
+        35,
+        []
+      ],
+      [
+        "El riesgo de superar límites de seguridad",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "That it does not duplicate acetaminophen or another active ingredient",
+      "The total active ingredients across all products",
+      "The risk of exceeding safety limits"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ADA. Evidence-based guideline for pharmacologic management of acute dental pain. JADA; 2024. ADA Living Guideline, evidence search July 2026. FDA. Acetaminophen safety.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-018",
+    "cat": "Farmacología en odontología",
+    "difficulty": "medio",
+    "q": "¿Cuál es el mecanismo de los anestésicos locales?",
+    "q_en": "What is the mechanism of local anesthetics?",
+    "a": [
+      [
+        "Bloquean canales de sodio dependientes de voltaje",
+        40,
+        []
+      ],
+      [
+        "Impiden la propagación del potencial de acción nervioso",
+        35,
+        []
+      ],
+      [
+        "Reducen temporalmente la conducción de impulsos nerviosos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "They block voltage-gated sodium channels",
+      "They prevent propagation of the nerve action potential",
+      "They temporarily reduce nerve impulse conduction"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed SF. Handbook of Local Anesthesia. 7th ed. Elsevier; 2020. ASRA. Local Anesthetic Systemic Toxicity Checklist; 2020. DailyMed product labeling.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-019",
+    "cat": "Farmacología en odontología",
+    "difficulty": "medio",
+    "q": "¿Qué determina la duración de acción de un anestésico local?",
+    "q_en": "What determines the duration of a local anesthetic?",
+    "a": [
+      [
+        "Propiedades del fármaco y unión a proteínas",
+        40,
+        []
+      ],
+      [
+        "Características fisicoquímicas y absorción sistémica",
+        35,
+        []
+      ],
+      [
+        "Formulación, vascularidad y perfusión local",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Drug properties and protein binding",
+      "Physicochemical properties and systemic absorption",
+      "Formulation, vascularity, and local perfusion"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed SF. Handbook of Local Anesthesia. 7th ed. Elsevier; 2020. ASRA. Local Anesthetic Systemic Toxicity Checklist; 2020. DailyMed product labeling.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-020",
+    "cat": "Farmacología en odontología",
+    "difficulty": "medio",
+    "q": "¿Qué función tiene la epinefrina en anestesia local dental?",
+    "q_en": "What is the role of epinephrine in dental local anesthesia?",
+    "a": [
+      [
+        "Produce vasoconstricción y puede prolongar anestesia",
+        40,
+        []
+      ],
+      [
+        "Reduce absorción sistémica y ayuda al control del sangrado",
+        35,
+        []
+      ],
+      [
+        "Mantiene más anestésico en el sitio de aplicación",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "It causes vasoconstriction and may prolong anesthesia",
+      "It reduces systemic absorption and helps control bleeding",
+      "It keeps more anesthetic at the injection site"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed SF. Handbook of Local Anesthesia. 7th ed. Elsevier; 2020. ASRA. Local Anesthetic Systemic Toxicity Checklist; 2020. DailyMed product labeling.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-021",
+    "cat": "Farmacología en odontología",
+    "difficulty": "medio",
+    "q": "¿Qué representa epinefrina 1:100 000?",
+    "q_en": "What does epinephrine 1:100,000 represent?",
+    "a": [
+      [
+        "10 microgramos por mililitro",
+        40,
+        []
+      ],
+      [
+        "Una parte por 100 000 partes de solución",
+        35,
+        []
+      ],
+      [
+        "Equivale a 0.01 mg/mL",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "10 micrograms per milliliter",
+      "One part per 100,000 parts of solution",
+      "It equals 0.01 mg/mL"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed SF. Handbook of Local Anesthesia. 7th ed. Elsevier; 2020. ASRA. Local Anesthetic Systemic Toxicity Checklist; 2020. DailyMed product labeling.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-022",
+    "cat": "Farmacología en odontología",
+    "difficulty": "medio",
+    "q": "¿Qué es la dosis máxima recomendada de anestésico local?",
+    "q_en": "What is the recommended maximum dose of a local anesthetic?",
+    "a": [
+      [
+        "Límite calculado según fármaco y paciente",
+        40,
+        []
+      ],
+      [
+        "Cantidad máxima establecida por peso y ficha técnica",
+        35,
+        []
+      ],
+      [
+        "Techo de seguridad que considera dosis total y factores clínicos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "A limit calculated according to drug and patient",
+      "Maximum amount established by weight and product labeling",
+      "A safety ceiling considering total dose and clinical factors"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed SF. Handbook of Local Anesthesia. 7th ed. Elsevier; 2020. ASRA. Local Anesthetic Systemic Toxicity Checklist; 2020. DailyMed product labeling.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-023",
+    "cat": "Farmacología en odontología",
+    "difficulty": "medio",
+    "q": "¿Qué factores se consideran al calcular dosis de anestésico local?",
+    "q_en": "What factors are considered when calculating local anesthetic dose?",
+    "a": [
+      [
+        "Peso, edad, estado clínico y concentración",
+        40,
+        []
+      ],
+      [
+        "Dosis máxima del agente y cantidad administrada",
+        35,
+        []
+      ],
+      [
+        "Comorbilidades, formulación y dosis acumulada",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Weight, age, clinical status, and concentration",
+      "Agent maximum dose and amount administered",
+      "Comorbidities, formulation, and cumulative dose"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed SF. Handbook of Local Anesthesia. 7th ed. Elsevier; 2020. ASRA. Local Anesthetic Systemic Toxicity Checklist; 2020. DailyMed product labeling.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-024",
+    "cat": "Farmacología en odontología",
+    "difficulty": "medio",
+    "q": "¿Qué manifestaciones sugieren toxicidad sistémica por anestésico local?",
+    "q_en": "What findings suggest local anesthetic systemic toxicity?",
+    "a": [
+      [
+        "Síntomas neurológicos y alteraciones cardiovasculares",
+        40,
+        []
+      ],
+      [
+        "Sabor metálico, parestesias periorales, tinnitus o convulsiones",
+        35,
+        []
+      ],
+      [
+        "Depresión del sistema nervioso central y arritmias",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Neurologic symptoms and cardiovascular disturbances",
+      "Metallic taste, perioral tingling, tinnitus, or seizures",
+      "Central nervous system depression and arrhythmias"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed SF. Handbook of Local Anesthesia. 7th ed. Elsevier; 2020. ASRA. Local Anesthetic Systemic Toxicity Checklist; 2020. DailyMed product labeling.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-025",
+    "cat": "Farmacología en odontología",
+    "difficulty": "medio",
+    "q": "¿Qué reduce el riesgo de inyección intravascular accidental?",
+    "q_en": "What reduces the risk of accidental intravascular injection?",
+    "a": [
+      [
+        "Aspirar antes de depositar y administrar lentamente",
+        40,
+        []
+      ],
+      [
+        "Usar técnica cuidadosa y observar la respuesta",
+        35,
+        []
+      ],
+      [
+        "Reposicionar si la aspiración es positiva y comprobar de nuevo",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Aspirate before depositing and inject slowly",
+      "Use careful technique and observe the response",
+      "Reposition if aspiration is positive and check again"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed SF. Handbook of Local Anesthesia. 7th ed. Elsevier; 2020. ASRA. Local Anesthetic Systemic Toxicity Checklist; 2020. DailyMed product labeling.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-026",
+    "cat": "Farmacología en odontología",
+    "difficulty": "medio",
+    "q": "¿Qué interacción requiere precaución con epinefrina en anestesia local?",
+    "q_en": "Which interaction requires caution with epinephrine in local anesthesia?",
+    "a": [
+      [
+        "Uso concomitante de betabloqueadores no selectivos",
+        40,
+        []
+      ],
+      [
+        "Combinación con algunos antidepresivos tricíclicos",
+        35,
+        []
+      ],
+      [
+        "Asociación con ciertos fármacos simpaticomiméticos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Concomitant use of nonselective beta-blockers",
+      "Combination with some tricyclic antidepressants",
+      "Combination with certain sympathomimetic drugs"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed SF. Handbook of Local Anesthesia. 7th ed. Elsevier; 2020. ASRA. Local Anesthetic Systemic Toxicity Checklist; 2020. DailyMed product labeling.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-027",
+    "cat": "Farmacología en odontología",
+    "difficulty": "medio",
+    "q": "¿Qué hacer ante sospecha de alergia verdadera a anestésico local?",
+    "q_en": "What should be done if true local anesthetic allergy is suspected?",
+    "a": [
+      [
+        "Documentar reacción y solicitar evaluación especializada",
+        40,
+        []
+      ],
+      [
+        "Distinguir alergia de síncope, ansiedad o reacción vasovagal",
+        35,
+        []
+      ],
+      [
+        "Evitar reexposición hasta aclarar mecanismo y alternativa",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Document the reaction and request specialist assessment",
+      "Distinguish allergy from syncope, anxiety, or vasovagal reaction",
+      "Avoid re-exposure until mechanism and alternative are clarified"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed SF. Handbook of Local Anesthesia. 7th ed. Elsevier; 2020. ASRA. Local Anesthetic Systemic Toxicity Checklist; 2020. DailyMed product labeling.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-028",
+    "cat": "Farmacología en odontología",
+    "difficulty": "medio",
+    "q": "¿Cuál es el objetivo de profilaxis antibiótica cuando está indicada?",
+    "q_en": "What is the goal of antibiotic prophylaxis when indicated?",
+    "a": [
+      [
+        "Prevenir infección específica en pacientes seleccionados de alto riesgo",
+        40,
+        []
+      ],
+      [
+        "Reducir riesgo de endocarditis en cardiopatías elegibles",
+        35,
+        []
+      ],
+      [
+        "Administrar antibiótico antes del procedimiento definido por guía",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Prevent a specific infection in selected high-risk patients",
+      "Reduce endocarditis risk in eligible cardiac conditions",
+      "Administer an antibiotic before the procedure specified by guidelines"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AHA. Prevention of Infective Endocarditis; 2021. ADA. Antibiotic Stewardship; 2026. SDCEP. Drug Prescribing for Dentistry; 2022.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-029",
+    "cat": "Farmacología en odontología",
+    "difficulty": "medio",
+    "q": "¿En qué pacientes se considera profilaxis para endocarditis infecciosa?",
+    "q_en": "For which patients is prophylaxis considered for infective endocarditis?",
+    "a": [
+      [
+        "Ciertas cardiopatías de máximo riesgo establecidas por guías",
+        40,
+        []
+      ],
+      [
+        "Grupo reducido con alto riesgo de desenlace adverso",
+        35,
+        []
+      ],
+      [
+        "Cardiopatía elegible y procedimiento dental indicado",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Certain highest-risk cardiac conditions specified by guidelines",
+      "A limited group at high risk of adverse outcomes",
+      "Eligible cardiac condition and qualifying dental procedure"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AHA. Prevention of Infective Endocarditis; 2021. ADA. Antibiotic Stewardship; 2026. SDCEP. Drug Prescribing for Dentistry; 2022.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-030",
+    "cat": "Farmacología en odontología",
+    "difficulty": "medio",
+    "q": "¿Se recomienda profilaxis rutinaria por tener prótesis articular?",
+    "q_en": "Is routine prophylaxis recommended solely for having a prosthetic joint?",
+    "a": [
+      [
+        "No, generalmente no se recomienda de rutina",
+        40,
+        []
+      ],
+      [
+        "Solo se considera en situaciones individualizadas tras consulta",
+        35,
+        []
+      ],
+      [
+        "La decisión no debe basarse solo en portar una prótesis",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "No, it is generally not routinely recommended",
+      "It is considered only in individualized situations after consultation",
+      "The decision should not be based only on having a prosthesis"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AHA. Prevention of Infective Endocarditis; 2021. ADA. Antibiotic Stewardship; 2026. SDCEP. Drug Prescribing for Dentistry; 2022.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-031",
+    "cat": "Farmacología en odontología",
+    "difficulty": "medio",
+    "q": "¿Por qué clindamicina dejó de recomendarse como alternativa habitual en profilaxis de endocarditis?",
+    "q_en": "Why is clindamycin no longer recommended as a routine alternative for endocarditis prophylaxis?",
+    "a": [
+      [
+        "Mayor frecuencia y gravedad de reacciones adversas",
+        40,
+        []
+      ],
+      [
+        "Riesgo de eventos graves, incluida infección por C. difficile",
+        35,
+        []
+      ],
+      [
+        "Hay alternativas con perfil de seguridad más favorable",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "More frequent and severe adverse reactions",
+      "Risk of serious events, including C. difficile infection",
+      "Alternatives with a more favorable safety profile exist"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AHA. Prevention of Infective Endocarditis; 2021. ADA. Antibiotic Stewardship; 2026. SDCEP. Drug Prescribing for Dentistry; 2022.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-032",
+    "cat": "Farmacología en odontología",
+    "difficulty": "medio",
+    "q": "¿Cuál es el principio del uso responsable de antibióticos?",
+    "q_en": "What is the principle of responsible antibiotic use?",
+    "a": [
+      [
+        "Prescribir solo cuando exista indicación clínica",
+        40,
+        []
+      ],
+      [
+        "Elegir espectro más estrecho y duración apropiada",
+        35,
+        []
+      ],
+      [
+        "Evitar antibióticos innecesarios y reevaluar respuesta",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Prescribe only when there is a clinical indication",
+      "Choose the narrowest spectrum and appropriate duration",
+      "Avoid unnecessary antibiotics and reassess response"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AHA. Prevention of Infective Endocarditis; 2021. ADA. Antibiotic Stewardship; 2026. SDCEP. Drug Prescribing for Dentistry; 2022.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-033",
+    "cat": "Farmacología en odontología",
+    "difficulty": "medio",
+    "q": "¿Por qué antibióticos no sustituyen tratamiento local de absceso odontógeno?",
+    "q_en": "Why do antibiotics not replace local treatment of an odontogenic abscess?",
+    "a": [
+      [
+        "Debe controlarse el foco con drenaje o tratamiento dental",
+        40,
+        []
+      ],
+      [
+        "El control de la causa requiere intervención local",
+        35,
+        []
+      ],
+      [
+        "Son complementarios cuando existe indicación sistémica",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "The source must be controlled with drainage or dental treatment",
+      "Control of the cause requires local intervention",
+      "They are adjunctive when a systemic indication exists"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AHA. Prevention of Infective Endocarditis; 2021. ADA. Antibiotic Stewardship; 2026. SDCEP. Drug Prescribing for Dentistry; 2022.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-034",
+    "cat": "Farmacología en odontología",
+    "difficulty": "medio",
+    "q": "¿Qué verificar antes de prescribir penicilina o amoxicilina?",
+    "q_en": "What should be checked before prescribing penicillin or amoxicillin?",
+    "a": [
+      [
+        "Tipo y gravedad de reacción alérgica previa",
+        40,
+        []
+      ],
+      [
+        "Tiempo de aparición y manifestaciones",
+        35,
+        []
+      ],
+      [
+        "Antecedentes de anafilaxia, angioedema o reacción cutánea grave",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Type and severity of previous allergic reaction",
+      "Timing and features of the reaction",
+      "History of anaphylaxis, angioedema, or severe skin reaction"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AHA. Prevention of Infective Endocarditis; 2021. ADA. Antibiotic Stewardship; 2026. SDCEP. Drug Prescribing for Dentistry; 2022.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-035",
+    "cat": "Farmacología en odontología",
+    "difficulty": "medio",
+    "q": "¿Qué efecto adverso grave se asocia con clindamicina?",
+    "q_en": "What serious adverse effect is associated with clindamycin?",
+    "a": [
+      [
+        "Colitis por Clostridioides difficile",
+        40,
+        []
+      ],
+      [
+        "Diarrea asociada a antibióticos que puede ser grave",
+        35,
+        []
+      ],
+      [
+        "Infección intestinal grave por alteración de microbiota",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Clostridioides difficile colitis",
+      "Antibiotic-associated diarrhea that can be severe",
+      "Severe intestinal infection due to microbiota disruption"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AHA. Prevention of Infective Endocarditis; 2021. ADA. Antibiotic Stewardship; 2026. SDCEP. Drug Prescribing for Dentistry; 2022.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-036",
+    "cat": "Farmacología en odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué riesgo existe al combinar metronidazol con warfarina?",
+    "q_en": "What risk exists when combining metronidazole with warfarin?",
+    "a": [
+      [
+        "Aumento del efecto anticoagulante y del INR",
+        40,
+        []
+      ],
+      [
+        "Mayor riesgo de hemorragia por interacción metabólica",
+        35,
+        []
+      ],
+      [
+        "Necesidad de monitorizar estrechamente anticoagulación",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Increased anticoagulant effect and INR",
+      "Greater bleeding risk due to a metabolic interaction",
+      "Need to closely monitor anticoagulation"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AHA. Prevention of Infective Endocarditis; 2021. ADA. Antibiotic Stewardship; 2026. SDCEP. Drug Prescribing for Dentistry; 2022.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-037",
+    "cat": "Farmacología en odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué considerar al prescribir AINE a una persona anticoagulada?",
+    "q_en": "What should be considered when prescribing an NSAID to an anticoagulated person?",
+    "a": [
+      [
+        "Mayor riesgo de hemorragia",
+        40,
+        []
+      ],
+      [
+        "Posible lesión gastrointestinal y sangrado",
+        35,
+        []
+      ],
+      [
+        "Valorar alternativa según riesgo individual",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Increased bleeding risk",
+      "Possible gastrointestinal injury and bleeding",
+      "Assess an alternative according to individual risk"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AHA. Prevention of Infective Endocarditis; 2021. ADA. Antibiotic Stewardship; 2026. SDCEP. Drug Prescribing for Dentistry; 2022.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-038",
+    "cat": "Farmacología en odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué principio guía el uso de medicamentos durante el embarazo?",
+    "q_en": "What principle guides medication use during pregnancy?",
+    "a": [
+      [
+        "Valorar beneficio y riesgo según etapa gestacional y fármaco",
+        40,
+        []
+      ],
+      [
+        "Usar solo medicamentos necesarios con evidencia de seguridad",
+        35,
+        []
+      ],
+      [
+        "Consultar fuentes actualizadas y evitar automedicación",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Assess benefit and risk according to gestational stage and drug",
+      "Use only necessary medicines with safety evidence",
+      "Consult current references and avoid self-medication"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "WHO. Medication Without Harm; 2017. NOM-220-SSA1-2016. NICE. Drug Allergy CG183. Resuscitation Council UK. Anaphylaxis guidance; 2021. FDA benzocaine safety.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-039",
+    "cat": "Farmacología en odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué consideración es esencial al prescribir a pacientes pediátricos?",
+    "q_en": "What is essential when prescribing for pediatric patients?",
+    "a": [
+      [
+        "Ajustar dosis según peso, edad y ficha técnica",
+        40,
+        []
+      ],
+      [
+        "No extrapolar automáticamente dosis de adultos",
+        35,
+        []
+      ],
+      [
+        "Verificar concentración, unidades y dosis total",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Adjust dose according to weight, age, and product labeling",
+      "Do not automatically extrapolate adult doses",
+      "Verify concentration, units, and total dose"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "WHO. Medication Without Harm; 2017. NOM-220-SSA1-2016. NICE. Drug Allergy CG183. Resuscitation Council UK. Anaphylaxis guidance; 2021. FDA benzocaine safety.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-040",
+    "cat": "Farmacología en odontología",
+    "difficulty": "dificil",
+    "q": "¿Por qué revisar la prescripción en enfermedad renal?",
+    "q_en": "Why review prescribing in kidney disease?",
+    "a": [
+      [
+        "Puede disminuir la eliminación renal de algunos fármacos",
+        40,
+        []
+      ],
+      [
+        "Puede acumularse el medicamento o sus metabolitos",
+        35,
+        []
+      ],
+      [
+        "La función renal puede modificar dosis o intervalo",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Renal elimination of some drugs may be reduced",
+      "The drug or its metabolites may accumulate",
+      "Kidney function may alter dose or interval"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "WHO. Medication Without Harm; 2017. NOM-220-SSA1-2016. NICE. Drug Allergy CG183. Resuscitation Council UK. Anaphylaxis guidance; 2021. FDA benzocaine safety.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-041",
+    "cat": "Farmacología en odontología",
+    "difficulty": "dificil",
+    "q": "¿Por qué tener precaución con fármacos en enfermedad hepática?",
+    "q_en": "Why use caution with drugs in liver disease?",
+    "a": [
+      [
+        "El metabolismo hepático puede estar alterado",
+        40,
+        []
+      ],
+      [
+        "Puede aumentar exposición o toxicidad",
+        35,
+        []
+      ],
+      [
+        "La biotransformación puede estar comprometida",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Hepatic metabolism may be impaired",
+      "Drug exposure or toxicity may increase",
+      "Biotransformation may be impaired"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "WHO. Medication Without Harm; 2017. NOM-220-SSA1-2016. NICE. Drug Allergy CG183. Resuscitation Council UK. Anaphylaxis guidance; 2021. FDA benzocaine safety.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-042",
+    "cat": "Farmacología en odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué es una interacción farmacológica?",
+    "q_en": "What is a drug interaction?",
+    "a": [
+      [
+        "Modificación del efecto de un fármaco por otra sustancia",
+        40,
+        []
+      ],
+      [
+        "Alteración de eficacia o seguridad por otro fármaco o alimento",
+        35,
+        []
+      ],
+      [
+        "Influencia entre fármacos que puede aumentar toxicidad o reducir efecto",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Modification of a drug's effect by another substance",
+      "Change in efficacy or safety due to another drug or food",
+      "An influence between drugs that may increase toxicity or reduce effect"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "WHO. Medication Without Harm; 2017. NOM-220-SSA1-2016. NICE. Drug Allergy CG183. Resuscitation Council UK. Anaphylaxis guidance; 2021. FDA benzocaine safety.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-043",
+    "cat": "Farmacología en odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué diferencia hay entre alergia medicamentosa y efecto secundario?",
+    "q_en": "What is the difference between a drug allergy and a side effect?",
+    "a": [
+      [
+        "La alergia implica mecanismo inmunológico",
+        40,
+        []
+      ],
+      [
+        "La alergia es una respuesta inmunitaria frente al fármaco",
+        35,
+        []
+      ],
+      [
+        "Un efecto secundario puede ser previsible por acción farmacológica",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "An allergy involves an immune mechanism",
+      "An allergy is an immune response to the drug",
+      "A side effect may be predictable from pharmacological action"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "WHO. Medication Without Harm; 2017. NOM-220-SSA1-2016. NICE. Drug Allergy CG183. Resuscitation Council UK. Anaphylaxis guidance; 2021. FDA benzocaine safety.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-044",
+    "cat": "Farmacología en odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué hacer ante sospecha de anafilaxia en consultorio dental?",
+    "q_en": "What should be done if anaphylaxis is suspected in a dental office?",
+    "a": [
+      [
+        "Activar emergencias y administrar adrenalina intramuscular según protocolo",
+        40,
+        []
+      ],
+      [
+        "Priorizar tratamiento inmediato y soporte vital",
+        35,
+        []
+      ],
+      [
+        "No retrasar adrenalina intramuscular por antihistamínicos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Activate emergency services and give intramuscular epinephrine per protocol",
+      "Prioritize immediate treatment and life support",
+      "Do not delay intramuscular epinephrine for antihistamines"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "WHO. Medication Without Harm; 2017. NOM-220-SSA1-2016. NICE. Drug Allergy CG183. Resuscitation Council UK. Anaphylaxis guidance; 2021. FDA benzocaine safety.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-045",
+    "cat": "Farmacología en odontología",
+    "difficulty": "dificil",
+    "q": "¿Cuál es el papel de glucocorticoides en odontología?",
+    "q_en": "What is the role of glucocorticoids in dentistry?",
+    "a": [
+      [
+        "Reducen la respuesta inflamatoria e inmunitaria",
+        40,
+        []
+      ],
+      [
+        "Pueden indicarse en casos seleccionados para controlar inflamación",
+        35,
+        []
+      ],
+      [
+        "Exigen valorar dosis, duración y riesgos sistémicos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "They reduce the inflammatory and immune response",
+      "They may be indicated in selected cases to control inflammation",
+      "They require assessment of dose, duration, and systemic risks"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "WHO. Medication Without Harm; 2017. NOM-220-SSA1-2016. NICE. Drug Allergy CG183. Resuscitation Council UK. Anaphylaxis guidance; 2021. FDA benzocaine safety.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-046",
+    "cat": "Farmacología en odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué riesgo aumenta con uso prolongado de glucocorticoides sistémicos?",
+    "q_en": "What risk increases with prolonged systemic glucocorticoid use?",
+    "a": [
+      [
+        "Supresión del eje hipotálamo-hipófisis-suprarrenal",
+        40,
+        []
+      ],
+      [
+        "Mayor susceptibilidad a infecciones y alteraciones metabólicas",
+        35,
+        []
+      ],
+      [
+        "Osteoporosis, hiperglucemia y supresión suprarrenal",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Suppression of the hypothalamic-pituitary-adrenal axis",
+      "Greater susceptibility to infections and metabolic disturbances",
+      "Osteoporosis, hyperglycemia, and adrenal suppression"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "WHO. Medication Without Harm; 2017. NOM-220-SSA1-2016. NICE. Drug Allergy CG183. Resuscitation Council UK. Anaphylaxis guidance; 2021. FDA benzocaine safety.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-047",
+    "cat": "Farmacología en odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué precaución debe tomarse con benzocaína tópica?",
+    "q_en": "What precaution should be taken with topical benzocaine?",
+    "a": [
+      [
+        "Puede causar metahemoglobinemia",
+        40,
+        []
+      ],
+      [
+        "Respetar indicación, edad y forma de aplicación",
+        35,
+        []
+      ],
+      [
+        "Evitar uso excesivo y reconocer signos de hipoxia",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "It can cause methemoglobinemia",
+      "Respect indication, age, and method of application",
+      "Avoid excessive use and recognize signs of hypoxia"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "WHO. Medication Without Harm; 2017. NOM-220-SSA1-2016. NICE. Drug Allergy CG183. Resuscitation Council UK. Anaphylaxis guidance; 2021. FDA benzocaine safety.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-048",
+    "cat": "Farmacología en odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué es la metahemoglobinemia inducida por medicamentos?",
+    "q_en": "What is drug-induced methemoglobinemia?",
+    "a": [
+      [
+        "Alteración de hemoglobina que reduce transporte de oxígeno",
+        40,
+        []
+      ],
+      [
+        "Oxidación del hierro de hemoglobina a estado férrico",
+        35,
+        []
+      ],
+      [
+        "Trastorno que puede producir cianosis e hipoxia",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "A hemoglobin alteration that reduces oxygen transport",
+      "Oxidation of hemoglobin iron to the ferric state",
+      "A disorder that can cause cyanosis and hypoxia"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "WHO. Medication Without Harm; 2017. NOM-220-SSA1-2016. NICE. Drug Allergy CG183. Resuscitation Council UK. Anaphylaxis guidance; 2021. FDA benzocaine safety.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-049",
+    "cat": "Farmacología en odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué debe incluir una receta odontológica segura?",
+    "q_en": "What should a safe dental prescription include?",
+    "a": [
+      [
+        "Identificación, fármaco, dosis, vía, frecuencia y duración",
+        40,
+        []
+      ],
+      [
+        "Instrucciones claras, fecha y datos del prescriptor",
+        35,
+        []
+      ],
+      [
+        "Indicaciones completas y legibles para evitar errores",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Identification, drug, dose, route, frequency, and duration",
+      "Clear instructions, date, and prescriber details",
+      "Complete and legible directions to prevent errors"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "WHO. Medication Without Harm; 2017. NOM-220-SSA1-2016. NICE. Drug Allergy CG183. Resuscitation Council UK. Anaphylaxis guidance; 2021. FDA benzocaine safety.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "FARM-050",
+    "cat": "Farmacología en odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué significa prescribir por denominación genérica?",
+    "q_en": "What does prescribing by generic name mean?",
+    "a": [
+      [
+        "Indicar principio activo y no depender de una marca",
+        40,
+        []
+      ],
+      [
+        "Identificar medicamento por nombre genérico o DCI",
+        35,
+        []
+      ],
+      [
+        "Facilitar identificación del principio activo y evitar confusión",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Specify the active ingredient rather than relying on a brand",
+      "Identify medicine by generic or INN name",
+      "Facilitate active ingredient identification and avoid confusion"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "WHO. Medication Without Harm; 2017. NOM-220-SSA1-2016. NICE. Drug Allergy CG183. Resuscitation Council UK. Anaphylaxis guidance; 2021. FDA benzocaine safety.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  }
+]

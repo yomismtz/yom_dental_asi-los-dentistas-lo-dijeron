@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "OCL-001",
+    "cat": "Oclusión",
+    "difficulty": "medio",
+    "q": "¿Qué caracteriza a la relación céntrica?",
+    "q_en": "What characterizes centric relation?",
+    "a": [
+      [
+        "Relación maxilomandibular articular reproducible",
+        40,
+        []
+      ],
+      [
+        "Posición de referencia condilar",
+        35,
+        []
+      ],
+      [
+        "Relación independiente del contacto dentario",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Reproducible joint-based maxillomandibular relationship",
+      "Condylar reference position",
+      "Relationship independent of tooth contact"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Okeson JP. Management of Temporomandibular Disorders and Occlusion. 8th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-002",
+    "cat": "Oclusión",
+    "difficulty": "facil",
+    "q": "¿Cómo se define la relación céntrica en oclusión?",
+    "q_en": "How is centric relation defined in occlusion?",
+    "a": [
+      [
+        "Relación maxilomandibular articular reproducible",
+        40,
+        []
+      ],
+      [
+        "Posición de referencia condilar",
+        35,
+        []
+      ],
+      [
+        "Relación independiente del contacto dentario",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Reproducible joint-based maxillomandibular relationship",
+      "Condylar reference position",
+      "Relationship independent of tooth contact"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Okeson JP. Management of Temporomandibular Disorders and Occlusion. 8th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-003",
+    "cat": "Oclusión",
+    "difficulty": "facil",
+    "q": "¿Qué referencia describe una posición mandibular articular reproducible?",
+    "q_en": "Which reference describes a reproducible joint-based mandibular position?",
+    "a": [
+      [
+        "Relación maxilomandibular articular reproducible",
+        40,
+        []
+      ],
+      [
+        "Posición de referencia condilar",
+        35,
+        []
+      ],
+      [
+        "Relación independiente del contacto dentario",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Reproducible joint-based maxillomandibular relationship",
+      "Condylar reference position",
+      "Relationship independent of tooth contact"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Okeson JP. Management of Temporomandibular Disorders and Occlusion. 8th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-004",
+    "cat": "Oclusión",
+    "difficulty": "facil",
+    "q": "¿Qué posición maxilomandibular se determina por referencias articulares y no por contactos dentarios?",
+    "q_en": "Which maxillomandibular position is determined by joint references rather than tooth contacts?",
+    "a": [
+      [
+        "Relación maxilomandibular articular reproducible",
+        40,
+        []
+      ],
+      [
+        "Posición de referencia condilar",
+        35,
+        []
+      ],
+      [
+        "Relación independiente del contacto dentario",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Reproducible joint-based maxillomandibular relationship",
+      "Condylar reference position",
+      "Relationship independent of tooth contact"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Okeson JP. Management of Temporomandibular Disorders and Occlusion. 8th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-005",
+    "cat": "Oclusión",
+    "difficulty": "facil",
+    "q": "¿Qué concepto permite registrar la mandíbula sin depender de la intercuspidación?",
+    "q_en": "Which concept allows the mandible to be recorded independently of intercuspation?",
+    "a": [
+      [
+        "Relación maxilomandibular articular reproducible",
+        40,
+        []
+      ],
+      [
+        "Posición de referencia condilar",
+        35,
+        []
+      ],
+      [
+        "Relación independiente del contacto dentario",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Reproducible joint-based maxillomandibular relationship",
+      "Condylar reference position",
+      "Relationship independent of tooth contact"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Okeson JP. Management of Temporomandibular Disorders and Occlusion. 8th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-006",
+    "cat": "Oclusión",
+    "difficulty": "medio",
+    "q": "¿Qué describe la máxima intercuspidación?",
+    "q_en": "What does maximum intercuspation describe?",
+    "a": [
+      [
+        "Máximo engranaje dentario",
+        40,
+        []
+      ],
+      [
+        "Máximo contacto entre antagonistas",
+        35,
+        []
+      ],
+      [
+        "Intercuspidación máxima",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Maximum tooth intercuspation",
+      "Maximum contact between opposing teeth",
+      "Maximum intercuspation"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Okeson JP. Management of Temporomandibular Disorders and Occlusion. 8th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-007",
+    "cat": "Oclusión",
+    "difficulty": "facil",
+    "q": "¿Qué posición presenta el mayor engranaje entre dientes antagonistas?",
+    "q_en": "Which position has the greatest interlocking between opposing teeth?",
+    "a": [
+      [
+        "Máximo engranaje dentario",
+        40,
+        []
+      ],
+      [
+        "Máximo contacto entre antagonistas",
+        35,
+        []
+      ],
+      [
+        "Intercuspidación máxima",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Maximum tooth intercuspation",
+      "Maximum contact between opposing teeth",
+      "Maximum intercuspation"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Okeson JP. Management of Temporomandibular Disorders and Occlusion. 8th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-008",
+    "cat": "Oclusión",
+    "difficulty": "facil",
+    "q": "¿Cómo se denomina el ajuste máximo entre las cúspides antagonistas?",
+    "q_en": "What is the maximum fit between opposing cusps called?",
+    "a": [
+      [
+        "Máximo engranaje dentario",
+        40,
+        []
+      ],
+      [
+        "Máximo contacto entre antagonistas",
+        35,
+        []
+      ],
+      [
+        "Intercuspidación máxima",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Maximum tooth intercuspation",
+      "Maximum contact between opposing teeth",
+      "Maximum intercuspation"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Okeson JP. Management of Temporomandibular Disorders and Occlusion. 8th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-009",
+    "cat": "Oclusión",
+    "difficulty": "facil",
+    "q": "¿Qué término identifica el mayor número de contactos dentarios en cierre?",
+    "q_en": "Which term identifies the greatest number of tooth contacts in closure?",
+    "a": [
+      [
+        "Máximo engranaje dentario",
+        40,
+        []
+      ],
+      [
+        "Máximo contacto entre antagonistas",
+        35,
+        []
+      ],
+      [
+        "Intercuspidación máxima",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Maximum tooth intercuspation",
+      "Maximum contact between opposing teeth",
+      "Maximum intercuspation"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Okeson JP. Management of Temporomandibular Disorders and Occlusion. 8th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-010",
+    "cat": "Oclusión",
+    "difficulty": "facil",
+    "q": "¿Qué posición oclusal se define por el encaje de los dientes y no por la posición condilar?",
+    "q_en": "Which occlusal position is defined by tooth fit rather than condylar position?",
+    "a": [
+      [
+        "Máximo engranaje dentario",
+        40,
+        []
+      ],
+      [
+        "Máximo contacto entre antagonistas",
+        35,
+        []
+      ],
+      [
+        "Intercuspidación máxima",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Maximum tooth intercuspation",
+      "Maximum contact between opposing teeth",
+      "Maximum intercuspation"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Okeson JP. Management of Temporomandibular Disorders and Occlusion. 8th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-011",
+    "cat": "Oclusión",
+    "difficulty": "medio",
+    "q": "¿Qué es la guía canina?",
+    "q_en": "What is canine guidance?",
+    "a": [
+      [
+        "Desoclusión posterior guiada por canino",
+        40,
+        []
+      ],
+      [
+        "Guía lateral del canino",
+        35,
+        []
+      ],
+      [
+        "Separación de posteriores durante lateralidad",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Canine-guided posterior disclusion",
+      "Lateral guidance by the canine",
+      "Posterior separation during laterality"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Dawson PE. Functional Occlusion: From TMJ to Smile Design. Mosby; 2007.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-012",
+    "cat": "Oclusión",
+    "difficulty": "facil",
+    "q": "¿Qué contacto puede producir desoclusión posterior durante lateralidad?",
+    "q_en": "Which contact can produce posterior disclusion during laterality?",
+    "a": [
+      [
+        "Desoclusión posterior guiada por canino",
+        40,
+        []
+      ],
+      [
+        "Guía lateral del canino",
+        35,
+        []
+      ],
+      [
+        "Separación de posteriores durante lateralidad",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Canine-guided posterior disclusion",
+      "Lateral guidance by the canine",
+      "Posterior separation during laterality"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Dawson PE. Functional Occlusion: From TMJ to Smile Design. Mosby; 2007.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-013",
+    "cat": "Oclusión",
+    "difficulty": "facil",
+    "q": "¿Qué guía lateral utiliza principalmente al canino?",
+    "q_en": "Which lateral guidance primarily uses the canine?",
+    "a": [
+      [
+        "Desoclusión posterior guiada por canino",
+        40,
+        []
+      ],
+      [
+        "Guía lateral del canino",
+        35,
+        []
+      ],
+      [
+        "Separación de posteriores durante lateralidad",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Canine-guided posterior disclusion",
+      "Lateral guidance by the canine",
+      "Posterior separation during laterality"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Dawson PE. Functional Occlusion: From TMJ to Smile Design. Mosby; 2007.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-014",
+    "cat": "Oclusión",
+    "difficulty": "facil",
+    "q": "¿Qué patrón de excursión separa los dientes posteriores mediante el canino?",
+    "q_en": "Which excursion pattern separates posterior teeth through the canine?",
+    "a": [
+      [
+        "Desoclusión posterior guiada por canino",
+        40,
+        []
+      ],
+      [
+        "Guía lateral del canino",
+        35,
+        []
+      ],
+      [
+        "Separación de posteriores durante lateralidad",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Canine-guided posterior disclusion",
+      "Lateral guidance by the canine",
+      "Posterior separation during laterality"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Dawson PE. Functional Occlusion: From TMJ to Smile Design. Mosby; 2007.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-015",
+    "cat": "Oclusión",
+    "difficulty": "facil",
+    "q": "¿Qué relación funcional se caracteriza por contacto del canino en el lado de trabajo?",
+    "q_en": "Which functional relationship is characterized by canine contact on the working side?",
+    "a": [
+      [
+        "Desoclusión posterior guiada por canino",
+        40,
+        []
+      ],
+      [
+        "Guía lateral del canino",
+        35,
+        []
+      ],
+      [
+        "Separación de posteriores durante lateralidad",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Canine-guided posterior disclusion",
+      "Lateral guidance by the canine",
+      "Posterior separation during laterality"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Dawson PE. Functional Occlusion: From TMJ to Smile Design. Mosby; 2007.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-016",
+    "cat": "Oclusión",
+    "difficulty": "medio",
+    "q": "¿Qué caracteriza a la función de grupo?",
+    "q_en": "What characterizes group function?",
+    "a": [
+      [
+        "Contactos de varios dientes del lado de trabajo",
+        40,
+        []
+      ],
+      [
+        "Guía lateral compartida",
+        35,
+        []
+      ],
+      [
+        "Participación de múltiples dientes en excursión",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Contacts of several teeth on the working side",
+      "Shared lateral guidance",
+      "Participation of multiple teeth during excursion"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Dawson PE. Functional Occlusion: From TMJ to Smile Design. Mosby; 2007.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-017",
+    "cat": "Oclusión",
+    "difficulty": "facil",
+    "q": "¿Qué patrón lateral incluye contactos de varios dientes del lado de trabajo?",
+    "q_en": "Which lateral pattern includes contacts of several teeth on the working side?",
+    "a": [
+      [
+        "Contactos de varios dientes del lado de trabajo",
+        40,
+        []
+      ],
+      [
+        "Guía lateral compartida",
+        35,
+        []
+      ],
+      [
+        "Participación de múltiples dientes en excursión",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Contacts of several teeth on the working side",
+      "Shared lateral guidance",
+      "Participation of multiple teeth during excursion"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Dawson PE. Functional Occlusion: From TMJ to Smile Design. Mosby; 2007.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-018",
+    "cat": "Oclusión",
+    "difficulty": "facil",
+    "q": "¿Cómo se denomina la guía lateral compartida por varios dientes?",
+    "q_en": "What is lateral guidance shared by several teeth called?",
+    "a": [
+      [
+        "Contactos de varios dientes del lado de trabajo",
+        40,
+        []
+      ],
+      [
+        "Guía lateral compartida",
+        35,
+        []
+      ],
+      [
+        "Participación de múltiples dientes en excursión",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Contacts of several teeth on the working side",
+      "Shared lateral guidance",
+      "Participation of multiple teeth during excursion"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Dawson PE. Functional Occlusion: From TMJ to Smile Design. Mosby; 2007.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-019",
+    "cat": "Oclusión",
+    "difficulty": "facil",
+    "q": "¿Qué función oclusal distribuye contactos entre varios dientes durante excursión?",
+    "q_en": "Which occlusal function distributes contacts among several teeth during excursion?",
+    "a": [
+      [
+        "Contactos de varios dientes del lado de trabajo",
+        40,
+        []
+      ],
+      [
+        "Guía lateral compartida",
+        35,
+        []
+      ],
+      [
+        "Participación de múltiples dientes en excursión",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Contacts of several teeth on the working side",
+      "Shared lateral guidance",
+      "Participation of multiple teeth during excursion"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Dawson PE. Functional Occlusion: From TMJ to Smile Design. Mosby; 2007.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-020",
+    "cat": "Oclusión",
+    "difficulty": "facil",
+    "q": "¿Qué patrón de contacto lateral no depende exclusivamente del canino?",
+    "q_en": "Which lateral contact pattern does not depend exclusively on the canine?",
+    "a": [
+      [
+        "Contactos de varios dientes del lado de trabajo",
+        40,
+        []
+      ],
+      [
+        "Guía lateral compartida",
+        35,
+        []
+      ],
+      [
+        "Participación de múltiples dientes en excursión",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Contacts of several teeth on the working side",
+      "Shared lateral guidance",
+      "Participation of multiple teeth during excursion"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Dawson PE. Functional Occlusion: From TMJ to Smile Design. Mosby; 2007.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-021",
+    "cat": "Oclusión",
+    "difficulty": "medio",
+    "q": "¿Qué movimiento lleva la mandíbula hacia delante?",
+    "q_en": "Which movement brings the mandible forward?",
+    "a": [
+      [
+        "Desplazamiento anterior mandibular",
+        40,
+        []
+      ],
+      [
+        "Movimiento protrusivo",
+        35,
+        []
+      ],
+      [
+        "Proyección anterior de la mandíbula",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Forward mandibular displacement",
+      "Protrusive movement",
+      "Forward movement of the mandible"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Dawson PE. Functional Occlusion: From TMJ to Smile Design. Mosby; 2007.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-022",
+    "cat": "Oclusión",
+    "difficulty": "facil",
+    "q": "¿Cómo se denomina el desplazamiento anterior mandibular?",
+    "q_en": "What is forward mandibular displacement called?",
+    "a": [
+      [
+        "Desplazamiento anterior mandibular",
+        40,
+        []
+      ],
+      [
+        "Movimiento protrusivo",
+        35,
+        []
+      ],
+      [
+        "Proyección anterior de la mandíbula",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Forward mandibular displacement",
+      "Protrusive movement",
+      "Forward movement of the mandible"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Dawson PE. Functional Occlusion: From TMJ to Smile Design. Mosby; 2007.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-023",
+    "cat": "Oclusión",
+    "difficulty": "facil",
+    "q": "¿Qué movimiento mandibular ocurre al proyectar el mentón hacia delante?",
+    "q_en": "Which mandibular movement occurs when the chin is projected forward?",
+    "a": [
+      [
+        "Desplazamiento anterior mandibular",
+        40,
+        []
+      ],
+      [
+        "Movimiento protrusivo",
+        35,
+        []
+      ],
+      [
+        "Proyección anterior de la mandíbula",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Forward mandibular displacement",
+      "Protrusive movement",
+      "Forward movement of the mandible"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Dawson PE. Functional Occlusion: From TMJ to Smile Design. Mosby; 2007.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-024",
+    "cat": "Oclusión",
+    "difficulty": "facil",
+    "q": "¿Qué excursión desplaza la mandíbula en dirección anterior?",
+    "q_en": "Which excursion moves the mandible in an anterior direction?",
+    "a": [
+      [
+        "Desplazamiento anterior mandibular",
+        40,
+        []
+      ],
+      [
+        "Movimiento protrusivo",
+        35,
+        []
+      ],
+      [
+        "Proyección anterior de la mandíbula",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Forward mandibular displacement",
+      "Protrusive movement",
+      "Forward movement of the mandible"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Dawson PE. Functional Occlusion: From TMJ to Smile Design. Mosby; 2007.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-025",
+    "cat": "Oclusión",
+    "difficulty": "facil",
+    "q": "¿Cuál es el nombre del movimiento mandibular hacia anterior?",
+    "q_en": "What is the name of the forward mandibular movement?",
+    "a": [
+      [
+        "Desplazamiento anterior mandibular",
+        40,
+        []
+      ],
+      [
+        "Movimiento protrusivo",
+        35,
+        []
+      ],
+      [
+        "Proyección anterior de la mandíbula",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Forward mandibular displacement",
+      "Protrusive movement",
+      "Forward movement of the mandible"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Dawson PE. Functional Occlusion: From TMJ to Smile Design. Mosby; 2007.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-026",
+    "cat": "Oclusión",
+    "difficulty": "medio",
+    "q": "¿Qué movimiento lleva la mandíbula hacia atrás?",
+    "q_en": "Which movement brings the mandible backward?",
+    "a": [
+      [
+        "Desplazamiento posterior mandibular",
+        40,
+        []
+      ],
+      [
+        "Movimiento retrusivo",
+        35,
+        []
+      ],
+      [
+        "Desplazamiento posterior de la mandíbula",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Backward mandibular displacement",
+      "Retrusive movement",
+      "Posterior movement of the mandible"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Dawson PE. Functional Occlusion: From TMJ to Smile Design. Mosby; 2007.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-027",
+    "cat": "Oclusión",
+    "difficulty": "facil",
+    "q": "¿Cómo se denomina el desplazamiento posterior mandibular?",
+    "q_en": "What is backward mandibular displacement called?",
+    "a": [
+      [
+        "Desplazamiento posterior mandibular",
+        40,
+        []
+      ],
+      [
+        "Movimiento retrusivo",
+        35,
+        []
+      ],
+      [
+        "Desplazamiento posterior de la mandíbula",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Backward mandibular displacement",
+      "Retrusive movement",
+      "Posterior movement of the mandible"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Dawson PE. Functional Occlusion: From TMJ to Smile Design. Mosby; 2007.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-028",
+    "cat": "Oclusión",
+    "difficulty": "facil",
+    "q": "¿Qué movimiento mandibular ocurre al llevar el mentón hacia posterior?",
+    "q_en": "Which mandibular movement occurs when the chin moves backward?",
+    "a": [
+      [
+        "Desplazamiento posterior mandibular",
+        40,
+        []
+      ],
+      [
+        "Movimiento retrusivo",
+        35,
+        []
+      ],
+      [
+        "Desplazamiento posterior de la mandíbula",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Backward mandibular displacement",
+      "Retrusive movement",
+      "Posterior movement of the mandible"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Dawson PE. Functional Occlusion: From TMJ to Smile Design. Mosby; 2007.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-029",
+    "cat": "Oclusión",
+    "difficulty": "facil",
+    "q": "¿Qué excursión desplaza la mandíbula en dirección posterior?",
+    "q_en": "Which excursion moves the mandible in a posterior direction?",
+    "a": [
+      [
+        "Desplazamiento posterior mandibular",
+        40,
+        []
+      ],
+      [
+        "Movimiento retrusivo",
+        35,
+        []
+      ],
+      [
+        "Desplazamiento posterior de la mandíbula",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Backward mandibular displacement",
+      "Retrusive movement",
+      "Posterior movement of the mandible"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Dawson PE. Functional Occlusion: From TMJ to Smile Design. Mosby; 2007.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-030",
+    "cat": "Oclusión",
+    "difficulty": "facil",
+    "q": "¿Cuál es el nombre del movimiento mandibular hacia posterior?",
+    "q_en": "What is the name of the backward mandibular movement?",
+    "a": [
+      [
+        "Desplazamiento posterior mandibular",
+        40,
+        []
+      ],
+      [
+        "Movimiento retrusivo",
+        35,
+        []
+      ],
+      [
+        "Desplazamiento posterior de la mandíbula",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Backward mandibular displacement",
+      "Retrusive movement",
+      "Posterior movement of the mandible"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Dawson PE. Functional Occlusion: From TMJ to Smile Design. Mosby; 2007.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-031",
+    "cat": "Oclusión",
+    "difficulty": "medio",
+    "q": "¿Qué estructura divide la ATM en dos compartimentos?",
+    "q_en": "Which structure divides the TMJ into two compartments?",
+    "a": [
+      [
+        "Disco fibrocartilaginoso de la ATM",
+        40,
+        []
+      ],
+      [
+        "Menisco articular",
+        35,
+        []
+      ],
+      [
+        "Estructura que divide la ATM en compartimentos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Fibrocartilaginous TMJ disc",
+      "Articular meniscus",
+      "Structure dividing the TMJ into compartments"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nelson SJ. Wheeler's Dental Anatomy, Physiology and Occlusion. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-032",
+    "cat": "Oclusión",
+    "difficulty": "facil",
+    "q": "¿Qué elemento fibrocartilaginoso se interpone entre cóndilo y temporal?",
+    "q_en": "Which fibrocartilaginous structure lies between the condyle and temporal bone?",
+    "a": [
+      [
+        "Disco fibrocartilaginoso de la ATM",
+        40,
+        []
+      ],
+      [
+        "Menisco articular",
+        35,
+        []
+      ],
+      [
+        "Estructura que divide la ATM en compartimentos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Fibrocartilaginous TMJ disc",
+      "Articular meniscus",
+      "Structure dividing the TMJ into compartments"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nelson SJ. Wheeler's Dental Anatomy, Physiology and Occlusion. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-033",
+    "cat": "Oclusión",
+    "difficulty": "facil",
+    "q": "¿Cómo se llama el menisco de la articulación temporomandibular?",
+    "q_en": "What is the meniscus of the temporomandibular joint called?",
+    "a": [
+      [
+        "Disco fibrocartilaginoso de la ATM",
+        40,
+        []
+      ],
+      [
+        "Menisco articular",
+        35,
+        []
+      ],
+      [
+        "Estructura que divide la ATM en compartimentos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Fibrocartilaginous TMJ disc",
+      "Articular meniscus",
+      "Structure dividing the TMJ into compartments"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nelson SJ. Wheeler's Dental Anatomy, Physiology and Occlusion. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-034",
+    "cat": "Oclusión",
+    "difficulty": "facil",
+    "q": "¿Qué estructura articular acompaña al cóndilo durante los movimientos mandibulares?",
+    "q_en": "Which joint structure accompanies the condyle during mandibular movements?",
+    "a": [
+      [
+        "Disco fibrocartilaginoso de la ATM",
+        40,
+        []
+      ],
+      [
+        "Menisco articular",
+        35,
+        []
+      ],
+      [
+        "Estructura que divide la ATM en compartimentos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Fibrocartilaginous TMJ disc",
+      "Articular meniscus",
+      "Structure dividing the TMJ into compartments"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nelson SJ. Wheeler's Dental Anatomy, Physiology and Occlusion. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-035",
+    "cat": "Oclusión",
+    "difficulty": "facil",
+    "q": "¿Qué estructura forma los espacios superior e inferior de la ATM?",
+    "q_en": "Which structure forms the superior and inferior TMJ spaces?",
+    "a": [
+      [
+        "Disco fibrocartilaginoso de la ATM",
+        40,
+        []
+      ],
+      [
+        "Menisco articular",
+        35,
+        []
+      ],
+      [
+        "Estructura que divide la ATM en compartimentos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Fibrocartilaginous TMJ disc",
+      "Articular meniscus",
+      "Structure dividing the TMJ into compartments"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nelson SJ. Wheeler's Dental Anatomy, Physiology and Occlusion. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-036",
+    "cat": "Oclusión",
+    "difficulty": "medio",
+    "q": "¿Cuál es el principal músculo elevador mandibular?",
+    "q_en": "What is the main mandibular elevator muscle?",
+    "a": [
+      [
+        "Músculo elevador mandibular",
+        40,
+        []
+      ],
+      [
+        "Músculo masetero",
+        35,
+        []
+      ],
+      [
+        "Elevador potente de la mandíbula",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Mandibular elevator muscle",
+      "Masseter muscle",
+      "Powerful mandibular elevator"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nelson SJ. Wheeler's Dental Anatomy, Physiology and Occlusion. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-037",
+    "cat": "Oclusión",
+    "difficulty": "facil",
+    "q": "¿Qué músculo aporta gran fuerza durante el cierre mandibular?",
+    "q_en": "Which muscle provides substantial force during mandibular closure?",
+    "a": [
+      [
+        "Músculo elevador mandibular",
+        40,
+        []
+      ],
+      [
+        "Músculo masetero",
+        35,
+        []
+      ],
+      [
+        "Elevador potente de la mandíbula",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Mandibular elevator muscle",
+      "Masseter muscle",
+      "Powerful mandibular elevator"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nelson SJ. Wheeler's Dental Anatomy, Physiology and Occlusion. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-038",
+    "cat": "Oclusión",
+    "difficulty": "facil",
+    "q": "¿Qué músculo masticatorio se inserta en la cara lateral de la rama mandibular?",
+    "q_en": "Which masticatory muscle inserts on the lateral surface of the mandibular ramus?",
+    "a": [
+      [
+        "Músculo elevador mandibular",
+        40,
+        []
+      ],
+      [
+        "Músculo masetero",
+        35,
+        []
+      ],
+      [
+        "Elevador potente de la mandíbula",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Mandibular elevator muscle",
+      "Masseter muscle",
+      "Powerful mandibular elevator"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nelson SJ. Wheeler's Dental Anatomy, Physiology and Occlusion. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-039",
+    "cat": "Oclusión",
+    "difficulty": "facil",
+    "q": "¿Qué músculo participa de manera importante en la elevación de la mandíbula?",
+    "q_en": "Which muscle plays an important role in mandibular elevation?",
+    "a": [
+      [
+        "Músculo elevador mandibular",
+        40,
+        []
+      ],
+      [
+        "Músculo masetero",
+        35,
+        []
+      ],
+      [
+        "Elevador potente de la mandíbula",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Mandibular elevator muscle",
+      "Masseter muscle",
+      "Powerful mandibular elevator"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nelson SJ. Wheeler's Dental Anatomy, Physiology and Occlusion. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-040",
+    "cat": "Oclusión",
+    "difficulty": "facil",
+    "q": "¿Qué músculo se reconoce como potente elevador de la mandíbula?",
+    "q_en": "Which muscle is recognized as a powerful mandibular elevator?",
+    "a": [
+      [
+        "Músculo elevador mandibular",
+        40,
+        []
+      ],
+      [
+        "Músculo masetero",
+        35,
+        []
+      ],
+      [
+        "Elevador potente de la mandíbula",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Mandibular elevator muscle",
+      "Masseter muscle",
+      "Powerful mandibular elevator"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nelson SJ. Wheeler's Dental Anatomy, Physiology and Occlusion. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-041",
+    "cat": "Oclusión",
+    "difficulty": "medio",
+    "q": "¿Qué es un contacto prematuro?",
+    "q_en": "What is a premature contact?",
+    "a": [
+      [
+        "Primer contacto durante el cierre",
+        40,
+        []
+      ],
+      [
+        "Contacto que ocurre antes que otros",
+        35,
+        []
+      ],
+      [
+        "Contacto inicial que puede desviar el cierre",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "First contact during closure",
+      "Contact occurring before others",
+      "Initial contact that may deflect closure"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "de Leeuw R, Klasser GD, eds. Orofacial Pain. 6th ed. Quintessence; 2018.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-042",
+    "cat": "Oclusión",
+    "difficulty": "facil",
+    "q": "¿Cómo se denomina el primer contacto dentario que puede desviar el cierre?",
+    "q_en": "What is the first tooth contact that may deflect closure called?",
+    "a": [
+      [
+        "Primer contacto durante el cierre",
+        40,
+        []
+      ],
+      [
+        "Contacto que ocurre antes que otros",
+        35,
+        []
+      ],
+      [
+        "Contacto inicial que puede desviar el cierre",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "First contact during closure",
+      "Contact occurring before others",
+      "Initial contact that may deflect closure"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "de Leeuw R, Klasser GD, eds. Orofacial Pain. 6th ed. Quintessence; 2018.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-043",
+    "cat": "Oclusión",
+    "difficulty": "facil",
+    "q": "¿Qué contacto ocurre antes que los demás durante el cierre mandibular?",
+    "q_en": "Which contact occurs before the others during mandibular closure?",
+    "a": [
+      [
+        "Primer contacto durante el cierre",
+        40,
+        []
+      ],
+      [
+        "Contacto que ocurre antes que otros",
+        35,
+        []
+      ],
+      [
+        "Contacto inicial que puede desviar el cierre",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "First contact during closure",
+      "Contact occurring before others",
+      "Initial contact that may deflect closure"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "de Leeuw R, Klasser GD, eds. Orofacial Pain. 6th ed. Quintessence; 2018.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-044",
+    "cat": "Oclusión",
+    "difficulty": "facil",
+    "q": "¿Qué hallazgo puede alterar el trayecto de cierre por aparecer anticipadamente?",
+    "q_en": "Which finding may alter the closing path by occurring early?",
+    "a": [
+      [
+        "Primer contacto durante el cierre",
+        40,
+        []
+      ],
+      [
+        "Contacto que ocurre antes que otros",
+        35,
+        []
+      ],
+      [
+        "Contacto inicial que puede desviar el cierre",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "First contact during closure",
+      "Contact occurring before others",
+      "Initial contact that may deflect closure"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "de Leeuw R, Klasser GD, eds. Orofacial Pain. 6th ed. Quintessence; 2018.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-045",
+    "cat": "Oclusión",
+    "difficulty": "facil",
+    "q": "¿Qué término describe un contacto inicial no simultáneo con los demás?",
+    "q_en": "Which term describes an initial contact that is not simultaneous with the others?",
+    "a": [
+      [
+        "Primer contacto durante el cierre",
+        40,
+        []
+      ],
+      [
+        "Contacto que ocurre antes que otros",
+        35,
+        []
+      ],
+      [
+        "Contacto inicial que puede desviar el cierre",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "First contact during closure",
+      "Contact occurring before others",
+      "Initial contact that may deflect closure"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "de Leeuw R, Klasser GD, eds. Orofacial Pain. 6th ed. Quintessence; 2018.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-046",
+    "cat": "Oclusión",
+    "difficulty": "medio",
+    "q": "¿Qué instrumento reproduce relaciones maxilomandibulares fuera de boca?",
+    "q_en": "Which instrument reproduces maxillomandibular relationships outside the mouth?",
+    "a": [
+      [
+        "Dispositivo para montar modelos y simular relaciones maxilomandibulares",
+        40,
+        []
+      ],
+      [
+        "Simulador de movimientos mandibulares",
+        35,
+        []
+      ],
+      [
+        "Instrumento de reproducción oclusal extraoral",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Device for mounting casts and simulating maxillomandibular relationships",
+      "Mandibular movement simulator",
+      "Extraoral occlusal reproduction instrument"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Rosenstiel SF, Land MF, Fujimoto J. Contemporary Fixed Prosthodontics. 5th ed. Elsevier; 2016.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-047",
+    "cat": "Oclusión",
+    "difficulty": "facil",
+    "q": "¿Qué dispositivo permite montar modelos y simular movimientos mandibulares?",
+    "q_en": "Which device allows casts to be mounted and mandibular movements simulated?",
+    "a": [
+      [
+        "Dispositivo para montar modelos y simular relaciones maxilomandibulares",
+        40,
+        []
+      ],
+      [
+        "Simulador de movimientos mandibulares",
+        35,
+        []
+      ],
+      [
+        "Instrumento de reproducción oclusal extraoral",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Device for mounting casts and simulating maxillomandibular relationships",
+      "Mandibular movement simulator",
+      "Extraoral occlusal reproduction instrument"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Rosenstiel SF, Land MF, Fujimoto J. Contemporary Fixed Prosthodontics. 5th ed. Elsevier; 2016.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-048",
+    "cat": "Oclusión",
+    "difficulty": "facil",
+    "q": "¿Cómo se llama el instrumento mecánico utilizado para análisis oclusal extraoral?",
+    "q_en": "What is the mechanical instrument used for extraoral occlusal analysis called?",
+    "a": [
+      [
+        "Dispositivo para montar modelos y simular relaciones maxilomandibulares",
+        40,
+        []
+      ],
+      [
+        "Simulador de movimientos mandibulares",
+        35,
+        []
+      ],
+      [
+        "Instrumento de reproducción oclusal extraoral",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Device for mounting casts and simulating maxillomandibular relationships",
+      "Mandibular movement simulator",
+      "Extraoral occlusal reproduction instrument"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Rosenstiel SF, Land MF, Fujimoto J. Contemporary Fixed Prosthodontics. 5th ed. Elsevier; 2016.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-049",
+    "cat": "Oclusión",
+    "difficulty": "facil",
+    "q": "¿Qué aparato permite reproducir relaciones entre arcadas en el laboratorio?",
+    "q_en": "Which device reproduces relationships between arches in the laboratory?",
+    "a": [
+      [
+        "Dispositivo para montar modelos y simular relaciones maxilomandibulares",
+        40,
+        []
+      ],
+      [
+        "Simulador de movimientos mandibulares",
+        35,
+        []
+      ],
+      [
+        "Instrumento de reproducción oclusal extraoral",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Device for mounting casts and simulating maxillomandibular relationships",
+      "Mandibular movement simulator",
+      "Extraoral occlusal reproduction instrument"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Rosenstiel SF, Land MF, Fujimoto J. Contemporary Fixed Prosthodontics. 5th ed. Elsevier; 2016.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OCL-050",
+    "cat": "Oclusión",
+    "difficulty": "facil",
+    "q": "¿Qué instrumento se utiliza para simular movimientos condilares y mandibulares?",
+    "q_en": "Which instrument is used to simulate condylar and mandibular movements?",
+    "a": [
+      [
+        "Dispositivo para montar modelos y simular relaciones maxilomandibulares",
+        40,
+        []
+      ],
+      [
+        "Simulador de movimientos mandibulares",
+        35,
+        []
+      ],
+      [
+        "Instrumento de reproducción oclusal extraoral",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Device for mounting casts and simulating maxillomandibular relationships",
+      "Mandibular movement simulator",
+      "Extraoral occlusal reproduction instrument"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Rosenstiel SF, Land MF, Fujimoto J. Contemporary Fixed Prosthodontics. 5th ed. Elsevier; 2016.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  }
+]

@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "DC-001",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "facil",
+    "q": "¿Cuál es el tejido más duro del cuerpo humano?",
+    "a": [
+      [
+        "Esmalte dental",
+        40,
+        []
+      ],
+      [
+        "Alto contenido mineral",
+        35,
+        []
+      ],
+      [
+        "Cubre y protege la corona",
+        25,
+        []
+      ]
+    ],
+    "source": "NIH. Advanced imaging reveals structure of tooth enamel. 2020. https://www.nih.gov/news-events/nih-research-matters/advanced-imaging-reveals-structure-tooth-enamel",
+    "q_en": "What is the hardest tissue in the human body?",
+    "a_en": [
+      "Dental enamel",
+      "High mineral content",
+      "Covers and protects the crown"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-002",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "facil",
+    "q": "¿Por qué el esmalte maduro no se regenera?",
+    "a": [
+      [
+        "Es acelular",
+        40,
+        []
+      ],
+      [
+        "Los ameloblastos dejan de funcionar al terminar la formación",
+        35,
+        []
+      ],
+      [
+        "No conserva células que produzcan esmalte nuevo",
+        25,
+        []
+      ]
+    ],
+    "source": "Farci F, Soni A. Histology, Tooth. StatPearls. NCBI Bookshelf; 2023. https://www.ncbi.nlm.nih.gov/books/NBK572055/",
+    "q_en": "Why does mature enamel not regenerate?",
+    "a_en": [
+      "It is acellular",
+      "Ameloblasts stop functioning after formation",
+      "It retains no cells that produce new enamel"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-003",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "facil",
+    "q": "¿Cuáles son los cuatro tejidos principales de un diente?",
+    "a": [
+      [
+        "Esmalte",
+        40,
+        []
+      ],
+      [
+        "Dentina",
+        35,
+        []
+      ],
+      [
+        "Cemento y pulpa",
+        25,
+        []
+      ]
+    ],
+    "source": "American Dental Association. MouthHealthy. Tooth: anatomy and tissues. https://www.mouthhealthy.org/all-topics-a-z/tooth",
+    "q_en": "What are the four main tissues of a tooth?",
+    "a_en": [
+      "Enamel",
+      "Dentin",
+      "Cementum and pulp"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-004",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "facil",
+    "q": "¿Qué tejido constituye la mayor parte de la estructura dental?",
+    "a": [
+      [
+        "Dentina",
+        40,
+        []
+      ],
+      [
+        "Rodea la pulpa",
+        35,
+        []
+      ],
+      [
+        "Está bajo esmalte o cemento",
+        25,
+        []
+      ]
+    ],
+    "source": "Morris AL, Tadi P. Anatomy, Head and Neck, Teeth. StatPearls. NCBI Bookshelf; 2023. https://www.ncbi.nlm.nih.gov/books/NBK557543/",
+    "q_en": "Which tissue makes up most of the tooth structure?",
+    "a_en": [
+      "Dentin",
+      "Surrounds the pulp",
+      "Lies beneath enamel or cementum"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-005",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "facil",
+    "q": "¿Qué contiene la pulpa dental?",
+    "a": [
+      [
+        "Vasos sanguíneos",
+        40,
+        []
+      ],
+      [
+        "Nervios",
+        35,
+        []
+      ],
+      [
+        "Tejido conectivo",
+        25,
+        []
+      ]
+    ],
+    "source": "American Dental Association. MouthHealthy. Tooth: anatomy and tissues. https://www.mouthhealthy.org/all-topics-a-z/tooth",
+    "q_en": "What does dental pulp contain?",
+    "a_en": [
+      "Blood vessels",
+      "Nerves",
+      "Connective tissue"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-006",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "facil",
+    "q": "¿Qué función cumple el ligamento periodontal?",
+    "a": [
+      [
+        "Une cemento y hueso alveolar",
+        40,
+        []
+      ],
+      [
+        "Amortigua fuerzas masticatorias",
+        35,
+        []
+      ],
+      [
+        "Aporta información sensorial",
+        25,
+        []
+      ]
+    ],
+    "source": "InformedHealth.org. How do teeth and the periodontium work? NCBI Bookshelf; 2026. https://www.ncbi.nlm.nih.gov/books/NBK279619/",
+    "q_en": "What is the function of the periodontal ligament?",
+    "a_en": [
+      "Connects cementum and alveolar bone",
+      "Cushions chewing forces",
+      "Provides sensory information"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-007",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "facil",
+    "q": "¿Qué estructuras forman el periodonto de soporte?",
+    "a": [
+      [
+        "Cemento radicular",
+        40,
+        []
+      ],
+      [
+        "Ligamento periodontal",
+        35,
+        []
+      ],
+      [
+        "Hueso alveolar",
+        25,
+        []
+      ]
+    ],
+    "source": "InformedHealth.org. How do teeth and the periodontium work? NCBI Bookshelf; 2026. https://www.ncbi.nlm.nih.gov/books/NBK279619/",
+    "q_en": "Which structures form the tooth-supporting periodontium?",
+    "a_en": [
+      "Root cementum",
+      "Periodontal ligament",
+      "Alveolar bone"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-008",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "facil",
+    "q": "¿Cuántos dientes suele tener la dentición temporal completa?",
+    "a": [
+      [
+        "20 dientes",
+        40,
+        []
+      ],
+      [
+        "10 en cada arcada",
+        35,
+        []
+      ],
+      [
+        "Incisivos, caninos y molares",
+        25,
+        []
+      ]
+    ],
+    "source": "Morris AL, Tadi P. Anatomy, Head and Neck, Teeth. StatPearls. NCBI Bookshelf; 2023. https://www.ncbi.nlm.nih.gov/books/NBK557543/",
+    "q_en": "How many teeth are usually in complete primary dentition?",
+    "a_en": [
+      "20 teeth",
+      "10 in each arch",
+      "Incisors, canines, and molars"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-009",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "facil",
+    "q": "¿Cuántos dientes puede tener la dentición permanente completa con terceros molares?",
+    "a": [
+      [
+        "32 dientes",
+        40,
+        []
+      ],
+      [
+        "16 en cada arcada",
+        35,
+        []
+      ],
+      [
+        "Incluye premolares, ausentes en dentición temporal",
+        25,
+        []
+      ]
+    ],
+    "source": "Morris AL, Tadi P. Anatomy, Head and Neck, Teeth. StatPearls. NCBI Bookshelf; 2023. https://www.ncbi.nlm.nih.gov/books/NBK557543/",
+    "q_en": "How many teeth can complete permanent dentition have with third molars?",
+    "a_en": [
+      "32 teeth",
+      "16 in each arch",
+      "Includes premolars, absent in primary dentition"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-010",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "facil",
+    "q": "¿Qué tipos de dientes hay en la dentición humana?",
+    "a": [
+      [
+        "Incisivos",
+        40,
+        []
+      ],
+      [
+        "Caninos",
+        35,
+        []
+      ],
+      [
+        "Premolares y molares",
+        25,
+        []
+      ]
+    ],
+    "source": "Morris AL, Tadi P. Anatomy, Head and Neck, Teeth. StatPearls. NCBI Bookshelf; 2023. https://www.ncbi.nlm.nih.gov/books/NBK557543/",
+    "q_en": "Which tooth types are found in human dentition?",
+    "a_en": [
+      "Incisors",
+      "Canines",
+      "Premolars and molars"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-011",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "facil",
+    "q": "¿Qué función se asocia con los incisivos?",
+    "a": [
+      [
+        "Cortar alimentos",
+        40,
+        []
+      ],
+      [
+        "Tienen bordes incisales",
+        35,
+        []
+      ],
+      [
+        "Se ubican en la región anterior",
+        25,
+        []
+      ]
+    ],
+    "source": "Morris AL, Tadi P. Anatomy, Head and Neck, Teeth. StatPearls. NCBI Bookshelf; 2023. https://www.ncbi.nlm.nih.gov/books/NBK557543/",
+    "q_en": "What function is associated with incisors?",
+    "a_en": [
+      "Cutting food",
+      "Have incisal edges",
+      "Are located anteriorly"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-012",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "facil",
+    "q": "¿Qué función caracteriza a los caninos?",
+    "a": [
+      [
+        "Desgarrar alimentos",
+        40,
+        []
+      ],
+      [
+        "Tienen una cúspide prominente",
+        35,
+        []
+      ],
+      [
+        "Contribuyen a la guía canina",
+        25,
+        []
+      ]
+    ],
+    "source": "Morris AL, Tadi P. Anatomy, Head and Neck, Teeth. StatPearls. NCBI Bookshelf; 2023. https://www.ncbi.nlm.nih.gov/books/NBK557543/",
+    "q_en": "What function characterizes canines?",
+    "a_en": [
+      "Tearing food",
+      "Have a prominent cusp",
+      "Contribute to canine guidance"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-013",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "facil",
+    "q": "¿Qué rasgo distingue a los premolares?",
+    "a": [
+      [
+        "Están entre caninos y molares",
+        40,
+        []
+      ],
+      [
+        "Generalmente presentan cúspides",
+        35,
+        []
+      ],
+      [
+        "Solo aparecen en dentición permanente",
+        25,
+        []
+      ]
+    ],
+    "source": "Morris AL, Tadi P. Anatomy, Head and Neck, Teeth. StatPearls. NCBI Bookshelf; 2023. https://www.ncbi.nlm.nih.gov/books/NBK557543/",
+    "q_en": "What feature distinguishes premolars?",
+    "a_en": [
+      "Lie between canines and molars",
+      "Generally have cusps",
+      "Occur only in permanent dentition"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-014",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "facil",
+    "q": "¿Por qué el esmalte puede verse translúcido?",
+    "a": [
+      [
+        "Es semitranslúcido",
+        40,
+        []
+      ],
+      [
+        "El color de dentina influye en el aspecto",
+        35,
+        []
+      ],
+      [
+        "Su espesor modifica la percepción del color",
+        25,
+        []
+      ]
+    ],
+    "source": "American Dental Association. MouthHealthy. Tooth: anatomy and tissues. https://www.mouthhealthy.org/all-topics-a-z/tooth",
+    "q_en": "Why can enamel appear translucent?",
+    "a_en": [
+      "It is semitranslucent",
+      "Dentin color influences appearance",
+      "Its thickness affects color perception"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-015",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "facil",
+    "q": "¿Qué porcentaje aproximado del peso del esmalte es mineral?",
+    "a": [
+      [
+        "Alrededor del 96 %",
+        40,
+        []
+      ],
+      [
+        "Predomina la hidroxiapatita carbonatada",
+        35,
+        []
+      ],
+      [
+        "El resto es principalmente agua y materia orgánica",
+        25,
+        []
+      ]
+    ],
+    "source": "Anatomy, Permanent Dentition. StatPearls. NCBI Bookshelf. https://www.ncbi.nlm.nih.gov/books/NBK570590/",
+    "q_en": "Approximately what percentage of enamel weight is mineral?",
+    "a_en": [
+      "About 96%",
+      "Carbonated hydroxyapatite predominates",
+      "The remainder is mainly water and organic matter"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-016",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "medio",
+    "q": "¿Qué son los prismas del esmalte?",
+    "a": [
+      [
+        "Unidades estructurales organizadas",
+        40,
+        []
+      ],
+      [
+        "Están formados por cristales minerales",
+        35,
+        []
+      ],
+      [
+        "Su orientación contribuye a propiedades mecánicas",
+        25,
+        []
+      ]
+    ],
+    "source": "Anatomy, Permanent Dentition. StatPearls. NCBI Bookshelf. https://www.ncbi.nlm.nih.gov/books/NBK570590/",
+    "q_en": "What are enamel prisms?",
+    "a_en": [
+      "Organized structural units",
+      "Are formed by mineral crystals",
+      "Their orientation contributes to mechanical properties"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-017",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "medio",
+    "q": "¿Qué células forman la dentina?",
+    "a": [
+      [
+        "Odontoblastos",
+        40,
+        []
+      ],
+      [
+        "Se localizan en la periferia pulpar",
+        35,
+        []
+      ],
+      [
+        "Sus prolongaciones se relacionan con túbulos dentinarios",
+        25,
+        []
+      ]
+    ],
+    "source": "Farci F, Soni A. Histology, Tooth. StatPearls. NCBI Bookshelf; 2023. https://www.ncbi.nlm.nih.gov/books/NBK572055/",
+    "q_en": "Which cells form dentin?",
+    "a_en": [
+      "Odontoblasts",
+      "Are located at the pulp periphery",
+      "Their processes relate to dentinal tubules"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-018",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "medio",
+    "q": "¿Qué células forman el esmalte durante el desarrollo?",
+    "a": [
+      [
+        "Ameloblastos",
+        40,
+        []
+      ],
+      [
+        "Proceden del órgano del esmalte",
+        35,
+        []
+      ],
+      [
+        "Dejan de producir esmalte al concluir amelogénesis",
+        25,
+        []
+      ]
+    ],
+    "source": "Physiology, Tooth. StatPearls. NCBI Bookshelf. https://www.ncbi.nlm.nih.gov/books/NBK538475/",
+    "q_en": "Which cells form enamel during development?",
+    "a_en": [
+      "Ameloblasts",
+      "Arise from the enamel organ",
+      "Stop producing enamel after amelogenesis"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-019",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "medio",
+    "q": "¿Qué estructuras derivan del folículo dental?",
+    "a": [
+      [
+        "Cemento",
+        40,
+        []
+      ],
+      [
+        "Ligamento periodontal",
+        35,
+        []
+      ],
+      [
+        "Hueso alveolar",
+        25,
+        []
+      ]
+    ],
+    "source": "Physiology, Tooth. StatPearls. NCBI Bookshelf. https://www.ncbi.nlm.nih.gov/books/NBK538475/",
+    "q_en": "Which structures derive from the dental follicle?",
+    "a_en": [
+      "Cementum",
+      "Periodontal ligament",
+      "Alveolar bone"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-020",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "medio",
+    "q": "¿Qué estructuras componen el germen dentario?",
+    "a": [
+      [
+        "Órgano del esmalte",
+        40,
+        []
+      ],
+      [
+        "Papila dental",
+        35,
+        []
+      ],
+      [
+        "Folículo dental",
+        25,
+        []
+      ]
+    ],
+    "source": "Physiology, Tooth. StatPearls. NCBI Bookshelf. https://www.ncbi.nlm.nih.gov/books/NBK538475/",
+    "q_en": "Which structures make up the tooth germ?",
+    "a_en": [
+      "Enamel organ",
+      "Dental papilla",
+      "Dental follicle"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-021",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "medio",
+    "q": "¿Qué explica que la dentina transmita estímulos térmicos?",
+    "a": [
+      [
+        "Contiene túbulos dentinarios",
+        40,
+        []
+      ],
+      [
+        "Los túbulos contienen fluido",
+        35,
+        []
+      ],
+      [
+        "Los estímulos pueden activar respuestas pulpares",
+        25,
+        []
+      ]
+    ],
+    "source": "American Dental Association. MouthHealthy. Tooth: anatomy and tissues. https://www.mouthhealthy.org/all-topics-a-z/tooth",
+    "q_en": "What explains why dentin transmits thermal stimuli?",
+    "a_en": [
+      "Contains dentinal tubules",
+      "The tubules contain fluid",
+      "Stimuli can trigger pulpal responses"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-022",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "medio",
+    "q": "¿Por qué una lesión profunda puede afectar la pulpa?",
+    "a": [
+      [
+        "La pulpa contiene vasos y nervios",
+        40,
+        []
+      ],
+      [
+        "La dentina rodea la pulpa",
+        35,
+        []
+      ],
+      [
+        "La inflamación puede comprometer el tejido pulpar",
+        25,
+        []
+      ]
+    ],
+    "source": "American Dental Association. MouthHealthy. Tooth: anatomy and tissues. https://www.mouthhealthy.org/all-topics-a-z/tooth",
+    "q_en": "Why can a deep lesion affect the pulp?",
+    "a_en": [
+      "The pulp contains blood vessels and nerves",
+      "Dentin surrounds the pulp",
+      "Inflammation can compromise pulp tissue"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-023",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "medio",
+    "q": "¿Qué papel tiene la saliva en el equilibrio mineral del esmalte?",
+    "a": [
+      [
+        "Aporta calcio y fosfato",
+        40,
+        []
+      ],
+      [
+        "Ayuda a amortiguar ácidos",
+        35,
+        []
+      ],
+      [
+        "Favorece la remineralización inicial",
+        25,
+        []
+      ]
+    ],
+    "source": "NIDCR. The Tooth Decay Process. https://www.nidcr.nih.gov/health-info/tooth-decay/more-info/tooth-decay-process",
+    "q_en": "What role does saliva play in enamel mineral balance?",
+    "a_en": [
+      "Supplies calcium and phosphate",
+      "Helps buffer acids",
+      "Supports early remineralization"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-024",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "medio",
+    "q": "¿Qué ocurre durante un ataque ácido tras consumir azúcares?",
+    "a": [
+      [
+        "Bacterias del biofilm producen ácidos",
+        40,
+        []
+      ],
+      [
+        "El pH local puede disminuir",
+        35,
+        []
+      ],
+      [
+        "Se favorece la pérdida mineral del esmalte",
+        25,
+        []
+      ]
+    ],
+    "source": "NIDCR. The Tooth Decay Process. https://www.nidcr.nih.gov/health-info/tooth-decay/more-info/tooth-decay-process",
+    "q_en": "What happens during an acid attack after sugar intake?",
+    "a_en": [
+      "Biofilm bacteria produce acids",
+      "Local pH can decrease",
+      "Enamel mineral loss is promoted"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-025",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "medio",
+    "q": "¿Qué puede representar una mancha blanca opaca en esmalte?",
+    "a": [
+      [
+        "Lesión inicial de desmineralización",
+        40,
+        []
+      ],
+      [
+        "Pérdida mineral subsuperficial",
+        35,
+        []
+      ],
+      [
+        "Lesión potencialmente reversible en fase inicial",
+        25,
+        []
+      ]
+    ],
+    "source": "NIDCR. The Tooth Decay Process. https://www.nidcr.nih.gov/health-info/tooth-decay/more-info/tooth-decay-process",
+    "q_en": "What can an opaque white spot on enamel represent?",
+    "a_en": [
+      "Initial demineralization lesion",
+      "Subsurface mineral loss",
+      "Potentially reversible early lesion"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-026",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "medio",
+    "q": "¿Qué favorece la remineralización de una lesión inicial no cavitada?",
+    "a": [
+      [
+        "Calcio y fosfato salivales",
+        40,
+        []
+      ],
+      [
+        "Exposición adecuada a fluoruros",
+        35,
+        []
+      ],
+      [
+        "Control de azúcares y biofilm",
+        25,
+        []
+      ]
+    ],
+    "source": "NIDCR. The Tooth Decay Process. https://www.nidcr.nih.gov/health-info/tooth-decay/more-info/tooth-decay-process",
+    "q_en": "What favors remineralization of an initial non-cavitated lesion?",
+    "a_en": [
+      "Salivary calcium and phosphate",
+      "Appropriate fluoride exposure",
+      "Control of sugars and biofilm"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-027",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "medio",
+    "q": "¿Por qué el esmalte no siente dolor por sí mismo?",
+    "a": [
+      [
+        "Es acelular al madurar",
+        40,
+        []
+      ],
+      [
+        "No contiene terminaciones nerviosas",
+        35,
+        []
+      ],
+      [
+        "La sensibilidad suele originarse en dentina o pulpa",
+        25,
+        []
+      ]
+    ],
+    "source": "Farci F, Soni A. Histology, Tooth. StatPearls. NCBI Bookshelf; 2023. https://www.ncbi.nlm.nih.gov/books/NBK572055/",
+    "q_en": "Why does enamel itself not feel pain?",
+    "a_en": [
+      "Is acellular when mature",
+      "Contains no nerve endings",
+      "Sensitivity usually originates in dentin or pulp"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-028",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "medio",
+    "q": "¿Qué diferencia al cemento radicular del esmalte?",
+    "a": [
+      [
+        "Cubre la raíz",
+        40,
+        []
+      ],
+      [
+        "Permite inserción de fibras periodontales",
+        35,
+        []
+      ],
+      [
+        "Es menos mineralizado que el esmalte",
+        25,
+        []
+      ]
+    ],
+    "source": "American Dental Association. MouthHealthy. Tooth: anatomy and tissues. https://www.mouthhealthy.org/all-topics-a-z/tooth",
+    "q_en": "How does root cementum differ from enamel?",
+    "a_en": [
+      "Covers the root",
+      "Allows periodontal fiber attachment",
+      "Is less mineralized than enamel"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-029",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "medio",
+    "q": "¿Qué es la unión amelocementaria?",
+    "a": [
+      [
+        "Límite entre esmalte y cemento",
+        40,
+        []
+      ],
+      [
+        "Se ubica en región cervical",
+        35,
+        []
+      ],
+      [
+        "La relación entre ambos tejidos puede variar",
+        25,
+        []
+      ]
+    ],
+    "source": "Morris AL, Tadi P. Anatomy, Head and Neck, Teeth. StatPearls. NCBI Bookshelf; 2023. https://www.ncbi.nlm.nih.gov/books/NBK557543/",
+    "q_en": "What is the cementoenamel junction?",
+    "a_en": [
+      "Boundary between enamel and cementum",
+      "Located in the cervical region",
+      "The relationship between tissues may vary"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-030",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "medio",
+    "q": "¿Qué es la unión amelodentinaria?",
+    "a": [
+      [
+        "Interfaz entre esmalte y dentina",
+        40,
+        []
+      ],
+      [
+        "Tiene contorno ondulado",
+        35,
+        []
+      ],
+      [
+        "Contribuye a la unión mecánica de ambos tejidos",
+        25,
+        []
+      ]
+    ],
+    "source": "Anatomy, Permanent Dentition. StatPearls. NCBI Bookshelf. https://www.ncbi.nlm.nih.gov/books/NBK570590/",
+    "q_en": "What is the dentinoenamel junction?",
+    "a_en": [
+      "Interface between enamel and dentin",
+      "Has a scalloped contour",
+      "Contributes to their mechanical union"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-031",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "medio",
+    "q": "¿Qué características describen una raíz dental?",
+    "a": [
+      [
+        "Está cubierta por cemento",
+        40,
+        []
+      ],
+      [
+        "Se relaciona con ligamento periodontal",
+        35,
+        []
+      ],
+      [
+        "Se aloja en el alveolo óseo",
+        25,
+        []
+      ]
+    ],
+    "source": "Morris AL, Tadi P. Anatomy, Head and Neck, Teeth. StatPearls. NCBI Bookshelf; 2023. https://www.ncbi.nlm.nih.gov/books/NBK557543/",
+    "q_en": "Which features describe a tooth root?",
+    "a_en": [
+      "Is covered by cementum",
+      "Is related to periodontal ligament",
+      "Sits in the bony socket"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-032",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "medio",
+    "q": "¿Por qué los molares suelen tener varias raíces?",
+    "a": [
+      [
+        "La anatomía varía según el molar",
+        40,
+        []
+      ],
+      [
+        "La división radicular contribuye al soporte",
+        35,
+        []
+      ],
+      [
+        "Molares maxilares suelen tener tres raíces",
+        25,
+        []
+      ]
+    ],
+    "source": "Morris AL, Tadi P. Anatomy, Head and Neck, Teeth. StatPearls. NCBI Bookshelf; 2023. https://www.ncbi.nlm.nih.gov/books/NBK557543/",
+    "q_en": "Why do molars often have multiple roots?",
+    "a_en": [
+      "Anatomy varies by molar",
+      "Root division contributes to support",
+      "Maxillary molars commonly have three roots"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-033",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "medio",
+    "q": "¿Qué hace distintivo al tercer molar en el desarrollo?",
+    "a": [
+      [
+        "Su desarrollo puede comenzar más tarde",
+        40,
+        []
+      ],
+      [
+        "Su formación puede continuar en adolescencia",
+        35,
+        []
+      ],
+      [
+        "Su erupción es variable y puede no ocurrir",
+        25,
+        []
+      ]
+    ],
+    "source": "Morris AL, Tadi P. Anatomy, Head and Neck, Teeth. StatPearls. NCBI Bookshelf; 2023. https://www.ncbi.nlm.nih.gov/books/NBK557543/",
+    "q_en": "What makes the third molar distinctive in development?",
+    "a_en": [
+      "Its development may begin later",
+      "Its formation may continue during adolescence",
+      "Its eruption is variable and may not occur"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-034",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "medio",
+    "q": "¿Qué funciones cumple el hueso alveolar?",
+    "a": [
+      [
+        "Forma los alveolos dentarios",
+        40,
+        []
+      ],
+      [
+        "Da soporte a las raíces",
+        35,
+        []
+      ],
+      [
+        "Se remodela ante cargas y condiciones biológicas",
+        25,
+        []
+      ]
+    ],
+    "source": "InformedHealth.org. How do teeth and the periodontium work? NCBI Bookshelf; 2026. https://www.ncbi.nlm.nih.gov/books/NBK279619/",
+    "q_en": "What functions does alveolar bone perform?",
+    "a_en": [
+      "Forms tooth sockets",
+      "Supports roots",
+      "Remodels in response to loads and biological conditions"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-035",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "medio",
+    "q": "¿Qué significa que la dentición humana sea heterodonta?",
+    "a": [
+      [
+        "Presenta diferentes tipos de dientes",
+        40,
+        []
+      ],
+      [
+        "Cada grupo tiene morfología especializada",
+        35,
+        []
+      ],
+      [
+        "Los dientes cumplen funciones distintas",
+        25,
+        []
+      ]
+    ],
+    "source": "Morris AL, Tadi P. Anatomy, Head and Neck, Teeth. StatPearls. NCBI Bookshelf; 2023. https://www.ncbi.nlm.nih.gov/books/NBK557543/",
+    "q_en": "What does it mean that human dentition is heterodont?",
+    "a_en": [
+      "Has different tooth types",
+      "Each group has specialized morphology",
+      "Teeth perform different functions"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-036",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "medio",
+    "q": "¿Qué relación existe entre forma dental y función?",
+    "a": [
+      [
+        "Incisivos tienen bordes para cortar",
+        40,
+        []
+      ],
+      [
+        "Caninos tienen cúspides para desgarrar",
+        35,
+        []
+      ],
+      [
+        "Superficies posteriores trituran alimentos",
+        25,
+        []
+      ]
+    ],
+    "source": "Morris AL, Tadi P. Anatomy, Head and Neck, Teeth. StatPearls. NCBI Bookshelf; 2023. https://www.ncbi.nlm.nih.gov/books/NBK557543/",
+    "q_en": "What is the relationship between tooth shape and function?",
+    "a_en": [
+      "Incisors have edges for cutting",
+      "Canines have cusps for tearing",
+      "Posterior surfaces grind food"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-037",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "medio",
+    "q": "¿Qué estructuras comunican la pulpa con tejidos periapicales?",
+    "a": [
+      [
+        "Foramen apical",
+        40,
+        []
+      ],
+      [
+        "Conductos accesorios cuando existen",
+        35,
+        []
+      ],
+      [
+        "Vías vasculonerviosas radiculares",
+        25,
+        []
+      ]
+    ],
+    "source": "Morris AL, Tadi P. Anatomy, Head and Neck, Teeth. StatPearls. NCBI Bookshelf; 2023. https://www.ncbi.nlm.nih.gov/books/NBK557543/",
+    "q_en": "Which structures connect the pulp with periapical tissues?",
+    "a_en": [
+      "Apical foramen",
+      "Accessory canals when present",
+      "Root neurovascular pathways"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-038",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "medio",
+    "q": "¿Qué puede encontrarse en el surco gingival sano?",
+    "a": [
+      [
+        "Espacio estrecho entre diente y encía",
+        40,
+        []
+      ],
+      [
+        "Fluido crevicular gingival",
+        35,
+        []
+      ],
+      [
+        "Microorganismos del ecosistema oral",
+        25,
+        []
+      ]
+    ],
+    "source": "InformedHealth.org. How do teeth and the periodontium work? NCBI Bookshelf; 2026. https://www.ncbi.nlm.nih.gov/books/NBK279619/",
+    "q_en": "What may be found in a healthy gingival sulcus?",
+    "a_en": [
+      "Narrow space between tooth and gingiva",
+      "Gingival crevicular fluid",
+      "Microorganisms of the oral ecosystem"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-039",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "dificil",
+    "q": "¿Por qué la placa dental no equivale a restos de comida?",
+    "a": [
+      [
+        "Es un biofilm adherido",
+        40,
+        []
+      ],
+      [
+        "Contiene comunidades microbianas organizadas",
+        35,
+        []
+      ],
+      [
+        "Puede producir ácidos desde carbohidratos",
+        25,
+        []
+      ]
+    ],
+    "source": "NIDCR. The Tooth Decay Process. https://www.nidcr.nih.gov/health-info/tooth-decay/more-info/tooth-decay-process",
+    "q_en": "Why is dental plaque not the same as food debris?",
+    "a_en": [
+      "It is an attached biofilm",
+      "Contains organized microbial communities",
+      "Can produce acids from carbohydrates"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-040",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué factores influyen en el equilibrio del biofilm oral?",
+    "a": [
+      [
+        "Frecuencia de azúcares",
+        40,
+        []
+      ],
+      [
+        "Flujo y composición salival",
+        35,
+        []
+      ],
+      [
+        "Higiene, fluoruros y condiciones del huésped",
+        25,
+        []
+      ]
+    ],
+    "source": "WHO. Oral health. https://www.who.int/news-room/fact-sheets/detail/oral-health",
+    "q_en": "Which factors influence the balance of oral biofilm?",
+    "a_en": [
+      "Frequency of sugar intake",
+      "Salivary flow and composition",
+      "Hygiene, fluoride, and host factors"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-041",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué funciones protectoras se atribuyen a la saliva?",
+    "a": [
+      [
+        "Lubrica tejidos orales",
+        40,
+        []
+      ],
+      [
+        "Ayuda al aclaramiento de sustancias",
+        35,
+        []
+      ],
+      [
+        "Amortigua ácidos y aporta minerales",
+        25,
+        []
+      ]
+    ],
+    "source": "WHO. Oral health. https://www.who.int/news-room/fact-sheets/detail/oral-health",
+    "q_en": "Which protective functions are attributed to saliva?",
+    "a_en": [
+      "Lubricates oral tissues",
+      "Helps clear substances",
+      "Buffers acids and supplies minerals"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-042",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué es la película adquirida del esmalte?",
+    "a": [
+      [
+        "Capa de moléculas salivales adsorbidas",
+        40,
+        []
+      ],
+      [
+        "Se forma sobre superficies dentales expuestas",
+        35,
+        []
+      ],
+      [
+        "Interviene en interacción entre esmalte y biofilm",
+        25,
+        []
+      ]
+    ],
+    "source": "NIDCR. The Tooth Decay Process. https://www.nidcr.nih.gov/health-info/tooth-decay/more-info/tooth-decay-process",
+    "q_en": "What is the acquired enamel pellicle?",
+    "a_en": [
+      "Layer of adsorbed salivary molecules",
+      "Forms on exposed tooth surfaces",
+      "Participates in enamel-biofilm interaction"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-043",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué describe la curva de Stephan?",
+    "a": [
+      [
+        "Caída del pH de placa tras carbohidratos fermentables",
+        40,
+        []
+      ],
+      [
+        "Recuperación gradual del pH por saliva",
+        35,
+        []
+      ],
+      [
+        "Dinámica temporal del ambiente ácido del biofilm",
+        25,
+        []
+      ]
+    ],
+    "source": "NIDCR. The Tooth Decay Process. https://www.nidcr.nih.gov/health-info/tooth-decay/more-info/tooth-decay-process",
+    "q_en": "What does the Stephan curve describe?",
+    "a_en": [
+      "Fall in plaque pH after fermentable carbohydrates",
+      "Gradual pH recovery through saliva",
+      "Time course of the biofilm's acidic environment"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-044",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué significa que una lesión de caries sea no cavitada?",
+    "a": [
+      [
+        "No presenta cavidad franca",
+        40,
+        []
+      ],
+      [
+        "Puede existir pérdida mineral subsuperficial",
+        35,
+        []
+      ],
+      [
+        "Puede manejarse sin restauración según riesgo",
+        25,
+        []
+      ]
+    ],
+    "source": "NIDCR. The Tooth Decay Process. https://www.nidcr.nih.gov/health-info/tooth-decay/more-info/tooth-decay-process",
+    "q_en": "What does it mean for a caries lesion to be non-cavitated?",
+    "a_en": [
+      "Has no frank cavity",
+      "Subsurface mineral loss may exist",
+      "May be managed non-operatively depending on risk"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-045",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "dificil",
+    "q": "¿Por qué la dentición temporal importa aunque se exfolie?",
+    "a": [
+      [
+        "Participa en masticación y habla",
+        40,
+        []
+      ],
+      [
+        "Conserva espacio para dientes permanentes",
+        35,
+        []
+      ],
+      [
+        "Contribuye al desarrollo infantil",
+        25,
+        []
+      ]
+    ],
+    "source": "Morris AL, Tadi P. Anatomy, Head and Neck, Teeth. StatPearls. NCBI Bookshelf; 2023. https://www.ncbi.nlm.nih.gov/books/NBK557543/",
+    "q_en": "Why is primary dentition important even though it is shed?",
+    "a_en": [
+      "Contributes to chewing and speech",
+      "Preserves space for permanent teeth",
+      "Contributes to child development"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-046",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué puede ocurrir si se pierde prematuramente un diente temporal?",
+    "a": [
+      [
+        "Puede perderse espacio en la arcada",
+        40,
+        []
+      ],
+      [
+        "Puede alterarse erupción del sucesor",
+        35,
+        []
+      ],
+      [
+        "El manejo depende del diente y contexto",
+        25,
+        []
+      ]
+    ],
+    "source": "Morris AL, Tadi P. Anatomy, Head and Neck, Teeth. StatPearls. NCBI Bookshelf; 2023. https://www.ncbi.nlm.nih.gov/books/NBK557543/",
+    "q_en": "What may happen if a primary tooth is lost prematurely?",
+    "a_en": [
+      "Arch space may be lost",
+      "Successor eruption may be affected",
+      "Management depends on tooth and context"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-047",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "dificil",
+    "q": "¿Por qué la erupción dental varía entre personas?",
+    "a": [
+      [
+        "Existe variabilidad biológica",
+        40,
+        []
+      ],
+      [
+        "Influyen factores genéticos y ambientales",
+        35,
+        []
+      ],
+      [
+        "Los rangos de erupción son orientativos",
+        25,
+        []
+      ]
+    ],
+    "source": "Morris AL, Tadi P. Anatomy, Head and Neck, Teeth. StatPearls. NCBI Bookshelf; 2023. https://www.ncbi.nlm.nih.gov/books/NBK557543/",
+    "q_en": "Why does tooth eruption vary between people?",
+    "a_en": [
+      "Biological variability exists",
+      "Genetic and environmental factors contribute",
+      "Eruption ranges are guides"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-048",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué características hacen importante a la lengua para la salud oral?",
+    "a": [
+      [
+        "Participa en gusto y manipulación de alimentos",
+        40,
+        []
+      ],
+      [
+        "Ayuda en deglución y habla",
+        35,
+        []
+      ],
+      [
+        "Su superficie alberga comunidades microbianas",
+        25,
+        []
+      ]
+    ],
+    "source": "WHO. Oral health. https://www.who.int/news-room/fact-sheets/detail/oral-health",
+    "q_en": "What features make the tongue important to oral health?",
+    "a_en": [
+      "Contributes to taste and food manipulation",
+      "Helps with swallowing and speech",
+      "Its surface hosts microbial communities"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-049",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué relación tiene el flujo salival con el gusto?",
+    "a": [
+      [
+        "La saliva disuelve moléculas sápidas",
+        40,
+        []
+      ],
+      [
+        "Facilita contacto con receptores gustativos",
+        35,
+        []
+      ],
+      [
+        "La sequedad puede modificar la experiencia gustativa",
+        25,
+        []
+      ]
+    ],
+    "source": "WHO. Oral health. https://www.who.int/news-room/fact-sheets/detail/oral-health",
+    "q_en": "How is salivary flow related to taste?",
+    "a_en": [
+      "Saliva dissolves tastants",
+      "Facilitates contact with taste receptors",
+      "Dry mouth can alter taste experience"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DC-050",
+    "cat": "Datos curiosos de odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué elementos forman parte de la microbiota oral?",
+    "a": [
+      [
+        "Bacterias",
+        40,
+        []
+      ],
+      [
+        "Hongos y virus",
+        35,
+        []
+      ],
+      [
+        "Comunidades que varían según sitio oral",
+        25,
+        []
+      ]
+    ],
+    "source": "WHO. Oral health. https://www.who.int/news-room/fact-sheets/detail/oral-health",
+    "q_en": "Which elements are part of the oral microbiota?",
+    "a_en": [
+      "Bacteria",
+      "Fungi and viruses",
+      "Communities that vary by oral site"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  }
+]

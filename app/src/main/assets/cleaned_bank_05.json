@@ -1,0 +1,2902 @@
+[
+  {
+    "id": "ORG17-1",
+    "cat": "Operatoria dental",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en el diagnóstico de caries?",
+    "a": [
+      [
+        "evaluación visual y táctil",
+        45,
+        []
+      ],
+      [
+        "actividad y severidad de la lesión",
+        30,
+        []
+      ],
+      [
+        "radiografías cuando estén indicadas",
+        15,
+        []
+      ],
+      [
+        "riesgo individual de caries",
+        10,
+        []
+      ]
+    ],
+    "source": "FDI; EFCD-ESE-ORCA; literatura de operatoria dental y odontología restauradora indexada."
+  },
+  {
+    "id": "ORG17-5",
+    "cat": "Operatoria dental",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en el enfoque de mínima intervención en operatoria dental?",
+    "a": [
+      [
+        "preservación de tejido sano",
+        45,
+        []
+      ],
+      [
+        "control de la enfermedad de caries",
+        30,
+        []
+      ],
+      [
+        "intervención restauradora cuando esté indicada",
+        15,
+        []
+      ],
+      [
+        "reparación o mantenimiento de restauraciones cuando sea posible",
+        10,
+        []
+      ]
+    ],
+    "source": "FDI; EFCD-ESE-ORCA; literatura de operatoria dental y odontología restauradora indexada."
+  },
+  {
+    "id": "ORG17-9",
+    "cat": "Operatoria dental",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la remoción de tejido cariado?",
+    "a": [
+      [
+        "preservar tejido sano",
+        45,
+        []
+      ],
+      [
+        "lograr un sellado restaurador adecuado",
+        30,
+        []
+      ],
+      [
+        "proteger la pulpa",
+        15,
+        []
+      ],
+      [
+        "adaptar la profundidad de remoción a la lesión",
+        10,
+        []
+      ]
+    ],
+    "source": "FDI; EFCD-ESE-ORCA; literatura de operatoria dental y odontología restauradora indexada."
+  },
+  {
+    "id": "ORG17-13",
+    "cat": "Operatoria dental",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en el manejo de una lesión cariosa profunda?",
+    "a": [
+      [
+        "valoración pulpar",
+        45,
+        []
+      ],
+      [
+        "remoción selectiva apropiada",
+        30,
+        []
+      ],
+      [
+        "preservación de dentina cercana a la pulpa",
+        15,
+        []
+      ],
+      [
+        "sellado restaurador eficaz",
+        10,
+        []
+      ]
+    ],
+    "source": "FDI; EFCD-ESE-ORCA; literatura de operatoria dental y odontología restauradora indexada."
+  },
+  {
+    "id": "ORG17-17",
+    "cat": "Operatoria dental",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en el aislamiento del campo operatorio?",
+    "a": [
+      [
+        "control de humedad",
+        45,
+        []
+      ],
+      [
+        "visibilidad y acceso",
+        30,
+        []
+      ],
+      [
+        "protección de tejidos",
+        15,
+        []
+      ],
+      [
+        "reducción de contaminación",
+        10,
+        []
+      ]
+    ],
+    "source": "FDI; EFCD-ESE-ORCA; literatura de operatoria dental y odontología restauradora indexada."
+  },
+  {
+    "id": "ORG17-21",
+    "cat": "Operatoria dental",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en el diseño de una preparación cavitaria adhesiva?",
+    "a": [
+      [
+        "preservación de estructura dental",
+        45,
+        []
+      ],
+      [
+        "acceso suficiente",
+        30,
+        []
+      ],
+      [
+        "márgenes accesibles y limpios",
+        15,
+        []
+      ],
+      [
+        "geometría compatible con el material",
+        10,
+        []
+      ]
+    ],
+    "source": "FDI; EFCD-ESE-ORCA; literatura de operatoria dental y odontología restauradora indexada."
+  },
+  {
+    "id": "ORG17-25",
+    "cat": "Operatoria dental",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la adhesión de materiales restauradores al diente?",
+    "a": [
+      [
+        "preparación del sustrato",
+        45,
+        []
+      ],
+      [
+        "control de humedad",
+        30,
+        []
+      ],
+      [
+        "sistema adhesivo adecuado",
+        15,
+        []
+      ],
+      [
+        "polimerización correcta cuando corresponda",
+        10,
+        []
+      ]
+    ],
+    "source": "FDI; EFCD-ESE-ORCA; literatura de operatoria dental y odontología restauradora indexada."
+  },
+  {
+    "id": "ORG17-29",
+    "cat": "Operatoria dental",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en el grabado ácido en procedimientos adhesivos?",
+    "a": [
+      [
+        "modificación de la superficie del esmalte",
+        45,
+        []
+      ],
+      [
+        "aumento de microrretención",
+        30,
+        []
+      ],
+      [
+        "lavado cuando el protocolo lo requiere",
+        15,
+        []
+      ],
+      [
+        "control de contaminación posterior",
+        10,
+        []
+      ]
+    ],
+    "source": "FDI; EFCD-ESE-ORCA; literatura de operatoria dental y odontología restauradora indexada."
+  },
+  {
+    "id": "ORG17-33",
+    "cat": "Operatoria dental",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en el uso clínico de resinas compuestas?",
+    "a": [
+      [
+        "adhesión al sustrato",
+        45,
+        []
+      ],
+      [
+        "incrementos o técnica apropiada",
+        30,
+        []
+      ],
+      [
+        "fotopolimerización adecuada",
+        15,
+        []
+      ],
+      [
+        "acabado y ajuste oclusal",
+        10,
+        []
+      ]
+    ],
+    "source": "FDI; EFCD-ESE-ORCA; literatura de operatoria dental y odontología restauradora indexada."
+  },
+  {
+    "id": "ORG17-37",
+    "cat": "Operatoria dental",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en las propiedades clínicas de los ionómeros de vidrio?",
+    "a": [
+      [
+        "adhesión a tejidos dentales",
+        45,
+        []
+      ],
+      [
+        "liberación de flúor",
+        30,
+        []
+      ],
+      [
+        "sensibilidad a humedad durante la maduración",
+        15,
+        []
+      ],
+      [
+        "uso según indicación clínica",
+        10,
+        []
+      ]
+    ],
+    "source": "FDI; EFCD-ESE-ORCA; literatura de operatoria dental y odontología restauradora indexada."
+  },
+  {
+    "id": "ORG17-41",
+    "cat": "Operatoria dental",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la reconstrucción de contactos proximales?",
+    "a": [
+      [
+        "matriz correctamente adaptada",
+        45,
+        []
+      ],
+      [
+        "cuña para adaptación cervical",
+        30,
+        []
+      ],
+      [
+        "contacto proximal adecuado",
+        15,
+        []
+      ],
+      [
+        "contorno anatómico",
+        10,
+        []
+      ]
+    ],
+    "source": "FDI; EFCD-ESE-ORCA; literatura de operatoria dental y odontología restauradora indexada."
+  },
+  {
+    "id": "ORG17-45",
+    "cat": "Operatoria dental",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la fotopolimerización de materiales restauradores?",
+    "a": [
+      [
+        "irradiancia adecuada",
+        45,
+        []
+      ],
+      [
+        "tiempo de exposición suficiente",
+        30,
+        []
+      ],
+      [
+        "distancia y orientación de la lámpara",
+        15,
+        []
+      ],
+      [
+        "espesor de cada incremento",
+        10,
+        []
+      ]
+    ],
+    "source": "FDI; EFCD-ESE-ORCA; literatura de operatoria dental y odontología restauradora indexada."
+  },
+  {
+    "id": "ORG17-49",
+    "cat": "Operatoria dental",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en el control de los efectos de la contracción de polimerización?",
+    "a": [
+      [
+        "técnica incremental cuando esté indicada",
+        45,
+        []
+      ],
+      [
+        "control del volumen de cada incremento",
+        30,
+        []
+      ],
+      [
+        "adhesión adecuada",
+        15,
+        []
+      ],
+      [
+        "diseño restaurador apropiado",
+        10,
+        []
+      ]
+    ],
+    "source": "FDI; EFCD-ESE-ORCA; literatura de operatoria dental y odontología restauradora indexada."
+  },
+  {
+    "id": "ORG17-53",
+    "cat": "Operatoria dental",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en el acabado y pulido de restauraciones directas?",
+    "a": [
+      [
+        "anatomía adecuada",
+        45,
+        []
+      ],
+      [
+        "superficie lisa",
+        30,
+        []
+      ],
+      [
+        "márgenes continuos",
+        15,
+        []
+      ],
+      [
+        "reducción de retención de biofilm",
+        10,
+        []
+      ]
+    ],
+    "source": "FDI; EFCD-ESE-ORCA; literatura de operatoria dental y odontología restauradora indexada."
+  },
+  {
+    "id": "ORG17-57",
+    "cat": "Operatoria dental",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en el ajuste oclusal de una restauración?",
+    "a": [
+      [
+        "contactos funcionales apropiados",
+        45,
+        []
+      ],
+      [
+        "ausencia de interferencias relevantes",
+        30,
+        []
+      ],
+      [
+        "anatomía compatible con la oclusión",
+        15,
+        []
+      ],
+      [
+        "evaluación en máxima intercuspidación y movimientos cuando proceda",
+        10,
+        []
+      ]
+    ],
+    "source": "FDI; EFCD-ESE-ORCA; literatura de operatoria dental y odontología restauradora indexada."
+  },
+  {
+    "id": "ORG17-61",
+    "cat": "Operatoria dental",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la sensibilidad después de una restauración?",
+    "a": [
+      [
+        "evaluación de la profundidad y pulpa",
+        45,
+        []
+      ],
+      [
+        "control de humedad",
+        30,
+        []
+      ],
+      [
+        "adaptación marginal",
+        15,
+        []
+      ],
+      [
+        "revisión de la oclusión",
+        10,
+        []
+      ]
+    ],
+    "source": "FDI; EFCD-ESE-ORCA; literatura de operatoria dental y odontología restauradora indexada."
+  },
+  {
+    "id": "ORG17-65",
+    "cat": "Operatoria dental",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la protección de la pulpa en operatoria dental?",
+    "a": [
+      [
+        "preservación de dentina remanente",
+        45,
+        []
+      ],
+      [
+        "sellado adecuado",
+        30,
+        []
+      ],
+      [
+        "valoración del estado pulpar",
+        15,
+        []
+      ],
+      [
+        "uso selectivo de materiales protectores",
+        10,
+        []
+      ]
+    ],
+    "source": "FDI; EFCD-ESE-ORCA; literatura de operatoria dental y odontología restauradora indexada."
+  },
+  {
+    "id": "ORG17-69",
+    "cat": "Operatoria dental",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la evaluación de una restauración existente?",
+    "a": [
+      [
+        "adaptación marginal",
+        45,
+        []
+      ],
+      [
+        "caries asociada a restauración",
+        30,
+        []
+      ],
+      [
+        "fractura o pérdida de material",
+        15,
+        []
+      ],
+      [
+        "función y estética",
+        10,
+        []
+      ]
+    ],
+    "source": "FDI; EFCD-ESE-ORCA; literatura de operatoria dental y odontología restauradora indexada."
+  },
+  {
+    "id": "ORG17-73",
+    "cat": "Operatoria dental",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la reparación de una restauración defectuosa?",
+    "a": [
+      [
+        "defecto localizado",
+        45,
+        []
+      ],
+      [
+        "posibilidad de acceso y aislamiento",
+        30,
+        []
+      ],
+      [
+        "adhesión al sustrato existente",
+        15,
+        []
+      ],
+      [
+        "conservación de tejido dental",
+        10,
+        []
+      ]
+    ],
+    "source": "FDI; EFCD-ESE-ORCA; literatura de operatoria dental y odontología restauradora indexada."
+  },
+  {
+    "id": "ORG17-77",
+    "cat": "Operatoria dental",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en el sellado o manejo microinvasivo de lesiones de caries?",
+    "a": [
+      [
+        "evaluación de actividad",
+        45,
+        []
+      ],
+      [
+        "integridad superficial",
+        30,
+        []
+      ],
+      [
+        "control del riesgo de caries",
+        15,
+        []
+      ],
+      [
+        "seguimiento clínico",
+        10,
+        []
+      ]
+    ],
+    "source": "FDI; EFCD-ESE-ORCA; literatura de operatoria dental y odontología restauradora indexada."
+  },
+  {
+    "id": "ORG17-81",
+    "cat": "Operatoria dental",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en el manejo restaurador de desgaste dental?",
+    "a": [
+      [
+        "identificación de la causa",
+        45,
+        []
+      ],
+      [
+        "actividad y progresión",
+        30,
+        []
+      ],
+      [
+        "cantidad de estructura remanente",
+        15,
+        []
+      ],
+      [
+        "objetivos funcionales y estéticos",
+        10,
+        []
+      ]
+    ],
+    "source": "FDI; EFCD-ESE-ORCA; literatura de operatoria dental y odontología restauradora indexada."
+  },
+  {
+    "id": "ORG17-85",
+    "cat": "Operatoria dental",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en el manejo restaurador de una fractura coronaria?",
+    "a": [
+      [
+        "extensión de la fractura",
+        45,
+        []
+      ],
+      [
+        "estado pulpar",
+        30,
+        []
+      ],
+      [
+        "tejido dental remanente",
+        15,
+        []
+      ],
+      [
+        "función y posibilidad restauradora",
+        10,
+        []
+      ]
+    ],
+    "source": "FDI; EFCD-ESE-ORCA; literatura de operatoria dental y odontología restauradora indexada."
+  },
+  {
+    "id": "ORG17-89",
+    "cat": "Operatoria dental",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la selección de una restauración indirecta adhesiva?",
+    "a": [
+      [
+        "cantidad de tejido remanente",
+        45,
+        []
+      ],
+      [
+        "demanda funcional",
+        30,
+        []
+      ],
+      [
+        "posibilidad de aislamiento",
+        15,
+        []
+      ],
+      [
+        "material y diseño restaurador",
+        10,
+        []
+      ]
+    ],
+    "source": "FDI; EFCD-ESE-ORCA; literatura de operatoria dental y odontología restauradora indexada."
+  },
+  {
+    "id": "ORG17-93",
+    "cat": "Operatoria dental",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la evaluación clínica de restauraciones mediante criterios estandarizados?",
+    "a": [
+      [
+        "propiedades funcionales",
+        45,
+        []
+      ],
+      [
+        "propiedades biológicas",
+        30,
+        []
+      ],
+      [
+        "propiedades estéticas",
+        15,
+        []
+      ],
+      [
+        "seguimiento y decisión de mantener, reparar o reemplazar",
+        10,
+        []
+      ]
+    ],
+    "source": "FDI; EFCD-ESE-ORCA; literatura de operatoria dental y odontología restauradora indexada."
+  },
+  {
+    "id": "ORG17-97",
+    "cat": "Operatoria dental",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la prevención de caries secundaria alrededor de restauraciones?",
+    "a": [
+      [
+        "control de biofilm",
+        45,
+        []
+      ],
+      [
+        "control del riesgo de caries",
+        30,
+        []
+      ],
+      [
+        "márgenes restauradores adecuados",
+        15,
+        []
+      ],
+      [
+        "seguimiento periódico",
+        10,
+        []
+      ]
+    ],
+    "source": "FDI; EFCD-ESE-ORCA; literatura de operatoria dental y odontología restauradora indexada."
+  },
+  {
+    "id": "ORG18-1",
+    "cat": "Anestesia dental",
+    "difficulty": "facil",
+    "q": "¿Qué cuatro elementos deben considerarse en la selección del anestésico local en odontología?",
+    "a": [
+      [
+        "antecedentes médicos",
+        45,
+        []
+      ],
+      [
+        "peso y edad del paciente",
+        30,
+        []
+      ],
+      [
+        "duración del procedimiento",
+        15,
+        []
+      ],
+      [
+        "tipo de procedimiento",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Use of Local Anesthesia for Pediatric Dental Patients; literatura anestésica odontológica indexada."
+  },
+  {
+    "id": "ORG18-5",
+    "cat": "Anestesia dental",
+    "difficulty": "facil",
+    "q": "¿Qué cuatro elementos deben considerarse en el mecanismo de acción de los anestésicos locales?",
+    "a": [
+      [
+        "bloqueo de canales de sodio",
+        45,
+        []
+      ],
+      [
+        "disminución de la propagación del potencial de acción",
+        30,
+        []
+      ],
+      [
+        "pérdida reversible de la conducción nerviosa",
+        15,
+        []
+      ],
+      [
+        "reducción de la transmisión nociceptiva",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Use of Local Anesthesia for Pediatric Dental Patients; literatura anestésica odontológica indexada."
+  },
+  {
+    "id": "ORG18-9",
+    "cat": "Anestesia dental",
+    "difficulty": "facil",
+    "q": "¿Qué cuatro elementos deben considerarse en los anestésicos locales del grupo amida?",
+    "a": [
+      [
+        "lidocaína",
+        45,
+        []
+      ],
+      [
+        "mepivacaína",
+        30,
+        []
+      ],
+      [
+        "prilocaína",
+        15,
+        []
+      ],
+      [
+        "articaína",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Use of Local Anesthesia for Pediatric Dental Patients; literatura anestésica odontológica indexada."
+  },
+  {
+    "id": "ORG18-13",
+    "cat": "Anestesia dental",
+    "difficulty": "facil",
+    "q": "¿Qué cuatro elementos deben considerarse en los anestésicos locales del grupo éster?",
+    "a": [
+      [
+        "procaína",
+        45,
+        []
+      ],
+      [
+        "benzocaína",
+        30,
+        []
+      ],
+      [
+        "tetracaína",
+        15,
+        []
+      ],
+      [
+        "cloroprocaína",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Use of Local Anesthesia for Pediatric Dental Patients; literatura anestésica odontológica indexada."
+  },
+  {
+    "id": "ORG18-17",
+    "cat": "Anestesia dental",
+    "difficulty": "facil",
+    "q": "¿Qué cuatro elementos deben considerarse en el uso de vasoconstrictores con anestésicos locales?",
+    "a": [
+      [
+        "disminución de la absorción sistémica",
+        45,
+        []
+      ],
+      [
+        "prolongación del efecto local",
+        30,
+        []
+      ],
+      [
+        "mejor control de sangrado",
+        15,
+        []
+      ],
+      [
+        "reducción del pico plasmático del anestésico",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Use of Local Anesthesia for Pediatric Dental Patients; literatura anestésica odontológica indexada."
+  },
+  {
+    "id": "ORG18-21",
+    "cat": "Anestesia dental",
+    "difficulty": "facil",
+    "q": "¿Qué cuatro elementos deben considerarse en la evaluación médica antes de administrar anestesia local?",
+    "a": [
+      [
+        "medicamentos actuales",
+        45,
+        []
+      ],
+      [
+        "alergias o reacciones previas",
+        30,
+        []
+      ],
+      [
+        "enfermedades sistémicas",
+        15,
+        []
+      ],
+      [
+        "peso corporal",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Use of Local Anesthesia for Pediatric Dental Patients; literatura anestésica odontológica indexada."
+  },
+  {
+    "id": "ORG18-25",
+    "cat": "Anestesia dental",
+    "difficulty": "facil",
+    "q": "¿Qué cuatro elementos deben considerarse en el cálculo de la dosis máxima en pacientes pediátricos?",
+    "a": [
+      [
+        "peso corporal",
+        45,
+        []
+      ],
+      [
+        "concentración del anestésico",
+        30,
+        []
+      ],
+      [
+        "cantidad total administrada",
+        15,
+        []
+      ],
+      [
+        "dosis máxima recomendada",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Use of Local Anesthesia for Pediatric Dental Patients; literatura anestésica odontológica indexada."
+  },
+  {
+    "id": "ORG18-29",
+    "cat": "Anestesia dental",
+    "difficulty": "facil",
+    "q": "¿Qué cuatro elementos deben considerarse en el uso de lidocaína en anestesia dental pediátrica?",
+    "a": [
+      [
+        "es un anestésico tipo amida",
+        45,
+        []
+      ],
+      [
+        "la dosis debe calcularse por peso",
+        30,
+        []
+      ],
+      [
+        "puede combinarse con epinefrina",
+        15,
+        []
+      ],
+      [
+        "debe utilizarse la menor dosis eficaz",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Use of Local Anesthesia for Pediatric Dental Patients; literatura anestésica odontológica indexada."
+  },
+  {
+    "id": "ORG18-33",
+    "cat": "Anestesia dental",
+    "difficulty": "medio",
+    "q": "¿Qué cuatro elementos deben considerarse en el uso de articaína en odontología pediátrica?",
+    "a": [
+      [
+        "es una amida con grupo éster adicional",
+        45,
+        []
+      ],
+      [
+        "se utiliza en concentraciones del 4 por ciento",
+        30,
+        []
+      ],
+      [
+        "su dosis debe calcularse por peso",
+        15,
+        []
+      ],
+      [
+        "el fabricante no recomienda su uso en menores de cuatro años",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Use of Local Anesthesia for Pediatric Dental Patients; literatura anestésica odontológica indexada."
+  },
+  {
+    "id": "ORG18-37",
+    "cat": "Anestesia dental",
+    "difficulty": "medio",
+    "q": "¿Qué cuatro elementos deben considerarse en las características clínicas de la mepivacaína?",
+    "a": [
+      [
+        "es un anestésico tipo amida",
+        45,
+        []
+      ],
+      [
+        "puede formularse sin vasoconstrictor",
+        30,
+        []
+      ],
+      [
+        "su duración depende de la formulación y técnica",
+        15,
+        []
+      ],
+      [
+        "la dosis debe calcularse por peso",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Use of Local Anesthesia for Pediatric Dental Patients; literatura anestésica odontológica indexada."
+  },
+  {
+    "id": "ORG18-41",
+    "cat": "Anestesia dental",
+    "difficulty": "medio",
+    "q": "¿Qué cuatro elementos deben considerarse en las precauciones relacionadas con la prilocaína?",
+    "a": [
+      [
+        "puede favorecer metahemoglobinemia",
+        45,
+        []
+      ],
+      [
+        "debe valorarse el riesgo individual",
+        30,
+        []
+      ],
+      [
+        "la dosis debe controlarse",
+        15,
+        []
+      ],
+      [
+        "su uso requiere precaución en pacientes con alteraciones de oxigenación",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Use of Local Anesthesia for Pediatric Dental Patients; literatura anestésica odontológica indexada."
+  },
+  {
+    "id": "ORG18-45",
+    "cat": "Anestesia dental",
+    "difficulty": "medio",
+    "q": "¿Qué cuatro elementos deben considerarse en las características clínicas de la bupivacaína?",
+    "a": [
+      [
+        "es de acción prolongada",
+        45,
+        []
+      ],
+      [
+        "puede prolongar la anestesia de tejidos blandos",
+        30,
+        []
+      ],
+      [
+        "aumenta el riesgo de mordedura posoperatoria en niños",
+        15,
+        []
+      ],
+      [
+        "su uso pediátrico requiere selección cuidadosa",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Use of Local Anesthesia for Pediatric Dental Patients; literatura anestésica odontológica indexada."
+  },
+  {
+    "id": "ORG18-49",
+    "cat": "Anestesia dental",
+    "difficulty": "medio",
+    "q": "¿Qué cuatro elementos deben considerarse en el uso de anestésicos tópicos?",
+    "a": [
+      [
+        "reduce la molestia de la punción",
+        45,
+        []
+      ],
+      [
+        "debe aplicarse en cantidad adecuada",
+        30,
+        []
+      ],
+      [
+        "también puede absorberse sistémicamente",
+        15,
+        []
+      ],
+      [
+        "no sustituye la técnica de inyección cuando se requiere anestesia profunda",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Use of Local Anesthesia for Pediatric Dental Patients; literatura anestésica odontológica indexada."
+  },
+  {
+    "id": "ORG18-53",
+    "cat": "Anestesia dental",
+    "difficulty": "dificil",
+    "q": "¿Qué cuatro elementos deben considerarse en la selección de agujas para anestesia dental?",
+    "a": [
+      [
+        "longitud adecuada a la técnica",
+        45,
+        []
+      ],
+      [
+        "calibre apropiado",
+        30,
+        []
+      ],
+      [
+        "capacidad de aspiración",
+        15,
+        []
+      ],
+      [
+        "consideración de la anatomía del paciente",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Use of Local Anesthesia for Pediatric Dental Patients; literatura anestésica odontológica indexada."
+  },
+  {
+    "id": "ORG18-57",
+    "cat": "Anestesia dental",
+    "difficulty": "dificil",
+    "q": "¿Qué cuatro elementos deben considerarse en la aspiración antes de inyectar anestésico local?",
+    "a": [
+      [
+        "ayuda a detectar colocación intravascular",
+        45,
+        []
+      ],
+      [
+        "debe realizarse según la técnica",
+        30,
+        []
+      ],
+      [
+        "reduce el riesgo de inyección intravascular",
+        15,
+        []
+      ],
+      [
+        "debe acompañarse de inyección lenta",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Use of Local Anesthesia for Pediatric Dental Patients; literatura anestésica odontológica indexada."
+  },
+  {
+    "id": "ORG18-61",
+    "cat": "Anestesia dental",
+    "difficulty": "dificil",
+    "q": "¿Qué cuatro elementos deben considerarse en la administración lenta del anestésico local?",
+    "a": [
+      [
+        "disminuye la molestia de la inyección",
+        45,
+        []
+      ],
+      [
+        "permite mayor control de la administración",
+        30,
+        []
+      ],
+      [
+        "reduce la probabilidad de administración rápida",
+        15,
+        []
+      ],
+      [
+        "forma parte de una técnica segura",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Use of Local Anesthesia for Pediatric Dental Patients; literatura anestésica odontológica indexada."
+  },
+  {
+    "id": "ORG18-65",
+    "cat": "Anestesia dental",
+    "difficulty": "dificil",
+    "q": "¿Qué cuatro elementos deben considerarse en la anestesia por infiltración?",
+    "a": [
+      [
+        "deposición del anestésico cerca del nervio terminal",
+        45,
+        []
+      ],
+      [
+        "uso frecuente en maxilar",
+        30,
+        []
+      ],
+      [
+        "depende de la difusión por los tejidos",
+        15,
+        []
+      ],
+      [
+        "requiere conocimiento anatómico",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Use of Local Anesthesia for Pediatric Dental Patients; literatura anestésica odontológica indexada."
+  },
+  {
+    "id": "ORG18-69",
+    "cat": "Anestesia dental",
+    "difficulty": "dificil",
+    "q": "¿Qué cuatro elementos deben considerarse en el bloqueo del nervio alveolar inferior?",
+    "a": [
+      [
+        "deposición cercana al nervio alveolar inferior",
+        45,
+        []
+      ],
+      [
+        "anestesia de dientes mandibulares del lado tratado",
+        30,
+        []
+      ],
+      [
+        "requiere referencias anatómicas",
+        15,
+        []
+      ],
+      [
+        "la técnica debe adaptarse a la anatomía pediátrica",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Use of Local Anesthesia for Pediatric Dental Patients; literatura anestésica odontológica indexada."
+  },
+  {
+    "id": "ORG18-73",
+    "cat": "Anestesia dental",
+    "difficulty": "extremo",
+    "q": "¿Qué cuatro elementos deben considerarse en la anestesia de tejidos palatinos?",
+    "a": [
+      [
+        "anestesia de mucosa palatina",
+        45,
+        []
+      ],
+      [
+        "requiere control de la molestia de la punción",
+        30,
+        []
+      ],
+      [
+        "puede necesitarse para procedimientos palatinos",
+        15,
+        []
+      ],
+      [
+        "debe administrarse lentamente",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Use of Local Anesthesia for Pediatric Dental Patients; literatura anestésica odontológica indexada."
+  },
+  {
+    "id": "ORG18-77",
+    "cat": "Anestesia dental",
+    "difficulty": "extremo",
+    "q": "¿Qué cuatro elementos deben considerarse en la anestesia del ligamento periodontal?",
+    "a": [
+      [
+        "deposición de pequeño volumen en el espacio periodontal",
+        45,
+        []
+      ],
+      [
+        "puede utilizarse como complemento",
+        30,
+        []
+      ],
+      [
+        "produce anestesia localizada",
+        15,
+        []
+      ],
+      [
+        "requiere presión y técnica controladas",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Use of Local Anesthesia for Pediatric Dental Patients; literatura anestésica odontológica indexada."
+  },
+  {
+    "id": "ORG18-81",
+    "cat": "Anestesia dental",
+    "difficulty": "extremo",
+    "q": "¿Qué cuatro elementos deben considerarse en la anestesia intrapulpar durante endodoncia?",
+    "a": [
+      [
+        "requiere acceso al tejido pulpar",
+        45,
+        []
+      ],
+      [
+        "puede producir anestesia profunda local",
+        30,
+        []
+      ],
+      [
+        "se utiliza como técnica complementaria",
+        15,
+        []
+      ],
+      [
+        "la presión durante la administración es relevante",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Use of Local Anesthesia for Pediatric Dental Patients; literatura anestésica odontológica indexada."
+  },
+  {
+    "id": "ORG18-85",
+    "cat": "Anestesia dental",
+    "difficulty": "extremo",
+    "q": "¿Qué cuatro elementos deben considerarse en la toxicidad sistémica por anestésicos locales?",
+    "a": [
+      [
+        "relación con dosis y concentración plasmática",
+        45,
+        []
+      ],
+      [
+        "manifestaciones neurológicas",
+        30,
+        []
+      ],
+      [
+        "posibles efectos cardiovasculares",
+        15,
+        []
+      ],
+      [
+        "prevención mediante cálculo y técnica adecuados",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Use of Local Anesthesia for Pediatric Dental Patients; literatura anestésica odontológica indexada."
+  },
+  {
+    "id": "ORG18-89",
+    "cat": "Anestesia dental",
+    "difficulty": "extremo",
+    "q": "¿Qué cuatro elementos deben considerarse en el riesgo de metahemoglobinemia asociado a anestésicos?",
+    "a": [
+      [
+        "oxidación de la hemoglobina",
+        45,
+        []
+      ],
+      [
+        "disminución de la capacidad de transportar oxígeno",
+        30,
+        []
+      ],
+      [
+        "riesgo con ciertos agentes como prilocaína y benzocaína",
+        15,
+        []
+      ],
+      [
+        "cianosis como posible signo clínico",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Use of Local Anesthesia for Pediatric Dental Patients; literatura anestésica odontológica indexada."
+  },
+  {
+    "id": "ORG18-93",
+    "cat": "Anestesia dental",
+    "difficulty": "extremo",
+    "q": "¿Qué cuatro elementos deben considerarse en las complicaciones locales de la anestesia dental?",
+    "a": [
+      [
+        "hematoma",
+        45,
+        []
+      ],
+      [
+        "trismus",
+        30,
+        []
+      ],
+      [
+        "parestesia",
+        15,
+        []
+      ],
+      [
+        "traumatismo de tejidos blandos",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Use of Local Anesthesia for Pediatric Dental Patients; literatura anestésica odontológica indexada."
+  },
+  {
+    "id": "ORG18-97",
+    "cat": "Anestesia dental",
+    "difficulty": "extremo",
+    "q": "¿Qué cuatro elementos deben considerarse en la seguridad de la anestesia local en niños?",
+    "a": [
+      [
+        "dosis basada en peso",
+        45,
+        []
+      ],
+      [
+        "registro del anestésico y cantidad administrada",
+        30,
+        []
+      ],
+      [
+        "supervisión durante el inicio del efecto",
+        15,
+        []
+      ],
+      [
+        "instrucciones para evitar mordeduras de tejidos blandos",
+        10,
+        []
+      ]
+    ],
+    "source": "AAPD. Use of Local Anesthesia for Pediatric Dental Patients; literatura anestésica odontológica indexada."
+  },
+  {
+    "id": "ORG19-1",
+    "cat": "Anatomía dental",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente la organización general de la dentición humana?",
+    "a": [
+      [
+        "20 dientes temporales",
+        45,
+        []
+      ],
+      [
+        "32 dientes permanentes",
+        30,
+        []
+      ],
+      [
+        "incisivos, caninos y molares en dentición temporal",
+        15,
+        []
+      ],
+      [
+        "incisivos, caninos, premolares y molares en dentición permanente",
+        10,
+        []
+      ]
+    ],
+    "source": "NCBI Bookshelf: Anatomy, Head and Neck, Teeth; Anatomy, Permanent Dentition; literatura científica de anatomía y erupción dental."
+  },
+  {
+    "id": "ORG19-5",
+    "cat": "Anatomía dental",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente la anatomía de los incisivos centrales y laterales superiores?",
+    "a": [
+      [
+        "borde incisal",
+        45,
+        []
+      ],
+      [
+        "cíngulo en la superficie lingual",
+        30,
+        []
+      ],
+      [
+        "fosa lingual",
+        15,
+        []
+      ],
+      [
+        "una raíz generalmente única",
+        10,
+        []
+      ]
+    ],
+    "source": "NCBI Bookshelf: Anatomy, Head and Neck, Teeth; Anatomy, Permanent Dentition; literatura científica de anatomía y erupción dental."
+  },
+  {
+    "id": "ORG19-9",
+    "cat": "Anatomía dental",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente la anatomía de los incisivos mandibulares?",
+    "a": [
+      [
+        "coronas relativamente estrechas mesiodistalmente",
+        45,
+        []
+      ],
+      [
+        "bordes incisales",
+        30,
+        []
+      ],
+      [
+        "cíngulo lingual",
+        15,
+        []
+      ],
+      [
+        "una raíz generalmente única",
+        10,
+        []
+      ]
+    ],
+    "source": "NCBI Bookshelf: Anatomy, Head and Neck, Teeth; Anatomy, Permanent Dentition; literatura científica de anatomía y erupción dental."
+  },
+  {
+    "id": "ORG19-13",
+    "cat": "Anatomía dental",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente los caninos permanentes?",
+    "a": [
+      [
+        "una cúspide",
+        45,
+        []
+      ],
+      [
+        "cresta cuspídea mesial",
+        30,
+        []
+      ],
+      [
+        "cresta cuspídea distal",
+        15,
+        []
+      ],
+      [
+        "raíz larga y generalmente única",
+        10,
+        []
+      ]
+    ],
+    "source": "NCBI Bookshelf: Anatomy, Head and Neck, Teeth; Anatomy, Permanent Dentition; literatura científica de anatomía y erupción dental."
+  },
+  {
+    "id": "ORG19-17",
+    "cat": "Anatomía dental",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente la anatomía del primer premolar maxilar?",
+    "a": [
+      [
+        "dos cúspides principales",
+        45,
+        []
+      ],
+      [
+        "cúspide vestibular generalmente mayor",
+        30,
+        []
+      ],
+      [
+        "surco marginal mesial característico",
+        15,
+        []
+      ],
+      [
+        "frecuente presencia de dos raíces o conductos",
+        10,
+        []
+      ]
+    ],
+    "source": "NCBI Bookshelf: Anatomy, Head and Neck, Teeth; Anatomy, Permanent Dentition; literatura científica de anatomía y erupción dental."
+  },
+  {
+    "id": "ORG19-21",
+    "cat": "Anatomía dental",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente la anatomía del segundo premolar maxilar?",
+    "a": [
+      [
+        "dos cúspides",
+        45,
+        []
+      ],
+      [
+        "cúspides más semejantes en altura que en el primer premolar",
+        30,
+        []
+      ],
+      [
+        "surcos suplementarios frecuentes",
+        15,
+        []
+      ],
+      [
+        "generalmente una raíz",
+        10,
+        []
+      ]
+    ],
+    "source": "NCBI Bookshelf: Anatomy, Head and Neck, Teeth; Anatomy, Permanent Dentition; literatura científica de anatomía y erupción dental."
+  },
+  {
+    "id": "ORG19-25",
+    "cat": "Anatomía dental",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente la anatomía del primer premolar mandibular?",
+    "a": [
+      [
+        "cúspide vestibular prominente",
+        45,
+        []
+      ],
+      [
+        "cúspide lingual pequeña y no funcional",
+        30,
+        []
+      ],
+      [
+        "cresta transversa marcada",
+        15,
+        []
+      ],
+      [
+        "surco mesiolingual característico",
+        10,
+        []
+      ]
+    ],
+    "source": "NCBI Bookshelf: Anatomy, Head and Neck, Teeth; Anatomy, Permanent Dentition; literatura científica de anatomía y erupción dental."
+  },
+  {
+    "id": "ORG19-29",
+    "cat": "Anatomía dental",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente la anatomía del segundo premolar mandibular?",
+    "a": [
+      [
+        "una o dos cúspides linguales",
+        45,
+        []
+      ],
+      [
+        "patrón oclusal en Y frecuente en la variante tricuspídea",
+        30,
+        []
+      ],
+      [
+        "cúspide vestibular prominente",
+        15,
+        []
+      ],
+      [
+        "mayor desarrollo lingual que el primer premolar inferior",
+        10,
+        []
+      ]
+    ],
+    "source": "NCBI Bookshelf: Anatomy, Head and Neck, Teeth; Anatomy, Permanent Dentition; literatura científica de anatomía y erupción dental."
+  },
+  {
+    "id": "ORG19-33",
+    "cat": "Anatomía dental",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente la anatomía del primer molar maxilar?",
+    "a": [
+      [
+        "cuatro cúspides principales",
+        45,
+        []
+      ],
+      [
+        "cúspide de Carabelli como variación frecuente",
+        30,
+        []
+      ],
+      [
+        "cresta oblicua",
+        15,
+        []
+      ],
+      [
+        "tres raíces",
+        10,
+        []
+      ]
+    ],
+    "source": "NCBI Bookshelf: Anatomy, Head and Neck, Teeth; Anatomy, Permanent Dentition; literatura científica de anatomía y erupción dental."
+  },
+  {
+    "id": "ORG19-37",
+    "cat": "Anatomía dental",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente la anatomía del segundo molar maxilar?",
+    "a": [
+      [
+        "tres raíces",
+        45,
+        []
+      ],
+      [
+        "cresta oblicua",
+        30,
+        []
+      ],
+      [
+        "cuatro cúspides en la forma común",
+        15,
+        []
+      ],
+      [
+        "reducción de tamaño respecto al primer molar maxilar",
+        10,
+        []
+      ]
+    ],
+    "source": "NCBI Bookshelf: Anatomy, Head and Neck, Teeth; Anatomy, Permanent Dentition; literatura científica de anatomía y erupción dental."
+  },
+  {
+    "id": "ORG19-41",
+    "cat": "Anatomía dental",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente los terceros molares?",
+    "a": [
+      [
+        "alta variabilidad morfológica",
+        45,
+        []
+      ],
+      [
+        "erupción frecuente entre la adolescencia tardía y adultez temprana",
+        30,
+        []
+      ],
+      [
+        "posibles raíces fusionadas",
+        15,
+        []
+      ],
+      [
+        "posición variable en la arcada",
+        10,
+        []
+      ]
+    ],
+    "source": "NCBI Bookshelf: Anatomy, Head and Neck, Teeth; Anatomy, Permanent Dentition; literatura científica de anatomía y erupción dental."
+  },
+  {
+    "id": "ORG19-45",
+    "cat": "Anatomía dental",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente la anatomía del primer molar mandibular?",
+    "a": [
+      [
+        "cinco cúspides en la morfología típica",
+        45,
+        []
+      ],
+      [
+        "dos raíces",
+        30,
+        []
+      ],
+      [
+        "cresta marginal mesial y distal",
+        15,
+        []
+      ],
+      [
+        "patrón de surcos característico",
+        10,
+        []
+      ]
+    ],
+    "source": "NCBI Bookshelf: Anatomy, Head and Neck, Teeth; Anatomy, Permanent Dentition; literatura científica de anatomía y erupción dental."
+  },
+  {
+    "id": "ORG19-49",
+    "cat": "Anatomía dental",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente la anatomía del segundo molar mandibular?",
+    "a": [
+      [
+        "cuatro cúspides en la forma típica",
+        45,
+        []
+      ],
+      [
+        "dos raíces",
+        30,
+        []
+      ],
+      [
+        "patrón de surcos en cruz frecuente",
+        15,
+        []
+      ],
+      [
+        "cúspides más semejantes entre sí que en el primer molar",
+        10,
+        []
+      ]
+    ],
+    "source": "NCBI Bookshelf: Anatomy, Head and Neck, Teeth; Anatomy, Permanent Dentition; literatura científica de anatomía y erupción dental."
+  },
+  {
+    "id": "ORG19-53",
+    "cat": "Anatomía dental",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente la nomenclatura de las superficies dentarias?",
+    "a": [
+      [
+        "vestibular",
+        45,
+        []
+      ],
+      [
+        "lingual o palatina",
+        30,
+        []
+      ],
+      [
+        "mesial",
+        15,
+        []
+      ],
+      [
+        "distal",
+        10,
+        []
+      ]
+    ],
+    "source": "NCBI Bookshelf: Anatomy, Head and Neck, Teeth; Anatomy, Permanent Dentition; literatura científica de anatomía y erupción dental."
+  },
+  {
+    "id": "ORG19-57",
+    "cat": "Anatomía dental",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente los principales accidentes anatómicos de la corona?",
+    "a": [
+      [
+        "cúspide",
+        45,
+        []
+      ],
+      [
+        "cresta",
+        30,
+        []
+      ],
+      [
+        "surco",
+        15,
+        []
+      ],
+      [
+        "fosa",
+        10,
+        []
+      ]
+    ],
+    "source": "NCBI Bookshelf: Anatomy, Head and Neck, Teeth; Anatomy, Permanent Dentition; literatura científica de anatomía y erupción dental."
+  },
+  {
+    "id": "ORG19-61",
+    "cat": "Anatomía dental",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente la anatomía radicular y su relación con el periodonto?",
+    "a": [
+      [
+        "cemento cubriendo la raíz",
+        45,
+        []
+      ],
+      [
+        "ligamento periodontal",
+        30,
+        []
+      ],
+      [
+        "hueso alveolar",
+        15,
+        []
+      ],
+      [
+        "ápice radicular",
+        10,
+        []
+      ]
+    ],
+    "source": "NCBI Bookshelf: Anatomy, Head and Neck, Teeth; Anatomy, Permanent Dentition; literatura científica de anatomía y erupción dental."
+  },
+  {
+    "id": "ORG19-65",
+    "cat": "Anatomía dental",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente la anatomía interna de la cámara pulpar?",
+    "a": [
+      [
+        "cámara pulpar",
+        45,
+        []
+      ],
+      [
+        "cuernos pulpares",
+        30,
+        []
+      ],
+      [
+        "conductos radiculares",
+        15,
+        []
+      ],
+      [
+        "tejido pulpar",
+        10,
+        []
+      ]
+    ],
+    "source": "NCBI Bookshelf: Anatomy, Head and Neck, Teeth; Anatomy, Permanent Dentition; literatura científica de anatomía y erupción dental."
+  },
+  {
+    "id": "ORG19-69",
+    "cat": "Anatomía dental",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente la organización de los tejidos duros dentarios?",
+    "a": [
+      [
+        "esmalte cubriendo la corona",
+        45,
+        []
+      ],
+      [
+        "dentina subyacente al esmalte",
+        30,
+        []
+      ],
+      [
+        "dentina formando gran parte del volumen dental",
+        15,
+        []
+      ],
+      [
+        "cemento cubriendo la raíz",
+        10,
+        []
+      ]
+    ],
+    "source": "NCBI Bookshelf: Anatomy, Head and Neck, Teeth; Anatomy, Permanent Dentition; literatura científica de anatomía y erupción dental."
+  },
+  {
+    "id": "ORG19-73",
+    "cat": "Anatomía dental",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente la anatomía de la unión amelocementaria?",
+    "a": [
+      [
+        "límite entre esmalte y cemento",
+        45,
+        []
+      ],
+      [
+        "transición de tejidos mineralizados",
+        30,
+        []
+      ],
+      [
+        "ubicación cervical del diente",
+        15,
+        []
+      ],
+      [
+        "relación con la dentina radicular",
+        10,
+        []
+      ]
+    ],
+    "source": "NCBI Bookshelf: Anatomy, Head and Neck, Teeth; Anatomy, Permanent Dentition; literatura científica de anatomía y erupción dental."
+  },
+  {
+    "id": "ORG19-77",
+    "cat": "Anatomía dental",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente los dientes temporales?",
+    "a": [
+      [
+        "20 dientes",
+        45,
+        []
+      ],
+      [
+        "ausencia de premolares",
+        30,
+        []
+      ],
+      [
+        "esmalte relativamente delgado",
+        15,
+        []
+      ],
+      [
+        "cámaras pulpares proporcionalmente grandes",
+        10,
+        []
+      ]
+    ],
+    "source": "NCBI Bookshelf: Anatomy, Head and Neck, Teeth; Anatomy, Permanent Dentition; literatura científica de anatomía y erupción dental."
+  },
+  {
+    "id": "ORG19-81",
+    "cat": "Anatomía dental",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente la anatomía de los molares temporales?",
+    "a": [
+      [
+        "dos molares temporales por cuadrante",
+        45,
+        []
+      ],
+      [
+        "segundos molares temporales con relación estrecha con los primeros molares permanentes",
+        30,
+        []
+      ],
+      [
+        "raíces divergentes",
+        15,
+        []
+      ],
+      [
+        "espacio para el germen del sucesor permanente",
+        10,
+        []
+      ]
+    ],
+    "source": "NCBI Bookshelf: Anatomy, Head and Neck, Teeth; Anatomy, Permanent Dentition; literatura científica de anatomía y erupción dental."
+  },
+  {
+    "id": "ORG19-85",
+    "cat": "Anatomía dental",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente la cronología de erupción de los dientes temporales?",
+    "a": [
+      [
+        "incisivos centrales mandibulares entre los primeros en aparecer",
+        45,
+        []
+      ],
+      [
+        "la erupción temporal comienza durante el primer año",
+        30,
+        []
+      ],
+      [
+        "los segundos molares temporales aparecen al final de la secuencia",
+        15,
+        []
+      ],
+      [
+        "existe variación individual y poblacional",
+        10,
+        []
+      ]
+    ],
+    "source": "NCBI Bookshelf: Anatomy, Head and Neck, Teeth; Anatomy, Permanent Dentition; literatura científica de anatomía y erupción dental."
+  },
+  {
+    "id": "ORG19-89",
+    "cat": "Anatomía dental",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente la cronología general de erupción de la dentición permanente?",
+    "a": [
+      [
+        "primeros molares permanentes alrededor de los 6 años",
+        45,
+        []
+      ],
+      [
+        "incisivos mandibulares suelen seguir tempranamente",
+        30,
+        []
+      ],
+      [
+        "la dentición permanente se completa progresivamente hasta la adolescencia",
+        15,
+        []
+      ],
+      [
+        "existe variación poblacional en las edades de erupción",
+        10,
+        []
+      ]
+    ],
+    "source": "NCBI Bookshelf: Anatomy, Head and Neck, Teeth; Anatomy, Permanent Dentition; literatura científica de anatomía y erupción dental."
+  },
+  {
+    "id": "ORG19-93",
+    "cat": "Anatomía dental",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente los sistemas de identificación dental?",
+    "a": [
+      [
+        "el sistema FDI usa dos dígitos para dientes permanentes",
+        45,
+        []
+      ],
+      [
+        "el primer dígito identifica el cuadrante",
+        30,
+        []
+      ],
+      [
+        "el segundo dígito identifica el diente desde la línea media",
+        15,
+        []
+      ],
+      [
+        "la dentición temporal también puede expresarse con dos dígitos en FDI",
+        10,
+        []
+      ]
+    ],
+    "source": "NCBI Bookshelf: Anatomy, Head and Neck, Teeth; Anatomy, Permanent Dentition; literatura científica de anatomía y erupción dental."
+  },
+  {
+    "id": "ORG19-97",
+    "cat": "Anatomía dental",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente la relación entre forma dental y función?",
+    "a": [
+      [
+        "incisivos participan principalmente en corte",
+        45,
+        []
+      ],
+      [
+        "caninos participan en desgarro y guía",
+        30,
+        []
+      ],
+      [
+        "premolares y molares participan principalmente en trituración",
+        15,
+        []
+      ],
+      [
+        "las cúspides y fosas participan en la función oclusal",
+        10,
+        []
+      ]
+    ],
+    "source": "NCBI Bookshelf: Anatomy, Head and Neck, Teeth; Anatomy, Permanent Dentition; literatura científica de anatomía y erupción dental."
+  },
+  {
+    "id": "ORG20-1",
+    "cat": "Cariología",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente el proceso de caries dental?",
+    "a": [
+      [
+        "interacción entre biofilm, dieta, diente y tiempo",
+        45,
+        []
+      ],
+      [
+        "pérdida neta de mineral durante periodos de desmineralización",
+        30,
+        []
+      ],
+      [
+        "posibilidad de remineralización en lesiones no cavitadas",
+        15,
+        []
+      ],
+      [
+        "carácter dinámico de la enfermedad",
+        10,
+        []
+      ]
+    ],
+    "source": "ICDAS/ICCMS; FDI minimal intervention dentistry; EAPD fluoride policy; literatura científica contemporánea de cariología."
+  },
+  {
+    "id": "ORG20-5",
+    "cat": "Cariología",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente el papel del biofilm dental en la caries?",
+    "a": [
+      [
+        "metabolismo de carbohidratos fermentables",
+        45,
+        []
+      ],
+      [
+        "producción de ácidos",
+        30,
+        []
+      ],
+      [
+        "descenso local del pH",
+        15,
+        []
+      ],
+      [
+        "selección de microorganismos acidogénicos y acidúricos",
+        10,
+        []
+      ]
+    ],
+    "source": "ICDAS/ICCMS; FDI minimal intervention dentistry; EAPD fluoride policy; literatura científica contemporánea de cariología."
+  },
+  {
+    "id": "ORG20-9",
+    "cat": "Cariología",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente la desmineralización del tejido dental?",
+    "a": [
+      [
+        "pérdida de minerales",
+        45,
+        []
+      ],
+      [
+        "participación de ácidos producidos en el biofilm",
+        30,
+        []
+      ],
+      [
+        "alteración del equilibrio mineral",
+        15,
+        []
+      ],
+      [
+        "posibilidad de reversión en lesiones tempranas",
+        10,
+        []
+      ]
+    ],
+    "source": "ICDAS/ICCMS; FDI minimal intervention dentistry; EAPD fluoride policy; literatura científica contemporánea de cariología."
+  },
+  {
+    "id": "ORG20-13",
+    "cat": "Cariología",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente la remineralización de lesiones iniciales?",
+    "a": [
+      [
+        "aporte de calcio y fosfato",
+        45,
+        []
+      ],
+      [
+        "acción del fluoruro",
+        30,
+        []
+      ],
+      [
+        "control del biofilm",
+        15,
+        []
+      ],
+      [
+        "reducción de la frecuencia de desafíos ácidos",
+        10,
+        []
+      ]
+    ],
+    "source": "ICDAS/ICCMS; FDI minimal intervention dentistry; EAPD fluoride policy; literatura científica contemporánea de cariología."
+  },
+  {
+    "id": "ORG20-17",
+    "cat": "Cariología",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente el sistema ICDAS para detectar lesiones de caries?",
+    "a": [
+      [
+        "evaluación visual sistemática",
+        45,
+        []
+      ],
+      [
+        "clasificación por severidad",
+        30,
+        []
+      ],
+      [
+        "examen con superficie limpia y seca",
+        15,
+        []
+      ],
+      [
+        "registro estandarizado de lesiones",
+        10,
+        []
+      ]
+    ],
+    "source": "ICDAS/ICCMS; FDI minimal intervention dentistry; EAPD fluoride policy; literatura científica contemporánea de cariología."
+  },
+  {
+    "id": "ORG20-21",
+    "cat": "Cariología",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente la valoración de actividad de una lesión cariosa?",
+    "a": [
+      [
+        "apariencia de la superficie",
+        45,
+        []
+      ],
+      [
+        "localización en zonas de retención de biofilm",
+        30,
+        []
+      ],
+      [
+        "textura superficial",
+        15,
+        []
+      ],
+      [
+        "evolución de la lesión",
+        10,
+        []
+      ]
+    ],
+    "source": "ICDAS/ICCMS; FDI minimal intervention dentistry; EAPD fluoride policy; literatura científica contemporánea de cariología."
+  },
+  {
+    "id": "ORG20-25",
+    "cat": "Cariología",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente el diagnóstico clínico de caries?",
+    "a": [
+      [
+        "presencia de lesión",
+        45,
+        []
+      ],
+      [
+        "severidad",
+        30,
+        []
+      ],
+      [
+        "actividad",
+        15,
+        []
+      ],
+      [
+        "localización y contexto del paciente",
+        10,
+        []
+      ]
+    ],
+    "source": "ICDAS/ICCMS; FDI minimal intervention dentistry; EAPD fluoride policy; literatura científica contemporánea de cariología."
+  },
+  {
+    "id": "ORG20-29",
+    "cat": "Cariología",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente el uso de radiografías en el diagnóstico de caries?",
+    "a": [
+      [
+        "complemento del examen clínico",
+        45,
+        []
+      ],
+      [
+        "utilidad en lesiones proximales",
+        30,
+        []
+      ],
+      [
+        "valoración de extensión cuando está indicado",
+        15,
+        []
+      ],
+      [
+        "selección basada en riesgo y hallazgos clínicos",
+        10,
+        []
+      ]
+    ],
+    "source": "ICDAS/ICCMS; FDI minimal intervention dentistry; EAPD fluoride policy; literatura científica contemporánea de cariología."
+  },
+  {
+    "id": "ORG20-33",
+    "cat": "Cariología",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente la valoración individual del riesgo de caries?",
+    "a": [
+      [
+        "experiencia previa de caries",
+        45,
+        []
+      ],
+      [
+        "exposición a fluoruro",
+        30,
+        []
+      ],
+      [
+        "hábitos dietéticos",
+        15,
+        []
+      ],
+      [
+        "control del biofilm y factores salivales",
+        10,
+        []
+      ]
+    ],
+    "source": "ICDAS/ICCMS; FDI minimal intervention dentistry; EAPD fluoride policy; literatura científica contemporánea de cariología."
+  },
+  {
+    "id": "ORG20-37",
+    "cat": "Cariología",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente la relación entre saliva y caries?",
+    "a": [
+      [
+        "capacidad amortiguadora",
+        45,
+        []
+      ],
+      [
+        "flujo salival",
+        30,
+        []
+      ],
+      [
+        "limpieza de superficies",
+        15,
+        []
+      ],
+      [
+        "aporte de componentes minerales",
+        10,
+        []
+      ]
+    ],
+    "source": "ICDAS/ICCMS; FDI minimal intervention dentistry; EAPD fluoride policy; literatura científica contemporánea de cariología."
+  },
+  {
+    "id": "ORG20-41",
+    "cat": "Cariología",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente la relación entre dieta y desarrollo de caries?",
+    "a": [
+      [
+        "frecuencia de exposición a azúcares libres",
+        45,
+        []
+      ],
+      [
+        "cantidad y frecuencia de carbohidratos fermentables",
+        30,
+        []
+      ],
+      [
+        "momento de consumo",
+        15,
+        []
+      ],
+      [
+        "patrón dietético global",
+        10,
+        []
+      ]
+    ],
+    "source": "ICDAS/ICCMS; FDI minimal intervention dentistry; EAPD fluoride policy; literatura científica contemporánea de cariología."
+  },
+  {
+    "id": "ORG20-45",
+    "cat": "Cariología",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente la acción preventiva del fluoruro frente a la caries?",
+    "a": [
+      [
+        "favorece la remineralización",
+        45,
+        []
+      ],
+      [
+        "reduce la desmineralización",
+        30,
+        []
+      ],
+      [
+        "actúa principalmente de forma tópica",
+        15,
+        []
+      ],
+      [
+        "puede incorporarse a diferentes estrategias preventivas",
+        10,
+        []
+      ]
+    ],
+    "source": "ICDAS/ICCMS; FDI minimal intervention dentistry; EAPD fluoride policy; literatura científica contemporánea de cariología."
+  },
+  {
+    "id": "ORG20-49",
+    "cat": "Cariología",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente el uso de dentífrico fluorado para prevenir caries?",
+    "a": [
+      [
+        "concentración adecuada de fluoruro",
+        45,
+        []
+      ],
+      [
+        "cepillado regular",
+        30,
+        []
+      ],
+      [
+        "cantidad apropiada según edad",
+        15,
+        []
+      ],
+      [
+        "evitar la ingesta innecesaria del dentífrico",
+        10,
+        []
+      ]
+    ],
+    "source": "ICDAS/ICCMS; FDI minimal intervention dentistry; EAPD fluoride policy; literatura científica contemporánea de cariología."
+  },
+  {
+    "id": "ORG20-53",
+    "cat": "Cariología",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente el uso de selladores de fosas y fisuras?",
+    "a": [
+      [
+        "aislamiento de zonas retentivas",
+        45,
+        []
+      ],
+      [
+        "prevención de caries oclusal",
+        30,
+        []
+      ],
+      [
+        "indicaciones basadas en riesgo y anatomía",
+        15,
+        []
+      ],
+      [
+        "seguimiento de la retención del sellador",
+        10,
+        []
+      ]
+    ],
+    "source": "ICDAS/ICCMS; FDI minimal intervention dentistry; EAPD fluoride policy; literatura científica contemporánea de cariología."
+  },
+  {
+    "id": "ORG20-57",
+    "cat": "Cariología",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente el uso clínico del barniz fluorado?",
+    "a": [
+      [
+        "aplicación tópica",
+        45,
+        []
+      ],
+      [
+        "uso en pacientes con riesgo de caries",
+        30,
+        []
+      ],
+      [
+        "contacto local con superficies dentarias",
+        15,
+        []
+      ],
+      [
+        "integración con otras medidas preventivas",
+        10,
+        []
+      ]
+    ],
+    "source": "ICDAS/ICCMS; FDI minimal intervention dentistry; EAPD fluoride policy; literatura científica contemporánea de cariología."
+  },
+  {
+    "id": "ORG20-61",
+    "cat": "Cariología",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente el manejo de lesiones de caries no cavitadas?",
+    "a": [
+      [
+        "control de biofilm",
+        45,
+        []
+      ],
+      [
+        "fluoruro cuando está indicado",
+        30,
+        []
+      ],
+      [
+        "modificación de factores de riesgo",
+        15,
+        []
+      ],
+      [
+        "monitorización de actividad y progresión",
+        10,
+        []
+      ]
+    ],
+    "source": "ICDAS/ICCMS; FDI minimal intervention dentistry; EAPD fluoride policy; literatura científica contemporánea de cariología."
+  },
+  {
+    "id": "ORG20-65",
+    "cat": "Cariología",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente el manejo de lesiones cavitadas?",
+    "a": [
+      [
+        "valoración de actividad y extensión",
+        45,
+        []
+      ],
+      [
+        "posibilidad de tratamiento restaurador cuando está indicado",
+        30,
+        []
+      ],
+      [
+        "control de factores etiológicos",
+        15,
+        []
+      ],
+      [
+        "preservación de tejido sano cuando sea posible",
+        10,
+        []
+      ]
+    ],
+    "source": "ICDAS/ICCMS; FDI minimal intervention dentistry; EAPD fluoride policy; literatura científica contemporánea de cariología."
+  },
+  {
+    "id": "ORG20-69",
+    "cat": "Cariología",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente el manejo de lesiones profundas cercanas a la pulpa?",
+    "a": [
+      [
+        "evaluación pulpar",
+        45,
+        []
+      ],
+      [
+        "remoción selectiva cuando está indicada",
+        30,
+        []
+      ],
+      [
+        "evitar exposición pulpar innecesaria",
+        15,
+        []
+      ],
+      [
+        "sellado adecuado de la lesión",
+        10,
+        []
+      ]
+    ],
+    "source": "ICDAS/ICCMS; FDI minimal intervention dentistry; EAPD fluoride policy; literatura científica contemporánea de cariología."
+  },
+  {
+    "id": "ORG20-73",
+    "cat": "Cariología",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente la remoción selectiva de tejido cariado?",
+    "a": [
+      [
+        "conservación de tejido dentario",
+        45,
+        []
+      ],
+      [
+        "reducción del riesgo de exposición pulpar",
+        30,
+        []
+      ],
+      [
+        "eliminación o control del tejido periférico necesario para el sellado",
+        15,
+        []
+      ],
+      [
+        "selección según profundidad y diagnóstico pulpar",
+        10,
+        []
+      ]
+    ],
+    "source": "ICDAS/ICCMS; FDI minimal intervention dentistry; EAPD fluoride policy; literatura científica contemporánea de cariología."
+  },
+  {
+    "id": "ORG20-77",
+    "cat": "Cariología",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente la caries de raíz?",
+    "a": [
+      [
+        "superficie radicular expuesta como factor predisponente",
+        45,
+        []
+      ],
+      [
+        "participación de biofilm y azúcares",
+        30,
+        []
+      ],
+      [
+        "importancia del fluoruro",
+        15,
+        []
+      ],
+      [
+        "control de factores locales y salivales",
+        10,
+        []
+      ]
+    ],
+    "source": "ICDAS/ICCMS; FDI minimal intervention dentistry; EAPD fluoride policy; literatura científica contemporánea de cariología."
+  },
+  {
+    "id": "ORG20-81",
+    "cat": "Cariología",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente la caries de la primera infancia?",
+    "a": [
+      [
+        "aparición durante los primeros años de vida",
+        45,
+        []
+      ],
+      [
+        "relación con exposición frecuente a azúcares",
+        30,
+        []
+      ],
+      [
+        "importancia de higiene y fluoruro",
+        15,
+        []
+      ],
+      [
+        "prevención mediante intervención temprana",
+        10,
+        []
+      ]
+    ],
+    "source": "ICDAS/ICCMS; FDI minimal intervention dentistry; EAPD fluoride policy; literatura científica contemporánea de cariología."
+  },
+  {
+    "id": "ORG20-85",
+    "cat": "Cariología",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente la detención de lesiones cariosas?",
+    "a": [
+      [
+        "disminución de la actividad de la lesión",
+        45,
+        []
+      ],
+      [
+        "superficie más dura en lesiones detenidas",
+        30,
+        []
+      ],
+      [
+        "control del biofilm",
+        15,
+        []
+      ],
+      [
+        "reducción de factores de riesgo",
+        10,
+        []
+      ]
+    ],
+    "source": "ICDAS/ICCMS; FDI minimal intervention dentistry; EAPD fluoride policy; literatura científica contemporánea de cariología."
+  },
+  {
+    "id": "ORG20-89",
+    "cat": "Cariología",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente la prevención de caries a nivel individual?",
+    "a": [
+      [
+        "higiene con dentífrico fluorado",
+        45,
+        []
+      ],
+      [
+        "control de azúcares libres",
+        30,
+        []
+      ],
+      [
+        "uso de medidas preventivas según riesgo",
+        15,
+        []
+      ],
+      [
+        "revisiones y seguimiento",
+        10,
+        []
+      ]
+    ],
+    "source": "ICDAS/ICCMS; FDI minimal intervention dentistry; EAPD fluoride policy; literatura científica contemporánea de cariología."
+  },
+  {
+    "id": "ORG20-93",
+    "cat": "Cariología",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente el enfoque de mínima intervención en cariología?",
+    "a": [
+      [
+        "detección temprana",
+        45,
+        []
+      ],
+      [
+        "prevención y control de la enfermedad",
+        30,
+        []
+      ],
+      [
+        "preservación de tejido dental",
+        15,
+        []
+      ],
+      [
+        "tratamiento restaurador cuando esté indicado",
+        10,
+        []
+      ]
+    ],
+    "source": "ICDAS/ICCMS; FDI minimal intervention dentistry; EAPD fluoride policy; literatura científica contemporánea de cariología."
+  },
+  {
+    "id": "ORG20-97",
+    "cat": "Cariología",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que describen correctamente el seguimiento de lesiones de caries?",
+    "a": [
+      [
+        "comparación de hallazgos en el tiempo",
+        45,
+        []
+      ],
+      [
+        "valoración de actividad",
+        30,
+        []
+      ],
+      [
+        "registro de cambios",
+        15,
+        []
+      ],
+      [
+        "ajuste del manejo según evolución",
+        10,
+        []
+      ]
+    ],
+    "source": "ICDAS/ICCMS; FDI minimal intervention dentistry; EAPD fluoride policy; literatura científica contemporánea de cariología."
+  }
+]

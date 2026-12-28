@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "END-001",
+    "cat": "Endodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuál es el objetivo principal del tratamiento endodóntico?",
+    "q_en": "What is the main goal of endodontic treatment?",
+    "a": [
+      [
+        "Prevenir o tratar periodontitis apical",
+        40,
+        []
+      ],
+      [
+        "Desinfectar el sistema de conductos",
+        35,
+        []
+      ],
+      [
+        "Conservar el diente funcional",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Prevent or treat apical periodontitis",
+      "Disinfect the root canal system",
+      "Preserve the tooth in function"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAE. Glossary of Endodontic Terms. 10th ed.; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-002",
+    "cat": "Endodoncia",
+    "difficulty": "facil",
+    "q": "¿Qué estructura comunica la pulpa con el periodonto en el ápice?",
+    "q_en": "Which structure connects the pulp with the periodontium at the apex?",
+    "a": [
+      [
+        "Foramen apical",
+        40,
+        []
+      ],
+      [
+        "Abertura terminal radicular",
+        35,
+        []
+      ],
+      [
+        "Vía anatómica de comunicación pulpo-periodontal",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Apical foramen",
+      "Terminal root opening",
+      "Anatomical pulp-periodontal communication pathway"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Torabinejad et al. Endodontics: Principles and Practice. 6th ed.; 2021.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-003",
+    "cat": "Endodoncia",
+    "difficulty": "facil",
+    "q": "¿Qué células forman la dentina?",
+    "q_en": "Which cells form dentin?",
+    "a": [
+      [
+        "Odontoblastos",
+        40,
+        []
+      ],
+      [
+        "Células periféricas de la pulpa",
+        35,
+        []
+      ],
+      [
+        "Células secretoras de matriz dentinaria",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Odontoblasts",
+      "Cells at the pulpal periphery",
+      "Dentin matrix-secreting cells"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nanci. Ten Cate's Oral Histology. 9th ed.; 2017.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-004",
+    "cat": "Endodoncia",
+    "difficulty": "facil",
+    "q": "¿Qué evalúa principalmente la prueba de frío?",
+    "q_en": "What does the cold test primarily assess?",
+    "a": [
+      [
+        "Respuesta sensorial pulpar",
+        40,
+        []
+      ],
+      [
+        "Respuesta neural a estímulo térmico",
+        35,
+        []
+      ],
+      [
+        "Sensibilidad de fibras nerviosas",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Pulpal sensory response",
+      "Neural response to thermal stimulus",
+      "Nerve fiber sensitivity"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAE. Endodontic Diagnosis; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-005",
+    "cat": "Endodoncia",
+    "difficulty": "facil",
+    "q": "¿Qué evalúa la prueba eléctrica pulpar?",
+    "q_en": "What does the electric pulp test assess?",
+    "a": [
+      [
+        "Respuesta sensorial neural",
+        40,
+        []
+      ],
+      [
+        "Excitabilidad de fibras nerviosas",
+        35,
+        []
+      ],
+      [
+        "Respuesta a corriente eléctrica controlada",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Neural sensory response",
+      "Nerve fiber excitability",
+      "Response to controlled electric current"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAE. Endodontic Diagnosis; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-006",
+    "cat": "Endodoncia",
+    "difficulty": "facil",
+    "q": "¿Qué sugiere dolor intenso y persistente después del frío?",
+    "q_en": "What does intense lingering pain after cold suggest?",
+    "a": [
+      [
+        "Pulpitis irreversible sintomática",
+        40,
+        []
+      ],
+      [
+        "Inflamación pulpar significativa",
+        35,
+        []
+      ],
+      [
+        "Respuesta térmica prolongada",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Symptomatic irreversible pulpitis",
+      "Significant pulpal inflammation",
+      "Prolonged thermal response"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAE. Endodontic Diagnosis; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-007",
+    "cat": "Endodoncia",
+    "difficulty": "facil",
+    "q": "¿Qué caracteriza a la necrosis pulpar?",
+    "q_en": "What characterizes pulp necrosis?",
+    "a": [
+      [
+        "Muerte del tejido pulpar",
+        40,
+        []
+      ],
+      [
+        "Pérdida de vitalidad pulpar",
+        35,
+        []
+      ],
+      [
+        "Ausencia de tejido pulpar viable",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Death of pulpal tissue",
+      "Loss of pulp vitality",
+      "Absence of viable pulp tissue"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAE. Glossary of Endodontic Terms. 10th ed.; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-008",
+    "cat": "Endodoncia",
+    "difficulty": "facil",
+    "q": "¿Qué hallazgo puede observarse en periodontitis apical asintomática?",
+    "q_en": "What finding may be seen in asymptomatic apical periodontitis?",
+    "a": [
+      [
+        "Radiolucidez periapical",
+        40,
+        []
+      ],
+      [
+        "Pérdida de densidad ósea apical",
+        35,
+        []
+      ],
+      [
+        "Imagen radiolúcida alrededor del ápice",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Periapical radiolucency",
+      "Loss of apical bone density",
+      "Radiolucency around the apex"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAE. Endodontic Diagnosis; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-009",
+    "cat": "Endodoncia",
+    "difficulty": "facil",
+    "q": "¿Qué caracteriza una lesión endodóntica-periodontal combinada?",
+    "q_en": "What characterizes a combined endodontic-periodontal lesion?",
+    "a": [
+      [
+        "Participación pulpar y periodontal",
+        40,
+        []
+      ],
+      [
+        "Comunicación patológica entre tejidos",
+        35,
+        []
+      ],
+      [
+        "Necesidad de evaluar ambos orígenes",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Pulpal and periodontal involvement",
+      "Pathologic communication between tissues",
+      "Need to assess both origins"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Torabinejad et al. Endodontics: Principles and Practice. 6th ed.; 2021.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-010",
+    "cat": "Endodoncia",
+    "difficulty": "facil",
+    "q": "¿Para qué se utiliza el dique de hule?",
+    "q_en": "What is the rubber dam used for?",
+    "a": [
+      [
+        "Evitar contaminación y proteger al paciente",
+        40,
+        []
+      ],
+      [
+        "Mantener campo operatorio seco",
+        35,
+        []
+      ],
+      [
+        "Disminuir riesgo de aspiración de instrumentos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Prevent contamination and protect the patient",
+      "Maintain a dry operative field",
+      "Reduce instrument aspiration risk"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAE. Guide to Clinical Endodontics; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-011",
+    "cat": "Endodoncia",
+    "difficulty": "facil",
+    "q": "¿Qué instrumento permite explorar inicialmente un conducto?",
+    "q_en": "Which instrument allows initial canal exploration?",
+    "a": [
+      [
+        "Lima manual pequeña",
+        40,
+        []
+      ],
+      [
+        "Lima tipo K de bajo calibre",
+        35,
+        []
+      ],
+      [
+        "Instrumento manual flexible",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Small hand file",
+      "Small-size K-file",
+      "Flexible hand instrument"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Ingle's Endodontics. 7th ed.; 2019.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-012",
+    "cat": "Endodoncia",
+    "difficulty": "facil",
+    "q": "¿Qué representa la longitud de trabajo?",
+    "q_en": "What does working length represent?",
+    "a": [
+      [
+        "Distancia desde referencia coronal al límite apical",
+        40,
+        []
+      ],
+      [
+        "Longitud para instrumentar y obturar",
+        35,
+        []
+      ],
+      [
+        "Medida que controla la extensión de preparación",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Distance from coronal reference to apical limit",
+      "Length for instrumentation and obturation",
+      "Measurement controlling preparation extent"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAE. Guide to Clinical Endodontics; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-013",
+    "cat": "Endodoncia",
+    "difficulty": "facil",
+    "q": "¿Qué dispositivo ayuda a determinar la longitud de trabajo?",
+    "q_en": "Which device helps determine working length?",
+    "a": [
+      [
+        "Localizador apical electrónico",
+        40,
+        []
+      ],
+      [
+        "Medidor electrónico apical",
+        35,
+        []
+      ],
+      [
+        "Equipo que detecta cambios de impedancia",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Electronic apex locator",
+      "Electronic apical meter",
+      "Device detecting impedance changes"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Gordon & Chandler. Int Endod J. 2004;37:425–437.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-014",
+    "cat": "Endodoncia",
+    "difficulty": "facil",
+    "q": "¿Qué referencia anatómica se busca respetar en la preparación apical?",
+    "q_en": "Which anatomical reference is respected during apical preparation?",
+    "a": [
+      [
+        "Constricción apical",
+        40,
+        []
+      ],
+      [
+        "Zona estrecha próxima al foramen",
+        35,
+        []
+      ],
+      [
+        "Límite apical biológico",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Apical constriction",
+      "Narrow area near the foramen",
+      "Biological apical limit"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Ricucci & Langeland. Int Endod J. 1998;31:394–409.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-015",
+    "cat": "Endodoncia",
+    "difficulty": "facil",
+    "q": "¿Cuál es una función de la irrigación?",
+    "q_en": "What is one function of irrigation?",
+    "a": [
+      [
+        "Disolver tejido orgánico",
+        40,
+        []
+      ],
+      [
+        "Arrastrar detritos",
+        35,
+        []
+      ],
+      [
+        "Reducir microorganismos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Dissolve organic tissue",
+      "Flush debris",
+      "Reduce microorganisms"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zehnder. J Endod. 2006;32:389–398.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-016",
+    "cat": "Endodoncia",
+    "difficulty": "medio",
+    "q": "¿Qué propiedad tiene el hipoclorito de sodio?",
+    "q_en": "Which property does sodium hypochlorite have?",
+    "a": [
+      [
+        "Disuelve tejido orgánico",
+        40,
+        []
+      ],
+      [
+        "Tiene actividad antimicrobiana",
+        35,
+        []
+      ],
+      [
+        "Degrada componentes orgánicos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Dissolves organic tissue",
+      "Has antimicrobial activity",
+      "Breaks down organic components"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zehnder. J Endod. 2006;32:389–398.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-017",
+    "cat": "Endodoncia",
+    "difficulty": "medio",
+    "q": "¿Qué función cumple el EDTA?",
+    "q_en": "What is the function of EDTA?",
+    "a": [
+      [
+        "Quelación de componentes inorgánicos del barrillo",
+        40,
+        []
+      ],
+      [
+        "Remoción de fracción mineral",
+        35,
+        []
+      ],
+      [
+        "Desmineralización superficial de dentina",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Chelation of inorganic smear-layer components",
+      "Removal of the mineral fraction",
+      "Superficial dentin demineralization"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zehnder. J Endod. 2006;32:389–398.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-018",
+    "cat": "Endodoncia",
+    "difficulty": "medio",
+    "q": "¿Qué es la capa de barrillo dentinario?",
+    "q_en": "What is the dentinal smear layer?",
+    "a": [
+      [
+        "Detritos orgánicos e inorgánicos sobre dentina instrumentada",
+        40,
+        []
+      ],
+      [
+        "Residuo generado durante instrumentación",
+        35,
+        []
+      ],
+      [
+        "Película con dentina y restos tisulares",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Organic and inorganic debris on instrumented dentin",
+      "Debris generated during instrumentation",
+      "Film containing dentin and tissue remnants"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Violich & Chandler. Int Endod J. 2010;43:2–15.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-019",
+    "cat": "Endodoncia",
+    "difficulty": "medio",
+    "q": "¿Qué riesgo implica extruir hipoclorito más allá del ápice?",
+    "q_en": "What risk does hypochlorite extrusion beyond the apex pose?",
+    "a": [
+      [
+        "Lesión química periapical",
+        40,
+        []
+      ],
+      [
+        "Dolor e inflamación agudos",
+        35,
+        []
+      ],
+      [
+        "Daño tisular por irrigante",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Periapical chemical injury",
+      "Acute pain and inflammation",
+      "Tissue damage from irrigant"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Guivarc'h et al. J Endod. 2017;43:1802–1810.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-020",
+    "cat": "Endodoncia",
+    "difficulty": "medio",
+    "q": "¿Qué describe la preparación biomecánica?",
+    "q_en": "What does biomechanical preparation describe?",
+    "a": [
+      [
+        "Limpieza y conformación de conductos",
+        40,
+        []
+      ],
+      [
+        "Preparación mecánica con irrigación",
+        35,
+        []
+      ],
+      [
+        "Reducción microbiana y conformación para obturar",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Cleaning and shaping of canals",
+      "Mechanical preparation with irrigation",
+      "Microbial reduction and shaping for filling"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Ingle's Endodontics. 7th ed.; 2019.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-021",
+    "cat": "Endodoncia",
+    "difficulty": "medio",
+    "q": "¿Qué es el transporte del conducto?",
+    "q_en": "What is canal transportation?",
+    "a": [
+      [
+        "Desviación de la trayectoria original",
+        40,
+        []
+      ],
+      [
+        "Desgaste asimétrico de dentina",
+        35,
+        []
+      ],
+      [
+        "Cambio iatrogénico de la anatomía",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Deviation from the original path",
+      "Asymmetric dentin removal",
+      "Iatrogenic alteration of anatomy"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Schäfer & Dammaschke. Endod Topics. 2006;15:75–90.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-022",
+    "cat": "Endodoncia",
+    "difficulty": "medio",
+    "q": "¿Qué es un escalón endodóntico?",
+    "q_en": "What is an endodontic ledge?",
+    "a": [
+      [
+        "Irregularidad que impide alcanzar longitud original",
+        40,
+        []
+      ],
+      [
+        "Desviación en pared del conducto",
+        35,
+        []
+      ],
+      [
+        "Obstáculo iatrogénico de instrumentación",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Irregularity preventing achievement of original length",
+      "Deviation in the canal wall",
+      "Iatrogenic instrumentation obstacle"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Ingle's Endodontics. 7th ed.; 2019.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-023",
+    "cat": "Endodoncia",
+    "difficulty": "medio",
+    "q": "¿Qué puede ocasionar una lima fracturada en el conducto?",
+    "q_en": "What can a fractured file in the canal cause?",
+    "a": [
+      [
+        "Dificultar desinfección y acceso apical",
+        40,
+        []
+      ],
+      [
+        "Obstrucción parcial del conducto",
+        35,
+        []
+      ],
+      [
+        "Comprometer pronóstico según infección y ubicación",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Make disinfection and apical access difficult",
+      "Partial canal obstruction",
+      "Affect prognosis depending on infection and location"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "McGuigan et al. Int Endod J. 2013;46:935–951.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-024",
+    "cat": "Endodoncia",
+    "difficulty": "medio",
+    "q": "¿Para qué se utiliza hidróxido de calcio intracanal?",
+    "q_en": "Why is intracanal calcium hydroxide used?",
+    "a": [
+      [
+        "Actividad antimicrobiana entre citas",
+        40,
+        []
+      ],
+      [
+        "Elevar pH intracanal",
+        35,
+        []
+      ],
+      [
+        "Control de microorganismos residuales",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Antimicrobial activity between visits",
+      "Raise intracanal pH",
+      "Control residual microorganisms"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Siqueira & Lopes. Int Endod J. 1999;32:361–369.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-025",
+    "cat": "Endodoncia",
+    "difficulty": "medio",
+    "q": "¿Qué es la obturación endodóntica?",
+    "q_en": "What is endodontic obturation?",
+    "a": [
+      [
+        "Relleno y sellado del espacio preparado",
+        40,
+        []
+      ],
+      [
+        "Colocación de material en conductos",
+        35,
+        []
+      ],
+      [
+        "Sellado del sistema de conductos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Filling and sealing the prepared space",
+      "Placement of material in canals",
+      "Sealing of the root canal system"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ESE. Quality guidelines. Int Endod J. 2006;39:921–930.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-026",
+    "cat": "Endodoncia",
+    "difficulty": "medio",
+    "q": "¿Cuál es el material de núcleo más usado en obturación convencional?",
+    "q_en": "Which core material is most used in conventional root filling?",
+    "a": [
+      [
+        "Gutapercha",
+        40,
+        []
+      ],
+      [
+        "Polímero termoplástico endodóntico",
+        35,
+        []
+      ],
+      [
+        "Material combinado con sellador",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Gutta-percha",
+      "Endodontic thermoplastic polymer",
+      "Material combined with sealer"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Torabinejad et al. Endodontics: Principles and Practice. 6th ed.; 2021.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-027",
+    "cat": "Endodoncia",
+    "difficulty": "medio",
+    "q": "¿Qué función tiene el sellador endodóntico?",
+    "q_en": "What is the function of endodontic sealer?",
+    "a": [
+      [
+        "Ocupar irregularidades entre gutapercha y dentina",
+        40,
+        []
+      ],
+      [
+        "Mejorar el sellado",
+        35,
+        []
+      ],
+      [
+        "Adaptarse a interfaces no contactadas por el núcleo",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Fill irregularities between gutta-percha and dentin",
+      "Improve the seal",
+      "Adapt to interfaces not contacted by the core"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ESE. Quality guidelines. Int Endod J. 2006;39:921–930.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-028",
+    "cat": "Endodoncia",
+    "difficulty": "medio",
+    "q": "¿Qué sugiere una obturación radiográficamente adecuada?",
+    "q_en": "What suggests a radiographically adequate root filling?",
+    "a": [
+      [
+        "Extensión y densidad apropiadas sin vacíos",
+        40,
+        []
+      ],
+      [
+        "Terminación cercana al límite apical",
+        35,
+        []
+      ],
+      [
+        "Relleno homogéneo del espacio preparado",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Appropriate length and density without voids",
+      "Termination near the apical limit",
+      "Homogeneous filling of the prepared space"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ESE. Quality guidelines. Int Endod J. 2006;39:921–930.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-029",
+    "cat": "Endodoncia",
+    "difficulty": "medio",
+    "q": "¿Qué es la sobreinstrumentación?",
+    "q_en": "What is overinstrumentation?",
+    "a": [
+      [
+        "Instrumentación más allá del límite apical",
+        40,
+        []
+      ],
+      [
+        "Extensión excesiva de preparación",
+        35,
+        []
+      ],
+      [
+        "Alteración del límite por paso de instrumentos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Instrumentation beyond the apical limit",
+      "Excessive preparation length",
+      "Limit alteration by instrument passage"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Ingle's Endodontics. 7th ed.; 2019.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-030",
+    "cat": "Endodoncia",
+    "difficulty": "medio",
+    "q": "¿Qué es la sobreobturación?",
+    "q_en": "What is overfilling?",
+    "a": [
+      [
+        "Extrusión de material más allá del ápice",
+        40,
+        []
+      ],
+      [
+        "Material fuera del espacio del conducto",
+        35,
+        []
+      ],
+      [
+        "Exceso apical de gutapercha o sellador",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Extrusion of material beyond the apex",
+      "Material outside the canal space",
+      "Apical excess of gutta-percha or sealer"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Torabinejad et al. Endodontics: Principles and Practice. 6th ed.; 2021.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-031",
+    "cat": "Endodoncia",
+    "difficulty": "medio",
+    "q": "¿Qué caracteriza la reabsorción radicular interna?",
+    "q_en": "What characterizes internal root resorption?",
+    "a": [
+      [
+        "Pérdida de dentina desde pared interna",
+        40,
+        []
+      ],
+      [
+        "Proceso originado en espacio pulpar",
+        35,
+        []
+      ],
+      [
+        "Ensanchamiento por actividad clástica interna",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Dentin loss from the inner wall",
+      "Process originating in the pulpal space",
+      "Enlargement due to internal clastic activity"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Patel et al. Int Endod J. 2010;43:681–696.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-032",
+    "cat": "Endodoncia",
+    "difficulty": "medio",
+    "q": "¿Qué caracteriza la reabsorción radicular externa inflamatoria?",
+    "q_en": "What characterizes external inflammatory root resorption?",
+    "a": [
+      [
+        "Pérdida de raíz desde superficie externa",
+        40,
+        []
+      ],
+      [
+        "Actividad resortiva con inflamación",
+        35,
+        []
+      ],
+      [
+        "Defecto relacionado con infección o trauma",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Root loss from the external surface",
+      "Resorptive activity with inflammation",
+      "Defect related to infection or trauma"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Patel et al. Int Endod J. 2018;51:122–136.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-033",
+    "cat": "Endodoncia",
+    "difficulty": "medio",
+    "q": "¿Qué caracteriza la periodontitis apical sintomática?",
+    "q_en": "What characterizes symptomatic apical periodontitis?",
+    "a": [
+      [
+        "Dolor al masticar o a la percusión",
+        40,
+        []
+      ],
+      [
+        "Sensibilidad de tejidos apicales",
+        35,
+        []
+      ],
+      [
+        "Dolor oclusal asociado a inflamación apical",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Pain on biting or percussion",
+      "Tenderness of apical tissues",
+      "Occlusal pain associated with apical inflammation"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAE. Endodontic Diagnosis; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-034",
+    "cat": "Endodoncia",
+    "difficulty": "medio",
+    "q": "¿Qué define un absceso apical agudo?",
+    "q_en": "What defines an acute apical abscess?",
+    "a": [
+      [
+        "Pus localizado de origen pulpar y evolución rápida",
+        40,
+        []
+      ],
+      [
+        "Dolor espontáneo y presión dolorosa",
+        35,
+        []
+      ],
+      [
+        "Tumefacción con purulencia periapical",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Localized pus of pulpal origin with rapid onset",
+      "Spontaneous pain and pressure tenderness",
+      "Swelling with periapical purulence"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAE. Endodontic Diagnosis; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-035",
+    "cat": "Endodoncia",
+    "difficulty": "medio",
+    "q": "¿Qué sugiere diseminación de infección odontógena?",
+    "q_en": "What suggests spread of an odontogenic infection?",
+    "a": [
+      [
+        "Fiebre o celulitis progresiva",
+        40,
+        []
+      ],
+      [
+        "Aumento difuso del volumen facial",
+        35,
+        []
+      ],
+      [
+        "Compromiso de espacios fasciales",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Fever or progressive cellulitis",
+      "Diffuse increase in facial volume",
+      "Involvement of fascial spaces"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Lockhart et al. JADA. 2019;150:906–921.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-036",
+    "cat": "Endodoncia",
+    "difficulty": "medio",
+    "q": "¿Qué signos hacen urgente el compromiso de vía aérea?",
+    "q_en": "Which signs make airway compromise an emergency?",
+    "a": [
+      [
+        "Disnea o disfagia progresiva",
+        40,
+        []
+      ],
+      [
+        "Elevación del piso de boca",
+        35,
+        []
+      ],
+      [
+        "Dificultad respiratoria con infección cervical",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Dyspnea or progressive dysphagia",
+      "Elevation of the floor of the mouth",
+      "Breathing difficulty with neck infection"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Lockhart et al. JADA. 2019;150:906–921.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-037",
+    "cat": "Endodoncia",
+    "difficulty": "medio",
+    "q": "¿Cuál es el principio sobre antibióticos en infección endodóntica localizada?",
+    "q_en": "What is the principle for antibiotics in localized endodontic infection?",
+    "a": [
+      [
+        "No sustituyen tratamiento local",
+        40,
+        []
+      ],
+      [
+        "Reservarlos para indicaciones sistémicas",
+        35,
+        []
+      ],
+      [
+        "Priorizar drenaje y eliminación de causa",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "They do not replace local treatment",
+      "Reserve them for systemic indications",
+      "Prioritize drainage and source control"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Lockhart et al. JADA. 2019;150:906–921.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-038",
+    "cat": "Endodoncia",
+    "difficulty": "medio",
+    "q": "¿Qué es el retratamiento no quirúrgico?",
+    "q_en": "What is nonsurgical retreatment?",
+    "a": [
+      [
+        "Retirar material previo, desinfectar y obturar de nuevo",
+        40,
+        []
+      ],
+      [
+        "Reintervenir por enfermedad persistente o recurrente",
+        35,
+        []
+      ],
+      [
+        "Corregir deficiencias técnicas intracanal",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Remove previous filling, disinfect, and refill",
+      "Reintervene for persistent or recurrent disease",
+      "Correct intracanal technical deficiencies"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAE. Guide to Clinical Endodontics; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-039",
+    "cat": "Endodoncia",
+    "difficulty": "dificil",
+    "q": "¿Cuál es el objetivo de la cirugía apical?",
+    "q_en": "What is the goal of apical surgery?",
+    "a": [
+      [
+        "Tratar enfermedad apical persistente",
+        40,
+        []
+      ],
+      [
+        "Resecar el extremo radicular afectado",
+        35,
+        []
+      ],
+      [
+        "Sellar el sistema desde el extremo apical",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Treat persistent apical disease",
+      "Resect the affected root end",
+      "Seal the system from the apical end"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Kim & Kratchman. J Endod. 2006;32:601–623.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-040",
+    "cat": "Endodoncia",
+    "difficulty": "dificil",
+    "q": "¿Qué es una apicectomía?",
+    "q_en": "What is an apicoectomy?",
+    "a": [
+      [
+        "Resección quirúrgica del ápice radicular",
+        40,
+        []
+      ],
+      [
+        "Eliminación de porción terminal de raíz",
+        35,
+        []
+      ],
+      [
+        "Procedimiento de resección apical",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Surgical resection of the root apex",
+      "Removal of the terminal root portion",
+      "Apical resection procedure"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Kim & Kratchman. J Endod. 2006;32:601–623.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-041",
+    "cat": "Endodoncia",
+    "difficulty": "dificil",
+    "q": "¿Qué material biocerámico se usa en retroobturación?",
+    "q_en": "Which bioceramic material is used in root-end filling?",
+    "a": [
+      [
+        "Agregado de trióxido mineral (MTA)",
+        40,
+        []
+      ],
+      [
+        "Cemento hidráulico de silicato de calcio",
+        35,
+        []
+      ],
+      [
+        "Material bioactivo de sellado",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Mineral trioxide aggregate (MTA)",
+      "Hydraulic calcium silicate cement",
+      "Bioactive sealing material"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Parirokh & Torabinejad. J Endod. 2010;36:16–27.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-042",
+    "cat": "Endodoncia",
+    "difficulty": "dificil",
+    "q": "¿Qué es la apexificación?",
+    "q_en": "What is apexification?",
+    "a": [
+      [
+        "Inducir barrera apical en diente inmaduro necrótico",
+        40,
+        []
+      ],
+      [
+        "Crear un tope apical",
+        35,
+        []
+      ],
+      [
+        "Permitir obturación de raíz con ápice abierto",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Induce an apical barrier in an immature necrotic tooth",
+      "Create an apical stop",
+      "Enable filling of a root with an open apex"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAE. Clinical considerations for regenerative procedures; 2022.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-043",
+    "cat": "Endodoncia",
+    "difficulty": "dificil",
+    "q": "¿Qué busca un procedimiento endodóntico regenerativo?",
+    "q_en": "What does a regenerative endodontic procedure seek?",
+    "a": [
+      [
+        "Promover desarrollo radicular en dientes inmaduros",
+        40,
+        []
+      ],
+      [
+        "Favorecer engrosamiento de paredes radiculares",
+        35,
+        []
+      ],
+      [
+        "Estimular reparación biológica",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Promote root development in immature teeth",
+      "Encourage thickening of root walls",
+      "Stimulate biological repair"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAE. Clinical considerations for regenerative procedures; 2022.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-044",
+    "cat": "Endodoncia",
+    "difficulty": "dificil",
+    "q": "¿Qué es una pulpotomía?",
+    "q_en": "What is a pulpotomy?",
+    "a": [
+      [
+        "Remover pulpa cameral y conservar pulpa radicular",
+        40,
+        []
+      ],
+      [
+        "Amputar la porción coronal pulpar",
+        35,
+        []
+      ],
+      [
+        "Tratamiento vital que mantiene pulpa radicular",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Remove coronal pulp and preserve radicular pulp",
+      "Amputate the coronal pulp portion",
+      "Vital treatment preserving radicular pulp"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAE. Position Statement on Vital Pulp Therapy; 2021.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-045",
+    "cat": "Endodoncia",
+    "difficulty": "dificil",
+    "q": "¿Qué es una pulpectomía?",
+    "q_en": "What is a pulpectomy?",
+    "a": [
+      [
+        "Remover pulpa de cámara y conductos",
+        40,
+        []
+      ],
+      [
+        "Extirpar pulpa coronal y radicular",
+        35,
+        []
+      ],
+      [
+        "Eliminar completamente el tejido pulpar",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Remove pulp from chamber and canals",
+      "Extirpate coronal and radicular pulp",
+      "Completely remove pulpal tissue"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Pulp Therapy for Primary and Immature Permanent Teeth; 2024.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-046",
+    "cat": "Endodoncia",
+    "difficulty": "dificil",
+    "q": "¿Qué es la terapia pulpar vital?",
+    "q_en": "What is vital pulp therapy?",
+    "a": [
+      [
+        "Procedimientos para conservar vitalidad pulpar",
+        40,
+        []
+      ],
+      [
+        "Proteger o tratar pulpa expuesta o inflamada",
+        35,
+        []
+      ],
+      [
+        "Mantener tejido pulpar viable",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Procedures to preserve pulp vitality",
+      "Protect or treat exposed or inflamed pulp",
+      "Maintain viable pulp tissue"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAE. Position Statement on Vital Pulp Therapy; 2021.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-047",
+    "cat": "Endodoncia",
+    "difficulty": "dificil",
+    "q": "¿Qué material se usa como recubrimiento pulpar bioactivo?",
+    "q_en": "Which material is used as a bioactive pulp-capping agent?",
+    "a": [
+      [
+        "Cemento de silicato de calcio",
+        40,
+        []
+      ],
+      [
+        "Material hidráulico bioactivo",
+        35,
+        []
+      ],
+      [
+        "Biodentine o MTA",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Calcium silicate cement",
+      "Bioactive hydraulic material",
+      "Biodentine or MTA"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAE. Position Statement on Vital Pulp Therapy; 2021.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-048",
+    "cat": "Endodoncia",
+    "difficulty": "dificil",
+    "q": "¿Qué es una exposición pulpar?",
+    "q_en": "What is a pulp exposure?",
+    "a": [
+      [
+        "Comunicación de cavidad con tejido pulpar",
+        40,
+        []
+      ],
+      [
+        "Apertura accidental o cariosa hacia pulpa",
+        35,
+        []
+      ],
+      [
+        "Pérdida de barrera dentinaria con contacto pulpar",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Communication of a cavity with pulpal tissue",
+      "Accidental or carious opening into pulp",
+      "Loss of dentinal barrier with pulpal contact"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAE. Position Statement on Vital Pulp Therapy; 2021.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-049",
+    "cat": "Endodoncia",
+    "difficulty": "dificil",
+    "q": "¿Qué complica anatómicamente la endodoncia de molares?",
+    "q_en": "What anatomically complicates molar endodontics?",
+    "a": [
+      [
+        "Variabilidad en número y configuración de conductos",
+        40,
+        []
+      ],
+      [
+        "Istmos y conductos accesorios",
+        35,
+        []
+      ],
+      [
+        "Curvaturas y raíces múltiples",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Variability in canal number and configuration",
+      "Isthmuses and accessory canals",
+      "Curvatures and multiple roots"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Vertucci. Oral Surg Oral Med Oral Pathol. 1984;58:589–599.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "END-050",
+    "cat": "Endodoncia",
+    "difficulty": "dificil",
+    "q": "¿Qué describe la clasificación de Vertucci?",
+    "q_en": "What does the Vertucci classification describe?",
+    "a": [
+      [
+        "Configuraciones anatómicas de conductos",
+        40,
+        []
+      ],
+      [
+        "Patrones de división y unión",
+        35,
+        []
+      ],
+      [
+        "Trayectorias del sistema de conductos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Anatomical canal configurations",
+      "Patterns of division and merging",
+      "Root canal system pathways"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Vertucci. Oral Surg Oral Med Oral Pathol. 1984;58:589–599.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  }
+]

@@ -1,0 +1,588 @@
+/* Interfaz simple y funcional: capa visual sin alterar la lógica del juego. */
+:root{
+  --simple-ink:#202938;
+  --simple-muted:#647184;
+  --simple-line:#d9e0e8;
+  --simple-bg:#f4f6f8;
+  --simple-surface:#ffffff;
+  --simple-accent:#510333;
+  --simple-accent-soft:#f7edf3;
+  --simple-good:#176b54;
+  --simple-danger:#b4233d;
+}
+html,body{background:var(--simple-bg);color:var(--simple-ink)}
+button{touch-action:manipulation}
+button:focus-visible{outline:3px solid #d58ab5;outline-offset:2px}
+.home{
+  background:var(--simple-bg);
+  color:var(--simple-ink);
+}
+.home:before,.home:after{display:none}
+.homeHero{gap:.65rem}
+.homeLogo{
+  width:min(38vw,310px);
+  max-height:42vh;
+  filter:none;
+}
+.homeTitle{
+  color:var(--simple-accent);
+  text-shadow:none;
+  font-size:clamp(24px,3.2vw,42px);
+  line-height:1.08;
+}
+.homeTitle span{color:#8a426d}
+.homeSubtitle{
+  color:var(--simple-muted);
+  letter-spacing:.12em;
+  font-size:clamp(10px,1vw,13px);
+}
+.homeActions{gap:.65rem}
+.homeActions button{
+  min-height:48px;
+  min-width:min(220px,42vw);
+  padding:.75rem 1.2rem;
+  border:1px solid var(--simple-line);
+  border-radius:12px;
+  background:var(--simple-surface);
+  color:var(--simple-ink);
+  box-shadow:none;
+  font-size:clamp(14px,1.5vw,18px);
+  font-weight:750;
+}
+.homeActions .primary{
+  background:var(--simple-accent);
+  color:#fff;
+  border-color:var(--simple-accent);
+  box-shadow:none;
+}
+.topbar{
+  background:var(--simple-surface);
+  color:var(--simple-ink);
+  border-bottom:1px solid var(--simple-line);
+  box-shadow:none;
+}
+.iconBtn{
+  background:#f7f8fa;
+  color:var(--simple-ink);
+  border:1px solid var(--simple-line);
+  border-radius:10px;
+  box-shadow:none;
+}
+.board{
+  background:var(--simple-surface);
+  color:var(--simple-ink);
+  border:1px solid var(--simple-line);
+  border-radius:16px;
+  box-shadow:none;
+}
+.questionRow h1{color:var(--simple-ink)}
+.timerBox,.bank{
+  background:#fff;
+  border:1px solid var(--simple-line);
+  box-shadow:none;
+}
+.timerBox span,.bank span,.timerBox small{color:var(--simple-muted)}
+.timerBox #timer,.bank strong{color:var(--simple-accent);text-shadow:none}
+.answer{
+  background:#fff;
+  color:var(--simple-ink);
+  border:1px solid var(--simple-line);
+  border-radius:10px;
+  box-shadow:none;
+}
+.answer.covered{
+  background:#f7f8fa;
+  color:var(--simple-ink);
+  border-color:#cbd3dd;
+}
+.answer.covered .num{
+  background:var(--simple-accent);
+  color:#fff;
+  border:0;
+}
+.answer.revealed{
+  background:#edf7f2;
+  border-color:#9bcbb8;
+  color:#174f40;
+}
+.answer .pts{color:var(--simple-accent)}
+.strikes{color:var(--simple-danger);text-shadow:none}
+.scorebar{
+  background:var(--simple-surface);
+  color:var(--simple-ink);
+  border-top:1px solid var(--simple-line);
+}
+.team{border:1px solid transparent;box-shadow:none}
+.team.active{background:#edf7f2;border-color:#9bcbb8;box-shadow:none}
+.team.steal{background:#f7edf3;border-color:#d9b5ca;box-shadow:none}
+.teamName,.award,.centerControls button{
+  background:#f7f8fa;
+  color:var(--simple-ink);
+  border:1px solid var(--simple-line);
+  border-radius:9px;
+  box-shadow:none;
+}
+.award{background:#edf7f2;color:var(--simple-good);border-color:#b7d9ca}
+.centerControls .danger,.danger{
+  background:#fff0f2!important;
+  color:var(--simple-danger)!important;
+  border:1px solid #f0c1ca!important;
+}
+.modal{background:rgba(24,32,43,.42);backdrop-filter:none}
+.modalCard{
+  background:#fff;
+  color:var(--simple-ink);
+  border:1px solid var(--simple-line);
+  border-radius:16px;
+  box-shadow:0 12px 36px rgba(24,32,43,.16);
+}
+.modalCard h2{color:var(--simple-accent)}
+.menuStack button{
+  background:#f7f8fa;
+  color:var(--simple-ink);
+  border:1px solid var(--simple-line);
+  border-radius:10px;
+}
+.strikeFlash{background:rgba(24,32,43,.24);backdrop-filter:none}
+.strikeFlash div{color:var(--simple-danger);text-shadow:none}
+@media(max-width:700px) and (orientation:portrait){
+  #game.screen:not(.hidden){
+    display:flex;
+    flex-direction:column;
+    min-height:0;
+  }
+  #game .topbar{
+    height:auto;
+    min-height:66px;
+    flex:none;
+    flex-wrap:wrap;
+    gap:6px;
+    padding:7px max(8px,env(safe-area-inset-left,0px));
+  }
+  #game .iconBtn{
+    min-width:38px;
+    height:38px;
+    font-size:17px;
+  }
+  #game .roundInfo{
+    min-width:0;
+    flex:1;
+    gap:6px;
+    justify-content:center;
+  }
+  #game .roundInfo #round{font-size:14px}
+  #game .roundInfo #progress{font-size:11px}
+  #game .roundInfo #turn{
+    font-size:10px;
+    padding:4px 6px;
+    white-space:normal;
+    text-align:center;
+  }
+  #game .board{
+    width:auto;
+    height:auto;
+    min-height:0;
+    flex:1;
+    margin:8px;
+    padding:10px;
+    border-radius:12px;
+    overflow:hidden;
+  }
+  #game .questionRow{
+    flex-wrap:wrap;
+    align-items:center;
+    gap:8px;
+    margin-bottom:8px;
+  }
+  #game .questionRow h1{
+    flex:1 0 100%;
+    font-size:clamp(18px,5vw,24px);
+    line-height:1.15;
+  }
+  #game .timerBox,#game .bank{
+    min-width:0;
+    flex:1;
+    padding:5px 8px;
+  }
+  #game .timerBox strong,#game .bank strong{font-size:26px}
+  #game .answers{
+    min-height:0;
+    overflow-y:auto;
+    justify-content:flex-start;
+    gap:6px;
+    padding:2px 1px;
+    overscroll-behavior:contain;
+  }
+  #game .answer{
+    min-height:46px;
+    flex:0 0 auto;
+    gap:8px;
+    padding:7px 9px;
+    font-size:clamp(14px,3.8vw,17px);
+  }
+  #game .answer .num{width:28px;height:28px;flex:none}
+  #game .strikes{min-height:28px;font-size:24px}
+  #game .scorebar{
+    height:auto;
+    flex:none;
+    grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+    grid-template-areas:"team1 team2" "controls controls";
+    gap:6px;
+    padding:7px max(8px,env(safe-area-inset-right,0px)) max(7px,env(safe-area-inset-bottom,0px)) max(8px,env(safe-area-inset-left,0px));
+  }
+  #game .team{min-width:0;grid-template-columns:1fr auto;gap:5px;padding:5px}
+  #game .teamOne{grid-area:team1}
+  #game .teamTwo{grid-area:team2}
+  #game .teamName{grid-column:1;max-width:100%;font-size:11px;padding:6px 4px}
+  #game .team strong{grid-column:2;grid-row:1;font-size:25px}
+  #game .award{grid-column:1 / -1;font-size:10px;padding:6px}
+  #game .centerControls{
+    grid-area:controls;
+    gap:6px;
+  }
+  #game .centerControls button{
+    min-height:36px;
+    padding:6px 10px;
+    font-size:12px;
+  }
+}
+@media(max-height:560px) and (orientation:landscape){
+  .homeLogo{max-height:34vh;width:min(25vw,210px)}
+  .homeTitle{font-size:clamp(20px,3vw,34px)}
+  .homeSubtitle{display:none}
+  .homeActions button{min-height:40px;padding:.55rem 1rem}
+  #game .board{padding:.8% 3%}
+  #game .answer{min-height:13%;font-size:clamp(14px,2vw,24px)}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}
+}
+
+/* Correcciones de la ventana de práctica y controles en pantallas pequeñas. */
+.modal{
+  padding: max(12px, env(safe-area-inset-top, 0px))
+           max(12px, env(safe-area-inset-right, 0px))
+           max(12px, env(safe-area-inset-bottom, 0px))
+           max(12px, env(safe-area-inset-left, 0px));
+  overflow-y:auto;
+  align-items:center;
+}
+.modalCard{
+  width:min(900px, calc(100vw - 24px));
+  max-width:100%;
+  max-height:calc(100dvh - 24px);
+  min-height:0;
+  overflow-x:hidden;
+  overflow-y:auto;
+  overscroll-behavior:contain;
+  box-sizing:border-box;
+  padding:clamp(18px, 3vw, 32px);
+  padding-top:clamp(48px, 5vw, 60px);
+  margin:auto;
+}
+.modalCard .setupStart{
+  display:block;
+  width:100%;
+  min-height:56px;
+  margin:18px 0 0;
+  border:2px solid #d8b45f!important;
+  border-radius:14px!important;
+  background:#510333!important;
+  color:#fff!important;
+  box-shadow:none!important;
+  font-weight:850;
+  letter-spacing:.01em;
+}
+.modalCard .setupStart:disabled{
+  opacity:.55;
+  cursor:wait;
+}
+#cpuSetupStatus{
+  margin:.65rem 0 0;
+  font-size:clamp(13px,1.4vw,16px);
+}
+@media(max-width:700px){
+  .modal{align-items:flex-start}
+  .modalCard{
+    width:100%;
+    max-height:calc(100dvh - 24px);
+    padding:16px;
+    padding-top:48px;
+    border-radius:14px;
+  }
+  .modalCard .setupStart{min-height:50px}
+}
+
+/* Temas dinámicos por mascota: cambia el fuego y los controles con el equipo activo. */
+:root{
+  --mascot-primary:#510333;
+  --mascot-deep:#210b22;
+  --mascot-accent:#f0c5dc;
+  --mascot-fire:#d9b45b;
+  --mascot-panel:#210b22;
+}
+#game .topbar{
+  background:linear-gradient(135deg,var(--mascot-deep),var(--mascot-primary));
+  border-bottom-color:var(--mascot-accent);
+}
+#game .board{
+  border-color:var(--mascot-accent);
+  background:radial-gradient(circle at 50% 30%,color-mix(in srgb,var(--mascot-primary) 28%,#ffffff),var(--mascot-deep) 72%);
+  box-shadow:inset 0 0 28px color-mix(in srgb,var(--mascot-fire) 35%,transparent),0 0 18px color-mix(in srgb,var(--mascot-primary) 35%,transparent);
+}
+#game .timerBox,#game .bank{
+  border-color:var(--mascot-accent);
+  background:var(--mascot-deep);
+}
+#game .timerBox #timer{color:var(--mascot-fire);text-shadow:0 0 10px var(--mascot-fire)}
+#game .answer .num{background:var(--mascot-deep);border-color:var(--mascot-accent)}
+#game .answer.covered{background:linear-gradient(180deg,var(--mascot-primary),var(--mascot-deep));border-color:var(--mascot-accent)}
+#game .team.active{
+  border-color:var(--team-mascot-color,var(--mascot-accent));
+  background:color-mix(in srgb,var(--team-mascot-color,var(--mascot-primary)) 22%,#ffffff);
+  box-shadow:0 0 18px color-mix(in srgb,var(--team-mascot-color,var(--mascot-primary)) 42%,transparent);
+}
+#game .teamName,#game .centerControls button,#game .iconBtn{
+  border-color:var(--mascot-accent);
+  background:var(--mascot-primary);
+  color:#fff;
+}
+#game .strikes{
+  color:var(--mascot-fire);
+  text-shadow:0 0 12px var(--mascot-fire);
+}
+#game .modalCard .setupStart,.modalCard .setupStart{
+  background:var(--mascot-primary)!important;
+  border-color:var(--mascot-fire)!important;
+}
+
+/* Compact bilingual language switch */
+.languageToggle{
+  min-width:48px;
+  padding:.45rem .7rem;
+  border:1px solid rgba(255,255,255,.35);
+  border-radius:999px;
+  background:rgba(255,255,255,.12);
+  color:inherit;
+  font-weight:800;
+  letter-spacing:.04em;
+  cursor:pointer;
+}
+#languageToggleHome{
+  align-self:center;
+  color:#510333;
+  background:#fff;
+  border:1px solid rgba(81,3,51,.22);
+}
+#languageToggle{
+  color:inherit;
+}
+
+
+/* Portada renovada: jerarquía visual clara y controles táctiles accesibles. */
+#home.home{
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  align-items:center;
+  gap:clamp(16px,3vh,30px);
+  padding:clamp(20px,4vh,42px) clamp(16px,4vw,64px) clamp(18px,3vh,32px);
+  overflow:auto;
+  background:
+    radial-gradient(ellipse at 50% 28%,rgba(255,255,255,.98) 0%,rgba(255,255,255,.74) 34%,transparent 68%),
+    linear-gradient(145deg,#f8f3f7 0%,#f3f6fb 52%,#edf5f4 100%);
+  isolation:isolate;
+}
+#home.home:before{
+  content:"";
+  display:block;
+  position:absolute;
+  width:min(54vw,760px);
+  aspect-ratio:1;
+  top:-38%;
+  left:-18%;
+  border-radius:50%;
+  background:radial-gradient(circle,rgba(220,174,204,.22),transparent 70%);
+  pointer-events:none;
+  z-index:-1;
+}
+#home .homeHero{
+  width:min(100%,900px);
+  flex:1 0 auto;
+  min-height:0;
+  justify-content:center;
+  gap:clamp(10px,1.8vh,18px);
+  padding:12px 0;
+}
+#home .homeLogo{
+  width:clamp(150px,20vw,260px);
+  max-height:34vh;
+  object-fit:contain;
+  filter:drop-shadow(0 12px 18px rgba(81,3,51,.12));
+}
+#home .homeTitle{
+  font-size:clamp(27px,3.4vw,48px);
+  letter-spacing:-.035em;
+  color:#510333;
+}
+#home .homeTitle span{color:#945078}
+#home .homeSubtitle{
+  display:block;
+  color:#727b8c;
+  font-size:clamp(10px,1vw,13px);
+  letter-spacing:.16em;
+  font-weight:800;
+}
+#home .homeActions{
+  position:relative;
+  z-index:5;
+  width:min(100%,1120px);
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  align-items:stretch;
+  gap:clamp(10px,1.3vw,18px);
+  padding:0;
+  margin:0 auto;
+}
+#home .homeActions button{
+  position:relative;
+  z-index:6;
+  width:100%;
+  min-width:0;
+  min-height:clamp(54px,7vh,72px);
+  padding:12px clamp(12px,1.5vw,22px);
+  border:1px solid #d9dce8;
+  border-radius:18px;
+  background:rgba(255,255,255,.94);
+  color:#293247;
+  box-shadow:0 8px 22px rgba(46,40,65,.07);
+  font-size:clamp(13px,1.35vw,18px);
+  font-weight:850;
+  line-height:1.2;
+  white-space:normal;
+  cursor:pointer;
+  pointer-events:auto;
+  touch-action:manipulation;
+  -webkit-tap-highlight-color:rgba(81,3,51,.12);
+  transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease;
+}
+#home .homeActions button:active{
+  transform:translateY(2px) scale(.99);
+  box-shadow:0 3px 10px rgba(46,40,65,.09);
+}
+#home .homeActions #start{
+  background:linear-gradient(135deg,#650943,#8d2868);
+  color:#fff;
+  border-color:#650943;
+  box-shadow:0 10px 24px rgba(101,9,67,.22);
+}
+#home .homeActions #studyStart{border-color:#c9d9ec}
+#home .homeActions #help{border-color:#d9c9d6}
+#home #languageToggleHome{
+  position:absolute;
+  z-index:8;
+  top:clamp(14px,2.5vh,26px);
+  right:clamp(16px,3vw,42px);
+  width:auto;
+  min-width:58px;
+  min-height:42px;
+  padding:8px 16px;
+  border-radius:999px;
+  background:#fff;
+  color:#510333;
+  border:1px solid #e1cbd9;
+  box-shadow:0 5px 16px rgba(46,40,65,.07);
+  pointer-events:auto;
+}
+#home .homeActions{padding-top:0}
+@media(max-width:760px){
+  #home.home{padding:58px 16px 18px;gap:12px}
+  #home .homeLogo{width:clamp(135px,27vw,205px);max-height:29vh}
+  #home .homeTitle{font-size:clamp(24px,5vw,36px)}
+  #home .homeActions{grid-template-columns:1fr;max-width:520px;gap:9px}
+  #home .homeActions button{min-height:48px;font-size:14px}
+}
+@media(max-height:600px) and (orientation:landscape){
+  #home.home{padding-top:12px;padding-bottom:12px;gap:8px}
+  #home .homeLogo{width:clamp(115px,16vw,180px);max-height:28vh}
+  #home .homeTitle{font-size:clamp(22px,3vw,34px)}
+  #home .homeSubtitle{display:none}
+  #home .homeActions button{min-height:46px;padding:9px 12px}
+}
+
+
+/* Ajuste definitivo de portada: selector de idioma fuera de la fila de acciones. */
+#home #languageToggleHome{
+  position:absolute!important;
+  top:clamp(14px,2.5vh,26px)!important;
+  right:clamp(16px,3vw,42px)!important;
+  left:auto!important;
+  bottom:auto!important;
+  width:auto!important;
+  min-width:64px!important;
+  min-height:44px!important;
+  margin:0!important;
+  z-index:30!important;
+  border-radius:999px!important;
+  pointer-events:auto!important;
+}
+#home .homeActions{
+  display:grid!important;
+  grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  width:min(100%,1120px)!important;
+  gap:clamp(10px,1.3vw,18px)!important;
+  position:relative!important;
+  z-index:10!important;
+}
+#home .homeActions button{
+  position:relative!important;
+  z-index:20!important;
+  min-width:0!important;
+  width:100%!important;
+  pointer-events:auto!important;
+  touch-action:manipulation!important;
+}
+@media(max-width:760px){
+  #home .homeActions{grid-template-columns:1fr!important;max-width:520px!important}
+}
+
+
+/* El botón de idioma es hermano de .homeActions, no hijo: ya no puede
+   quedar posicionado encima del botón de ayuda. */
+#home.home{position:relative!important}
+#home #languageToggleHome{
+  position:absolute!important;
+  top:clamp(14px,2.5vh,26px)!important;
+  right:clamp(16px,3vw,42px)!important;
+  left:auto!important;
+  bottom:auto!important;
+  width:auto!important;
+  min-width:64px!important;
+  min-height:44px!important;
+  z-index:30!important;
+}
+#home .homeActions{position:relative!important;z-index:10!important}
+
+/* Cuatro accesos principales de inicio. */
+#home .homeActions{grid-template-columns:repeat(2,minmax(0,1fr))!important;width:min(100%,820px)!important;gap:clamp(10px,1.5vw,18px)!important}
+#home .homeActions button{min-height:clamp(58px,8vh,78px)!important}
+#home .homeActions #cpuStartHome{border-color:#c9d9ec;background:#fff;color:#293247}
+#home .homeActions #studyStart{border-color:#d8c4d4;background:#fff;color:#510333}
+#home .homeActions #settingsHome{border-color:#d8dce5;background:#f8f9fc;color:#293247}
+@media(max-width:760px){#home .homeActions{grid-template-columns:1fr!important;max-width:520px!important}}
+:root{--app-font-scale:1;--app-font-family:Arial,Helvetica,sans-serif}
+html,body,button,input,select,textarea{font-family:var(--app-font-family)!important}
+body{font-size:calc(16px * var(--app-font-scale))}
+
+
+/* Font-size presets cover game prompts, study cards and modal content. */
+html[data-font-scale="0.9"] #question{font-size:clamp(18px,2.5vw,36px)!important}
+html[data-font-scale="1.15"] #question{font-size:clamp(25px,3.6vw,50px)!important}
+html[data-font-scale="1.3"] #question{font-size:clamp(28px,4vw,56px)!important}
+html[data-font-scale="0.9"] .studyCard h3{font-size:15px!important}
+html[data-font-scale="1.15"] .studyCard h3{font-size:20px!important}
+html[data-font-scale="1.3"] .studyCard h3{font-size:23px!important}
+html[data-font-scale="0.9"] .studyHeader h1,html[data-font-scale="0.9"] .modalCard h2{font-size:22px!important}
+html[data-font-scale="1.15"] .studyHeader h1,html[data-font-scale="1.15"] .modalCard h2{font-size:29px!important}
+html[data-font-scale="1.3"] .studyHeader h1,html[data-font-scale="1.3"] .modalCard h2{font-size:33px!important}

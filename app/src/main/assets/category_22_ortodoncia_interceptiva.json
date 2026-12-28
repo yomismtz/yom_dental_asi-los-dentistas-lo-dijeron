@@ -1,0 +1,2302 @@
+[
+  {
+    "id": "OI-001",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "facil",
+    "q": "¿Qué define a la ortodoncia interceptiva?",
+    "q_en": "What defines interceptive orthodontics?",
+    "a": [
+      [
+        "Intervenir una maloclusión en desarrollo",
+        40,
+        []
+      ],
+      [
+        "Guiar el crecimiento y la erupción",
+        35,
+        []
+      ],
+      [
+        "Reducir factores que agravan la discrepancia",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Intervening in a developing malocclusion",
+        40
+      ],
+      [
+        "Guiding growth and eruption",
+        35
+      ],
+      [
+        "Reducing factors that worsen the discrepancy",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-002",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "facil",
+    "q": "¿Cuál es el objetivo principal de la intervención interceptiva?",
+    "q_en": "What is the main goal of interceptive treatment?",
+    "a": [
+      [
+        "Corregir o reducir una alteración incipiente",
+        40,
+        []
+      ],
+      [
+        "Favorecer el desarrollo dentofacial",
+        35,
+        []
+      ],
+      [
+        "Disminuir la complejidad del tratamiento futuro",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Correcting or reducing an early developing problem",
+        40
+      ],
+      [
+        "Supporting dentofacial development",
+        35
+      ],
+      [
+        "Reducing the complexity of future treatment",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-003",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "facil",
+    "q": "¿Qué hallazgo puede indicar una mordida cruzada posterior funcional?",
+    "q_en": "Which finding may indicate a functional posterior crossbite?",
+    "a": [
+      [
+        "Desviación mandibular al cierre",
+        40,
+        []
+      ],
+      [
+        "Contacto prematuro con desplazamiento",
+        35,
+        []
+      ],
+      [
+        "Asimetría funcional reproducible",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Mandibular shift on closure",
+        40
+      ],
+      [
+        "Premature contact with a functional shift",
+        35
+      ],
+      [
+        "Reproducible functional asymmetry",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-004",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "facil",
+    "q": "¿Qué debe evaluarse antes de tratar una mordida cruzada anterior?",
+    "q_en": "What should be assessed before treating an anterior crossbite?",
+    "a": [
+      [
+        "Relación esqueletal y dental",
+        40,
+        []
+      ],
+      [
+        "Trayectoria de cierre mandibular",
+        35,
+        []
+      ],
+      [
+        "Estado periodontal y espacio disponible",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Skeletal and dental relationship",
+        40
+      ],
+      [
+        "Mandibular closing path",
+        35
+      ],
+      [
+        "Periodontal status and available space",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-005",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "facil",
+    "q": "¿Qué puede provocar la persistencia de succión digital?",
+    "q_en": "What may persistent digit sucking cause?",
+    "a": [
+      [
+        "Mordida abierta anterior",
+        40,
+        []
+      ],
+      [
+        "Proinclinación de incisivos superiores",
+        35,
+        []
+      ],
+      [
+        "Alteraciones transversales del arco",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Anterior open bite",
+        40
+      ],
+      [
+        "Proclination of maxillary incisors",
+        35
+      ],
+      [
+        "Transverse arch changes",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-006",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "facil",
+    "q": "¿Qué criterio orienta la intervención ante hábito de succión?",
+    "q_en": "Which criterion guides intervention for a sucking habit?",
+    "a": [
+      [
+        "Frecuencia, intensidad y duración",
+        40,
+        []
+      ],
+      [
+        "Madurez y cooperación del paciente",
+        35,
+        []
+      ],
+      [
+        "Presencia de efectos dentofaciales",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Frequency, intensity, and duration",
+        40
+      ],
+      [
+        "Patient maturity and cooperation",
+        35
+      ],
+      [
+        "Presence of dentofacial effects",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-007",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "facil",
+    "q": "¿Cuál es una indicación de un mantenedor de espacio?",
+    "q_en": "What is an indication for a space maintainer?",
+    "a": [
+      [
+        "Pérdida prematura de un temporal con riesgo de cierre",
+        40,
+        []
+      ],
+      [
+        "Necesidad de preservar longitud de arco",
+        35,
+        []
+      ],
+      [
+        "Evaluación de sucesor y oclusión",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Premature primary tooth loss with risk of space closure",
+        40
+      ],
+      [
+        "Need to preserve arch length",
+        35
+      ],
+      [
+        "Assessment of successor tooth and occlusion",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-008",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "facil",
+    "q": "¿Qué debe comprobarse antes de colocar un mantenedor?",
+    "q_en": "What should be checked before placing a space maintainer?",
+    "a": [
+      [
+        "Diente sucesor y etapa de desarrollo",
+        40,
+        []
+      ],
+      [
+        "Espacio, oclusión e higiene",
+        35,
+        []
+      ],
+      [
+        "Estado del diente pilar y tejidos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Successor tooth and developmental stage",
+        40
+      ],
+      [
+        "Space, occlusion, and hygiene",
+        35
+      ],
+      [
+        "Condition of abutment tooth and tissues",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-009",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "facil",
+    "q": "¿Qué caracteriza a la guía de erupción?",
+    "q_en": "What characterizes eruption guidance?",
+    "a": [
+      [
+        "Manejo oportuno de la trayectoria eruptiva",
+        40,
+        []
+      ],
+      [
+        "Seguimiento de secuencia y espacio",
+        35,
+        []
+      ],
+      [
+        "Intercepción de desviaciones detectadas",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Timely management of the eruption path",
+        40
+      ],
+      [
+        "Monitoring sequence and space",
+        35
+      ],
+      [
+        "Interception of detected deviations",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-010",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "facil",
+    "q": "¿Qué puede sugerir erupción ectópica del primer molar permanente?",
+    "q_en": "What may suggest ectopic eruption of the first permanent molar?",
+    "a": [
+      [
+        "Reabsorción atípica del segundo molar temporal",
+        40,
+        []
+      ],
+      [
+        "Bloqueo parcial de la erupción",
+        35,
+        []
+      ],
+      [
+        "Pérdida localizada de espacio",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Atypical resorption of the second primary molar",
+        40
+      ],
+      [
+        "Partial eruption blockage",
+        35
+      ],
+      [
+        "Localized space loss",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-011",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "facil",
+    "q": "¿Qué es un apiñamiento primario?",
+    "q_en": "What is primary crowding?",
+    "a": [
+      [
+        "Discrepancia entre tamaño dentario y longitud de arco",
+        40,
+        []
+      ],
+      [
+        "Falta de espacio para alineación",
+        35,
+        []
+      ],
+      [
+        "Alteración de la disposición eruptiva",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Discrepancy between tooth size and arch length",
+        40
+      ],
+      [
+        "Insufficient space for alignment",
+        35
+      ],
+      [
+        "Altered eruption arrangement",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-012",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "facil",
+    "q": "¿Qué dato ayuda a estimar la discrepancia de espacio?",
+    "q_en": "Which datum helps estimate space discrepancy?",
+    "a": [
+      [
+        "Análisis de espacio en dentición mixta",
+        40,
+        []
+      ],
+      [
+        "Medición de perímetro y tamaño dentario",
+        35,
+        []
+      ],
+      [
+        "Evaluación de dientes presentes y no erupcionados",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Mixed-dentition space analysis",
+        40
+      ],
+      [
+        "Measurement of arch perimeter and tooth size",
+        35
+      ],
+      [
+        "Assessment of present and unerupted teeth",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-013",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "facil",
+    "q": "¿Qué busca la extracción seriada cuidadosamente planificada?",
+    "q_en": "What does carefully planned serial extraction seek?",
+    "a": [
+      [
+        "Facilitar la erupción en casos seleccionados de discrepancia",
+        40,
+        []
+      ],
+      [
+        "Mejorar la secuencia eruptiva",
+        35,
+        []
+      ],
+      [
+        "Reducir apiñamiento severo bajo diagnóstico integral",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Facilitating eruption in selected discrepancy cases",
+        40
+      ],
+      [
+        "Improving eruption sequence",
+        35
+      ],
+      [
+        "Reducing severe crowding after comprehensive diagnosis",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-014",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "facil",
+    "q": "¿Qué requisito es esencial antes de indicar extracción seriada?",
+    "q_en": "What is essential before prescribing serial extraction?",
+    "a": [
+      [
+        "Diagnóstico esqueletal y dentario completo",
+        40,
+        []
+      ],
+      [
+        "Análisis de espacio y secuencia eruptiva",
+        35,
+        []
+      ],
+      [
+        "Plan de seguimiento a largo plazo",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Comprehensive skeletal and dental diagnosis",
+        40
+      ],
+      [
+        "Space and eruption-sequence analysis",
+        35
+      ],
+      [
+        "Long-term follow-up plan",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-015",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "facil",
+    "q": "¿Qué evalúa el análisis de dentición mixta?",
+    "q_en": "What does mixed-dentition analysis evaluate?",
+    "a": [
+      [
+        "Espacio requerido y disponible",
+        40,
+        []
+      ],
+      [
+        "Tamaño estimado de dientes permanentes",
+        35,
+        []
+      ],
+      [
+        "Relación entre segmentos del arco",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Required and available space",
+        40
+      ],
+      [
+        "Estimated size of permanent teeth",
+        35
+      ],
+      [
+        "Relationship between arch segments",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-016",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "facil",
+    "q": "¿Qué puede indicar pérdida prematura de un canino temporal?",
+    "q_en": "What may premature loss of a primary canine indicate?",
+    "a": [
+      [
+        "Desviación de línea media o asimetría",
+        40,
+        []
+      ],
+      [
+        "Apiñamiento incisivo",
+        35,
+        []
+      ],
+      [
+        "Necesidad de valorar espacio y erupción",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Midline deviation or asymmetry",
+        40
+      ],
+      [
+        "Incisor crowding",
+        35
+      ],
+      [
+        "Need to assess space and eruption",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-017",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "facil",
+    "q": "¿Cuál es una función de la expansión maxilar en pacientes seleccionados?",
+    "q_en": "What is one function of maxillary expansion in selected patients?",
+    "a": [
+      [
+        "Corregir deficiencia transversal maxilar",
+        40,
+        []
+      ],
+      [
+        "Mejorar coordinación de arcadas",
+        35,
+        []
+      ],
+      [
+        "Resolver mordida cruzada posterior",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Correcting maxillary transverse deficiency",
+        40
+      ],
+      [
+        "Improving arch coordination",
+        35
+      ],
+      [
+        "Correcting posterior crossbite",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-018",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "facil",
+    "q": "¿Qué debe distinguirse al diagnosticar compresión maxilar?",
+    "q_en": "What should be distinguished when diagnosing maxillary constriction?",
+    "a": [
+      [
+        "Componente esqueletal y dentoalveolar",
+        40,
+        []
+      ],
+      [
+        "Desplazamiento funcional asociado",
+        35,
+        []
+      ],
+      [
+        "Magnitud y simetría de la discrepancia",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Skeletal and dentoalveolar components",
+        40
+      ],
+      [
+        "Associated functional shift",
+        35
+      ],
+      [
+        "Magnitude and symmetry of discrepancy",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-019",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "medio",
+    "q": "¿Qué hallazgo es compatible con mordida cruzada posterior?",
+    "q_en": "Which finding is compatible with posterior crossbite?",
+    "a": [
+      [
+        "Relación transversal invertida de dientes posteriores",
+        40,
+        []
+      ],
+      [
+        "Alteración de coordinación entre arcadas",
+        35,
+        []
+      ],
+      [
+        "Posible desviación funcional mandibular",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Reversed transverse relationship of posterior teeth",
+        40
+      ],
+      [
+        "Altered coordination between arches",
+        35
+      ],
+      [
+        "Possible functional mandibular shift",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-020",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "medio",
+    "q": "¿Qué factor influye en el momento de expansión ortopédica?",
+    "q_en": "Which factor influences timing of orthopedic expansion?",
+    "a": [
+      [
+        "Maduración sutural y crecimiento",
+        40,
+        []
+      ],
+      [
+        "Naturaleza de la discrepancia transversal",
+        35,
+        []
+      ],
+      [
+        "Edad biológica y diagnóstico",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Sutural maturation and growth",
+        40
+      ],
+      [
+        "Nature of transverse discrepancy",
+        35
+      ],
+      [
+        "Biological age and diagnosis",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-021",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "medio",
+    "q": "¿Qué se busca con un aparato funcional?",
+    "q_en": "What is sought with a functional appliance?",
+    "a": [
+      [
+        "Modificar relaciones dentoalveolares y función",
+        40,
+        []
+      ],
+      [
+        "Aprovechar el crecimiento en casos indicados",
+        35,
+        []
+      ],
+      [
+        "Mejorar relación sagital mandibular",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Modifying dentoalveolar relationships and function",
+        40
+      ],
+      [
+        "Using growth when indicated",
+        35
+      ],
+      [
+        "Improving sagittal mandibular relationship",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-022",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "medio",
+    "q": "¿Qué debe valorarse antes de indicar aparato funcional?",
+    "q_en": "What should be assessed before prescribing a functional appliance?",
+    "a": [
+      [
+        "Patrón esqueletal y etapa de crecimiento",
+        40,
+        []
+      ],
+      [
+        "Cooperación y uso esperado",
+        35,
+        []
+      ],
+      [
+        "Salud periodontal y dental",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Skeletal pattern and growth stage",
+        40
+      ],
+      [
+        "Cooperation and expected wear",
+        35
+      ],
+      [
+        "Periodontal and dental health",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-023",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "medio",
+    "q": "¿Qué caracteriza una clase II en desarrollo?",
+    "q_en": "What characterizes a developing Class II relationship?",
+    "a": [
+      [
+        "Relación sagital molar y/o esqueletal de clase II",
+        40,
+        []
+      ],
+      [
+        "Posible discrepancia mandibular o maxilar",
+        35,
+        []
+      ],
+      [
+        "Evaluación de resalte y perfil",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Sagittal molar and/or skeletal Class II relationship",
+        40
+      ],
+      [
+        "Possible mandibular or maxillary discrepancy",
+        35
+      ],
+      [
+        "Assessment of overjet and profile",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-024",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "medio",
+    "q": "¿Qué puede aumentar el riesgo de traumatismo en incisivos?",
+    "q_en": "What may increase the risk of incisor trauma?",
+    "a": [
+      [
+        "Resalte aumentado",
+        40,
+        []
+      ],
+      [
+        "Incompetencia labial",
+        35,
+        []
+      ],
+      [
+        "Exposición incisiva prominente",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Increased overjet",
+        40
+      ],
+      [
+        "Lip incompetence",
+        35
+      ],
+      [
+        "Prominent incisor exposure",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-025",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "medio",
+    "q": "¿Qué dato orienta el manejo de resalte aumentado?",
+    "q_en": "Which finding guides management of increased overjet?",
+    "a": [
+      [
+        "Magnitud del resalte y relación esqueletal",
+        40,
+        []
+      ],
+      [
+        "Competencia labial y riesgo traumático",
+        35,
+        []
+      ],
+      [
+        "Etapa de crecimiento",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Overjet magnitude and skeletal relationship",
+        40
+      ],
+      [
+        "Lip competence and trauma risk",
+        35
+      ],
+      [
+        "Growth stage",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-026",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "medio",
+    "q": "¿Qué se entiende por mordida abierta anterior?",
+    "q_en": "What is an anterior open bite?",
+    "a": [
+      [
+        "Falta de contacto vertical entre incisivos",
+        40,
+        []
+      ],
+      [
+        "Ausencia de sobremordida anterior",
+        35,
+        []
+      ],
+      [
+        "Relación vertical negativa en el sector anterior",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Lack of vertical contact between incisors",
+        40
+      ],
+      [
+        "Absence of anterior overbite",
+        35
+      ],
+      [
+        "Negative vertical relationship in the anterior segment",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-027",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "medio",
+    "q": "¿Qué hábito puede asociarse con mordida abierta anterior?",
+    "q_en": "Which habit may be associated with anterior open bite?",
+    "a": [
+      [
+        "Interposición lingual",
+        40,
+        []
+      ],
+      [
+        "Succión no nutritiva persistente",
+        35,
+        []
+      ],
+      [
+        "Patrón funcional alterado",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Tongue interposition",
+        40
+      ],
+      [
+        "Persistent non-nutritive sucking",
+        35
+      ],
+      [
+        "Altered functional pattern",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-028",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "medio",
+    "q": "¿Qué debe incluir el abordaje de mordida abierta asociada a hábito?",
+    "q_en": "What should management of habit-related open bite include?",
+    "a": [
+      [
+        "Identificación y control del hábito",
+        40,
+        []
+      ],
+      [
+        "Evaluación funcional y respiratoria",
+        35,
+        []
+      ],
+      [
+        "Seguimiento del crecimiento y oclusión",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Identification and control of the habit",
+        40
+      ],
+      [
+        "Functional and respiratory assessment",
+        35
+      ],
+      [
+        "Monitoring growth and occlusion",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-029",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "medio",
+    "q": "¿Qué puede relacionarse con mordida profunda en dentición mixta?",
+    "q_en": "What may be associated with deep bite in mixed dentition?",
+    "a": [
+      [
+        "Sobremordida vertical excesiva",
+        40,
+        []
+      ],
+      [
+        "Patrón de erupción y crecimiento",
+        35,
+        []
+      ],
+      [
+        "Relación incisiva y esqueletal",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Excessive vertical overbite",
+        40
+      ],
+      [
+        "Eruption and growth pattern",
+        35
+      ],
+      [
+        "Incisor and skeletal relationship",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-030",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "medio",
+    "q": "¿Qué evalúa el plano terminal de molares temporales?",
+    "q_en": "What does the terminal plane of primary molars assess?",
+    "a": [
+      [
+        "Relación anteroposterior de segundos molares temporales",
+        40,
+        []
+      ],
+      [
+        "Tendencia de relación molar futura",
+        35,
+        []
+      ],
+      [
+        "Relación de escalón o plano recto",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Anteroposterior relationship of second primary molars",
+        40
+      ],
+      [
+        "Tendency of future molar relationship",
+        35
+      ],
+      [
+        "Flush, mesial, or distal step relationship",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-031",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "medio",
+    "q": "¿Qué describe el escalón mesial en dentición temporal?",
+    "q_en": "What describes a mesial step in primary dentition?",
+    "a": [
+      [
+        "Cara distal del segundo molar temporal inferior más mesial",
+        40,
+        []
+      ],
+      [
+        "Relación terminal con tendencia a clase I o III",
+        35,
+        []
+      ],
+      [
+        "Referencia para anticipar relación molar",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Distal surface of lower second primary molar is more mesial",
+        40
+      ],
+      [
+        "Terminal relationship tending toward Class I or III",
+        35
+      ],
+      [
+        "Reference for anticipating molar relationship",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-032",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "medio",
+    "q": "¿Qué puede sugerir un escalón distal marcado?",
+    "q_en": "What may a pronounced distal step suggest?",
+    "a": [
+      [
+        "Tendencia a relación molar clase II",
+        40,
+        []
+      ],
+      [
+        "Necesidad de valorar discrepancia sagital",
+        35,
+        []
+      ],
+      [
+        "Seguimiento de erupción del primer molar",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Tendency toward a Class II molar relationship",
+        40
+      ],
+      [
+        "Need to assess sagittal discrepancy",
+        35
+      ],
+      [
+        "Monitoring first molar eruption",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-033",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "medio",
+    "q": "¿Qué es una mordida cruzada anterior dental?",
+    "q_en": "What is a dental anterior crossbite?",
+    "a": [
+      [
+        "Inversión localizada de la relación incisiva",
+        40,
+        []
+      ],
+      [
+        "Inclinación axial anómala de incisivos",
+        35,
+        []
+      ],
+      [
+        "Relación sin discrepancia esqueletal significativa",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Localized reversal of incisor relationship",
+        40
+      ],
+      [
+        "Abnormal axial inclination of incisors",
+        35
+      ],
+      [
+        "Relationship without significant skeletal discrepancy",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-034",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "medio",
+    "q": "¿Qué debe descartarse ante mordida cruzada anterior?",
+    "q_en": "What should be ruled out in anterior crossbite?",
+    "a": [
+      [
+        "Discrepancia esqueletal clase III",
+        40,
+        []
+      ],
+      [
+        "Deslizamiento funcional mandibular",
+        35,
+        []
+      ],
+      [
+        "Interferencia oclusal y trauma",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Skeletal Class III discrepancy",
+        40
+      ],
+      [
+        "Functional mandibular shift",
+        35
+      ],
+      [
+        "Occlusal interference and trauma",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-035",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "medio",
+    "q": "¿Qué es un hábito oral deletéreo?",
+    "q_en": "What is a deleterious oral habit?",
+    "a": [
+      [
+        "Conducta repetitiva que puede alterar funciones o desarrollo",
+        40,
+        []
+      ],
+      [
+        "Patrón persistente con efecto dentofacial",
+        35,
+        []
+      ],
+      [
+        "Conducta que requiere evaluación individual",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Repetitive behavior that may alter function or development",
+        40
+      ],
+      [
+        "Persistent pattern with dentofacial effects",
+        35
+      ],
+      [
+        "Behavior requiring individual assessment",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-036",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "medio",
+    "q": "¿Qué función cumple la terapia miofuncional cuando está indicada?",
+    "q_en": "What role does myofunctional therapy play when indicated?",
+    "a": [
+      [
+        "Reeducar patrones musculares y funcionales",
+        40,
+        []
+      ],
+      [
+        "Apoyar el control de hábitos",
+        35,
+        []
+      ],
+      [
+        "Complementar tratamiento interdisciplinario",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Retraining muscular and functional patterns",
+        40
+      ],
+      [
+        "Supporting habit control",
+        35
+      ],
+      [
+        "Complementing interdisciplinary treatment",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-037",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "dificil",
+    "q": "¿Qué se debe investigar ante respiración oral persistente?",
+    "q_en": "What should be investigated with persistent mouth breathing?",
+    "a": [
+      [
+        "Obstrucción de vía aérea y causa médica",
+        40,
+        []
+      ],
+      [
+        "Patrón funcional orofacial",
+        35,
+        []
+      ],
+      [
+        "Efectos sobre crecimiento y oclusión",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Airway obstruction and medical cause",
+        40
+      ],
+      [
+        "Orofacial functional pattern",
+        35
+      ],
+      [
+        "Effects on growth and occlusion",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-038",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "dificil",
+    "q": "¿Qué profesional puede requerirse ante obstrucción nasal sospechada?",
+    "q_en": "Which professional may be needed when nasal obstruction is suspected?",
+    "a": [
+      [
+        "Otorrinolaringología",
+        40,
+        []
+      ],
+      [
+        "Pediatría o alergología según el caso",
+        35,
+        []
+      ],
+      [
+        "Equipo interdisciplinario",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Otolaryngology",
+        40
+      ],
+      [
+        "Pediatrics or allergy care as appropriate",
+        35
+      ],
+      [
+        "Interdisciplinary team",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-039",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "dificil",
+    "q": "¿Qué es una mordida en tijera?",
+    "q_en": "What is a scissor bite?",
+    "a": [
+      [
+        "Relación transversal excesiva de dientes posteriores",
+        40,
+        []
+      ],
+      [
+        "Superposición vestibulolingual posterior",
+        35,
+        []
+      ],
+      [
+        "Alteración transversal que afecta la intercuspidación",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Excessive transverse relationship of posterior teeth",
+        40
+      ],
+      [
+        "Posterior buccolingual overlap",
+        35
+      ],
+      [
+        "Transverse discrepancy affecting intercuspation",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-040",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "dificil",
+    "q": "¿Qué se valora ante desviación de línea media?",
+    "q_en": "What is assessed with a midline deviation?",
+    "a": [
+      [
+        "Asimetría dental y esqueletal",
+        40,
+        []
+      ],
+      [
+        "Pérdida de espacio unilateral",
+        35,
+        []
+      ],
+      [
+        "Desplazamiento funcional mandibular",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Dental and skeletal asymmetry",
+        40
+      ],
+      [
+        "Unilateral space loss",
+        35
+      ],
+      [
+        "Functional mandibular shift",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-041",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "dificil",
+    "q": "¿Qué objetivo tiene conservar el espacio de deriva?",
+    "q_en": "What is the goal of preserving leeway space?",
+    "a": [
+      [
+        "Permitir acomodación de dientes permanentes",
+        40,
+        []
+      ],
+      [
+        "Controlar migración mesial molar",
+        35,
+        []
+      ],
+      [
+        "Manejar discrepancia de espacio",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Allowing accommodation of permanent teeth",
+        40
+      ],
+      [
+        "Controlling mesial molar migration",
+        35
+      ],
+      [
+        "Managing space discrepancy",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-042",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "dificil",
+    "q": "¿Qué es el espacio de deriva o leeway space?",
+    "q_en": "What is leeway space?",
+    "a": [
+      [
+        "Diferencia de tamaño entre caninos y molares temporales y sus sucesores",
+        40,
+        []
+      ],
+      [
+        "Espacio potencial durante transición dentaria",
+        35,
+        []
+      ],
+      [
+        "Reserva útil para alineación de permanentes",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Size difference between primary canine/molars and successors",
+        40
+      ],
+      [
+        "Potential space during dental transition",
+        35
+      ],
+      [
+        "Useful reserve for permanent alignment",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-043",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "dificil",
+    "q": "¿Qué debe considerarse al usar un arco lingual?",
+    "q_en": "What should be considered when using a lingual arch?",
+    "a": [
+      [
+        "Erupción de incisivos y primeros molares permanentes",
+        40,
+        []
+      ],
+      [
+        "Anclaje, higiene y adaptación",
+        35,
+        []
+      ],
+      [
+        "Indicación y espacio requerido",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Eruption of permanent incisors and first molars",
+        40
+      ],
+      [
+        "Anchorage, hygiene, and fit",
+        35
+      ],
+      [
+        "Indication and space requirement",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-044",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "dificil",
+    "q": "¿Qué puede indicar un aparato de recuperación de espacio?",
+    "q_en": "What may indicate a space regaining appliance?",
+    "a": [
+      [
+        "Pérdida localizada de longitud de arco",
+        40,
+        []
+      ],
+      [
+        "Diente permanente bloqueado por falta de espacio",
+        35,
+        []
+      ],
+      [
+        "Evaluación favorable de la trayectoria eruptiva",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Localized loss of arch length",
+        40
+      ],
+      [
+        "Permanent tooth blocked by lack of space",
+        35
+      ],
+      [
+        "Favorable assessment of eruption path",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-045",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "dificil",
+    "q": "¿Qué principio rige la intervención temprana?",
+    "q_en": "What principle guides early intervention?",
+    "a": [
+      [
+        "Tratar solo cuando el beneficio esperado supera riesgos",
+        40,
+        []
+      ],
+      [
+        "Individualizar según crecimiento y diagnóstico",
+        35,
+        []
+      ],
+      [
+        "Evitar tratamientos innecesarios o prolongados",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Treat only when expected benefit outweighs risks",
+        40
+      ],
+      [
+        "Individualize according to growth and diagnosis",
+        35
+      ],
+      [
+        "Avoid unnecessary or prolonged treatment",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-046",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "dificil",
+    "q": "¿Qué debe documentarse al iniciar tratamiento interceptivo?",
+    "q_en": "What should be documented when starting interceptive treatment?",
+    "a": [
+      [
+        "Diagnóstico, registros y objetivos",
+        40,
+        []
+      ],
+      [
+        "Consentimiento y alternativas",
+        35,
+        []
+      ],
+      [
+        "Plan de controles y criterios de finalización",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Diagnosis, records, and objectives",
+        40
+      ],
+      [
+        "Consent and alternatives",
+        35
+      ],
+      [
+        "Follow-up plan and completion criteria",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-047",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "dificil",
+    "q": "¿Qué registros pueden apoyar el diagnóstico interceptivo?",
+    "q_en": "Which records may support interceptive diagnosis?",
+    "a": [
+      [
+        "Exploración clínica y fotografías",
+        40,
+        []
+      ],
+      [
+        "Modelos o escaneo y análisis de espacio",
+        35,
+        []
+      ],
+      [
+        "Radiografías justificadas por indicación clínica",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Clinical examination and photographs",
+        40
+      ],
+      [
+        "Models or scan and space analysis",
+        35
+      ],
+      [
+        "Radiographs justified by clinical indication",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-048",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "dificil",
+    "q": "¿Cuándo debe indicarse una radiografía en ortodoncia interceptiva?",
+    "q_en": "When should radiography be indicated in interceptive orthodontics?",
+    "a": [
+      [
+        "Cuando responda una pregunta clínica relevante",
+        40,
+        []
+      ],
+      [
+        "Tras valorar historia y exploración",
+        35,
+        []
+      ],
+      [
+        "Con técnica y campo justificados",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "When it answers a relevant clinical question",
+        40
+      ],
+      [
+        "After history and examination",
+        35
+      ],
+      [
+        "With justified technique and field",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-049",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "dificil",
+    "q": "¿Qué caracteriza la supervisión de dentición mixta?",
+    "q_en": "What characterizes mixed-dentition supervision?",
+    "a": [
+      [
+        "Controles periódicos de erupción y oclusión",
+        40,
+        []
+      ],
+      [
+        "Detección de pérdida de espacio o desviaciones",
+        35,
+        []
+      ],
+      [
+        "Intervención solo ante indicación",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Periodic monitoring of eruption and occlusion",
+        40
+      ],
+      [
+        "Detection of space loss or deviations",
+        35
+      ],
+      [
+        "Intervention only when indicated",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OI-050",
+    "cat": "Ortodoncia interceptiva",
+    "difficulty": "dificil",
+    "q": "¿Cuál es un criterio para finalizar una fase interceptiva?",
+    "q_en": "What is one criterion for ending an interceptive phase?",
+    "a": [
+      [
+        "Logro del objetivo clínico definido",
+        40,
+        []
+      ],
+      [
+        "Estabilidad suficiente y plan de vigilancia",
+        35,
+        []
+      ],
+      [
+        "Reevaluación de necesidades de segunda fase",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      [
+        "Achievement of the defined clinical goal",
+        40
+      ],
+      [
+        "Sufficient stability and monitoring plan",
+        35
+      ],
+      [
+        "Reassessment of second-phase needs",
+        25
+      ]
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al., Contemporary Orthodontics, 6th ed.; Graber et al., Orthodontics: Current Principles and Techniques, 7th ed.; AAPD, Management of the Developing Dentition and Occlusion.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  }
+]

@@ -38,7 +38,12 @@ function rpRemovePrompt(){
 }
 
 function rpRevealMissingBeforeAdvance(){
-  if(rpReviewing)return true;
+  // Si una revisión anterior fue interrumpida o su nodo se eliminó al cerrar
+  // un modal, no debemos dejar la ronda bloqueada con rpReviewing=true.
+  if(rpReviewing){
+    if($('#roundReviewPrompt'))return true;
+    rpReviewing=false;
+  }
   const missing=rpMissingIndices();
   if(!missing.length)return false;
 
@@ -174,6 +179,21 @@ nextRound=function(){
   return rpBaseNextRound();
 };
 
+// El control principal también intercepta el avance en fase de cierre.
+ // Esto mantiene la revisión sincronizada aunque otro módulo envuelva nextRound.
+const rpNextControl=$('#next');
+if(rpNextControl){
+  rpNextControl.addEventListener('click',event=>{
+    if(phase!=='over')return;
+    if(rpReviewing&&$('#roundReviewPrompt'))return;
+    if(rpReviewing&&!$('#roundReviewPrompt'))rpReviewing=false;
+    if(!rpMissingIndices().length)return;
+    event.preventDefault();
+    event.stopImmediatePropagation();
+    rpRevealMissingBeforeAdvance();
+  },true);
+}
+
 const rpBaseResetRound=resetRound;
 resetRound=function(){
   rpRemovePrompt();
@@ -187,7 +207,7 @@ startNewGame=function(){
   rpRemovePrompt();
   rpReviewing=false;
   rpSkipReviewOnce=false;
-  rpBaseStartNewGame();
+  return rpBaseStartNewGame();
 };
 
 rpSyncAnswerCount();

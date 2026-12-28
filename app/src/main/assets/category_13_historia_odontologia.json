@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "HIST-001",
+    "cat": "Historia de la odontología",
+    "difficulty": "facil",
+    "q": "¿Qué opción corresponde a esta descripción: civilización asociada con papiros médicos dentales??",
+    "q_en": "Which option matches this description: civilization associated with medical papyri on dental care??",
+    "a": [
+      [
+        "Egipcia",
+        40,
+        []
+      ],
+      [
+        "Egipto antiguo",
+        35,
+        []
+      ],
+      [
+        "La tradición médica egipcia",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Ancient Egyptian",
+      "Ancient Egypt",
+      "Egyptian medical tradition"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Ring ME. Dentistry: An Illustrated History. Abradale Press; 1992.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-002",
+    "cat": "Historia de la odontología",
+    "difficulty": "facil",
+    "q": "¿Qué opción corresponde a esta descripción: papiro egipcio con referencias a enfermedades bucales??",
+    "q_en": "Which option matches this description: Egyptian papyrus referring to oral diseases??",
+    "a": [
+      [
+        "Papiro de Ebers",
+        40,
+        []
+      ],
+      [
+        "El texto médico de Ebers",
+        35,
+        []
+      ],
+      [
+        "Un papiro médico egipcio",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Ebers Papyrus",
+      "The Ebers medical text",
+      "An Egyptian medical papyrus"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Ring ME. Dentistry: An Illustrated History. Abradale Press; 1992.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-003",
+    "cat": "Historia de la odontología",
+    "difficulty": "facil",
+    "q": "¿Qué opción corresponde a esta descripción: médico griego asociado al juramento hipocrático??",
+    "q_en": "Which option matches this description: Greek physician associated with the Hippocratic Oath??",
+    "a": [
+      [
+        "Hipócrates de Cos",
+        40,
+        []
+      ],
+      [
+        "Hipócrates",
+        35,
+        []
+      ],
+      [
+        "La tradición hipocrática",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Hippocrates of Kos",
+      "Hippocrates",
+      "The Hippocratic tradition"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Ring ME. Dentistry: An Illustrated History. Abradale Press; 1992.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-004",
+    "cat": "Historia de la odontología",
+    "difficulty": "facil",
+    "q": "¿Qué opción corresponde a esta descripción: autor romano de De Medicina??",
+    "q_en": "Which option matches this description: Roman author of De Medicina??",
+    "a": [
+      [
+        "Aulo Cornelio Celso",
+        40,
+        []
+      ],
+      [
+        "Celso",
+        35,
+        []
+      ],
+      [
+        "El médico romano Celso",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Aulus Cornelius Celsus",
+      "Celsus",
+      "The Roman physician Celsus"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Ring ME. Dentistry: An Illustrated History. Abradale Press; 1992.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-005",
+    "cat": "Historia de la odontología",
+    "difficulty": "facil",
+    "q": "¿Qué opción corresponde a esta descripción: anatomista de Alejandría de la Antigüedad??",
+    "q_en": "Which option matches this description: ancient Alexandrian anatomist??",
+    "a": [
+      [
+        "Herófilo",
+        40,
+        []
+      ],
+      [
+        "Herófilo de Calcedonia",
+        35,
+        []
+      ],
+      [
+        "El anatomista Herófilo",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Herophilus",
+      "Herophilus of Chalcedon",
+      "The anatomist Herophilus"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Ring ME. Dentistry: An Illustrated History. Abradale Press; 1992.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-006",
+    "cat": "Historia de la odontología",
+    "difficulty": "facil",
+    "q": "¿Qué opción corresponde a esta descripción: cultura mesoamericana con incrustaciones dentales??",
+    "q_en": "Which option matches this description: Mesoamerican culture known for dental inlays??",
+    "a": [
+      [
+        "Maya",
+        40,
+        []
+      ],
+      [
+        "Los mayas",
+        35,
+        []
+      ],
+      [
+        "La cultura maya",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Maya",
+      "The Maya",
+      "Maya culture"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Fauchard P. Le Chirurgien Dentiste. 1728.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-007",
+    "cat": "Historia de la odontología",
+    "difficulty": "facil",
+    "q": "¿Qué opción corresponde a esta descripción: piedra ornamental usada en algunas incrustaciones dentales mayas??",
+    "q_en": "Which option matches this description: ornamental stone used in some Maya dental inlays??",
+    "a": [
+      [
+        "Jade",
+        40,
+        []
+      ],
+      [
+        "Jadeíta",
+        35,
+        []
+      ],
+      [
+        "Piedras verdes como el jade",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Jade",
+      "Jadeite",
+      "Green stones such as jade"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Fauchard P. Le Chirurgien Dentiste. 1728.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-008",
+    "cat": "Historia de la odontología",
+    "difficulty": "facil",
+    "q": "¿Qué opción corresponde a esta descripción: posible significado de modificaciones dentales prehispánicas??",
+    "q_en": "Which option matches this description: possible meaning of pre-Hispanic dental modifications??",
+    "a": [
+      [
+        "Identidad, estatus o simbolismo ritual",
+        40,
+        []
+      ],
+      [
+        "Expresión social y cultural",
+        35,
+        []
+      ],
+      [
+        "Señal de pertenencia o significado ceremonial",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Identity, status, or ritual symbolism",
+      "Social and cultural expression",
+      "Marker of belonging or ceremonial meaning"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Fauchard P. Le Chirurgien Dentiste. 1728.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-009",
+    "cat": "Historia de la odontología",
+    "difficulty": "facil",
+    "q": "¿Qué opción corresponde a esta descripción: civilización conocida por prótesis dentales con bandas de oro??",
+    "q_en": "Which option matches this description: civilization known for dental prostheses with gold bands??",
+    "a": [
+      [
+        "Etrusca",
+        40,
+        []
+      ],
+      [
+        "Los etruscos",
+        35,
+        []
+      ],
+      [
+        "La cultura etrusca",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Etruscan",
+      "The Etruscans",
+      "Etruscan culture"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Fauchard P. Le Chirurgien Dentiste. 1728.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-010",
+    "cat": "Historia de la odontología",
+    "difficulty": "facil",
+    "q": "¿Qué opción corresponde a esta descripción: pueblo antiguo que usó ligaduras metálicas en reemplazos dentales??",
+    "q_en": "Which option matches this description: ancient people who used metal ligatures in dental replacements??",
+    "a": [
+      [
+        "Etruscos",
+        40,
+        []
+      ],
+      [
+        "La población etrusca",
+        35,
+        []
+      ],
+      [
+        "Artesanos etruscos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Etruscans",
+      "Etruscan people",
+      "Etruscan artisans"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Fauchard P. Le Chirurgien Dentiste. 1728.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-011",
+    "cat": "Historia de la odontología",
+    "difficulty": "facil",
+    "q": "¿Qué opción corresponde a esta descripción: médico persa autor de El Canon de la Medicina??",
+    "q_en": "Which option matches this description: Persian physician who wrote The Canon of Medicine??",
+    "a": [
+      [
+        "Avicena",
+        40,
+        []
+      ],
+      [
+        "Ibn Sina",
+        35,
+        []
+      ],
+      [
+        "Abu Ali ibn Sina",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Avicenna",
+      "Ibn Sina",
+      "Abu Ali ibn Sina"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Encyclopaedia Britannica. History of Dentistry.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-012",
+    "cat": "Historia de la odontología",
+    "difficulty": "facil",
+    "q": "¿Qué opción corresponde a esta descripción: cirujano medieval conocido como Abulcasis??",
+    "q_en": "Which option matches this description: medieval surgeon known as Abulcasis??",
+    "a": [
+      [
+        "Al-Zahrawi",
+        40,
+        []
+      ],
+      [
+        "Abulcasis",
+        35,
+        []
+      ],
+      [
+        "Abu al-Qasim al-Zahrawi",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Al-Zahrawi",
+      "Abulcasis",
+      "Abu al-Qasim al-Zahrawi"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Encyclopaedia Britannica. History of Dentistry.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-013",
+    "cat": "Historia de la odontología",
+    "difficulty": "facil",
+    "q": "¿Qué opción corresponde a esta descripción: obra quirúrgica asociada con Abulcasis??",
+    "q_en": "Which option matches this description: surgical work associated with Abulcasis??",
+    "a": [
+      [
+        "Al-Tasrif",
+        40,
+        []
+      ],
+      [
+        "Kitab al-Tasrif",
+        35,
+        []
+      ],
+      [
+        "La enciclopedia quirúrgica de Al-Zahrawi",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Al-Tasrif",
+      "Kitab al-Tasrif",
+      "Al-Zahrawi's surgical encyclopedia"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Encyclopaedia Britannica. History of Dentistry.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-014",
+    "cat": "Historia de la odontología",
+    "difficulty": "facil",
+    "q": "¿Qué opción corresponde a esta descripción: autor de The Surgeon Dentist publicado en 1728??",
+    "q_en": "Which option matches this description: author of The Surgeon Dentist, published in 1728??",
+    "a": [
+      [
+        "Pierre Fauchard",
+        40,
+        []
+      ],
+      [
+        "Fauchard",
+        35,
+        []
+      ],
+      [
+        "El cirujano dentista francés Fauchard",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Pierre Fauchard",
+      "Fauchard",
+      "French dental surgeon Fauchard"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Encyclopaedia Britannica. History of Dentistry.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-015",
+    "cat": "Historia de la odontología",
+    "difficulty": "facil",
+    "q": "¿Qué opción corresponde a esta descripción: figura fundacional que sistematizó la odontología moderna??",
+    "q_en": "Which option matches this description: foundational figure who systematized modern dentistry??",
+    "a": [
+      [
+        "Pierre Fauchard",
+        40,
+        []
+      ],
+      [
+        "Fauchard",
+        35,
+        []
+      ],
+      [
+        "El autor de Le Chirurgien Dentiste",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Pierre Fauchard",
+      "Fauchard",
+      "Author of Le Chirurgien Dentiste"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Encyclopaedia Britannica. History of Dentistry.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-016",
+    "cat": "Historia de la odontología",
+    "difficulty": "medio",
+    "q": "¿Qué opción corresponde a esta descripción: título original del tratado de Fauchard??",
+    "q_en": "Which option matches this description: original title of Fauchard's treatise??",
+    "a": [
+      [
+        "Le Chirurgien Dentiste",
+        40,
+        []
+      ],
+      [
+        "The Surgeon Dentist",
+        35,
+        []
+      ],
+      [
+        "El cirujano dentista",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Le Chirurgien Dentiste",
+      "The Surgeon Dentist",
+      "The Surgeon Dentist"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "American Dental Association. Historical resources on the dental profession.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-017",
+    "cat": "Historia de la odontología",
+    "difficulty": "medio",
+    "q": "¿Qué opción corresponde a esta descripción: material restaurador histórico que se desarrolló en los siglos XVIII y XIX??",
+    "q_en": "Which option matches this description: historical restorative material developed in the eighteenth and nineteenth centuries??",
+    "a": [
+      [
+        "Amalgama dental",
+        40,
+        []
+      ],
+      [
+        "Amalgama",
+        35,
+        []
+      ],
+      [
+        "Aleación restauradora con mercurio",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Dental amalgam",
+      "Amalgam",
+      "Mercury-containing restorative alloy"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "American Dental Association. Historical resources on the dental profession.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-018",
+    "cat": "Historia de la odontología",
+    "difficulty": "medio",
+    "q": "¿Qué opción corresponde a esta descripción: grupo asociado con la introducción temprana de amalgama en Estados Unidos??",
+    "q_en": "Which option matches this description: group associated with early introduction of amalgam in the United States??",
+    "a": [
+      [
+        "Hermanos Crawcour",
+        40,
+        []
+      ],
+      [
+        "Los Crawcour",
+        35,
+        []
+      ],
+      [
+        "Los hermanos Crawcour",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Crawcour brothers",
+      "The Crawcours",
+      "The Crawcour brothers"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "American Dental Association. Historical resources on the dental profession.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-019",
+    "cat": "Historia de la odontología",
+    "difficulty": "medio",
+    "q": "¿Qué opción corresponde a esta descripción: metal líquido esencial en la amalgama dental tradicional??",
+    "q_en": "Which option matches this description: liquid metal essential to traditional dental amalgam??",
+    "a": [
+      [
+        "Mercurio",
+        40,
+        []
+      ],
+      [
+        "El elemento mercurio",
+        35,
+        []
+      ],
+      [
+        "Mercurio combinado con una aleación",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Mercury",
+      "The element mercury",
+      "Mercury combined with an alloy"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "American Dental Association. Historical resources on the dental profession.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-020",
+    "cat": "Historia de la odontología",
+    "difficulty": "medio",
+    "q": "¿Qué opción corresponde a esta descripción: avance que permitió reducir el dolor en tratamientos dentales??",
+    "q_en": "Which option matches this description: advance that reduced pain during dental treatment??",
+    "a": [
+      [
+        "Anestesia",
+        40,
+        []
+      ],
+      [
+        "Anestésicos",
+        35,
+        []
+      ],
+      [
+        "Técnicas anestésicas",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Anesthesia",
+      "Anesthetic agents",
+      "Anesthetic techniques"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "American Dental Association. Historical resources on the dental profession.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-021",
+    "cat": "Historia de la odontología",
+    "difficulty": "medio",
+    "q": "¿Qué opción corresponde a esta descripción: odontólogo que realizó una demostración pública de anestesia con éter en 1846??",
+    "q_en": "Which option matches this description: dentist who gave a public demonstration of ether anesthesia in 1846??",
+    "a": [
+      [
+        "William T. G. Morton",
+        40,
+        []
+      ],
+      [
+        "Morton",
+        35,
+        []
+      ],
+      [
+        "El odontólogo William Morton",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "William T. G. Morton",
+      "Morton",
+      "Dentist William Morton"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "FDI World Dental Federation. History of FDI.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-022",
+    "cat": "Historia de la odontología",
+    "difficulty": "medio",
+    "q": "¿Qué opción corresponde a esta descripción: sustancia utilizada por Morton en su demostración anestésica??",
+    "q_en": "Which option matches this description: substance used by Morton in his anesthetic demonstration??",
+    "a": [
+      [
+        "Éter",
+        40,
+        []
+      ],
+      [
+        "Éter dietílico",
+        35,
+        []
+      ],
+      [
+        "Éter inhalado",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Ether",
+      "Diethyl ether",
+      "Inhaled ether"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "FDI World Dental Federation. History of FDI.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-023",
+    "cat": "Historia de la odontología",
+    "difficulty": "medio",
+    "q": "¿Qué opción corresponde a esta descripción: anestésico local natural usado clínicamente antes de los sintéticos modernos??",
+    "q_en": "Which option matches this description: natural local anesthetic used clinically before modern synthetics??",
+    "a": [
+      [
+        "Cocaína",
+        40,
+        []
+      ],
+      [
+        "La cocaína",
+        35,
+        []
+      ],
+      [
+        "Alcaloide de la coca",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Cocaine",
+      "Cocaine",
+      "Coca alkaloid"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "FDI World Dental Federation. History of FDI.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-024",
+    "cat": "Historia de la odontología",
+    "difficulty": "medio",
+    "q": "¿Qué opción corresponde a esta descripción: químico que introdujo la procaína en 1905??",
+    "q_en": "Which option matches this description: chemist who introduced procaine in 1905??",
+    "a": [
+      [
+        "Alfred Einhorn",
+        40,
+        []
+      ],
+      [
+        "Einhorn",
+        35,
+        []
+      ],
+      [
+        "El químico Alfred Einhorn",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Alfred Einhorn",
+      "Einhorn",
+      "Chemist Alfred Einhorn"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "FDI World Dental Federation. History of FDI.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-025",
+    "cat": "Historia de la odontología",
+    "difficulty": "medio",
+    "q": "¿Qué opción corresponde a esta descripción: anestésico sintético conocido también como Novocaína??",
+    "q_en": "Which option matches this description: synthetic anesthetic also known as Novocaine??",
+    "a": [
+      [
+        "Procaína",
+        40,
+        []
+      ],
+      [
+        "Novocaína",
+        35,
+        []
+      ],
+      [
+        "Procaína o novocaína",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Procaine",
+      "Novocaine",
+      "Procaine or Novocaine"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "FDI World Dental Federation. History of FDI.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-026",
+    "cat": "Historia de la odontología",
+    "difficulty": "medio",
+    "q": "¿Qué opción corresponde a esta descripción: odontólogo asociado con una radiografía dental temprana??",
+    "q_en": "Which option matches this description: dentist associated with an early dental radiograph??",
+    "a": [
+      [
+        "Otto Walkhoff",
+        40,
+        []
+      ],
+      [
+        "Walkhoff",
+        35,
+        []
+      ],
+      [
+        "El odontólogo Otto Walkhoff",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Otto Walkhoff",
+      "Walkhoff",
+      "Dentist Otto Walkhoff"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Angle EH. Classification of malocclusion. Dental Cosmos. 1899.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-027",
+    "cat": "Historia de la odontología",
+    "difficulty": "medio",
+    "q": "¿Qué opción corresponde a esta descripción: físico que descubrió los rayos X en 1895??",
+    "q_en": "Which option matches this description: physicist who discovered X-rays in 1895??",
+    "a": [
+      [
+        "Wilhelm Conrad Röntgen",
+        40,
+        []
+      ],
+      [
+        "Röntgen",
+        35,
+        []
+      ],
+      [
+        "El físico alemán Röntgen",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Wilhelm Conrad Röntgen",
+      "Roentgen",
+      "German physicist Röntgen"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Angle EH. Classification of malocclusion. Dental Cosmos. 1899.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-028",
+    "cat": "Historia de la odontología",
+    "difficulty": "medio",
+    "q": "¿Qué opción corresponde a esta descripción: aplicación diagnóstica que transformó la odontología tras el descubrimiento de rayos X??",
+    "q_en": "Which option matches this description: diagnostic application that transformed dentistry after the discovery of X-rays??",
+    "a": [
+      [
+        "Radiografías dentales",
+        40,
+        []
+      ],
+      [
+        "Radiología de dientes y maxilares",
+        35,
+        []
+      ],
+      [
+        "Imagen radiográfica dentomaxilar",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Dental radiographs",
+      "Radiology of teeth and jaws",
+      "Dentomaxillary radiographic imaging"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Angle EH. Classification of malocclusion. Dental Cosmos. 1899.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-029",
+    "cat": "Historia de la odontología",
+    "difficulty": "medio",
+    "q": "¿Qué opción corresponde a esta descripción: especialidad dedicada al diagnóstico y corrección de maloclusiones??",
+    "q_en": "Which option matches this description: specialty devoted to diagnosing and correcting malocclusions??",
+    "a": [
+      [
+        "Ortodoncia",
+        40,
+        []
+      ],
+      [
+        "La especialidad ortodóncica",
+        35,
+        []
+      ],
+      [
+        "Corrección de posición dental y oclusión",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Orthodontics",
+      "The orthodontic specialty",
+      "Correction of tooth position and occlusion"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Angle EH. Classification of malocclusion. Dental Cosmos. 1899.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-030",
+    "cat": "Historia de la odontología",
+    "difficulty": "medio",
+    "q": "¿Qué opción corresponde a esta descripción: fundador de la ortodoncia moderna asociado a la clasificación de maloclusión??",
+    "q_en": "Which option matches this description: founder of modern orthodontics associated with the malocclusion classification??",
+    "a": [
+      [
+        "Edward Hartley Angle",
+        40,
+        []
+      ],
+      [
+        "Edward Angle",
+        35,
+        []
+      ],
+      [
+        "El Dr. Angle",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Edward Hartley Angle",
+      "Edward Angle",
+      "Dr. Angle"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Angle EH. Classification of malocclusion. Dental Cosmos. 1899.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-031",
+    "cat": "Historia de la odontología",
+    "difficulty": "medio",
+    "q": "¿Qué opción corresponde a esta descripción: clasificación de maloclusiones basada en la relación molar??",
+    "q_en": "Which option matches this description: malocclusion classification based on molar relationships??",
+    "a": [
+      [
+        "Clasificación de Angle",
+        40,
+        []
+      ],
+      [
+        "Clases I, II y III de Angle",
+        35,
+        []
+      ],
+      [
+        "La clasificación molar de Angle",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Angle classification",
+      "Angle Classes I, II, and III",
+      "Angle's molar classification"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Buonocore MG. A simple method of increasing the adhesion of acrylic filling materials to enamel surfaces. J Dent Res. 1955;34:849-853.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-032",
+    "cat": "Historia de la odontología",
+    "difficulty": "medio",
+    "q": "¿Qué opción corresponde a esta descripción: primera escuela dental del mundo fundada en 1840??",
+    "q_en": "Which option matches this description: world's first dental school, founded in 1840??",
+    "a": [
+      [
+        "Baltimore College of Dental Surgery",
+        40,
+        []
+      ],
+      [
+        "Escuela dental de Baltimore",
+        35,
+        []
+      ],
+      [
+        "BCDS",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Baltimore College of Dental Surgery",
+      "Baltimore dental school",
+      "BCDS"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Buonocore MG. A simple method of increasing the adhesion of acrylic filling materials to enamel surfaces. J Dent Res. 1955;34:849-853.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-033",
+    "cat": "Historia de la odontología",
+    "difficulty": "medio",
+    "q": "¿Qué opción corresponde a esta descripción: asociación odontológica estadounidense fundada en 1859??",
+    "q_en": "Which option matches this description: American dental association founded in 1859??",
+    "a": [
+      [
+        "American Dental Association",
+        40,
+        []
+      ],
+      [
+        "ADA",
+        35,
+        []
+      ],
+      [
+        "Asociación Dental Americana",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "American Dental Association",
+      "ADA",
+      "American Dental Association"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Buonocore MG. A simple method of increasing the adhesion of acrylic filling materials to enamel surfaces. J Dent Res. 1955;34:849-853.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-034",
+    "cat": "Historia de la odontología",
+    "difficulty": "medio",
+    "q": "¿Qué opción corresponde a esta descripción: evento que marca el inicio de la educación dental formal en Estados Unidos??",
+    "q_en": "Which option matches this description: event marking the beginning of formal dental education in the United States??",
+    "a": [
+      [
+        "Fundación de la escuela dental de Baltimore",
+        40,
+        []
+      ],
+      [
+        "Creación del Baltimore College of Dental Surgery",
+        35,
+        []
+      ],
+      [
+        "Apertura de la primera escuela dental en 1840",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Founding of the Baltimore dental school",
+      "Establishment of the Baltimore College of Dental Surgery",
+      "Opening of the first dental school in 1840"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Buonocore MG. A simple method of increasing the adhesion of acrylic filling materials to enamel surfaces. J Dent Res. 1955;34:849-853.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-035",
+    "cat": "Historia de la odontología",
+    "difficulty": "medio",
+    "q": "¿Qué opción corresponde a esta descripción: dentista que promovió tempranamente el uso de hilo dental??",
+    "q_en": "Which option matches this description: dentist who early promoted the use of dental floss??",
+    "a": [
+      [
+        "Levi Spear Parmly",
+        40,
+        []
+      ],
+      [
+        "Parmly",
+        35,
+        []
+      ],
+      [
+        "El dentista Levi Parmly",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Levi Spear Parmly",
+      "Parmly",
+      "Dentist Levi Parmly"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Buonocore MG. A simple method of increasing the adhesion of acrylic filling materials to enamel surfaces. J Dent Res. 1955;34:849-853.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-036",
+    "cat": "Historia de la odontología",
+    "difficulty": "medio",
+    "q": "¿Qué opción corresponde a esta descripción: persona asociada con la popularización temprana del hilo dental??",
+    "q_en": "Which option matches this description: person associated with the early popularization of dental floss??",
+    "a": [
+      [
+        "Levi Spear Parmly",
+        40,
+        []
+      ],
+      [
+        "Parmly",
+        35,
+        []
+      ],
+      [
+        "El odontólogo Levi Spear Parmly",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Levi Spear Parmly",
+      "Parmly",
+      "Dentist Levi Spear Parmly"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Bowen RL. Properties of a silica-reinforced polymer for dental restorations. J Am Dent Assoc. 1963;66:57-64.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-037",
+    "cat": "Historia de la odontología",
+    "difficulty": "medio",
+    "q": "¿Qué opción corresponde a esta descripción: fundador de un programa temprano de higiene dental preventiva en Estados Unidos??",
+    "q_en": "Which option matches this description: founder of an early preventive dental hygiene program in the United States??",
+    "a": [
+      [
+        "Alfred C. Fones",
+        40,
+        []
+      ],
+      [
+        "Alfred Fones",
+        35,
+        []
+      ],
+      [
+        "El Dr. Fones",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Alfred C. Fones",
+      "Alfred Fones",
+      "Dr. Fones"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Bowen RL. Properties of a silica-reinforced polymer for dental restorations. J Am Dent Assoc. 1963;66:57-64.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-038",
+    "cat": "Historia de la odontología",
+    "difficulty": "medio",
+    "q": "¿Qué opción corresponde a esta descripción: figura que impulsó la formación profesional de higienistas dentales??",
+    "q_en": "Which option matches this description: figure who advanced professional training of dental hygienists??",
+    "a": [
+      [
+        "Alfred C. Fones",
+        40,
+        []
+      ],
+      [
+        "Fones",
+        35,
+        []
+      ],
+      [
+        "El fundador de la higiene dental moderna",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Alfred C. Fones",
+      "Fones",
+      "Founder of modern dental hygiene"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Bowen RL. Properties of a silica-reinforced polymer for dental restorations. J Am Dent Assoc. 1963;66:57-64.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-039",
+    "cat": "Historia de la odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué opción corresponde a esta descripción: año de fundación de la Federación Dental Internacional??",
+    "q_en": "Which option matches this description: year the FDI World Dental Federation was founded??",
+    "a": [
+      [
+        "1900",
+        40,
+        []
+      ],
+      [
+        "Año 1900",
+        35,
+        []
+      ],
+      [
+        "En 1900",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "1900",
+      "The year 1900",
+      "In 1900"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Bowen RL. Properties of a silica-reinforced polymer for dental restorations. J Am Dent Assoc. 1963;66:57-64.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-040",
+    "cat": "Historia de la odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué opción corresponde a esta descripción: organismo internacional que agrupa asociaciones odontológicas nacionales??",
+    "q_en": "Which option matches this description: international body bringing together national dental associations??",
+    "a": [
+      [
+        "Federación Dental Internacional",
+        40,
+        []
+      ],
+      [
+        "FDI",
+        35,
+        []
+      ],
+      [
+        "La FDI",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "FDI World Dental Federation",
+      "FDI",
+      "The FDI"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Bowen RL. Properties of a silica-reinforced polymer for dental restorations. J Am Dent Assoc. 1963;66:57-64.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-041",
+    "cat": "Historia de la odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué opción corresponde a esta descripción: monómero desarrollado para las resinas compuestas modernas??",
+    "q_en": "Which option matches this description: monomer developed for modern composite resins??",
+    "a": [
+      [
+        "Bis-GMA",
+        40,
+        []
+      ],
+      [
+        "Bisfenol A-glicidil metacrilato",
+        35,
+        []
+      ],
+      [
+        "La matriz resinosa Bis-GMA",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Bis-GMA",
+      "Bisphenol A-glycidyl methacrylate",
+      "The Bis-GMA resin matrix"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Brånemark PI et al. Intra-osseous anchorage of dental prostheses. Scand J Plast Reconstr Surg. 1969;3:81-100.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-042",
+    "cat": "Historia de la odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué opción corresponde a esta descripción: investigador asociado con el desarrollo de Bis-GMA??",
+    "q_en": "Which option matches this description: researcher associated with the development of Bis-GMA??",
+    "a": [
+      [
+        "Rafael L. Bowen",
+        40,
+        []
+      ],
+      [
+        "Rafael Bowen",
+        35,
+        []
+      ],
+      [
+        "El investigador Bowen",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Rafael L. Bowen",
+      "Rafael Bowen",
+      "Researcher Bowen"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Brånemark PI et al. Intra-osseous anchorage of dental prostheses. Scand J Plast Reconstr Surg. 1969;3:81-100.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-043",
+    "cat": "Historia de la odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué opción corresponde a esta descripción: técnica adhesiva que utiliza ácido para acondicionar el esmalte??",
+    "q_en": "Which option matches this description: adhesive technique using acid to condition enamel??",
+    "a": [
+      [
+        "Grabado ácido del esmalte",
+        40,
+        []
+      ],
+      [
+        "Técnica de grabado ácido",
+        35,
+        []
+      ],
+      [
+        "Acondicionamiento ácido del esmalte",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Acid etching of enamel",
+      "Acid-etch technique",
+      "Acid conditioning of enamel"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Brånemark PI et al. Intra-osseous anchorage of dental prostheses. Scand J Plast Reconstr Surg. 1969;3:81-100.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-044",
+    "cat": "Historia de la odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué opción corresponde a esta descripción: investigador de la adhesión al esmalte mediante grabado ácido??",
+    "q_en": "Which option matches this description: researcher of enamel adhesion using acid etching??",
+    "a": [
+      [
+        "Michael Buonocore",
+        40,
+        []
+      ],
+      [
+        "Buonocore",
+        35,
+        []
+      ],
+      [
+        "El Dr. Buonocore",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Michael Buonocore",
+      "Buonocore",
+      "Dr. Buonocore"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Brånemark PI et al. Intra-osseous anchorage of dental prostheses. Scand J Plast Reconstr Surg. 1969;3:81-100.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-045",
+    "cat": "Historia de la odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué opción corresponde a esta descripción: científico reconocido por desarrollar la técnica de grabado ácido??",
+    "q_en": "Which option matches this description: scientist recognized for developing the acid-etch technique??",
+    "a": [
+      [
+        "Michael Buonocore",
+        40,
+        []
+      ],
+      [
+        "M. G. Buonocore",
+        35,
+        []
+      ],
+      [
+        "El investigador Buonocore",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Michael Buonocore",
+      "M. G. Buonocore",
+      "Researcher Buonocore"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Brånemark PI et al. Intra-osseous anchorage of dental prostheses. Scand J Plast Reconstr Surg. 1969;3:81-100.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-046",
+    "cat": "Historia de la odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué opción corresponde a esta descripción: fenómeno que permite la unión funcional del implante con el hueso??",
+    "q_en": "Which option matches this description: phenomenon allowing functional bonding of an implant with bone??",
+    "a": [
+      [
+        "Osteointegración",
+        40,
+        []
+      ],
+      [
+        "Integración hueso-implante",
+        35,
+        []
+      ],
+      [
+        "Unión directa funcional entre hueso y titanio",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Osseointegration",
+      "Bone-to-implant integration",
+      "Direct functional bonding between bone and titanium"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Ring ME. A thousand years of dental history. J Am Dent Assoc. 1985;110:279-281.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-047",
+    "cat": "Historia de la odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué opción corresponde a esta descripción: investigador asociado con las bases científicas de la osteointegración??",
+    "q_en": "Which option matches this description: researcher associated with the scientific basis of osseointegration??",
+    "a": [
+      [
+        "Per-Ingvar Brånemark",
+        40,
+        []
+      ],
+      [
+        "Brånemark",
+        35,
+        []
+      ],
+      [
+        "El investigador sueco Brånemark",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Per-Ingvar Brånemark",
+      "Branemark",
+      "Swedish researcher Brånemark"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Ring ME. A thousand years of dental history. J Am Dent Assoc. 1985;110:279-281.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-048",
+    "cat": "Historia de la odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué opción corresponde a esta descripción: metal central en los implantes endoóseos modernos??",
+    "q_en": "Which option matches this description: metal central to modern endosseous implants??",
+    "a": [
+      [
+        "Titanio",
+        40,
+        []
+      ],
+      [
+        "El elemento titanio",
+        35,
+        []
+      ],
+      [
+        "Titanio puro o sus aleaciones",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Titanium",
+      "The element titanium",
+      "Pure titanium or its alloys"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Ring ME. A thousand years of dental history. J Am Dent Assoc. 1985;110:279-281.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-049",
+    "cat": "Historia de la odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué opción corresponde a esta descripción: cambio que favoreció la transición de odontología extractiva a preventiva y restauradora??",
+    "q_en": "Which option matches this description: change that favored the transition from extractive to preventive and restorative dentistry??",
+    "a": [
+      [
+        "Avances en anestesia, diagnóstico, materiales y prevención",
+        40,
+        []
+      ],
+      [
+        "Desarrollo científico y tecnológico",
+        35,
+        []
+      ],
+      [
+        "Mayor capacidad para conservar dientes",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Advances in anesthesia, diagnosis, materials, and prevention",
+      "Scientific and technological development",
+      "Greater ability to preserve teeth"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Ring ME. A thousand years of dental history. J Am Dent Assoc. 1985;110:279-281.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HIST-050",
+    "cat": "Historia de la odontología",
+    "difficulty": "dificil",
+    "q": "¿Qué opción corresponde a esta descripción: principio de la odontología contemporánea basada en evidencia??",
+    "q_en": "Which option matches this description: principle of contemporary evidence-based dentistry??",
+    "a": [
+      [
+        "Integrar evidencia científica, experiencia clínica y valores del paciente",
+        40,
+        []
+      ],
+      [
+        "Decidir con evidencia y contexto individual",
+        35,
+        []
+      ],
+      [
+        "Combinar la mejor evidencia con preferencias del paciente",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Integrate scientific evidence, clinical expertise, and patient values",
+      "Make decisions using evidence and individual context",
+      "Combine best evidence with patient preferences"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Ring ME. A thousand years of dental history. J Am Dent Assoc. 1985;110:279-281.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  }
+]

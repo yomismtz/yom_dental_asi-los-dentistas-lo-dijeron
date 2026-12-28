@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "CO-001",
+    "cat": "Cirugía oral",
+    "difficulty": "facil",
+    "q": "¿Cuál es el objetivo principal de la evaluación preoperatoria en cirugía oral?",
+    "a": [
+      [
+        "Identificar riesgos y adaptar el plan quirúrgico",
+        40,
+        []
+      ],
+      [
+        "Confirmar diagnóstico, indicación y alternativas",
+        35,
+        []
+      ],
+      [
+        "Planificar medidas de seguridad y seguimiento",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "What is the main purpose of preoperative assessment in oral surgery?",
+    "a_en": [
+      "Identify risks and adapt the surgical plan",
+      "Confirm diagnosis, indication, and alternatives",
+      "Plan safety measures and follow-up"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-002",
+    "cat": "Cirugía oral",
+    "difficulty": "medio",
+    "q": "¿Qué información médica debe actualizarse antes de una cirugía oral?",
+    "a": [
+      [
+        "Enfermedades, medicamentos y alergias",
+        40,
+        []
+      ],
+      [
+        "Antecedentes de sangrado y experiencias anestésicas",
+        35,
+        []
+      ],
+      [
+        "Cambios recientes en salud y embarazo posible",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "Which medical information should be updated before oral surgery?",
+    "a_en": [
+      "Diseases, medications, and allergies",
+      "Bleeding history and previous anesthetic experiences",
+      "Recent health changes and possible pregnancy"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-003",
+    "cat": "Cirugía oral",
+    "difficulty": "dificil",
+    "q": "¿Para qué sirve clasificar el estado físico mediante ASA?",
+    "a": [
+      [
+        "Comunicar el estado sistémico y estimar riesgo perioperatorio",
+        40,
+        []
+      ],
+      [
+        "Orientar el entorno y las precauciones necesarias",
+        35,
+        []
+      ],
+      [
+        "Apoyar la decisión de tratar, diferir o derivar",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "What is the purpose of classifying physical status using ASA?",
+    "a_en": [
+      "Communicate systemic status and estimate perioperative risk",
+      "Guide the setting and required precautions",
+      "Support the decision to treat, defer, or refer"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-004",
+    "cat": "Cirugía oral",
+    "difficulty": "facil",
+    "q": "¿Qué elementos forman parte del consentimiento informado?",
+    "a": [
+      [
+        "Diagnóstico, procedimiento, beneficios y riesgos relevantes",
+        40,
+        []
+      ],
+      [
+        "Alternativas razonables y consecuencias de no tratar",
+        35,
+        []
+      ],
+      [
+        "Oportunidad de preguntar y decisión voluntaria documentada",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "Which elements are part of informed consent?",
+    "a_en": [
+      "Diagnosis, procedure, benefits, and relevant risks",
+      "Reasonable alternatives and consequences of no treatment",
+      "Opportunity to ask questions and documented voluntary decision"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-005",
+    "cat": "Cirugía oral",
+    "difficulty": "medio",
+    "q": "¿Qué principio guía la prevención de infecciones en cirugía oral?",
+    "a": [
+      [
+        "Precauciones estándar para cada paciente",
+        40,
+        []
+      ],
+      [
+        "Higiene de manos y equipo de protección apropiado",
+        35,
+        []
+      ],
+      [
+        "Esterilización del instrumental crítico y superficies seguras",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "Which principle guides infection prevention in oral surgery?",
+    "a_en": [
+      "Standard precautions for every patient",
+      "Hand hygiene and appropriate personal protective equipment",
+      "Sterilization of critical instruments and safe surfaces"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-006",
+    "cat": "Cirugía oral",
+    "difficulty": "dificil",
+    "q": "¿Qué distingue al instrumental crítico en cirugía oral?",
+    "a": [
+      [
+        "Penetra tejidos blandos o duros y debe esterilizarse",
+        40,
+        []
+      ],
+      [
+        "Tiene contacto con sangre o tejidos normalmente estériles",
+        35,
+        []
+      ],
+      [
+        "Requiere procesamiento validado entre pacientes",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "What distinguishes critical instruments in oral surgery?",
+    "a_en": [
+      "It penetrates soft or hard tissues and must be sterilized",
+      "It contacts blood or normally sterile tissues",
+      "It requires validated processing between patients"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-007",
+    "cat": "Cirugía oral",
+    "difficulty": "facil",
+    "q": "¿Qué debe comprobarse antes de una extracción dental?",
+    "a": [
+      [
+        "Diente, raíces, anatomía y relación con estructuras vecinas",
+        40,
+        []
+      ],
+      [
+        "Indicación, alternativas y pronóstico",
+        35,
+        []
+      ],
+      [
+        "Historia médica, consentimiento y plan hemostático",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "What should be checked before a tooth extraction?",
+    "a_en": [
+      "Tooth, roots, anatomy, and relationship to adjacent structures",
+      "Indication, alternatives, and prognosis",
+      "Medical history, consent, and hemostatic plan"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-008",
+    "cat": "Cirugía oral",
+    "difficulty": "medio",
+    "q": "¿Cuál es la función principal del elevador dental?",
+    "a": [
+      [
+        "Luxar el diente y expandir gradualmente el alvéolo",
+        40,
+        []
+      ],
+      [
+        "Seccionar fibras periodontales mediante movimientos controlados",
+        35,
+        []
+      ],
+      [
+        "Facilitar la extracción reduciendo fuerzas no controladas",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "What is the primary function of a dental elevator?",
+    "a_en": [
+      "Luxate the tooth and gradually expand the socket",
+      "Sever periodontal fibers through controlled movements",
+      "Facilitate extraction while reducing uncontrolled forces"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-009",
+    "cat": "Cirugía oral",
+    "difficulty": "dificil",
+    "q": "¿Qué principio debe respetarse al usar fórceps?",
+    "a": [
+      [
+        "Adaptar las valvas a la anatomía radicular",
+        40,
+        []
+      ],
+      [
+        "Aplicar fuerzas progresivas en el eje adecuado",
+        35,
+        []
+      ],
+      [
+        "Evitar apoyarse en dientes vecinos o tejidos vulnerables",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "Which principle should be followed when using forceps?",
+    "a_en": [
+      "Adapt the beaks to root anatomy",
+      "Apply progressive forces along the appropriate axis",
+      "Avoid using adjacent teeth or vulnerable tissues as fulcrums"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-010",
+    "cat": "Cirugía oral",
+    "difficulty": "facil",
+    "q": "¿Cuándo está indicada una extracción quirúrgica en lugar de una simple?",
+    "a": [
+      [
+        "Cuando el acceso o la retención impiden una extracción convencional",
+        40,
+        []
+      ],
+      [
+        "Ante raíces divergentes, fracturadas o anatomía compleja seleccionada",
+        35,
+        []
+      ],
+      [
+        "Cuando se requiere colgajo, osteotomía u odontosección",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "When is surgical extraction indicated instead of a simple extraction?",
+    "a_en": [
+      "When access or retention prevents conventional extraction",
+      "For selected cases with divergent, fractured roots or complex anatomy",
+      "When a flap, osteotomy, or tooth sectioning is required"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-011",
+    "cat": "Cirugía oral",
+    "difficulty": "medio",
+    "q": "¿Qué característica debe tener un diseño de colgajo mucoperióstico?",
+    "a": [
+      [
+        "Base amplia para preservar irrigación",
+        40,
+        []
+      ],
+      [
+        "Acceso suficiente sin tensión excesiva",
+        35,
+        []
+      ],
+      [
+        "Incisiones sobre hueso sano cuando sea posible",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "What feature should a mucoperiosteal flap design have?",
+    "a_en": [
+      "A broad base to preserve blood supply",
+      "Adequate access without excessive tension",
+      "Incisions over sound bone when possible"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-012",
+    "cat": "Cirugía oral",
+    "difficulty": "dificil",
+    "q": "¿Qué debe considerarse al realizar una incisión quirúrgica?",
+    "a": [
+      [
+        "Conocimiento anatómico y ubicación de estructuras nobles",
+        40,
+        []
+      ],
+      [
+        "Trazo continuo y controlado con instrumento adecuado",
+        35,
+        []
+      ],
+      [
+        "Diseño que facilite reposición y cierre del colgajo",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "What should be considered when making a surgical incision?",
+    "a_en": [
+      "Anatomic knowledge and location of vital structures",
+      "A continuous, controlled incision with an appropriate instrument",
+      "A design that facilitates flap repositioning and closure"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-013",
+    "cat": "Cirugía oral",
+    "difficulty": "facil",
+    "q": "¿Cuál es el propósito de la elevación de un colgajo de espesor total?",
+    "a": [
+      [
+        "Desplazar mucosa y periostio para exponer hueso",
+        40,
+        []
+      ],
+      [
+        "Obtener acceso visual y mecánico al sitio quirúrgico",
+        35,
+        []
+      ],
+      [
+        "Permitir reposición del tejido al finalizar",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "What is the purpose of raising a full-thickness flap?",
+    "a_en": [
+      "Reflect mucosa and periosteum to expose bone",
+      "Gain visual and mechanical access to the surgical site",
+      "Allow tissue repositioning at completion"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-014",
+    "cat": "Cirugía oral",
+    "difficulty": "medio",
+    "q": "¿Qué principio rige la osteotomía durante una extracción compleja?",
+    "a": [
+      [
+        "Eliminar solo el hueso necesario para obtener acceso",
+        40,
+        []
+      ],
+      [
+        "Proteger tejidos y estructuras anatómicas adyacentes",
+        35,
+        []
+      ],
+      [
+        "Usar irrigación y control térmico adecuados",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "Which principle governs osteotomy during a complex extraction?",
+    "a_en": [
+      "Remove only the bone needed to gain access",
+      "Protect adjacent tissues and anatomic structures",
+      "Use adequate irrigation and thermal control"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-015",
+    "cat": "Cirugía oral",
+    "difficulty": "dificil",
+    "q": "¿Para qué se realiza la odontosección?",
+    "a": [
+      [
+        "Dividir el diente para facilitar una extracción conservadora",
+        40,
+        []
+      ],
+      [
+        "Reducir la fuerza necesaria y el trauma óseo",
+        35,
+        []
+      ],
+      [
+        "Separar raíces o porciones según la anatomía",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "Why is tooth sectioning performed?",
+    "a_en": [
+      "Divide the tooth to facilitate conservative extraction",
+      "Reduce the force required and bone trauma",
+      "Separate roots or portions according to anatomy"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-016",
+    "cat": "Cirugía oral",
+    "difficulty": "facil",
+    "q": "¿Qué se busca al preservar las paredes alveolares durante una extracción?",
+    "a": [
+      [
+        "Mantener volumen óseo para cicatrización y posible rehabilitación",
+        40,
+        []
+      ],
+      [
+        "Reducir traumatismo y pérdida ósea innecesaria",
+        35,
+        []
+      ],
+      [
+        "Favorecer estabilidad del coágulo y tejidos blandos",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "What is the goal of preserving socket walls during extraction?",
+    "a_en": [
+      "Maintain bone volume for healing and possible rehabilitation",
+      "Reduce trauma and unnecessary bone loss",
+      "Promote clot and soft-tissue stability"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-017",
+    "cat": "Cirugía oral",
+    "difficulty": "medio",
+    "q": "¿Qué medidas favorecen la hemostasia local tras una extracción?",
+    "a": [
+      [
+        "Presión directa con gasa y evaluación del coágulo",
+        40,
+        []
+      ],
+      [
+        "Identificación y control de la fuente de sangrado",
+        35,
+        []
+      ],
+      [
+        "Uso selectivo de agentes hemostáticos locales",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "Which measures promote local hemostasis after extraction?",
+    "a_en": [
+      "Direct gauze pressure and clot assessment",
+      "Identification and control of the bleeding source",
+      "Selective use of local hemostatic agents"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-018",
+    "cat": "Cirugía oral",
+    "difficulty": "dificil",
+    "q": "¿Qué información es esencial al evaluar sangrado postoperatorio?",
+    "a": [
+      [
+        "Cantidad, duración y origen probable del sangrado",
+        40,
+        []
+      ],
+      [
+        "Antecedentes médicos y medicamentos antitrombóticos",
+        35,
+        []
+      ],
+      [
+        "Estabilidad general y respuesta a medidas locales",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "What information is essential when assessing postoperative bleeding?",
+    "a_en": [
+      "Amount, duration, and likely source of bleeding",
+      "Medical history and antithrombotic medications",
+      "General stability and response to local measures"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-019",
+    "cat": "Cirugía oral",
+    "difficulty": "facil",
+    "q": "¿Qué función cumple la sutura en cirugía oral?",
+    "a": [
+      [
+        "Aproximar tejidos y estabilizar el colgajo",
+        40,
+        []
+      ],
+      [
+        "Favorecer hemostasia y proteger el coágulo",
+        35,
+        []
+      ],
+      [
+        "Reducir tensión y facilitar cicatrización por primera intención",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "What function does suturing serve in oral surgery?",
+    "a_en": [
+      "Approximate tissues and stabilize the flap",
+      "Promote hemostasis and protect the clot",
+      "Reduce tension and facilitate primary-intention healing"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-020",
+    "cat": "Cirugía oral",
+    "difficulty": "medio",
+    "q": "¿Qué criterio orienta la selección del material de sutura?",
+    "a": [
+      [
+        "Tiempo de permanencia requerido y tipo de tejido",
+        40,
+        []
+      ],
+      [
+        "Necesidad de retiro y facilidad de manejo",
+        35,
+        []
+      ],
+      [
+        "Respuesta tisular y control de placa en la zona",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "Which criterion guides suture-material selection?",
+    "a_en": [
+      "Required duration of retention and tissue type",
+      "Need for removal and ease of handling",
+      "Tissue response and plaque control in the area"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-021",
+    "cat": "Cirugía oral",
+    "difficulty": "dificil",
+    "q": "¿Qué caracteriza la cicatrización por primera intención?",
+    "a": [
+      [
+        "Bordes de la herida aproximados",
+        40,
+        []
+      ],
+      [
+        "Menor defecto tisular y cierre directo",
+        35,
+        []
+      ],
+      [
+        "Reparación con menor tejido de granulación visible",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "What characterizes healing by primary intention?",
+    "a_en": [
+      "Wound edges are approximated",
+      "Smaller tissue defect and direct closure",
+      "Repair with less visible granulation tissue"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-022",
+    "cat": "Cirugía oral",
+    "difficulty": "facil",
+    "q": "¿Qué caracteriza la cicatrización por segunda intención?",
+    "a": [
+      [
+        "La herida permanece abierta y se rellena con tejido de granulación",
+        40,
+        []
+      ],
+      [
+        "Contracción y epitelización progresiva",
+        35,
+        []
+      ],
+      [
+        "Mayor tiempo de reparación en defectos amplios",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "What characterizes healing by secondary intention?",
+    "a_en": [
+      "The wound remains open and fills with granulation tissue",
+      "Progressive contraction and epithelialization",
+      "Longer repair time in larger defects"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-023",
+    "cat": "Cirugía oral",
+    "difficulty": "medio",
+    "q": "¿Qué es la alveolitis osteítica o alveolitis seca?",
+    "a": [
+      [
+        "Dolor postextracción asociado a pérdida o desintegración del coágulo",
+        40,
+        []
+      ],
+      [
+        "Exposición ósea parcial o total en el alvéolo",
+        35,
+        []
+      ],
+      [
+        "Complicación local que requiere manejo sintomático y seguimiento",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "What is alveolar osteitis or dry socket?",
+    "a_en": [
+      "Post-extraction pain associated with clot loss or breakdown",
+      "Partial or complete bone exposure in the socket",
+      "A local complication requiring symptomatic management and follow-up"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-024",
+    "cat": "Cirugía oral",
+    "difficulty": "dificil",
+    "q": "¿Qué factor se asocia con mayor riesgo de alveolitis seca?",
+    "a": [
+      [
+        "Tabaquismo",
+        40,
+        []
+      ],
+      [
+        "Antecedente de alveolitis y extracción traumática",
+        35,
+        []
+      ],
+      [
+        "Uso de anticonceptivos hormonales, según contexto clínico",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "Which factor is associated with increased risk of dry socket?",
+    "a_en": [
+      "Smoking",
+      "History of dry socket and traumatic extraction",
+      "Hormonal contraceptive use, depending on clinical context"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-025",
+    "cat": "Cirugía oral",
+    "difficulty": "facil",
+    "q": "¿Cuál es el enfoque general ante una infección odontógena localizada?",
+    "a": [
+      [
+        "Control del foco mediante drenaje o tratamiento causal",
+        40,
+        []
+      ],
+      [
+        "Evaluar extensión, signos sistémicos y vía aérea",
+        35,
+        []
+      ],
+      [
+        "Indicar antibióticos solo cuando estén clínicamente justificados",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "What is the general approach to a localized odontogenic infection?",
+    "a_en": [
+      "Control the source through drainage or causal treatment",
+      "Assess spread, systemic signs, and airway",
+      "Use antibiotics only when clinically indicated"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-026",
+    "cat": "Cirugía oral",
+    "difficulty": "medio",
+    "q": "¿Qué hallazgos sugieren propagación de una infección odontógena?",
+    "a": [
+      [
+        "Fiebre, mal estado general o progresión rápida",
+        40,
+        []
+      ],
+      [
+        "Trismus importante, disfagia o disnea",
+        35,
+        []
+      ],
+      [
+        "Celulitis difusa o compromiso de espacios fasciales",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "Which findings suggest spread of an odontogenic infection?",
+    "a_en": [
+      "Fever, systemic illness, or rapid progression",
+      "Significant trismus, dysphagia, or dyspnea",
+      "Diffuse cellulitis or fascial-space involvement"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-027",
+    "cat": "Cirugía oral",
+    "difficulty": "dificil",
+    "q": "¿Qué conducta es prioritaria ante signos de compromiso de vía aérea?",
+    "a": [
+      [
+        "Activar atención de urgencia y asegurar evaluación hospitalaria inmediata",
+        40,
+        []
+      ],
+      [
+        "No retrasar la derivación por procedimientos ambulatorios",
+        35,
+        []
+      ],
+      [
+        "Vigilar respiración y estado general durante el traslado asistido",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "What is the priority when signs of airway compromise are present?",
+    "a_en": [
+      "Activate emergency care and arrange immediate hospital assessment",
+      "Do not delay referral for outpatient procedures",
+      "Monitor breathing and general condition during assisted transfer"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-028",
+    "cat": "Cirugía oral",
+    "difficulty": "facil",
+    "q": "¿Qué principio guía el uso de antibióticos en cirugía oral?",
+    "a": [
+      [
+        "Indicación basada en diagnóstico y riesgo individual",
+        40,
+        []
+      ],
+      [
+        "No sustituir drenaje ni eliminación del foco infeccioso",
+        35,
+        []
+      ],
+      [
+        "Elegir espectro y duración según guías y reevaluación",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "Which principle guides antibiotic use in oral surgery?",
+    "a_en": [
+      "Indication based on diagnosis and individual risk",
+      "Do not replace drainage or elimination of the infectious source",
+      "Choose spectrum and duration according to guidelines and reassessment"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-029",
+    "cat": "Cirugía oral",
+    "difficulty": "medio",
+    "q": "¿Qué debe evaluarse ante una posible comunicación oroantral?",
+    "a": [
+      [
+        "Localización y tamaño del defecto",
+        40,
+        []
+      ],
+      [
+        "Síntomas sinusales y antecedentes de enfermedad maxilar",
+        35,
+        []
+      ],
+      [
+        "Integridad del seno y necesidad de cierre o derivación",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "What should be assessed when an oroantral communication is suspected?",
+    "a_en": [
+      "Location and size of the defect",
+      "Sinus symptoms and history of maxillary disease",
+      "Sinus integrity and need for closure or referral"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-030",
+    "cat": "Cirugía oral",
+    "difficulty": "dificil",
+    "q": "¿Qué precaución es importante ante una comunicación oroantral reciente?",
+    "a": [
+      [
+        "Evitar maniobras que aumenten la presión intrasinusal",
+        40,
+        []
+      ],
+      [
+        "Dar instrucciones para no sonarse la nariz y estornudar con boca abierta",
+        35,
+        []
+      ],
+      [
+        "Planificar control y manejo según tamaño y evolución",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "What precaution is important after a recent oroantral communication?",
+    "a_en": [
+      "Avoid maneuvers that increase intrasinus pressure",
+      "Advise against nose blowing and to sneeze with the mouth open",
+      "Plan follow-up and management according to size and course"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-031",
+    "cat": "Cirugía oral",
+    "difficulty": "facil",
+    "q": "¿Qué estructuras deben considerarse al extraer terceros molares inferiores?",
+    "a": [
+      [
+        "Nervio alveolar inferior",
+        40,
+        []
+      ],
+      [
+        "Nervio lingual",
+        35,
+        []
+      ],
+      [
+        "Conducto mandibular y cortical lingual",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "Which structures should be considered when removing mandibular third molars?",
+    "a_en": [
+      "Inferior alveolar nerve",
+      "Lingual nerve",
+      "Mandibular canal and lingual cortex"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-032",
+    "cat": "Cirugía oral",
+    "difficulty": "medio",
+    "q": "¿Qué aporta la clasificación de Pell y Gregory en terceros molares inferiores?",
+    "a": [
+      [
+        "Relación del tercer molar con la rama mandibular",
+        40,
+        []
+      ],
+      [
+        "Profundidad relativa respecto al plano oclusal",
+        35,
+        []
+      ],
+      [
+        "Descripción anatómica para planificar dificultad quirúrgica",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "What does the Pell and Gregory classification provide for mandibular third molars?",
+    "a_en": [
+      "Relationship of the third molar to the mandibular ramus",
+      "Relative depth compared with the occlusal plane",
+      "Anatomic description to help plan surgical difficulty"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-033",
+    "cat": "Cirugía oral",
+    "difficulty": "dificil",
+    "q": "¿Qué factores influyen en la dificultad de una cirugía de tercer molar?",
+    "a": [
+      [
+        "Angulación, profundidad y espacio disponible",
+        40,
+        []
+      ],
+      [
+        "Morfología radicular y relación con el conducto",
+        35,
+        []
+      ],
+      [
+        "Edad, apertura bucal y condiciones locales",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "Which factors influence the difficulty of third-molar surgery?",
+    "a_en": [
+      "Angulation, depth, and available space",
+      "Root morphology and relationship to the canal",
+      "Age, mouth opening, and local conditions"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-034",
+    "cat": "Cirugía oral",
+    "difficulty": "facil",
+    "q": "¿Cuándo puede estar indicada la coronectomía?",
+    "a": [
+      [
+        "En terceros molares seleccionados con raíces en íntima relación con el nervio alveolar inferior",
+        40,
+        []
+      ],
+      [
+        "Cuando retirar la corona reduce el riesgo de lesión nerviosa",
+        35,
+        []
+      ],
+      [
+        "Si no existen contraindicaciones como infección radicular relevante",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "When may coronectomy be indicated?",
+    "a_en": [
+      "In selected third molars whose roots are closely related to the inferior alveolar nerve",
+      "When removing the crown reduces the risk of nerve injury",
+      "When contraindications such as significant root infection are absent"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-035",
+    "cat": "Cirugía oral",
+    "difficulty": "medio",
+    "q": "¿Qué debe documentarse en la valoración radiográfica prequirúrgica?",
+    "a": [
+      [
+        "Número, forma y divergencia de raíces",
+        40,
+        []
+      ],
+      [
+        "Relación con seno maxilar, conducto mandibular y dientes vecinos",
+        35,
+        []
+      ],
+      [
+        "Hallazgos patológicos y limitaciones de la imagen",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "What should be documented in preoperative radiographic assessment?",
+    "a_en": [
+      "Number, shape, and divergence of roots",
+      "Relationship to the maxillary sinus, mandibular canal, and adjacent teeth",
+      "Pathologic findings and imaging limitations"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-036",
+    "cat": "Cirugía oral",
+    "difficulty": "dificil",
+    "q": "¿Cuándo se considera una imagen tridimensional antes de cirugía oral?",
+    "a": [
+      [
+        "Cuando la información 2D no resuelve una pregunta clínica relevante",
+        40,
+        []
+      ],
+      [
+        "Si la relación anatómica puede modificar el abordaje",
+        35,
+        []
+      ],
+      [
+        "Cuando el beneficio diagnóstico justifica exposición y costo",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "When is three-dimensional imaging considered before oral surgery?",
+    "a_en": [
+      "When 2D information does not resolve a relevant clinical question",
+      "If the anatomic relationship may change the approach",
+      "When diagnostic benefit justifies exposure and cost"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-037",
+    "cat": "Cirugía oral",
+    "difficulty": "facil",
+    "q": "¿Qué caracteriza una lesión nerviosa sensitiva posquirúrgica?",
+    "a": [
+      [
+        "Parestesia, hipoestesia, anestesia o disestesia",
+        40,
+        []
+      ],
+      [
+        "Distribución compatible con el nervio afectado",
+        35,
+        []
+      ],
+      [
+        "Necesidad de registrar hallazgos y evolución seriada",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "What characterizes a postoperative sensory nerve injury?",
+    "a_en": [
+      "Paresthesia, hypoesthesia, anesthesia, or dysesthesia",
+      "Distribution consistent with the affected nerve",
+      "Need to document findings and serial progression"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-038",
+    "cat": "Cirugía oral",
+    "difficulty": "medio",
+    "q": "¿Qué debe hacerse ante una alteración sensitiva persistente después de cirugía?",
+    "a": [
+      [
+        "Documentar territorio, intensidad y función sensitiva",
+        40,
+        []
+      ],
+      [
+        "Informar al paciente y programar seguimiento cercano",
+        35,
+        []
+      ],
+      [
+        "Considerar valoración especializada temprana según hallazgos",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "What should be done for persistent sensory alteration after surgery?",
+    "a_en": [
+      "Document territory, severity, and sensory function",
+      "Inform the patient and arrange close follow-up",
+      "Consider early specialist assessment according to findings"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-039",
+    "cat": "Cirugía oral",
+    "difficulty": "dificil",
+    "q": "¿Qué medidas reducen el riesgo de lesión de tejidos blandos durante cirugía?",
+    "a": [
+      [
+        "Retracción controlada y protección de tejidos",
+        40,
+        []
+      ],
+      [
+        "Visibilidad e iluminación adecuadas",
+        35,
+        []
+      ],
+      [
+        "Instrumental afilado y movimientos deliberados",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "Which measures reduce the risk of soft-tissue injury during surgery?",
+    "a_en": [
+      "Controlled retraction and tissue protection",
+      "Adequate visibility and illumination",
+      "Sharp instruments and deliberate movements"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-040",
+    "cat": "Cirugía oral",
+    "difficulty": "facil",
+    "q": "¿Qué se debe valorar ante una fractura de tuberosidad maxilar durante extracción?",
+    "a": [
+      [
+        "Extensión y movilidad del fragmento óseo",
+        40,
+        []
+      ],
+      [
+        "Relación con seno maxilar y dientes adyacentes",
+        35,
+        []
+      ],
+      [
+        "Estabilidad, sangrado y posibilidad de preservar el segmento",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "What should be assessed if a maxillary tuberosity fracture occurs during extraction?",
+    "a_en": [
+      "Extent and mobility of the bone fragment",
+      "Relationship to the maxillary sinus and adjacent teeth",
+      "Stability, bleeding, and possibility of preserving the segment"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-041",
+    "cat": "Cirugía oral",
+    "difficulty": "medio",
+    "q": "¿Cuál es el objetivo de la alveoloplastia?",
+    "a": [
+      [
+        "Regularizar contornos óseos indicados",
+        40,
+        []
+      ],
+      [
+        "Eliminar espículas o prominencias que interfieren con la cicatrización o prótesis",
+        35,
+        []
+      ],
+      [
+        "Preparar el reborde sin resección ósea excesiva",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "What is the purpose of alveoloplasty?",
+    "a_en": [
+      "Smooth indicated bony contours",
+      "Remove spicules or prominences that interfere with healing or prostheses",
+      "Prepare the ridge without excessive bone removal"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-042",
+    "cat": "Cirugía oral",
+    "difficulty": "dificil",
+    "q": "¿Qué se busca con la preservación alveolar posterior a extracción?",
+    "a": [
+      [
+        "Atenuar la pérdida dimensional del reborde",
+        40,
+        []
+      ],
+      [
+        "Mantener condiciones para futura rehabilitación",
+        35,
+        []
+      ],
+      [
+        "Favorecer estabilidad de tejidos blandos y contorno",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "What is the goal of alveolar ridge preservation after extraction?",
+    "a_en": [
+      "Attenuate dimensional ridge loss",
+      "Maintain conditions for future rehabilitation",
+      "Promote soft-tissue stability and contour"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-043",
+    "cat": "Cirugía oral",
+    "difficulty": "facil",
+    "q": "¿Qué principio rige la biopsia de una lesión oral sospechosa?",
+    "a": [
+      [
+        "Obtener tejido representativo sin comprometer el diagnóstico",
+        40,
+        []
+      ],
+      [
+        "Seleccionar biopsia incisional o excisional según tamaño y sospecha",
+        35,
+        []
+      ],
+      [
+        "Enviar muestra correctamente identificada para histopatología",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "Which principle guides biopsy of a suspicious oral lesion?",
+    "a_en": [
+      "Obtain representative tissue without compromising diagnosis",
+      "Choose incisional or excisional biopsy according to size and suspicion",
+      "Submit a properly identified specimen for histopathology"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-044",
+    "cat": "Cirugía oral",
+    "difficulty": "medio",
+    "q": "¿Qué información debe acompañar una muestra para biopsia?",
+    "a": [
+      [
+        "Identificación del paciente y sitio anatómico exacto",
+        40,
+        []
+      ],
+      [
+        "Descripción clínica, tamaño, evolución y diagnóstico diferencial",
+        35,
+        []
+      ],
+      [
+        "Tipo de muestra y datos de contacto del profesional",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "What information should accompany a biopsy specimen?",
+    "a_en": [
+      "Patient identification and exact anatomic site",
+      "Clinical description, size, course, and differential diagnosis",
+      "Specimen type and clinician contact information"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-045",
+    "cat": "Cirugía oral",
+    "difficulty": "dificil",
+    "q": "¿Qué hallazgo en una lesión oral requiere evaluación y posible biopsia?",
+    "a": [
+      [
+        "Úlcera persistente sin causa clara",
+        40,
+        []
+      ],
+      [
+        "Induración, eritroplasia o leucoplasia no explicada",
+        35,
+        []
+      ],
+      [
+        "Crecimiento progresivo, sangrado espontáneo o fijación",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "Which oral lesion finding requires assessment and possible biopsy?",
+    "a_en": [
+      "Persistent ulcer without a clear cause",
+      "Unexplained induration, erythroplakia, or leukoplakia",
+      "Progressive growth, spontaneous bleeding, or fixation"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-046",
+    "cat": "Cirugía oral",
+    "difficulty": "facil",
+    "q": "¿Qué factores deben revisarse antes de cirugía oral en pacientes anticoagulados?",
+    "a": [
+      [
+        "Fármaco, indicación, función renal y riesgo trombótico",
+        40,
+        []
+      ],
+      [
+        "Riesgo hemorrágico del procedimiento y medidas locales",
+        35,
+        []
+      ],
+      [
+        "Coordinación con el médico prescriptor cuando sea necesario",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "What should be reviewed before oral surgery in patients taking anticoagulants?",
+    "a_en": [
+      "Drug, indication, renal function, and thrombotic risk",
+      "Procedure-related bleeding risk and local measures",
+      "Coordination with the prescribing clinician when needed"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-047",
+    "cat": "Cirugía oral",
+    "difficulty": "medio",
+    "q": "¿Cuál es el enfoque seguro ante antiagregantes o anticoagulantes?",
+    "a": [
+      [
+        "No suspender por cuenta propia ni de forma rutinaria",
+        40,
+        []
+      ],
+      [
+        "Individualizar según procedimiento y riesgo trombótico/hemorrágico",
+        35,
+        []
+      ],
+      [
+        "Planificar hemostasia local y coordinación interdisciplinaria",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "What is the safe approach to antiplatelet or anticoagulant therapy?",
+    "a_en": [
+      "Do not stop therapy independently or routinely",
+      "Individualize according to procedure and thrombotic/bleeding risk",
+      "Plan local hemostasis and interdisciplinary coordination"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-048",
+    "cat": "Cirugía oral",
+    "difficulty": "dificil",
+    "q": "¿Qué instrucciones postoperatorias son esenciales tras una extracción?",
+    "a": [
+      [
+        "Mantener presión con gasa según indicación y proteger el coágulo",
+        40,
+        []
+      ],
+      [
+        "Evitar fumar, enjuagues vigorosos y ejercicio intenso inicial",
+        35,
+        []
+      ],
+      [
+        "Seguir higiene cuidadosa, dieta apropiada y signos de alarma",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "Which postoperative instructions are essential after an extraction?",
+    "a_en": [
+      "Maintain gauze pressure as instructed and protect the clot",
+      "Avoid smoking, vigorous rinsing, and strenuous early exercise",
+      "Follow careful hygiene, an appropriate diet, and warning signs"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-049",
+    "cat": "Cirugía oral",
+    "difficulty": "facil",
+    "q": "¿Qué signos justifican una reevaluación urgente después de cirugía oral?",
+    "a": [
+      [
+        "Sangrado persistente que no cede con medidas indicadas",
+        40,
+        []
+      ],
+      [
+        "Fiebre, edema progresivo, trismus o dolor que empeora",
+        35,
+        []
+      ],
+      [
+        "Dificultad para respirar o deglutir",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "Which signs warrant urgent reassessment after oral surgery?",
+    "a_en": [
+      "Persistent bleeding not controlled by instructed measures",
+      "Fever, progressive swelling, trismus, or worsening pain",
+      "Difficulty breathing or swallowing"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "CO-050",
+    "cat": "Cirugía oral",
+    "difficulty": "medio",
+    "q": "¿Qué debe incluir el registro operatorio de una cirugía oral?",
+    "a": [
+      [
+        "Diagnóstico, indicación, procedimiento y hallazgos",
+        40,
+        []
+      ],
+      [
+        "Anestesia, instrumental o técnicas relevantes y complicaciones",
+        35,
+        []
+      ],
+      [
+        "Hemostasia, indicaciones, seguimiento y consentimiento",
+        25,
+        []
+      ]
+    ],
+    "source": "Hupp JR, Ellis E, Tucker MR. Contemporary Oral and Maxillofacial Surgery. 7th ed. Elsevier; 2019. References are topic-level bibliography candidates; individual answer-key verification and specialist academic review remain pending.",
+    "q_en": "What should the operative note for oral surgery include?",
+    "a_en": [
+      "Diagnosis, indication, procedure, and findings",
+      "Anesthesia, relevant instruments or techniques, and complications",
+      "Hemostasis, instructions, follow-up, and consent"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  }
+]

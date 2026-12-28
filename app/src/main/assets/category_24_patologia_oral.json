@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "PO-001",
+    "cat": "Patología oral",
+    "difficulty": "facil",
+    "q": "¿Qué aspecto clínico debe valorarse en lesiones elementales primarias?",
+    "q_en": "What clinical aspect should be assessed in primary elementary lesions?",
+    "a": [
+      [
+        "Identificar morfología, localización, evolución y síntomas, y correlacionarlos con la historia clínica.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: identificar morfología, localización, evolución y síntomas, y correlacionarlos con la historia clínica.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe identificar morfología, localización, evolución y síntomas, y correlacionarlos con la historia clínica.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Identify morphology, location, progression, and symptoms, and correlate them with the clinical history.",
+      "Clinically: identify morphology, location, progression, and symptoms, and correlate them with the clinical history.",
+      "Assessment should identify morphology, location, progression, and symptoms, and correlate them with the clinical history."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-002",
+    "cat": "Patología oral",
+    "difficulty": "facil",
+    "q": "¿Qué aspecto clínico debe valorarse en lesiones elementales secundarias?",
+    "q_en": "What clinical aspect should be assessed in secondary elementary lesions?",
+    "a": [
+      [
+        "Distinguir cambios secundarios y documentar su evolución para orientar el diagnóstico.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: distinguir cambios secundarios y documentar su evolución para orientar el diagnóstico.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe distinguir cambios secundarios y documentar su evolución para orientar el diagnóstico.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Distinguish secondary changes and document their progression to guide diagnosis.",
+      "Clinically: distinguish secondary changes and document their progression to guide diagnosis.",
+      "Assessment should distinguish secondary changes and document their progression to guide diagnosis."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-003",
+    "cat": "Patología oral",
+    "difficulty": "facil",
+    "q": "¿Qué aspecto clínico debe valorarse en mácula oral?",
+    "q_en": "What clinical aspect should be assessed in oral macule?",
+    "a": [
+      [
+        "Reconocer una alteración circunscrita de color sin cambio palpable de volumen.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: reconocer una alteración circunscrita de color sin cambio palpable de volumen.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe reconocer una alteración circunscrita de color sin cambio palpable de volumen.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Recognize a localized color alteration without a palpable change in volume.",
+      "Clinically: recognize a localized color alteration without a palpable change in volume.",
+      "Assessment should recognize a localized color alteration without a palpable change in volume."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-004",
+    "cat": "Patología oral",
+    "difficulty": "facil",
+    "q": "¿Qué aspecto clínico debe valorarse en pápula y placa?",
+    "q_en": "What clinical aspect should be assessed in papule and plaque?",
+    "a": [
+      [
+        "Diferenciar elevaciones sólidas según forma, extensión y características clínicas.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: diferenciar elevaciones sólidas según forma, extensión y características clínicas.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe diferenciar elevaciones sólidas según forma, extensión y características clínicas.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Differentiate solid elevations according to shape, extent, and clinical features.",
+      "Clinically: differentiate solid elevations according to shape, extent, and clinical features.",
+      "Assessment should differentiate solid elevations according to shape, extent, and clinical features."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-005",
+    "cat": "Patología oral",
+    "difficulty": "facil",
+    "q": "¿Qué aspecto clínico debe valorarse en vesícula y ampolla?",
+    "q_en": "What clinical aspect should be assessed in vesicle and bulla?",
+    "a": [
+      [
+        "Reconocer lesiones con contenido líquido y describir su distribución y tamaño.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: reconocer lesiones con contenido líquido y describir su distribución y tamaño.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe reconocer lesiones con contenido líquido y describir su distribución y tamaño.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Recognize fluid-filled lesions and describe their distribution and size.",
+      "Clinically: recognize fluid-filled lesions and describe their distribution and size.",
+      "Assessment should recognize fluid-filled lesions and describe their distribution and size."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-006",
+    "cat": "Patología oral",
+    "difficulty": "facil",
+    "q": "¿Qué aspecto clínico debe valorarse en úlcera oral?",
+    "q_en": "What clinical aspect should be assessed in oral ulcer?",
+    "a": [
+      [
+        "Identificar pérdida epitelial, duración, dolor y factores traumáticos o sistémicos.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: identificar pérdida epitelial, duración, dolor y factores traumáticos o sistémicos.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe identificar pérdida epitelial, duración, dolor y factores traumáticos o sistémicos.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Identify epithelial loss, duration, pain, and traumatic or systemic factors.",
+      "Clinically: identify epithelial loss, duration, pain, and traumatic or systemic factors.",
+      "Assessment should identify epithelial loss, duration, pain, and traumatic or systemic factors."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-007",
+    "cat": "Patología oral",
+    "difficulty": "facil",
+    "q": "¿Qué aspecto clínico debe valorarse en eritroplasia?",
+    "q_en": "What clinical aspect should be assessed in erythroplakia?",
+    "a": [
+      [
+        "Identificar morfología, localización, evolución y síntomas, y correlacionarlos con la historia clínica.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: identificar morfología, localización, evolución y síntomas, y correlacionarlos con la historia clínica.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe identificar morfología, localización, evolución y síntomas, y correlacionarlos con la historia clínica.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Identify morphology, location, progression, and symptoms, and correlate them with the clinical history.",
+      "Clinically: identify morphology, location, progression, and symptoms, and correlate them with the clinical history.",
+      "Assessment should identify morphology, location, progression, and symptoms, and correlate them with the clinical history."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-008",
+    "cat": "Patología oral",
+    "difficulty": "facil",
+    "q": "¿Qué aspecto clínico debe valorarse en leucoplasia oral?",
+    "q_en": "What clinical aspect should be assessed in oral leukoplakia?",
+    "a": [
+      [
+        "Distinguir cambios secundarios y documentar su evolución para orientar el diagnóstico.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: distinguir cambios secundarios y documentar su evolución para orientar el diagnóstico.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe distinguir cambios secundarios y documentar su evolución para orientar el diagnóstico.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Distinguish secondary changes and document their progression to guide diagnosis.",
+      "Clinically: distinguish secondary changes and document their progression to guide diagnosis.",
+      "Assessment should distinguish secondary changes and document their progression to guide diagnosis."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-009",
+    "cat": "Patología oral",
+    "difficulty": "facil",
+    "q": "¿Qué aspecto clínico debe valorarse en eritroleucoplasia?",
+    "q_en": "What clinical aspect should be assessed in erythroleukoplakia?",
+    "a": [
+      [
+        "Reconocer una alteración circunscrita de color sin cambio palpable de volumen.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: reconocer una alteración circunscrita de color sin cambio palpable de volumen.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe reconocer una alteración circunscrita de color sin cambio palpable de volumen.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Recognize a localized color alteration without a palpable change in volume.",
+      "Clinically: recognize a localized color alteration without a palpable change in volume.",
+      "Assessment should recognize a localized color alteration without a palpable change in volume."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-010",
+    "cat": "Patología oral",
+    "difficulty": "facil",
+    "q": "¿Qué aspecto clínico debe valorarse en queratosis friccional?",
+    "q_en": "What clinical aspect should be assessed in frictional keratosis?",
+    "a": [
+      [
+        "Diferenciar elevaciones sólidas según forma, extensión y características clínicas.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: diferenciar elevaciones sólidas según forma, extensión y características clínicas.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe diferenciar elevaciones sólidas según forma, extensión y características clínicas.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Differentiate solid elevations according to shape, extent, and clinical features.",
+      "Clinically: differentiate solid elevations according to shape, extent, and clinical features.",
+      "Assessment should differentiate solid elevations according to shape, extent, and clinical features."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-011",
+    "cat": "Patología oral",
+    "difficulty": "facil",
+    "q": "¿Qué aspecto clínico debe valorarse en liquen plano oral?",
+    "q_en": "What clinical aspect should be assessed in oral lichen planus?",
+    "a": [
+      [
+        "Reconocer lesiones con contenido líquido y describir su distribución y tamaño.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: reconocer lesiones con contenido líquido y describir su distribución y tamaño.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe reconocer lesiones con contenido líquido y describir su distribución y tamaño.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Recognize fluid-filled lesions and describe their distribution and size.",
+      "Clinically: recognize fluid-filled lesions and describe their distribution and size.",
+      "Assessment should recognize fluid-filled lesions and describe their distribution and size."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-012",
+    "cat": "Patología oral",
+    "difficulty": "facil",
+    "q": "¿Qué aspecto clínico debe valorarse en reacción liquenoide oral?",
+    "q_en": "What clinical aspect should be assessed in oral lichenoid reaction?",
+    "a": [
+      [
+        "Identificar pérdida epitelial, duración, dolor y factores traumáticos o sistémicos.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: identificar pérdida epitelial, duración, dolor y factores traumáticos o sistémicos.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe identificar pérdida epitelial, duración, dolor y factores traumáticos o sistémicos.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Identify epithelial loss, duration, pain, and traumatic or systemic factors.",
+      "Clinically: identify epithelial loss, duration, pain, and traumatic or systemic factors.",
+      "Assessment should identify epithelial loss, duration, pain, and traumatic or systemic factors."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-013",
+    "cat": "Patología oral",
+    "difficulty": "facil",
+    "q": "¿Qué aspecto clínico debe valorarse en candidiasis pseudomembranosa?",
+    "q_en": "What clinical aspect should be assessed in pseudomembranous candidiasis?",
+    "a": [
+      [
+        "Identificar morfología, localización, evolución y síntomas, y correlacionarlos con la historia clínica.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: identificar morfología, localización, evolución y síntomas, y correlacionarlos con la historia clínica.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe identificar morfología, localización, evolución y síntomas, y correlacionarlos con la historia clínica.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Identify morphology, location, progression, and symptoms, and correlate them with the clinical history.",
+      "Clinically: identify morphology, location, progression, and symptoms, and correlate them with the clinical history.",
+      "Assessment should identify morphology, location, progression, and symptoms, and correlate them with the clinical history."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-014",
+    "cat": "Patología oral",
+    "difficulty": "facil",
+    "q": "¿Qué aspecto clínico debe valorarse en candidiasis eritematosa?",
+    "q_en": "What clinical aspect should be assessed in erythematous candidiasis?",
+    "a": [
+      [
+        "Distinguir cambios secundarios y documentar su evolución para orientar el diagnóstico.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: distinguir cambios secundarios y documentar su evolución para orientar el diagnóstico.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe distinguir cambios secundarios y documentar su evolución para orientar el diagnóstico.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Distinguish secondary changes and document their progression to guide diagnosis.",
+      "Clinically: distinguish secondary changes and document their progression to guide diagnosis.",
+      "Assessment should distinguish secondary changes and document their progression to guide diagnosis."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-015",
+    "cat": "Patología oral",
+    "difficulty": "facil",
+    "q": "¿Qué aspecto clínico debe valorarse en queilitis angular?",
+    "q_en": "What clinical aspect should be assessed in angular cheilitis?",
+    "a": [
+      [
+        "Reconocer una alteración circunscrita de color sin cambio palpable de volumen.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: reconocer una alteración circunscrita de color sin cambio palpable de volumen.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe reconocer una alteración circunscrita de color sin cambio palpable de volumen.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Recognize a localized color alteration without a palpable change in volume.",
+      "Clinically: recognize a localized color alteration without a palpable change in volume.",
+      "Assessment should recognize a localized color alteration without a palpable change in volume."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-016",
+    "cat": "Patología oral",
+    "difficulty": "media",
+    "q": "¿Qué aspecto clínico debe valorarse en herpes simple recurrente?",
+    "q_en": "What clinical aspect should be assessed in recurrent herpes simplex?",
+    "a": [
+      [
+        "Diferenciar elevaciones sólidas según forma, extensión y características clínicas.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: diferenciar elevaciones sólidas según forma, extensión y características clínicas.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe diferenciar elevaciones sólidas según forma, extensión y características clínicas.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Differentiate solid elevations according to shape, extent, and clinical features.",
+      "Clinically: differentiate solid elevations according to shape, extent, and clinical features.",
+      "Assessment should differentiate solid elevations according to shape, extent, and clinical features."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-017",
+    "cat": "Patología oral",
+    "difficulty": "media",
+    "q": "¿Qué aspecto clínico debe valorarse en herpes zóster trigeminal?",
+    "q_en": "What clinical aspect should be assessed in trigeminal herpes zoster?",
+    "a": [
+      [
+        "Reconocer lesiones con contenido líquido y describir su distribución y tamaño.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: reconocer lesiones con contenido líquido y describir su distribución y tamaño.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe reconocer lesiones con contenido líquido y describir su distribución y tamaño.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Recognize fluid-filled lesions and describe their distribution and size.",
+      "Clinically: recognize fluid-filled lesions and describe their distribution and size.",
+      "Assessment should recognize fluid-filled lesions and describe their distribution and size."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-018",
+    "cat": "Patología oral",
+    "difficulty": "media",
+    "q": "¿Qué aspecto clínico debe valorarse en afta recurrente?",
+    "q_en": "What clinical aspect should be assessed in recurrent aphthous stomatitis?",
+    "a": [
+      [
+        "Identificar pérdida epitelial, duración, dolor y factores traumáticos o sistémicos.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: identificar pérdida epitelial, duración, dolor y factores traumáticos o sistémicos.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe identificar pérdida epitelial, duración, dolor y factores traumáticos o sistémicos.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Identify epithelial loss, duration, pain, and traumatic or systemic factors.",
+      "Clinically: identify epithelial loss, duration, pain, and traumatic or systemic factors.",
+      "Assessment should identify epithelial loss, duration, pain, and traumatic or systemic factors."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-019",
+    "cat": "Patología oral",
+    "difficulty": "media",
+    "q": "¿Qué aspecto clínico debe valorarse en úlcera traumática?",
+    "q_en": "What clinical aspect should be assessed in traumatic ulcer?",
+    "a": [
+      [
+        "Identificar morfología, localización, evolución y síntomas, y correlacionarlos con la historia clínica.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: identificar morfología, localización, evolución y síntomas, y correlacionarlos con la historia clínica.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe identificar morfología, localización, evolución y síntomas, y correlacionarlos con la historia clínica.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Identify morphology, location, progression, and symptoms, and correlate them with the clinical history.",
+      "Clinically: identify morphology, location, progression, and symptoms, and correlate them with the clinical history.",
+      "Assessment should identify morphology, location, progression, and symptoms, and correlate them with the clinical history."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-020",
+    "cat": "Patología oral",
+    "difficulty": "media",
+    "q": "¿Qué aspecto clínico debe valorarse en úlcera persistente?",
+    "q_en": "What clinical aspect should be assessed in persistent ulcer?",
+    "a": [
+      [
+        "Distinguir cambios secundarios y documentar su evolución para orientar el diagnóstico.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: distinguir cambios secundarios y documentar su evolución para orientar el diagnóstico.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe distinguir cambios secundarios y documentar su evolución para orientar el diagnóstico.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Distinguish secondary changes and document their progression to guide diagnosis.",
+      "Clinically: distinguish secondary changes and document their progression to guide diagnosis.",
+      "Assessment should distinguish secondary changes and document their progression to guide diagnosis."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-021",
+    "cat": "Patología oral",
+    "difficulty": "media",
+    "q": "¿Qué aspecto clínico debe valorarse en carcinoma oral de células escamosas?",
+    "q_en": "What clinical aspect should be assessed in oral squamous cell carcinoma?",
+    "a": [
+      [
+        "Reconocer una alteración circunscrita de color sin cambio palpable de volumen.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: reconocer una alteración circunscrita de color sin cambio palpable de volumen.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe reconocer una alteración circunscrita de color sin cambio palpable de volumen.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Recognize a localized color alteration without a palpable change in volume.",
+      "Clinically: recognize a localized color alteration without a palpable change in volume.",
+      "Assessment should recognize a localized color alteration without a palpable change in volume."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-022",
+    "cat": "Patología oral",
+    "difficulty": "media",
+    "q": "¿Qué aspecto clínico debe valorarse en factores de riesgo de cáncer oral?",
+    "q_en": "What clinical aspect should be assessed in oral cancer risk factors?",
+    "a": [
+      [
+        "Diferenciar elevaciones sólidas según forma, extensión y características clínicas.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: diferenciar elevaciones sólidas según forma, extensión y características clínicas.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe diferenciar elevaciones sólidas según forma, extensión y características clínicas.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Differentiate solid elevations according to shape, extent, and clinical features.",
+      "Clinically: differentiate solid elevations according to shape, extent, and clinical features.",
+      "Assessment should differentiate solid elevations according to shape, extent, and clinical features."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-023",
+    "cat": "Patología oral",
+    "difficulty": "media",
+    "q": "¿Qué aspecto clínico debe valorarse en exploración de cáncer oral?",
+    "q_en": "What clinical aspect should be assessed in oral cancer examination?",
+    "a": [
+      [
+        "Reconocer lesiones con contenido líquido y describir su distribución y tamaño.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: reconocer lesiones con contenido líquido y describir su distribución y tamaño.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe reconocer lesiones con contenido líquido y describir su distribución y tamaño.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Recognize fluid-filled lesions and describe their distribution and size.",
+      "Clinically: recognize fluid-filled lesions and describe their distribution and size.",
+      "Assessment should recognize fluid-filled lesions and describe their distribution and size."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-024",
+    "cat": "Patología oral",
+    "difficulty": "media",
+    "q": "¿Qué aspecto clínico debe valorarse en biopsia incisional?",
+    "q_en": "What clinical aspect should be assessed in incisional biopsy?",
+    "a": [
+      [
+        "Identificar pérdida epitelial, duración, dolor y factores traumáticos o sistémicos.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: identificar pérdida epitelial, duración, dolor y factores traumáticos o sistémicos.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe identificar pérdida epitelial, duración, dolor y factores traumáticos o sistémicos.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Identify epithelial loss, duration, pain, and traumatic or systemic factors.",
+      "Clinically: identify epithelial loss, duration, pain, and traumatic or systemic factors.",
+      "Assessment should identify epithelial loss, duration, pain, and traumatic or systemic factors."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-025",
+    "cat": "Patología oral",
+    "difficulty": "media",
+    "q": "¿Qué aspecto clínico debe valorarse en biopsia excisional?",
+    "q_en": "What clinical aspect should be assessed in excisional biopsy?",
+    "a": [
+      [
+        "Identificar morfología, localización, evolución y síntomas, y correlacionarlos con la historia clínica.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: identificar morfología, localización, evolución y síntomas, y correlacionarlos con la historia clínica.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe identificar morfología, localización, evolución y síntomas, y correlacionarlos con la historia clínica.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Identify morphology, location, progression, and symptoms, and correlate them with the clinical history.",
+      "Clinically: identify morphology, location, progression, and symptoms, and correlate them with the clinical history.",
+      "Assessment should identify morphology, location, progression, and symptoms, and correlate them with the clinical history."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-026",
+    "cat": "Patología oral",
+    "difficulty": "media",
+    "q": "¿Qué aspecto clínico debe valorarse en citología exfoliativa?",
+    "q_en": "What clinical aspect should be assessed in exfoliative cytology?",
+    "a": [
+      [
+        "Distinguir cambios secundarios y documentar su evolución para orientar el diagnóstico.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: distinguir cambios secundarios y documentar su evolución para orientar el diagnóstico.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe distinguir cambios secundarios y documentar su evolución para orientar el diagnóstico.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Distinguish secondary changes and document their progression to guide diagnosis.",
+      "Clinically: distinguish secondary changes and document their progression to guide diagnosis.",
+      "Assessment should distinguish secondary changes and document their progression to guide diagnosis."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-027",
+    "cat": "Patología oral",
+    "difficulty": "media",
+    "q": "¿Qué aspecto clínico debe valorarse en nevus melanocítico oral?",
+    "q_en": "What clinical aspect should be assessed in oral melanocytic nevus?",
+    "a": [
+      [
+        "Reconocer una alteración circunscrita de color sin cambio palpable de volumen.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: reconocer una alteración circunscrita de color sin cambio palpable de volumen.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe reconocer una alteración circunscrita de color sin cambio palpable de volumen.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Recognize a localized color alteration without a palpable change in volume.",
+      "Clinically: recognize a localized color alteration without a palpable change in volume.",
+      "Assessment should recognize a localized color alteration without a palpable change in volume."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-028",
+    "cat": "Patología oral",
+    "difficulty": "media",
+    "q": "¿Qué aspecto clínico debe valorarse en melanoma oral?",
+    "q_en": "What clinical aspect should be assessed in oral melanoma?",
+    "a": [
+      [
+        "Diferenciar elevaciones sólidas según forma, extensión y características clínicas.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: diferenciar elevaciones sólidas según forma, extensión y características clínicas.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe diferenciar elevaciones sólidas según forma, extensión y características clínicas.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Differentiate solid elevations according to shape, extent, and clinical features.",
+      "Clinically: differentiate solid elevations according to shape, extent, and clinical features.",
+      "Assessment should differentiate solid elevations according to shape, extent, and clinical features."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-029",
+    "cat": "Patología oral",
+    "difficulty": "media",
+    "q": "¿Qué aspecto clínico debe valorarse en pigmentación fisiológica?",
+    "q_en": "What clinical aspect should be assessed in physiologic pigmentation?",
+    "a": [
+      [
+        "Reconocer lesiones con contenido líquido y describir su distribución y tamaño.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: reconocer lesiones con contenido líquido y describir su distribución y tamaño.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe reconocer lesiones con contenido líquido y describir su distribución y tamaño.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Recognize fluid-filled lesions and describe their distribution and size.",
+      "Clinically: recognize fluid-filled lesions and describe their distribution and size.",
+      "Assessment should recognize fluid-filled lesions and describe their distribution and size."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-030",
+    "cat": "Patología oral",
+    "difficulty": "media",
+    "q": "¿Qué aspecto clínico debe valorarse en tatuaje por amalgama?",
+    "q_en": "What clinical aspect should be assessed in amalgam tattoo?",
+    "a": [
+      [
+        "Identificar pérdida epitelial, duración, dolor y factores traumáticos o sistémicos.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: identificar pérdida epitelial, duración, dolor y factores traumáticos o sistémicos.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe identificar pérdida epitelial, duración, dolor y factores traumáticos o sistémicos.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Identify epithelial loss, duration, pain, and traumatic or systemic factors.",
+      "Clinically: identify epithelial loss, duration, pain, and traumatic or systemic factors.",
+      "Assessment should identify epithelial loss, duration, pain, and traumatic or systemic factors."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-031",
+    "cat": "Patología oral",
+    "difficulty": "media",
+    "q": "¿Qué aspecto clínico debe valorarse en mucocele?",
+    "q_en": "What clinical aspect should be assessed in mucocele?",
+    "a": [
+      [
+        "Identificar morfología, localización, evolución y síntomas, y correlacionarlos con la historia clínica.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: identificar morfología, localización, evolución y síntomas, y correlacionarlos con la historia clínica.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe identificar morfología, localización, evolución y síntomas, y correlacionarlos con la historia clínica.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Identify morphology, location, progression, and symptoms, and correlate them with the clinical history.",
+      "Clinically: identify morphology, location, progression, and symptoms, and correlate them with the clinical history.",
+      "Assessment should identify morphology, location, progression, and symptoms, and correlate them with the clinical history."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-032",
+    "cat": "Patología oral",
+    "difficulty": "media",
+    "q": "¿Qué aspecto clínico debe valorarse en ránula?",
+    "q_en": "What clinical aspect should be assessed in ranula?",
+    "a": [
+      [
+        "Distinguir cambios secundarios y documentar su evolución para orientar el diagnóstico.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: distinguir cambios secundarios y documentar su evolución para orientar el diagnóstico.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe distinguir cambios secundarios y documentar su evolución para orientar el diagnóstico.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Distinguish secondary changes and document their progression to guide diagnosis.",
+      "Clinically: distinguish secondary changes and document their progression to guide diagnosis.",
+      "Assessment should distinguish secondary changes and document their progression to guide diagnosis."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-033",
+    "cat": "Patología oral",
+    "difficulty": "media",
+    "q": "¿Qué aspecto clínico debe valorarse en sialolitiasis?",
+    "q_en": "What clinical aspect should be assessed in sialolithiasis?",
+    "a": [
+      [
+        "Reconocer una alteración circunscrita de color sin cambio palpable de volumen.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: reconocer una alteración circunscrita de color sin cambio palpable de volumen.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe reconocer una alteración circunscrita de color sin cambio palpable de volumen.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Recognize a localized color alteration without a palpable change in volume.",
+      "Clinically: recognize a localized color alteration without a palpable change in volume.",
+      "Assessment should recognize a localized color alteration without a palpable change in volume."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-034",
+    "cat": "Patología oral",
+    "difficulty": "media",
+    "q": "¿Qué aspecto clínico debe valorarse en sialadenitis?",
+    "q_en": "What clinical aspect should be assessed in sialadenitis?",
+    "a": [
+      [
+        "Diferenciar elevaciones sólidas según forma, extensión y características clínicas.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: diferenciar elevaciones sólidas según forma, extensión y características clínicas.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe diferenciar elevaciones sólidas según forma, extensión y características clínicas.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Differentiate solid elevations according to shape, extent, and clinical features.",
+      "Clinically: differentiate solid elevations according to shape, extent, and clinical features.",
+      "Assessment should differentiate solid elevations according to shape, extent, and clinical features."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-035",
+    "cat": "Patología oral",
+    "difficulty": "media",
+    "q": "¿Qué aspecto clínico debe valorarse en síndrome de sjögren?",
+    "q_en": "What clinical aspect should be assessed in sjögren syndrome?",
+    "a": [
+      [
+        "Reconocer lesiones con contenido líquido y describir su distribución y tamaño.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: reconocer lesiones con contenido líquido y describir su distribución y tamaño.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe reconocer lesiones con contenido líquido y describir su distribución y tamaño.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Recognize fluid-filled lesions and describe their distribution and size.",
+      "Clinically: recognize fluid-filled lesions and describe their distribution and size.",
+      "Assessment should recognize fluid-filled lesions and describe their distribution and size."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-036",
+    "cat": "Patología oral",
+    "difficulty": "media",
+    "q": "¿Qué aspecto clínico debe valorarse en xerostomía?",
+    "q_en": "What clinical aspect should be assessed in xerostomia?",
+    "a": [
+      [
+        "Identificar pérdida epitelial, duración, dolor y factores traumáticos o sistémicos.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: identificar pérdida epitelial, duración, dolor y factores traumáticos o sistémicos.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe identificar pérdida epitelial, duración, dolor y factores traumáticos o sistémicos.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Identify epithelial loss, duration, pain, and traumatic or systemic factors.",
+      "Clinically: identify epithelial loss, duration, pain, and traumatic or systemic factors.",
+      "Assessment should identify epithelial loss, duration, pain, and traumatic or systemic factors."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-037",
+    "cat": "Patología oral",
+    "difficulty": "media",
+    "q": "¿Qué aspecto clínico debe valorarse en hiposalivación?",
+    "q_en": "What clinical aspect should be assessed in hyposalivation?",
+    "a": [
+      [
+        "Identificar morfología, localización, evolución y síntomas, y correlacionarlos con la historia clínica.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: identificar morfología, localización, evolución y síntomas, y correlacionarlos con la historia clínica.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe identificar morfología, localización, evolución y síntomas, y correlacionarlos con la historia clínica.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Identify morphology, location, progression, and symptoms, and correlate them with the clinical history.",
+      "Clinically: identify morphology, location, progression, and symptoms, and correlate them with the clinical history.",
+      "Assessment should identify morphology, location, progression, and symptoms, and correlate them with the clinical history."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-038",
+    "cat": "Patología oral",
+    "difficulty": "media",
+    "q": "¿Qué aspecto clínico debe valorarse en fibroma por irritación?",
+    "q_en": "What clinical aspect should be assessed in irritation fibroma?",
+    "a": [
+      [
+        "Distinguir cambios secundarios y documentar su evolución para orientar el diagnóstico.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: distinguir cambios secundarios y documentar su evolución para orientar el diagnóstico.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe distinguir cambios secundarios y documentar su evolución para orientar el diagnóstico.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Distinguish secondary changes and document their progression to guide diagnosis.",
+      "Clinically: distinguish secondary changes and document their progression to guide diagnosis.",
+      "Assessment should distinguish secondary changes and document their progression to guide diagnosis."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-039",
+    "cat": "Patología oral",
+    "difficulty": "media",
+    "q": "¿Qué aspecto clínico debe valorarse en granuloma piógeno?",
+    "q_en": "What clinical aspect should be assessed in pyogenic granuloma?",
+    "a": [
+      [
+        "Reconocer una alteración circunscrita de color sin cambio palpable de volumen.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: reconocer una alteración circunscrita de color sin cambio palpable de volumen.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe reconocer una alteración circunscrita de color sin cambio palpable de volumen.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Recognize a localized color alteration without a palpable change in volume.",
+      "Clinically: recognize a localized color alteration without a palpable change in volume.",
+      "Assessment should recognize a localized color alteration without a palpable change in volume."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-040",
+    "cat": "Patología oral",
+    "difficulty": "media",
+    "q": "¿Qué aspecto clínico debe valorarse en épulis del embarazo?",
+    "q_en": "What clinical aspect should be assessed in pregnancy epulis?",
+    "a": [
+      [
+        "Diferenciar elevaciones sólidas según forma, extensión y características clínicas.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: diferenciar elevaciones sólidas según forma, extensión y características clínicas.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe diferenciar elevaciones sólidas según forma, extensión y características clínicas.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Differentiate solid elevations according to shape, extent, and clinical features.",
+      "Clinically: differentiate solid elevations according to shape, extent, and clinical features.",
+      "Assessment should differentiate solid elevations according to shape, extent, and clinical features."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-041",
+    "cat": "Patología oral",
+    "difficulty": "dificil",
+    "q": "¿Qué aspecto clínico debe valorarse en hiperplasia fibrosa inflamatoria?",
+    "q_en": "What clinical aspect should be assessed in inflammatory fibrous hyperplasia?",
+    "a": [
+      [
+        "Reconocer lesiones con contenido líquido y describir su distribución y tamaño.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: reconocer lesiones con contenido líquido y describir su distribución y tamaño.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe reconocer lesiones con contenido líquido y describir su distribución y tamaño.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Recognize fluid-filled lesions and describe their distribution and size.",
+      "Clinically: recognize fluid-filled lesions and describe their distribution and size.",
+      "Assessment should recognize fluid-filled lesions and describe their distribution and size."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-042",
+    "cat": "Patología oral",
+    "difficulty": "dificil",
+    "q": "¿Qué aspecto clínico debe valorarse en papiloma escamoso oral?",
+    "q_en": "What clinical aspect should be assessed in oral squamous papilloma?",
+    "a": [
+      [
+        "Identificar pérdida epitelial, duración, dolor y factores traumáticos o sistémicos.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: identificar pérdida epitelial, duración, dolor y factores traumáticos o sistémicos.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe identificar pérdida epitelial, duración, dolor y factores traumáticos o sistémicos.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Identify epithelial loss, duration, pain, and traumatic or systemic factors.",
+      "Clinically: identify epithelial loss, duration, pain, and traumatic or systemic factors.",
+      "Assessment should identify epithelial loss, duration, pain, and traumatic or systemic factors."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-043",
+    "cat": "Patología oral",
+    "difficulty": "dificil",
+    "q": "¿Qué aspecto clínico debe valorarse en verruga vulgar oral?",
+    "q_en": "What clinical aspect should be assessed in oral verruca vulgaris?",
+    "a": [
+      [
+        "Identificar morfología, localización, evolución y síntomas, y correlacionarlos con la historia clínica.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: identificar morfología, localización, evolución y síntomas, y correlacionarlos con la historia clínica.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe identificar morfología, localización, evolución y síntomas, y correlacionarlos con la historia clínica.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Identify morphology, location, progression, and symptoms, and correlate them with the clinical history.",
+      "Clinically: identify morphology, location, progression, and symptoms, and correlate them with the clinical history.",
+      "Assessment should identify morphology, location, progression, and symptoms, and correlate them with the clinical history."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-044",
+    "cat": "Patología oral",
+    "difficulty": "dificil",
+    "q": "¿Qué aspecto clínico debe valorarse en displasia epitelial oral?",
+    "q_en": "What clinical aspect should be assessed in oral epithelial dysplasia?",
+    "a": [
+      [
+        "Distinguir cambios secundarios y documentar su evolución para orientar el diagnóstico.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: distinguir cambios secundarios y documentar su evolución para orientar el diagnóstico.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe distinguir cambios secundarios y documentar su evolución para orientar el diagnóstico.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Distinguish secondary changes and document their progression to guide diagnosis.",
+      "Clinically: distinguish secondary changes and document their progression to guide diagnosis.",
+      "Assessment should distinguish secondary changes and document their progression to guide diagnosis."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-045",
+    "cat": "Patología oral",
+    "difficulty": "dificil",
+    "q": "¿Qué aspecto clínico debe valorarse en fibrosis submucosa oral?",
+    "q_en": "What clinical aspect should be assessed in oral submucous fibrosis?",
+    "a": [
+      [
+        "Reconocer una alteración circunscrita de color sin cambio palpable de volumen.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: reconocer una alteración circunscrita de color sin cambio palpable de volumen.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe reconocer una alteración circunscrita de color sin cambio palpable de volumen.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Recognize a localized color alteration without a palpable change in volume.",
+      "Clinically: recognize a localized color alteration without a palpable change in volume.",
+      "Assessment should recognize a localized color alteration without a palpable change in volume."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-046",
+    "cat": "Patología oral",
+    "difficulty": "dificil",
+    "q": "¿Qué aspecto clínico debe valorarse en osteonecrosis maxilar relacionada con medicamentos?",
+    "q_en": "What clinical aspect should be assessed in medication-related osteonecrosis of the jaw?",
+    "a": [
+      [
+        "Diferenciar elevaciones sólidas según forma, extensión y características clínicas.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: diferenciar elevaciones sólidas según forma, extensión y características clínicas.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe diferenciar elevaciones sólidas según forma, extensión y características clínicas.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Differentiate solid elevations according to shape, extent, and clinical features.",
+      "Clinically: differentiate solid elevations according to shape, extent, and clinical features.",
+      "Assessment should differentiate solid elevations according to shape, extent, and clinical features."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-047",
+    "cat": "Patología oral",
+    "difficulty": "dificil",
+    "q": "¿Qué aspecto clínico debe valorarse en osteorradionecrosis?",
+    "q_en": "What clinical aspect should be assessed in osteoradionecrosis?",
+    "a": [
+      [
+        "Reconocer lesiones con contenido líquido y describir su distribución y tamaño.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: reconocer lesiones con contenido líquido y describir su distribución y tamaño.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe reconocer lesiones con contenido líquido y describir su distribución y tamaño.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Recognize fluid-filled lesions and describe their distribution and size.",
+      "Clinically: recognize fluid-filled lesions and describe their distribution and size.",
+      "Assessment should recognize fluid-filled lesions and describe their distribution and size."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-048",
+    "cat": "Patología oral",
+    "difficulty": "dificil",
+    "q": "¿Qué aspecto clínico debe valorarse en quiste odontogénico?",
+    "q_en": "What clinical aspect should be assessed in odontogenic cyst?",
+    "a": [
+      [
+        "Identificar pérdida epitelial, duración, dolor y factores traumáticos o sistémicos.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: identificar pérdida epitelial, duración, dolor y factores traumáticos o sistémicos.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe identificar pérdida epitelial, duración, dolor y factores traumáticos o sistémicos.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Identify epithelial loss, duration, pain, and traumatic or systemic factors.",
+      "Clinically: identify epithelial loss, duration, pain, and traumatic or systemic factors.",
+      "Assessment should identify epithelial loss, duration, pain, and traumatic or systemic factors."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-049",
+    "cat": "Patología oral",
+    "difficulty": "dificil",
+    "q": "¿Qué aspecto clínico debe valorarse en queratoquiste odontogénico?",
+    "q_en": "What clinical aspect should be assessed in odontogenic keratocyst?",
+    "a": [
+      [
+        "Identificar morfología, localización, evolución y síntomas, y correlacionarlos con la historia clínica.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: identificar morfología, localización, evolución y síntomas, y correlacionarlos con la historia clínica.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe identificar morfología, localización, evolución y síntomas, y correlacionarlos con la historia clínica.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Identify morphology, location, progression, and symptoms, and correlate them with the clinical history.",
+      "Clinically: identify morphology, location, progression, and symptoms, and correlate them with the clinical history.",
+      "Assessment should identify morphology, location, progression, and symptoms, and correlate them with the clinical history."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "PO-050",
+    "cat": "Patología oral",
+    "difficulty": "dificil",
+    "q": "¿Qué aspecto clínico debe valorarse en ameloblastoma?",
+    "q_en": "What clinical aspect should be assessed in ameloblastoma?",
+    "a": [
+      [
+        "Distinguir cambios secundarios y documentar su evolución para orientar el diagnóstico.",
+        40,
+        []
+      ],
+      [
+        "Clínicamente: distinguir cambios secundarios y documentar su evolución para orientar el diagnóstico.",
+        35,
+        []
+      ],
+      [
+        "La evaluación debe distinguir cambios secundarios y documentar su evolución para orientar el diagnóstico.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Distinguish secondary changes and document their progression to guide diagnosis.",
+      "Clinically: distinguish secondary changes and document their progression to guide diagnosis.",
+      "Assessment should distinguish secondary changes and document their progression to guide diagnosis."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Neville et al. Oral and Maxillofacial Pathology, 4th ed.; WHO Classification of Head and Neck Tumours, 5th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  }
+]

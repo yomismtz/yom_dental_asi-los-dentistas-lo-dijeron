@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "DEO-001",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "facil",
+    "q": "¿Qué población celular origina gran parte del tejido conectivo craneofacial?",
+    "q_en": "Which cell population gives rise to much of craniofacial connective tissue?",
+    "a": [
+      [
+        "Cresta neural",
+        40,
+        []
+      ],
+      [
+        "Migración a los arcos faríngeos",
+        35,
+        []
+      ],
+      [
+        "Contribución a hueso, cartílago y tejido conectivo",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Neural crest",
+      "Migration into pharyngeal arches",
+      "Contribution to bone, cartilage, and connective tissue"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Moore KL, Persaud TVN, Torchia MG. The Developing Human: Clinically Oriented Embryology. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-002",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "facil",
+    "q": "¿Qué prominencias rodean el estomodeo al inicio del desarrollo facial?",
+    "q_en": "Which prominences surround the stomodeum early in facial development?",
+    "a": [
+      [
+        "Una frontonasal",
+        40,
+        []
+      ],
+      [
+        "Dos maxilares",
+        35,
+        []
+      ],
+      [
+        "Dos mandibulares",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "One frontonasal",
+      "Two maxillary",
+      "Two mandibular"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Moore KL, Persaud TVN, Torchia MG. The Developing Human: Clinically Oriented Embryology. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-003",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "facil",
+    "q": "¿De qué prominencia derivan las prominencias nasales mediales y laterales?",
+    "q_en": "From which prominence do the medial and lateral nasal prominences arise?",
+    "a": [
+      [
+        "Frontonasal",
+        40,
+        []
+      ],
+      [
+        "Aparecen alrededor de las placodas nasales",
+        35,
+        []
+      ],
+      [
+        "Participan en la formación nasal",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Frontonasal prominence",
+      "They appear around the nasal placodes",
+      "They contribute to nasal formation"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Moore KL, Persaud TVN, Torchia MG. The Developing Human: Clinically Oriented Embryology. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-004",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "facil",
+    "q": "¿Qué se forma por unión de las prominencias nasales mediales?",
+    "q_en": "What forms through fusion of the medial nasal prominences?",
+    "a": [
+      [
+        "Segmento intermaxilar",
+        40,
+        []
+      ],
+      [
+        "Filtrum del labio superior",
+        35,
+        []
+      ],
+      [
+        "Región premaxilar",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Intermaxillary segment",
+      "Philtrum of the upper lip",
+      "Premaxillary region"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Moore KL, Persaud TVN, Torchia MG. The Developing Human: Clinically Oriented Embryology. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-005",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "facil",
+    "q": "¿Qué estructuras contribuye a formar la prominencia maxilar?",
+    "q_en": "Which structures does the maxillary prominence help form?",
+    "a": [
+      [
+        "Regiones laterales del labio superior",
+        40,
+        []
+      ],
+      [
+        "Gran parte de la maxila",
+        35,
+        []
+      ],
+      [
+        "Partes de mejillas y paladar secundario",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Lateral upper-lip regions",
+      "Much of the maxilla",
+      "Parts of cheeks and secondary palate"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Moore KL, Persaud TVN, Torchia MG. The Developing Human: Clinically Oriented Embryology. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-006",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "facil",
+    "q": "¿Qué estructuras derivan de las prominencias mandibulares fusionadas?",
+    "q_en": "Which structures derive from the fused mandibular prominences?",
+    "a": [
+      [
+        "Mandíbula",
+        40,
+        []
+      ],
+      [
+        "Labio inferior y mentón",
+        35,
+        []
+      ],
+      [
+        "Región inferior de la cara",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Mandible",
+      "Lower lip and chin",
+      "Lower facial region"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Moore KL, Persaud TVN, Torchia MG. The Developing Human: Clinically Oriented Embryology. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-007",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "facil",
+    "q": "¿Qué estructura embrionaria contribuye al paladar primario?",
+    "q_en": "Which embryonic structure contributes to the primary palate?",
+    "a": [
+      [
+        "Segmento intermaxilar",
+        40,
+        []
+      ],
+      [
+        "Unión de prominencias nasales mediales",
+        35,
+        []
+      ],
+      [
+        "Porción anterior al foramen incisivo",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Intermaxillary segment",
+      "Fusion of medial nasal prominences",
+      "Portion anterior to the incisive foramen"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Moore KL, Persaud TVN, Torchia MG. The Developing Human: Clinically Oriented Embryology. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-008",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "facil",
+    "q": "¿De dónde se desarrolla el paladar secundario?",
+    "q_en": "Where does the secondary palate develop from?",
+    "a": [
+      [
+        "Procesos palatinos laterales maxilares",
+        40,
+        []
+      ],
+      [
+        "Crecen a ambos lados de la lengua",
+        35,
+        []
+      ],
+      [
+        "Forman paladar duro posterior y blando",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Lateral maxillary palatal shelves",
+      "They grow on both sides of the tongue",
+      "They form posterior hard palate and soft palate"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Moore KL, Persaud TVN, Torchia MG. The Developing Human: Clinically Oriented Embryology. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-009",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "facil",
+    "q": "¿Qué cambio permite la fusión de los procesos palatinos?",
+    "q_en": "What change allows the palatal shelves to fuse?",
+    "a": [
+      [
+        "Elevación a posición horizontal",
+        40,
+        []
+      ],
+      [
+        "Descenso relativo de la lengua",
+        35,
+        []
+      ],
+      [
+        "Cambio de relación espacial por crecimiento mandibular",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Elevation into a horizontal position",
+      "Relative descent of the tongue",
+      "Spatial change related to mandibular growth"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Moore KL, Persaud TVN, Torchia MG. The Developing Human: Clinically Oriented Embryology. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-010",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "facil",
+    "q": "¿Qué estructuras se fusionan para completar el paladar secundario?",
+    "q_en": "Which structures fuse to complete the secondary palate?",
+    "a": [
+      [
+        "Los dos procesos palatinos laterales",
+        40,
+        []
+      ],
+      [
+        "Tabique nasal con paladar en desarrollo",
+        35,
+        []
+      ],
+      [
+        "Paladar primario y secundario anteriormente",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "The two lateral palatal shelves",
+      "Nasal septum with developing palate",
+      "Primary and secondary palate anteriorly"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Moore KL, Persaud TVN, Torchia MG. The Developing Human: Clinically Oriented Embryology. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-011",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "facil",
+    "q": "¿Qué referencia separa el paladar primario del secundario?",
+    "q_en": "Which landmark separates the primary and secondary palate?",
+    "a": [
+      [
+        "Foramen incisivo",
+        40,
+        []
+      ],
+      [
+        "Paladar primario anterior",
+        35,
+        []
+      ],
+      [
+        "Paladar secundario posterior",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Incisive foramen",
+      "Primary palate anteriorly",
+      "Secondary palate posteriorly"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Moore KL, Persaud TVN, Torchia MG. The Developing Human: Clinically Oriented Embryology. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-012",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "facil",
+    "q": "¿Qué forma el tabique nasal durante el desarrollo?",
+    "q_en": "What forms the nasal septum during development?",
+    "a": [
+      [
+        "Estructura descendente de la región frontonasal",
+        40,
+        []
+      ],
+      [
+        "Se fusiona con el paladar en desarrollo",
+        35,
+        []
+      ],
+      [
+        "Contribuye a separar cavidades nasales",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "A descending structure from the frontonasal region",
+      "It fuses with the developing palate",
+      "It helps separate the nasal cavities"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Moore KL, Persaud TVN, Torchia MG. The Developing Human: Clinically Oriented Embryology. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-013",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "facil",
+    "q": "¿Qué origen embrionario tiene gran parte de la lengua?",
+    "q_en": "What is the embryonic origin of much of the tongue?",
+    "a": [
+      [
+        "Primer arco: gran parte de los dos tercios anteriores",
+        40,
+        []
+      ],
+      [
+        "Arcos posteriores: tercio posterior",
+        35,
+        []
+      ],
+      [
+        "Mioblastos occipitales: musculatura",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "First arch: much of anterior two-thirds",
+      "Posterior arches: posterior third",
+      "Occipital myoblasts: musculature"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Moore KL, Persaud TVN, Torchia MG. The Developing Human: Clinically Oriented Embryology. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-014",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "facil",
+    "q": "¿Qué nervio aporta sensibilidad general a los dos tercios anteriores de la lengua?",
+    "q_en": "Which nerve provides general sensation to the anterior two-thirds of the tongue?",
+    "a": [
+      [
+        "Nervio lingual, rama de V3",
+        40,
+        []
+      ],
+      [
+        "Territorio relacionado con primer arco",
+        35,
+        []
+      ],
+      [
+        "Gusto con vía distinta en gran parte de la región",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Lingual nerve, a branch of V3",
+      "Territory related to first arch",
+      "Taste follows a different pathway in much of the region"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Moore KL, Persaud TVN, Torchia MG. The Developing Human: Clinically Oriented Embryology. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-015",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "facil",
+    "q": "¿Qué arco origina gran parte de las estructuras mandibulares?",
+    "q_en": "Which arch gives rise to much of the mandibular region?",
+    "a": [
+      [
+        "Primer arco faríngeo",
+        40,
+        []
+      ],
+      [
+        "Prominencias maxilar y mandibular",
+        35,
+        []
+      ],
+      [
+        "Arco mandibular",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "First pharyngeal arch",
+      "Maxillary and mandibular prominences",
+      "Mandibular arch"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Moore KL, Persaud TVN, Torchia MG. The Developing Human: Clinically Oriented Embryology. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-016",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "facil",
+    "q": "¿Qué músculos se asocian con el primer arco faríngeo?",
+    "q_en": "Which muscles are associated with the first pharyngeal arch?",
+    "a": [
+      [
+        "Músculos de la masticación",
+        40,
+        []
+      ],
+      [
+        "Milohioideo y vientre anterior del digástrico",
+        35,
+        []
+      ],
+      [
+        "Tensor del tímpano y tensor del velo palatino",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Muscles of mastication",
+      "Mylohyoid and anterior belly of digastric",
+      "Tensor tympani and tensor veli palatini"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Moore KL, Persaud TVN, Torchia MG. The Developing Human: Clinically Oriented Embryology. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-017",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "medio",
+    "q": "¿Qué nervio se asocia con el primer arco faríngeo?",
+    "q_en": "Which nerve is associated with the first pharyngeal arch?",
+    "a": [
+      [
+        "Nervio trigémino",
+        40,
+        []
+      ],
+      [
+        "V2 y V3 aportan sensibilidad regional",
+        35,
+        []
+      ],
+      [
+        "V3 inerva músculos derivados del arco",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Trigeminal nerve",
+      "V2 and V3 provide regional sensation",
+      "V3 supplies arch-derived muscles"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Moore KL, Persaud TVN, Torchia MG. The Developing Human: Clinically Oriented Embryology. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-018",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "medio",
+    "q": "¿Qué nervio se asocia con el segundo arco faríngeo?",
+    "q_en": "Which nerve is associated with the second pharyngeal arch?",
+    "a": [
+      [
+        "Nervio facial",
+        40,
+        []
+      ],
+      [
+        "Inerva músculos de expresión facial",
+        35,
+        []
+      ],
+      [
+        "Se relaciona con el segundo arco",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Facial nerve",
+      "It supplies muscles of facial expression",
+      "It is related to the second arch"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Moore KL, Persaud TVN, Torchia MG. The Developing Human: Clinically Oriented Embryology. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-019",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "medio",
+    "q": "¿Cómo se forma gran parte de la mandíbula?",
+    "q_en": "How does much of the mandible form?",
+    "a": [
+      [
+        "Osificación intramembranosa del mesénquima del primer arco",
+        40,
+        []
+      ],
+      [
+        "Ocurre lateral al cartílago de Meckel",
+        35,
+        []
+      ],
+      [
+        "Meckel no forma directamente toda la mandíbula",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Intramembranous ossification of first-arch mesenchyme",
+      "It occurs lateral to Meckel's cartilage",
+      "Meckel's cartilage does not directly form the entire mandible"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nanci A. Ten Cate's Oral Histology: Development, Structure, and Function. 9th ed. Elsevier; 2017.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-020",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "medio",
+    "q": "¿Qué tipo de osificación predomina en el desarrollo de la maxila?",
+    "q_en": "Which type of ossification predominates in development of the maxilla?",
+    "a": [
+      [
+        "Intramembranosa",
+        40,
+        []
+      ],
+      [
+        "Se desarrolla en mesénquima maxilar",
+        35,
+        []
+      ],
+      [
+        "No requiere un molde cartilaginoso extenso",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Intramembranous",
+      "It develops in maxillary mesenchyme",
+      "It does not require an extensive cartilage model"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nanci A. Ten Cate's Oral Histology: Development, Structure, and Function. 9th ed. Elsevier; 2017.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-021",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "medio",
+    "q": "¿Qué caracteriza a la osificación endocondral?",
+    "q_en": "What characterizes endochondral ossification?",
+    "a": [
+      [
+        "El hueso reemplaza un molde cartilaginoso",
+        40,
+        []
+      ],
+      [
+        "Es importante en la base del cráneo",
+        35,
+        []
+      ],
+      [
+        "Participa en componentes craneales",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Bone replaces a cartilage model",
+      "It is important in the cranial base",
+      "It contributes to cranial components"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nanci A. Ten Cate's Oral Histology: Development, Structure, and Function. 9th ed. Elsevier; 2017.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-022",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "medio",
+    "q": "¿Qué tipo de cartílago participa en el crecimiento del cóndilo mandibular?",
+    "q_en": "What type of cartilage participates in mandibular condylar growth?",
+    "a": [
+      [
+        "Cartílago secundario",
+        40,
+        []
+      ],
+      [
+        "Se relaciona con la ATM",
+        35,
+        []
+      ],
+      [
+        "Responde a factores mecánicos y señales biológicas",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Secondary cartilage",
+      "It relates to the TMJ",
+      "It responds to mechanical factors and biological signals"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nanci A. Ten Cate's Oral Histology: Development, Structure, and Function. 9th ed. Elsevier; 2017.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-023",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "medio",
+    "q": "¿Cómo se clasifica la articulación temporomandibular?",
+    "q_en": "How is the temporomandibular joint classified?",
+    "a": [
+      [
+        "Articulación sinovial",
+        40,
+        []
+      ],
+      [
+        "Se desarrollan componentes condilares y temporales",
+        35,
+        []
+      ],
+      [
+        "Su disco articular tiene origen mesenquimatoso",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Synovial joint",
+      "Condylar and temporal components develop",
+      "Its articular disc has a mesenchymal origin"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nanci A. Ten Cate's Oral Histology: Development, Structure, and Function. 9th ed. Elsevier; 2017.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-024",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "medio",
+    "q": "¿Qué son las suturas craneales?",
+    "q_en": "What are cranial sutures?",
+    "a": [
+      [
+        "Articulaciones fibrosas entre huesos craneales",
+        40,
+        []
+      ],
+      [
+        "Permiten crecimiento y remodelación",
+        35,
+        []
+      ],
+      [
+        "Conservan tejido conectivo durante el crecimiento",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Fibrous joints between cranial bones",
+      "They permit growth and remodeling",
+      "They retain connective tissue during growth"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nanci A. Ten Cate's Oral Histology: Development, Structure, and Function. 9th ed. Elsevier; 2017.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-025",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "medio",
+    "q": "¿Qué función tienen las fontanelas en el recién nacido?",
+    "q_en": "What is the function of fontanelles in a newborn?",
+    "a": [
+      [
+        "Permiten moldeamiento durante el parto",
+        40,
+        []
+      ],
+      [
+        "Facilitan crecimiento craneal",
+        35,
+        []
+      ],
+      [
+        "Son áreas membranosas entre huesos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "They allow molding during birth",
+      "They facilitate cranial growth",
+      "They are membranous areas between bones"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Moore KL, Persaud TVN, Torchia MG. The Developing Human: Clinically Oriented Embryology. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-026",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "medio",
+    "q": "¿Qué es la lámina dental?",
+    "q_en": "What is the dental lamina?",
+    "a": [
+      [
+        "Banda epitelial que inicia odontogénesis",
+        40,
+        []
+      ],
+      [
+        "Deriva del epitelio oral",
+        35,
+        []
+      ],
+      [
+        "Origina brotes dentarios",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "An epithelial band that initiates odontogenesis",
+      "It derives from oral epithelium",
+      "It gives rise to tooth buds"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nanci A. Ten Cate's Oral Histology: Development, Structure, and Function. 9th ed. Elsevier; 2017.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-027",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "medio",
+    "q": "¿Cuáles son las etapas morfológicas clásicas del desarrollo dentario?",
+    "q_en": "What are the classic morphological stages of tooth development?",
+    "a": [
+      [
+        "Yema o brote",
+        40,
+        []
+      ],
+      [
+        "Casquete",
+        35,
+        []
+      ],
+      [
+        "Campana",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Bud",
+      "Cap",
+      "Bell"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nanci A. Ten Cate's Oral Histology: Development, Structure, and Function. 9th ed. Elsevier; 2017.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-028",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "medio",
+    "q": "¿Qué origina el órgano del esmalte?",
+    "q_en": "What gives rise to the enamel organ?",
+    "a": [
+      [
+        "Epitelio oral ectodérmico",
+        40,
+        []
+      ],
+      [
+        "Participa en la formación del esmalte",
+        35,
+        []
+      ],
+      [
+        "Se organiza alrededor de la papila dental",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Oral ectodermal epithelium",
+      "It participates in enamel formation",
+      "It organizes around the dental papilla"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nanci A. Ten Cate's Oral Histology: Development, Structure, and Function. 9th ed. Elsevier; 2017.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-029",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "medio",
+    "q": "¿Qué origina la papila dental?",
+    "q_en": "What does the dental papilla give rise to?",
+    "a": [
+      [
+        "Dentina",
+        40,
+        []
+      ],
+      [
+        "Pulpa dental",
+        35,
+        []
+      ],
+      [
+        "Odontoblastos periféricos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Dentin",
+      "Dental pulp",
+      "Peripheral odontoblasts"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nanci A. Ten Cate's Oral Histology: Development, Structure, and Function. 9th ed. Elsevier; 2017.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-030",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "medio",
+    "q": "¿Qué origina el folículo o saco dental?",
+    "q_en": "What does the dental follicle or sac give rise to?",
+    "a": [
+      [
+        "Cemento",
+        40,
+        []
+      ],
+      [
+        "Ligamento periodontal",
+        35,
+        []
+      ],
+      [
+        "Hueso alveolar",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Cementum",
+      "Periodontal ligament",
+      "Alveolar bone"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nanci A. Ten Cate's Oral Histology: Development, Structure, and Function. 9th ed. Elsevier; 2017.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-031",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "medio",
+    "q": "¿Qué sucede durante la etapa de campana del desarrollo dentario?",
+    "q_en": "What happens during the bell stage of tooth development?",
+    "a": [
+      [
+        "Morfodiferenciación de la corona",
+        40,
+        []
+      ],
+      [
+        "Histodiferenciación celular",
+        35,
+        []
+      ],
+      [
+        "Organización de ameloblastos y odontoblastos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Crown morphodifferentiation",
+      "Cell histodifferentiation",
+      "Organization of ameloblasts and odontoblasts"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nanci A. Ten Cate's Oral Histology: Development, Structure, and Function. 9th ed. Elsevier; 2017.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-032",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "medio",
+    "q": "¿Qué células producen la matriz orgánica del esmalte?",
+    "q_en": "Which cells produce the organic enamel matrix?",
+    "a": [
+      [
+        "Ameloblastos",
+        40,
+        []
+      ],
+      [
+        "Derivan del epitelio interno del órgano del esmalte",
+        35,
+        []
+      ],
+      [
+        "Inician secreción tras la diferenciación odontoblástica",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Ameloblasts",
+      "They derive from inner enamel epithelium",
+      "They begin secretion after odontoblast differentiation"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nanci A. Ten Cate's Oral Histology: Development, Structure, and Function. 9th ed. Elsevier; 2017.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-033",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "medio",
+    "q": "¿Qué células producen dentina?",
+    "q_en": "Which cells produce dentin?",
+    "a": [
+      [
+        "Odontoblastos",
+        40,
+        []
+      ],
+      [
+        "Derivan de la papila dental",
+        35,
+        []
+      ],
+      [
+        "Forman predentina antes de mineralización",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Odontoblasts",
+      "They derive from dental papilla",
+      "They form predentin before mineralization"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nanci A. Ten Cate's Oral Histology: Development, Structure, and Function. 9th ed. Elsevier; 2017.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-034",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "medio",
+    "q": "¿Qué es la vaina epitelial de Hertwig?",
+    "q_en": "What is Hertwig's epithelial root sheath?",
+    "a": [
+      [
+        "Deriva del asa cervical del órgano del esmalte",
+        40,
+        []
+      ],
+      [
+        "Guía forma y número de raíces",
+        35,
+        []
+      ],
+      [
+        "Induce odontoblastos radiculares",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "It derives from the cervical loop of the enamel organ",
+      "It guides root shape and number",
+      "It induces root odontoblasts"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nanci A. Ten Cate's Oral Histology: Development, Structure, and Function. 9th ed. Elsevier; 2017.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-035",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "medio",
+    "q": "¿Qué determina en parte el patrón de raíces de un diente multirradicular?",
+    "q_en": "What partly determines the root pattern of a multirooted tooth?",
+    "a": [
+      [
+        "Prolongaciones epiteliales que dividen el diafragma radicular",
+        40,
+        []
+      ],
+      [
+        "La vaina de Hertwig participa en la separación",
+        35,
+        []
+      ],
+      [
+        "El patrón se establece durante desarrollo radicular",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Epithelial extensions that divide the root diaphragm",
+      "Hertwig's sheath participates in separation",
+      "The pattern is established during root development"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nanci A. Ten Cate's Oral Histology: Development, Structure, and Function. 9th ed. Elsevier; 2017.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-036",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "medio",
+    "q": "¿Qué caracteriza a la dentición decidua?",
+    "q_en": "What characterizes the primary dentition?",
+    "a": [
+      [
+        "Es la primera dentición",
+        40,
+        []
+      ],
+      [
+        "Comprende 20 dientes",
+        35,
+        []
+      ],
+      [
+        "Sus gérmenes se forman intrauterinamente",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "It is the first dentition",
+      "It comprises 20 teeth",
+      "Its tooth germs form intrauterinely"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nanci A. Ten Cate's Oral Histology: Development, Structure, and Function. 9th ed. Elsevier; 2017.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-037",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "medio",
+    "q": "¿Cuándo comienza aproximadamente la formación de los primeros gérmenes dentarios deciduos?",
+    "q_en": "When does formation of the first primary tooth germs approximately begin?",
+    "a": [
+      [
+        "Alrededor de la sexta semana",
+        40,
+        []
+      ],
+      [
+        "Comienza con engrosamiento del epitelio oral",
+        35,
+        []
+      ],
+      [
+        "La cronología varía según el diente",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Around the sixth week",
+      "It begins with thickening of oral epithelium",
+      "Timing varies by tooth"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Nanci A. Ten Cate's Oral Histology: Development, Structure, and Function. 9th ed. Elsevier; 2017.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-038",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "medio",
+    "q": "¿Cómo influye el crecimiento mandibular en la palatogénesis?",
+    "q_en": "How does mandibular growth influence palatogenesis?",
+    "a": [
+      [
+        "Permite que la lengua descienda",
+        40,
+        []
+      ],
+      [
+        "Facilita elevación de procesos palatinos",
+        35,
+        []
+      ],
+      [
+        "Una relación alterada puede interferir con fusión",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "It allows the tongue to descend",
+      "It facilitates elevation of palatal shelves",
+      "An altered relationship may interfere with fusion"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Moore KL, Persaud TVN, Torchia MG. The Developing Human: Clinically Oriented Embryology. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-039",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "dificil",
+    "q": "¿Qué describe la secuencia de Pierre Robin?",
+    "q_en": "What does the Pierre Robin sequence describe?",
+    "a": [
+      [
+        "Micrognatia",
+        40,
+        []
+      ],
+      [
+        "Glosoptosis",
+        35,
+        []
+      ],
+      [
+        "Puede asociar obstrucción aérea y fisura palatina",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Micrognathia",
+      "Glossoptosis",
+      "It may include airway obstruction and cleft palate"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Moore KL, Persaud TVN, Torchia MG. The Developing Human: Clinically Oriented Embryology. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-040",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "dificil",
+    "q": "¿Qué mecanismo explica la formación de una fisura labial?",
+    "q_en": "What mechanism explains formation of a cleft lip?",
+    "a": [
+      [
+        "Falla de unión maxilar-nasal medial",
+        40,
+        []
+      ],
+      [
+        "Puede ser unilateral o bilateral",
+        35,
+        []
+      ],
+      [
+        "Afecta la formación temprana del labio superior",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Failure of maxillary-medial nasal fusion",
+      "It may be unilateral or bilateral",
+      "It affects early upper-lip formation"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Moore KL, Persaud TVN, Torchia MG. The Developing Human: Clinically Oriented Embryology. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-041",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "dificil",
+    "q": "¿Qué mecanismo explica una fisura palatina secundaria?",
+    "q_en": "What mechanism explains a secondary cleft palate?",
+    "a": [
+      [
+        "Falla de elevación, contacto o fusión palatina",
+        40,
+        []
+      ],
+      [
+        "Puede involucrar paladar duro posterior o blando",
+        35,
+        []
+      ],
+      [
+        "Su extensión depende del momento y región afectados",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Failure of palatal shelf elevation, contact, or fusion",
+      "It may involve posterior hard palate or soft palate",
+      "Its extent depends on timing and affected region"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Moore KL, Persaud TVN, Torchia MG. The Developing Human: Clinically Oriented Embryology. 11th ed. Elsevier; 2020.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-042",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "dificil",
+    "q": "¿Qué papel tiene la señalización molecular en el desarrollo craneofacial?",
+    "q_en": "What role does molecular signaling play in craniofacial development?",
+    "a": [
+      [
+        "Coordina proliferación y diferenciación",
+        40,
+        []
+      ],
+      [
+        "Participa en el patrón espacial tisular",
+        35,
+        []
+      ],
+      [
+        "SHH, BMP, FGF y WNT intervienen en distintos procesos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "It coordinates proliferation and differentiation",
+      "It contributes to spatial tissue patterning",
+      "SHH, BMP, FGF, and WNT participate in different processes"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Schoenwolf GC et al. Larsen's Human Embryology. 6th ed. Elsevier; 2021.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-043",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "dificil",
+    "q": "¿Qué es la oclusión en el contexto del desarrollo?",
+    "q_en": "What is occlusion in the context of development?",
+    "a": [
+      [
+        "Relación funcional y anatómica entre arcadas",
+        40,
+        []
+      ],
+      [
+        "Cambia durante erupción y crecimiento",
+        35,
+        []
+      ],
+      [
+        "Depende de dientes, bases óseas, músculos y función",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Functional and anatomical relationship between arches",
+      "It changes during eruption and growth",
+      "It depends on teeth, skeletal bases, muscles, and function"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics. 6th ed. Elsevier; 2018.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-044",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "dificil",
+    "q": "¿Qué establece la relación molar en dentición temporal?",
+    "q_en": "What establishes the molar relationship in primary dentition?",
+    "a": [
+      [
+        "Relación de superficies distales de segundos molares temporales",
+        40,
+        []
+      ],
+      [
+        "Puede ser plano terminal recto",
+        35,
+        []
+      ],
+      [
+        "Puede presentar escalón mesial o distal",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Relationship of distal surfaces of second primary molars",
+      "It may be a flush terminal plane",
+      "It may show a mesial or distal step"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics. 6th ed. Elsevier; 2018.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-045",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "dificil",
+    "q": "¿Qué es el plano terminal de los segundos molares temporales?",
+    "q_en": "What is the terminal plane of the second primary molars?",
+    "a": [
+      [
+        "Relación de sus superficies distales",
+        40,
+        []
+      ],
+      [
+        "Influye en la relación molar permanente futura",
+        35,
+        []
+      ],
+      [
+        "Se describe recto, escalón mesial o distal",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Relationship of their distal surfaces",
+      "It influences the future permanent molar relationship",
+      "It is described as flush, mesial step, or distal step"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics. 6th ed. Elsevier; 2018.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-046",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "dificil",
+    "q": "¿Qué es el espacio primate en dentición temporal?",
+    "q_en": "What is the primate space in primary dentition?",
+    "a": [
+      [
+        "Espacio fisiológico entre dientes temporales",
+        40,
+        []
+      ],
+      [
+        "En maxila: lateral y canino",
+        35,
+        []
+      ],
+      [
+        "En mandíbula: canino y primer molar temporal",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Physiological space between primary teeth",
+      "In maxilla: lateral incisor and canine",
+      "In mandible: canine and first primary molar"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics. 6th ed. Elsevier; 2018.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-047",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "dificil",
+    "q": "¿Por qué son importantes los espacios fisiológicos en dentición temporal?",
+    "q_en": "Why are physiological spaces important in primary dentition?",
+    "a": [
+      [
+        "Ayudan a acomodar dientes permanentes mayores",
+        40,
+        []
+      ],
+      [
+        "Pueden facilitar ajuste de relaciones incisivas y molares",
+        35,
+        []
+      ],
+      [
+        "Se interpretan según etapa de desarrollo",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "They help accommodate larger permanent teeth",
+      "They may facilitate adjustment of incisor and molar relationships",
+      "They are interpreted according to developmental stage"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics. 6th ed. Elsevier; 2018.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-048",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "dificil",
+    "q": "¿Qué significa la guía de erupción en el establecimiento de la oclusión?",
+    "q_en": "What does eruption guidance mean in the establishment of occlusion?",
+    "a": [
+      [
+        "La trayectoria eruptiva influye en posición dental",
+        40,
+        []
+      ],
+      [
+        "El espacio disponible condiciona alineación",
+        35,
+        []
+      ],
+      [
+        "Dientes vecinos y antagonistas influyen en contactos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "The eruption path influences tooth position",
+      "Available space conditions alignment",
+      "Adjacent and opposing teeth influence contacts"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics. 6th ed. Elsevier; 2018.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-049",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "dificil",
+    "q": "¿Por qué la oclusión no está establecida definitivamente al nacimiento?",
+    "q_en": "Why is occlusion not definitively established at birth?",
+    "a": [
+      [
+        "Los dientes aún no han erupcionado",
+        40,
+        []
+      ],
+      [
+        "Las bases maxilares continúan creciendo",
+        35,
+        []
+      ],
+      [
+        "La relación cambia con dentición y desarrollo neuromuscular",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "The teeth have not yet erupted",
+      "The maxillary bases continue growing",
+      "The relationship changes with dentition and neuromuscular development"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics. 6th ed. Elsevier; 2018.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "DEO-050",
+    "cat": "Desarrollo craneofacial y de la oclusión en etapa embrionaria",
+    "difficulty": "dificil",
+    "q": "¿Qué papel tiene la matriz funcional en las teorías del crecimiento craneofacial?",
+    "q_en": "What role does the functional matrix play in theories of craniofacial growth?",
+    "a": [
+      [
+        "Relaciona crecimiento óseo con demandas funcionales",
+        40,
+        []
+      ],
+      [
+        "Considera tejidos blandos y espacios funcionales",
+        35,
+        []
+      ],
+      [
+        "Complementa la descripción del crecimiento sutural y cartilaginoso",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "It relates skeletal growth to functional demands",
+      "It considers soft tissues and functional spaces",
+      "It complements descriptions of sutural and cartilaginous growth"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics. 6th ed. Elsevier; 2018.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  }
+]

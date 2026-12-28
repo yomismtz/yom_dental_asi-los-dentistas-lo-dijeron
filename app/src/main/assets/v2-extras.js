@@ -44,4 +44,5 @@ showMenu=function(){
 };
 
 $('#menu').onclick=showMenu;
-$('#help').onclick=showHelp;
+const extrasHelpButton = $('#help');
+if (extrasHelpButton ) extrasHelpButton.onclick=showHelp;

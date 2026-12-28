@@ -1,0 +1,7470 @@
+[
+  {
+    "id": "ORG5-001",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "facil",
+    "q": "¿Qué poblaciones celulares contribuyen de forma importante al desarrollo craneofacial?",
+    "a": [
+      [
+        "Cresta neural craneal",
+        45,
+        []
+      ],
+      [
+        "Mesodermo paraxial",
+        35,
+        []
+      ],
+      [
+        "Ectomesénquima",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo craneofacial y cresta neural; PMID 32151371; PMID 33723764; PMID 35887171; PMID 18391493."
+  },
+  {
+    "id": "ORG5-002",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "facil",
+    "q": "¿Qué característica distingue al ectomesénquima craneofacial?",
+    "a": [
+      [
+        "Deriva en gran medida de células de la cresta neural",
+        45,
+        []
+      ],
+      [
+        "Contribuye a tejidos craneofaciales",
+        35,
+        []
+      ],
+      [
+        "Participa en la formación de estructuras mesenquimales faciales",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo craneofacial y cresta neural; PMID 32151371; PMID 33723764; PMID 35887171; PMID 18391493."
+  },
+  {
+    "id": "ORG5-003",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "facil",
+    "q": "¿Qué estructura embrionaria origina gran parte del esqueleto facial?",
+    "a": [
+      [
+        "Cresta neural craneal",
+        45,
+        []
+      ],
+      [
+        "Primer arco faríngeo",
+        35,
+        []
+      ],
+      [
+        "Prominencias faciales",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo embrionario facial y palatino; PMID 10925768; PMID 32151371."
+  },
+  {
+    "id": "ORG5-004",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "facil",
+    "q": "¿Qué arco faríngeo es fundamental para el desarrollo inicial de maxila y mandíbula?",
+    "a": [
+      [
+        "Primer arco faríngeo",
+        45,
+        []
+      ],
+      [
+        "Arco mandibular",
+        35,
+        []
+      ],
+      [
+        "Derivados asociados a la cresta neural craneal",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo embrionario facial y palatino; PMID 10925768; PMID 32151371."
+  },
+  {
+    "id": "ORG5-005",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "facil",
+    "q": "¿Qué prominencias participan en la formación inicial de la cara?",
+    "a": [
+      [
+        "Frontonasal",
+        40,
+        []
+      ],
+      [
+        "Maxilares",
+        35,
+        []
+      ],
+      [
+        "Mandibulares",
+        25,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo embrionario facial y palatino; PMID 10925768; PMID 32151371."
+  },
+  {
+    "id": "ORG5-006",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "facil",
+    "q": "¿Qué estructuras contribuyen a la formación del labio superior?",
+    "a": [
+      [
+        "Prominencias nasales mediales",
+        40,
+        []
+      ],
+      [
+        "Prominencias maxilares",
+        35,
+        []
+      ],
+      [
+        "Segmento intermaxilar",
+        25,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo embrionario facial y palatino; PMID 10925768; PMID 32151371."
+  },
+  {
+    "id": "ORG5-007",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "facil",
+    "q": "¿Qué estructura embrionaria se relaciona con el paladar primario?",
+    "a": [
+      [
+        "Segmento intermaxilar",
+        45,
+        []
+      ],
+      [
+        "Prominencias nasales mediales",
+        35,
+        []
+      ],
+      [
+        "Paladar primario",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo embrionario facial y palatino; PMID 10925768; PMID 32151371."
+  },
+  {
+    "id": "ORG5-008",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "facil",
+    "q": "¿Qué estructuras participan en la formación y cierre del paladar secundario?",
+    "a": [
+      [
+        "Procesos o láminas palatinas laterales derivadas de las prominencias maxilares",
+        45,
+        []
+      ],
+      [
+        "Fusión de ambos procesos palatinos en la línea media",
+        35,
+        []
+      ],
+      [
+        "Unión con el tabique nasal en la región superior",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo embrionario facial y palatino; PMID 10925768; PMID 32151371."
+  },
+  {
+    "id": "ORG5-009",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "facil",
+    "q": "¿Qué procesos deben coordinarse para una morfogénesis facial normal?",
+    "a": [
+      [
+        "Migración celular",
+        40,
+        []
+      ],
+      [
+        "Proliferación celular",
+        35,
+        []
+      ],
+      [
+        "Diferenciación celular",
+        25,
+        []
+      ]
+    ],
+    "source": "PubMed: señalización molecular y morfogénesis craneofacial; PMID 10925768; PMID 35887171."
+  },
+  {
+    "id": "ORG5-010",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "facil",
+    "q": "¿Qué vías de señalización participan en el desarrollo craneofacial?",
+    "a": [
+      [
+        "SHH",
+        45,
+        []
+      ],
+      [
+        "FGF",
+        35,
+        []
+      ],
+      [
+        "BMP",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: señalización molecular y morfogénesis craneofacial; PMID 10925768; PMID 35887171."
+  },
+  {
+    "id": "ORG5-011",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "facil",
+    "q": "¿Qué mecanismos de formación ósea participan en el cráneo y la cara?",
+    "a": [
+      [
+        "Osificación intramembranosa",
+        45,
+        []
+      ],
+      [
+        "Osificación endocondral",
+        35,
+        []
+      ],
+      [
+        "Remodelado óseo",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo craneofacial y cresta neural; PMID 32151371; PMID 33723764; PMID 35887171; PMID 18391493."
+  },
+  {
+    "id": "ORG5-012",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "facil",
+    "q": "¿Qué tipo de osificación predomina en gran parte de los huesos de la bóveda craneal?",
+    "a": [
+      [
+        "Intramembranosa",
+        45,
+        []
+      ],
+      [
+        "Formación directa a partir de mesénquima",
+        35,
+        []
+      ],
+      [
+        "Diferenciación osteoblástica sin molde cartilaginoso",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo craneofacial y cresta neural; PMID 32151371; PMID 33723764; PMID 35887171; PMID 18391493."
+  },
+  {
+    "id": "ORG5-013",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "facil",
+    "q": "¿Qué mecanismo es fundamental en muchas estructuras cartilaginosas de la base craneal?",
+    "a": [
+      [
+        "Osificación endocondral",
+        45,
+        []
+      ],
+      [
+        "Crecimiento mediante cartílago",
+        35,
+        []
+      ],
+      [
+        "Reemplazo progresivo del cartílago por hueso",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: crecimiento craneofacial, suturas, base craneal y crecimiento maxilomandibular; PMID 32151371; PMID 33723764."
+  },
+  {
+    "id": "ORG5-014",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "facil",
+    "q": "¿Qué estructuras permiten crecimiento de la bóveda craneal durante la infancia?",
+    "a": [
+      [
+        "Suturas craneales",
+        45,
+        []
+      ],
+      [
+        "Frentes de crecimiento sutural",
+        35,
+        []
+      ],
+      [
+        "Remodelado de los huesos de la calvaria",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: crecimiento craneofacial, suturas, base craneal y crecimiento maxilomandibular; PMID 32151371; PMID 33723764."
+  },
+  {
+    "id": "ORG5-015",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "facil",
+    "q": "¿Qué estructura es una sincondrosis importante de la base craneal?",
+    "a": [
+      [
+        "Sincondrosis esfenooccipital",
+        45,
+        []
+      ],
+      [
+        "Cartílago de crecimiento de la base craneal",
+        35,
+        []
+      ],
+      [
+        "Unión cartilaginosa entre esfenoides y occipital",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: crecimiento craneofacial, suturas, base craneal y crecimiento maxilomandibular; PMID 32151371; PMID 33723764."
+  },
+  {
+    "id": "ORG5-016",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "facil",
+    "q": "¿Qué células forman matriz ósea nueva?",
+    "a": [
+      [
+        "Osteoblastos",
+        45,
+        []
+      ],
+      [
+        "Células que sintetizan osteoide y matriz ósea",
+        35,
+        []
+      ],
+      [
+        "Células responsables de la formación de tejido óseo nuevo",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo craneofacial y cresta neural; PMID 32151371; PMID 33723764; PMID 35887171; PMID 18391493."
+  },
+  {
+    "id": "ORG5-017",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "facil",
+    "q": "¿Qué células participan principalmente en la resorción ósea?",
+    "a": [
+      [
+        "Osteoclastos",
+        45,
+        []
+      ],
+      [
+        "Células multinucleadas derivadas de la línea hematopoyética",
+        35,
+        []
+      ],
+      [
+        "Células especializadas en resorción",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo craneofacial y cresta neural; PMID 32151371; PMID 33723764; PMID 35887171; PMID 18391493."
+  },
+  {
+    "id": "ORG5-018",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "facil",
+    "q": "¿Qué células mantienen y regulan el tejido óseo maduro?",
+    "a": [
+      [
+        "Osteocitos",
+        45,
+        []
+      ],
+      [
+        "Células embebidas en la matriz ósea",
+        35,
+        []
+      ],
+      [
+        "Células mecanosensoriales del hueso",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo craneofacial y cresta neural; PMID 32151371; PMID 33723764; PMID 35887171; PMID 18391493."
+  },
+  {
+    "id": "ORG5-019",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "facil",
+    "q": "¿Qué procesos modifican continuamente la forma del hueso craneofacial?",
+    "a": [
+      [
+        "Aposición",
+        45,
+        []
+      ],
+      [
+        "Resorción",
+        35,
+        []
+      ],
+      [
+        "Remodelado",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo craneofacial y cresta neural; PMID 32151371; PMID 33723764; PMID 35887171; PMID 18391493."
+  },
+  {
+    "id": "ORG5-020",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "facil",
+    "q": "¿Qué es el desplazamiento en el contexto del crecimiento craneofacial?",
+    "a": [
+      [
+        "Cambio de posición de una estructura",
+        45,
+        []
+      ],
+      [
+        "Desplazamiento primario o secundario según el mecanismo",
+        35,
+        []
+      ],
+      [
+        "Cambio espacial que puede acompañar al crecimiento",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: crecimiento craneofacial, suturas, base craneal y crecimiento maxilomandibular; PMID 32151371; PMID 33723764."
+  },
+  {
+    "id": "ORG5-021",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "facil",
+    "q": "¿Qué huesos forman parte esencial del viscerocráneo?",
+    "a": [
+      [
+        "Maxilar",
+        45,
+        []
+      ],
+      [
+        "Mandíbula",
+        35,
+        []
+      ],
+      [
+        "Cigomáticos",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo craneofacial y cresta neural; PMID 32151371; PMID 33723764; PMID 35887171; PMID 18391493."
+  },
+  {
+    "id": "ORG5-022",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "facil",
+    "q": "¿Qué estructura participa directamente en el crecimiento de la mandíbula?",
+    "a": [
+      [
+        "Cartílago condilar",
+        45,
+        []
+      ],
+      [
+        "Rama mandibular",
+        35,
+        []
+      ],
+      [
+        "Remodelado de superficies mandibulares",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: crecimiento craneofacial, suturas, base craneal y crecimiento maxilomandibular; PMID 32151371; PMID 33723764."
+  },
+  {
+    "id": "ORG5-023",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "facil",
+    "q": "¿Qué estructura contiene el germen del diente en desarrollo?",
+    "a": [
+      [
+        "Folículo dental",
+        45,
+        []
+      ],
+      [
+        "Saco dental",
+        35,
+        []
+      ],
+      [
+        "Estructuras ectomesenquimales periféricas al germen",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo craneofacial y cresta neural; PMID 32151371; PMID 33723764; PMID 35887171; PMID 18391493."
+  },
+  {
+    "id": "ORG5-024",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "facil",
+    "q": "¿Qué tejidos participan en la formación del diente durante el desarrollo craneofacial?",
+    "a": [
+      [
+        "Epitelio oral",
+        45,
+        []
+      ],
+      [
+        "Ectomesénquima",
+        35,
+        []
+      ],
+      [
+        "Papila dental",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo craneofacial y cresta neural; PMID 32151371; PMID 33723764; PMID 35887171; PMID 18391493."
+  },
+  {
+    "id": "ORG5-025",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "facil",
+    "q": "¿Qué estructuras participan en la formación del maxilar?",
+    "a": [
+      [
+        "Prominencias maxilares",
+        45,
+        []
+      ],
+      [
+        "Procesos faciales asociados al primer arco",
+        35,
+        []
+      ],
+      [
+        "Cresta neural craneal",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo embrionario facial y palatino; PMID 10925768; PMID 32151371."
+  },
+  {
+    "id": "ORG5-026",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "facil",
+    "q": "¿Qué estructura embrionaria se asocia con la formación mandibular?",
+    "a": [
+      [
+        "Prominencias mandibulares",
+        45,
+        []
+      ],
+      [
+        "Primer arco faríngeo",
+        35,
+        []
+      ],
+      [
+        "Cartílago de Meckel como estructura relacionada",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo embrionario facial y palatino; PMID 10925768; PMID 32151371."
+  },
+  {
+    "id": "ORG5-027",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "facil",
+    "q": "¿Qué componentes participan en la formación de las suturas craneales?",
+    "a": [
+      [
+        "Mesénquima sutural",
+        45,
+        []
+      ],
+      [
+        "Células de la cresta neural en regiones craneales",
+        35,
+        []
+      ],
+      [
+        "Señalización molecular local",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: señalización molecular y morfogénesis craneofacial; PMID 10925768; PMID 35887171."
+  },
+  {
+    "id": "ORG5-028",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "facil",
+    "q": "¿Qué función general tienen las suturas craneales durante el crecimiento?",
+    "a": [
+      [
+        "Permitir expansión coordinada de la calvaria",
+        45,
+        []
+      ],
+      [
+        "Mantener interfaces de crecimiento",
+        35,
+        []
+      ],
+      [
+        "Participar en la adaptación de los huesos craneales",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: crecimiento craneofacial, suturas, base craneal y crecimiento maxilomandibular; PMID 32151371; PMID 33723764."
+  },
+  {
+    "id": "ORG5-029",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "facil",
+    "q": "¿Qué relación existe entre crecimiento cerebral y crecimiento de la bóveda craneal?",
+    "a": [
+      [
+        "El crecimiento cerebral influye en la expansión de la calvaria",
+        45,
+        []
+      ],
+      [
+        "Las suturas permiten adaptación al crecimiento",
+        35,
+        []
+      ],
+      [
+        "La relación es especialmente importante durante la infancia",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: crecimiento craneofacial, suturas, base craneal y crecimiento maxilomandibular; PMID 32151371; PMID 33723764."
+  },
+  {
+    "id": "ORG5-030",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "facil",
+    "q": "¿Qué factores pueden modificar el crecimiento craneofacial individual?",
+    "a": [
+      [
+        "Genética",
+        40,
+        []
+      ],
+      [
+        "Maduración biológica",
+        35,
+        []
+      ],
+      [
+        "Factores ambientales y funcionales",
+        25,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo craneofacial y cresta neural; PMID 32151371; PMID 33723764; PMID 35887171; PMID 18391493."
+  },
+  {
+    "id": "ORG5-031",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "medio",
+    "q": "¿Qué diferencia existe entre crecimiento y desarrollo craneofacial?",
+    "a": [
+      [
+        "El crecimiento se refiere principalmente a cambios cuantitativos",
+        45,
+        []
+      ],
+      [
+        "El desarrollo incluye cambios cualitativos y de organización",
+        35,
+        []
+      ],
+      [
+        "Ambos procesos ocurren de manera relacionada",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo craneofacial y cresta neural; PMID 32151371; PMID 33723764; PMID 35887171; PMID 18391493."
+  },
+  {
+    "id": "ORG5-032",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "medio",
+    "q": "¿Qué factores influyen en el momento y magnitud del crecimiento facial?",
+    "a": [
+      [
+        "Genética",
+        45,
+        []
+      ],
+      [
+        "Maduración",
+        35,
+        []
+      ],
+      [
+        "Entorno y función",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo craneofacial y cresta neural; PMID 32151371; PMID 33723764; PMID 35887171; PMID 18391493."
+  },
+  {
+    "id": "ORG5-033",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "medio",
+    "q": "¿Qué indicadores pueden ayudar a valorar la maduración de un paciente?",
+    "a": [
+      [
+        "Edad cronológica",
+        45,
+        []
+      ],
+      [
+        "Edad dental",
+        35,
+        []
+      ],
+      [
+        "Maduración esquelética",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: crecimiento craneofacial, suturas, base craneal y crecimiento maxilomandibular; PMID 32151371; PMID 33723764."
+  },
+  {
+    "id": "ORG5-034",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "medio",
+    "q": "¿Por qué la edad cronológica no basta para determinar la maduración?",
+    "a": [
+      [
+        "Existe variabilidad individual",
+        45,
+        []
+      ],
+      [
+        "La maduración biológica no ocurre al mismo ritmo en todos",
+        35,
+        []
+      ],
+      [
+        "Puede diferir de la edad dental y esquelética",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: crecimiento craneofacial, suturas, base craneal y crecimiento maxilomandibular; PMID 32151371; PMID 33723764."
+  },
+  {
+    "id": "ORG5-035",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "medio",
+    "q": "¿Qué estructuras determinan en parte la relación anteroposterior entre base craneal y cara?",
+    "a": [
+      [
+        "Base craneal anterior",
+        45,
+        []
+      ],
+      [
+        "Base craneal media",
+        35,
+        []
+      ],
+      [
+        "Complejo maxilomandibular",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: crecimiento craneofacial, suturas, base craneal y crecimiento maxilomandibular; PMID 32151371; PMID 33723764."
+  },
+  {
+    "id": "ORG5-036",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "medio",
+    "q": "¿Qué efecto puede tener el crecimiento de la base craneal sobre la posición facial?",
+    "a": [
+      [
+        "Modificar relaciones espaciales del maxilar y la mandíbula",
+        45,
+        []
+      ],
+      [
+        "Cambiar la orientación relativa de estructuras faciales",
+        35,
+        []
+      ],
+      [
+        "Influir en patrones cefalométricos",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: crecimiento craneofacial, suturas, base craneal y crecimiento maxilomandibular; PMID 32151371; PMID 33723764."
+  },
+  {
+    "id": "ORG5-037",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "medio",
+    "q": "¿Qué suturas participan en el crecimiento del complejo maxilar?",
+    "a": [
+      [
+        "Sutura frontomaxilar",
+        45,
+        []
+      ],
+      [
+        "Sutura cigomaticomaxilar",
+        35,
+        []
+      ],
+      [
+        "Suturas circummaxilares",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: crecimiento craneofacial, suturas, base craneal y crecimiento maxilomandibular; PMID 32151371; PMID 33723764."
+  },
+  {
+    "id": "ORG5-038",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "medio",
+    "q": "¿Qué función cumple la sutura palatina media durante el crecimiento?",
+    "a": [
+      [
+        "Contribuir al crecimiento transversal maxilar",
+        45,
+        []
+      ],
+      [
+        "Permitir adaptación entre los hemimaxilares",
+        35,
+        []
+      ],
+      [
+        "Participar en la expansión transversal antes de su maduración",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: crecimiento craneofacial, suturas, base craneal y crecimiento maxilomandibular; PMID 32151371; PMID 33723764."
+  },
+  {
+    "id": "ORG5-039",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "medio",
+    "q": "¿Qué mecanismo explica gran parte del aumento de longitud mandibular?",
+    "a": [
+      [
+        "Crecimiento condilar",
+        45,
+        []
+      ],
+      [
+        "Remodelado de la rama y cuerpo",
+        35,
+        []
+      ],
+      [
+        "Desplazamiento mandibular asociado al crecimiento",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: crecimiento craneofacial, suturas, base craneal y crecimiento maxilomandibular; PMID 32151371; PMID 33723764."
+  },
+  {
+    "id": "ORG5-040",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "medio",
+    "q": "¿Qué cambios ocurren en la rama mandibular durante el crecimiento?",
+    "a": [
+      [
+        "Remodelado de superficies",
+        45,
+        []
+      ],
+      [
+        "Reabsorción en algunas superficies",
+        35,
+        []
+      ],
+      [
+        "Aposición en otras superficies",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: crecimiento craneofacial, suturas, base craneal y crecimiento maxilomandibular; PMID 32151371; PMID 33723764."
+  },
+  {
+    "id": "ORG5-041",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "medio",
+    "q": "¿Qué relación tiene el periostio con el crecimiento óseo craneofacial?",
+    "a": [
+      [
+        "Participa en aposición y remodelado",
+        45,
+        []
+      ],
+      [
+        "Puede contribuir al cambio de grosor óseo",
+        35,
+        []
+      ],
+      [
+        "Actúa como superficie osteogénica",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo craneofacial y cresta neural; PMID 32151371; PMID 33723764; PMID 35887171; PMID 18391493."
+  },
+  {
+    "id": "ORG5-042",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "medio",
+    "q": "¿Qué es la remodelación ósea?",
+    "a": [
+      [
+        "Reabsorción y formación coordinadas",
+        45,
+        []
+      ],
+      [
+        "Cambio continuo de la estructura ósea",
+        35,
+        []
+      ],
+      [
+        "Proceso que puede modificar forma y arquitectura",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo craneofacial y cresta neural; PMID 32151371; PMID 33723764; PMID 35887171; PMID 18391493."
+  },
+  {
+    "id": "ORG5-043",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "medio",
+    "q": "¿Qué es la aposición ósea?",
+    "a": [
+      [
+        "Depósito de tejido óseo nuevo",
+        45,
+        []
+      ],
+      [
+        "Incremento de tejido en una superficie",
+        35,
+        []
+      ],
+      [
+        "Actividad osteoblástica superficial",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo craneofacial y cresta neural; PMID 32151371; PMID 33723764; PMID 35887171; PMID 18391493."
+  },
+  {
+    "id": "ORG5-044",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "medio",
+    "q": "¿Qué es la resorción ósea?",
+    "a": [
+      [
+        "Eliminación de tejido óseo",
+        45,
+        []
+      ],
+      [
+        "Actividad osteoclástica predominante",
+        35,
+        []
+      ],
+      [
+        "Proceso que puede modificar la forma de una superficie",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo craneofacial y cresta neural; PMID 32151371; PMID 33723764; PMID 35887171; PMID 18391493."
+  },
+  {
+    "id": "ORG5-045",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "medio",
+    "q": "¿Qué relación existe entre aposición y resorción durante el crecimiento?",
+    "a": [
+      [
+        "Ambas pueden ocurrir simultáneamente en distintas superficies",
+        45,
+        []
+      ],
+      [
+        "Su distribución modifica la forma ósea",
+        35,
+        []
+      ],
+      [
+        "Contribuyen al remodelado",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo craneofacial y cresta neural; PMID 32151371; PMID 33723764; PMID 35887171; PMID 18391493."
+  },
+  {
+    "id": "ORG5-046",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "medio",
+    "q": "¿Qué papel tiene la mecanotransducción en el hueso?",
+    "a": [
+      [
+        "Convierte estímulos mecánicos en señales celulares",
+        45,
+        []
+      ],
+      [
+        "Participa en la adaptación del tejido óseo",
+        35,
+        []
+      ],
+      [
+        "Involucra a células como los osteocitos",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo craneofacial y cresta neural; PMID 32151371; PMID 33723764; PMID 35887171; PMID 18391493."
+  },
+  {
+    "id": "ORG5-047",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "medio",
+    "q": "¿Qué estructuras o regiones contribuyen al crecimiento craneofacial?",
+    "a": [
+      [
+        "Cartílagos de crecimiento y sincondrosis",
+        45,
+        []
+      ],
+      [
+        "Suturas craneofaciales",
+        35,
+        []
+      ],
+      [
+        "Superficies óseas mediante aposición y remodelado",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: crecimiento craneofacial, suturas, base craneal y crecimiento maxilomandibular; PMID 32151371; PMID 33723764."
+  },
+  {
+    "id": "ORG5-048",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "medio",
+    "q": "¿Qué afirmación describe mejor el crecimiento sutural?",
+    "a": [
+      [
+        "Es un proceso regulado biológicamente",
+        45,
+        []
+      ],
+      [
+        "Permite crecimiento de los huesos a ambos lados de una sutura",
+        35,
+        []
+      ],
+      [
+        "Está influido por señales locales y fuerzas mecánicas",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: crecimiento craneofacial, suturas, base craneal y crecimiento maxilomandibular; PMID 32151371; PMID 33723764."
+  },
+  {
+    "id": "ORG5-049",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "medio",
+    "q": "¿Qué puede ocurrir si una sutura craneal se fusiona prematuramente?",
+    "a": [
+      [
+        "Restricción del crecimiento perpendicular a la sutura",
+        45,
+        []
+      ],
+      [
+        "Deformidad compensatoria en otras regiones",
+        35,
+        []
+      ],
+      [
+        "Alteración de la morfología craneal",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: señalización molecular y morfogénesis craneofacial; PMID 10925768; PMID 35887171."
+  },
+  {
+    "id": "ORG5-050",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "medio",
+    "q": "¿Qué caracteriza a la craneosinostosis?",
+    "a": [
+      [
+        "Fusión prematura de una o más suturas",
+        45,
+        []
+      ],
+      [
+        "Alteración del crecimiento craneal",
+        35,
+        []
+      ],
+      [
+        "Patrón de deformidad dependiente de la sutura afectada",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: señalización molecular y morfogénesis craneofacial; PMID 10925768; PMID 35887171."
+  },
+  {
+    "id": "ORG5-051",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "dificil",
+    "q": "¿Qué papel tiene SHH en el desarrollo craneofacial?",
+    "a": [
+      [
+        "Regula patrones de desarrollo embrionario",
+        45,
+        []
+      ],
+      [
+        "Participa en la formación y separación de estructuras faciales",
+        35,
+        []
+      ],
+      [
+        "Interactúa con otras vías de señalización",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: señalización molecular y morfogénesis craneofacial; PMID 10925768; PMID 35887171."
+  },
+  {
+    "id": "ORG5-052",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "dificil",
+    "q": "¿Qué papel tienen las señales FGF en el desarrollo craneofacial?",
+    "a": [
+      [
+        "Regulan proliferación y diferenciación",
+        45,
+        []
+      ],
+      [
+        "Participan en desarrollo de suturas y hueso",
+        35,
+        []
+      ],
+      [
+        "Interaccionan con otras vías moleculares",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: señalización molecular y morfogénesis craneofacial; PMID 10925768; PMID 35887171."
+  },
+  {
+    "id": "ORG5-053",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "dificil",
+    "q": "¿Qué papel tienen las proteínas BMP en el desarrollo craneofacial?",
+    "a": [
+      [
+        "Regulan diferenciación osteogénica",
+        45,
+        []
+      ],
+      [
+        "Participan en formación ósea y sutural",
+        35,
+        []
+      ],
+      [
+        "Modulan interacciones epitelio-mesénquima",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: señalización molecular y morfogénesis craneofacial; PMID 10925768; PMID 35887171."
+  },
+  {
+    "id": "ORG5-054",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "dificil",
+    "q": "¿Qué papel tiene la vía Wnt en el desarrollo craneofacial?",
+    "a": [
+      [
+        "Participa en diferenciación y proliferación celular",
+        45,
+        []
+      ],
+      [
+        "Interviene en biología de las suturas",
+        35,
+        []
+      ],
+      [
+        "Contribuye a la formación y mantenimiento óseo",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: señalización molecular y morfogénesis craneofacial; PMID 10925768; PMID 35887171."
+  },
+  {
+    "id": "ORG5-055",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "dificil",
+    "q": "¿Qué interacción celular es fundamental para la morfogénesis facial?",
+    "a": [
+      [
+        "Interacción epitelio-mesénquima",
+        45,
+        []
+      ],
+      [
+        "Señalización entre tejidos embrionarios",
+        35,
+        []
+      ],
+      [
+        "Respuesta celular a gradientes moleculares",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: señalización molecular y morfogénesis craneofacial; PMID 10925768; PMID 35887171."
+  },
+  {
+    "id": "ORG5-056",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "dificil",
+    "q": "¿Por qué la cresta neural craneal es especialmente importante en odontología?",
+    "a": [
+      [
+        "Contribuye al ectomesénquima facial",
+        45,
+        []
+      ],
+      [
+        "Participa en el desarrollo de huesos y cartílagos craneofaciales",
+        35,
+        []
+      ],
+      [
+        "Interviene en el desarrollo de tejidos dentales",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo craneofacial y cresta neural; PMID 32151371; PMID 33723764; PMID 35887171; PMID 18391493."
+  },
+  {
+    "id": "ORG5-057",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "dificil",
+    "q": "¿Qué derivados están relacionados con la cresta neural craneal?",
+    "a": [
+      [
+        "Ectomesénquima facial",
+        45,
+        []
+      ],
+      [
+        "Parte del esqueleto craneofacial",
+        35,
+        []
+      ],
+      [
+        "Componentes de tejidos dentales",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo craneofacial y cresta neural; PMID 32151371; PMID 33723764; PMID 35887171; PMID 18391493."
+  },
+  {
+    "id": "ORG5-058",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "dificil",
+    "q": "¿Qué papel tiene el mesodermo paraxial en el cráneo?",
+    "a": [
+      [
+        "Contribuye a regiones craneales específicas",
+        45,
+        []
+      ],
+      [
+        "Participa en componentes musculoesqueléticos y del neurocráneo",
+        35,
+        []
+      ],
+      [
+        "Interactúa con células de cresta neural",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo craneofacial y cresta neural; PMID 32151371; PMID 33723764; PMID 35887171; PMID 18391493."
+  },
+  {
+    "id": "ORG5-059",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "dificil",
+    "q": "¿Qué principio explica la influencia recíproca entre epitelio y mesénquima?",
+    "a": [
+      [
+        "Interacción epitelio-mesénquima",
+        45,
+        []
+      ],
+      [
+        "Señalización paracrina",
+        35,
+        []
+      ],
+      [
+        "Regulación recíproca del desarrollo",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: señalización molecular y morfogénesis craneofacial; PMID 10925768; PMID 35887171."
+  },
+  {
+    "id": "ORG5-060",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "dificil",
+    "q": "¿Qué procesos pueden producir una alteración del desarrollo facial embrionario?",
+    "a": [
+      [
+        "Migración celular anómala",
+        45,
+        []
+      ],
+      [
+        "Alteraciones de proliferación o diferenciación",
+        35,
+        []
+      ],
+      [
+        "Defectos de señalización",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: señalización molecular y morfogénesis craneofacial; PMID 10925768; PMID 35887171."
+  },
+  {
+    "id": "ORG5-061",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "dificil",
+    "q": "¿Qué consecuencia puede tener una alteración temprana de la migración de la cresta neural?",
+    "a": [
+      [
+        "Malformaciones craneofaciales",
+        45,
+        []
+      ],
+      [
+        "Alteraciones de tejidos derivados de cresta neural",
+        35,
+        []
+      ],
+      [
+        "Cambios en el desarrollo de la cara y estructuras asociadas",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo craneofacial y cresta neural; PMID 32151371; PMID 33723764; PMID 35887171; PMID 18391493."
+  },
+  {
+    "id": "ORG5-062",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "dificil",
+    "q": "¿Qué relación existe entre crecimiento sutural y señalización molecular?",
+    "a": [
+      [
+        "Las suturas contienen nichos celulares regulados por señales",
+        45,
+        []
+      ],
+      [
+        "FGF, BMP y Wnt participan en su biología",
+        35,
+        []
+      ],
+      [
+        "La regulación mantiene equilibrio entre proliferación y diferenciación",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: señalización molecular y morfogénesis craneofacial; PMID 10925768; PMID 35887171."
+  },
+  {
+    "id": "ORG5-063",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "dificil",
+    "q": "¿Qué mecanismo puede explicar la respuesta de una sutura a estímulos mecánicos?",
+    "a": [
+      [
+        "Mecanotransducción celular",
+        45,
+        []
+      ],
+      [
+        "Modulación de actividad osteogénica",
+        35,
+        []
+      ],
+      [
+        "Cambios en señalización y remodelado",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo craneofacial y cresta neural; PMID 32151371; PMID 33723764; PMID 35887171; PMID 18391493."
+  },
+  {
+    "id": "ORG5-064",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "dificil",
+    "q": "¿Qué relación existe entre crecimiento facial y remodelado?",
+    "a": [
+      [
+        "El remodelado modifica la forma superficial",
+        45,
+        []
+      ],
+      [
+        "El desplazamiento cambia la posición espacial",
+        35,
+        []
+      ],
+      [
+        "Ambos contribuyen al crecimiento global",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: crecimiento craneofacial, suturas, base craneal y crecimiento maxilomandibular; PMID 32151371; PMID 33723764."
+  },
+  {
+    "id": "ORG5-065",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "dificil",
+    "q": "¿Qué diferencia hay entre desplazamiento primario y secundario?",
+    "a": [
+      [
+        "El primario deriva del crecimiento de la propia estructura",
+        45,
+        []
+      ],
+      [
+        "El secundario resulta del crecimiento de estructuras relacionadas",
+        35,
+        []
+      ],
+      [
+        "Ambos pueden modificar la posición espacial",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: crecimiento craneofacial, suturas, base craneal y crecimiento maxilomandibular; PMID 32151371; PMID 33723764."
+  },
+  {
+    "id": "ORG5-066",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "dificil",
+    "q": "¿Qué efecto tiene el crecimiento de la fosa craneal media sobre la región facial?",
+    "a": [
+      [
+        "Puede modificar la posición espacial del complejo maxilar",
+        45,
+        []
+      ],
+      [
+        "Influye en relaciones anteroposteriores",
+        35,
+        []
+      ],
+      [
+        "Interactúa con el crecimiento de la base craneal",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: crecimiento craneofacial, suturas, base craneal y crecimiento maxilomandibular; PMID 32151371; PMID 33723764."
+  },
+  {
+    "id": "ORG5-067",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "dificil",
+    "q": "¿Qué factores deben considerarse al interpretar una cefalometría de un paciente en crecimiento?",
+    "a": [
+      [
+        "Edad y maduración",
+        45,
+        []
+      ],
+      [
+        "Patrón de crecimiento",
+        35,
+        []
+      ],
+      [
+        "Relaciones esqueléticas y dentales",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: crecimiento craneofacial, suturas, base craneal y crecimiento maxilomandibular; PMID 32151371; PMID 33723764."
+  },
+  {
+    "id": "ORG5-068",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "dificil",
+    "q": "¿Por qué las medidas cefalométricas cambian durante el crecimiento?",
+    "a": [
+      [
+        "Cambian las posiciones relativas de las estructuras",
+        45,
+        []
+      ],
+      [
+        "Existe remodelado óseo continuo",
+        35,
+        []
+      ],
+      [
+        "Las dimensiones faciales aumentan y cambian sus relaciones",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: crecimiento craneofacial, suturas, base craneal y crecimiento maxilomandibular; PMID 32151371; PMID 33723764."
+  },
+  {
+    "id": "ORG5-069",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "dificil",
+    "q": "¿Qué relación existe entre crecimiento maxilar y suturas circummaxilares?",
+    "a": [
+      [
+        "Las suturas permiten adaptación y desplazamiento del complejo maxilar",
+        45,
+        []
+      ],
+      [
+        "Participan en crecimiento hacia diferentes direcciones",
+        35,
+        []
+      ],
+      [
+        "Su actividad cambia con la maduración",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: crecimiento craneofacial, suturas, base craneal y crecimiento maxilomandibular; PMID 32151371; PMID 33723764."
+  },
+  {
+    "id": "ORG5-070",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "dificil",
+    "q": "¿Qué mecanismos explican el crecimiento transversal maxilar?",
+    "a": [
+      [
+        "Crecimiento sutural",
+        45,
+        []
+      ],
+      [
+        "Remodelado óseo",
+        35,
+        []
+      ],
+      [
+        "Cambios dentoalveolares asociados",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: crecimiento craneofacial, suturas, base craneal y crecimiento maxilomandibular; PMID 32151371; PMID 33723764."
+  },
+  {
+    "id": "ORG5-071",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "extremo",
+    "q": "¿Qué afirmaciones describen correctamente la formación de la mandíbula?",
+    "a": [
+      [
+        "Deriva principalmente del primer arco faríngeo",
+        45,
+        []
+      ],
+      [
+        "La osificación es predominantemente intramembranosa",
+        35,
+        []
+      ],
+      [
+        "El cartílago de Meckel actúa como estructura de referencia embrionaria",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo embrionario facial y palatino; PMID 10925768; PMID 32151371."
+  },
+  {
+    "id": "ORG5-072",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "extremo",
+    "q": "¿Qué afirmaciones describen el desarrollo del maxilar?",
+    "a": [
+      [
+        "Deriva del primer arco faríngeo",
+        45,
+        []
+      ],
+      [
+        "Su esqueleto se forma principalmente por osificación intramembranosa",
+        35,
+        []
+      ],
+      [
+        "Su crecimiento se relaciona con suturas circummaxilares",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo embrionario facial y palatino; PMID 10925768; PMID 32151371."
+  },
+  {
+    "id": "ORG5-073",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "extremo",
+    "q": "¿Qué procesos participan en la formación del paladar secundario?",
+    "a": [
+      [
+        "Crecimiento de los procesos palatinos",
+        45,
+        []
+      ],
+      [
+        "Elevación y aproximación de los procesos",
+        35,
+        []
+      ],
+      [
+        "Fusión entre los procesos palatinos y estructuras vecinas",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo embrionario facial y palatino; PMID 10925768; PMID 32151371."
+  },
+  {
+    "id": "ORG5-074",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "extremo",
+    "q": "¿Qué factores pueden alterar la fusión palatina?",
+    "a": [
+      [
+        "Defectos de crecimiento de los procesos",
+        45,
+        []
+      ],
+      [
+        "Alteraciones de señalización",
+        35,
+        []
+      ],
+      [
+        "Problemas en elevación, aproximación o fusión",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo embrionario facial y palatino; PMID 10925768; PMID 32151371."
+  },
+  {
+    "id": "ORG5-075",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "extremo",
+    "q": "¿Qué regiones forman el segmento intermaxilar?",
+    "a": [
+      [
+        "Paladar primario",
+        45,
+        []
+      ],
+      [
+        "Porción premaxilar",
+        35,
+        []
+      ],
+      [
+        "Región asociada a las prominencias nasales mediales",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo embrionario facial y palatino; PMID 10925768; PMID 32151371."
+  },
+  {
+    "id": "ORG5-076",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "extremo",
+    "q": "¿Qué relación existe entre prominencias faciales y hendiduras orofaciales?",
+    "a": [
+      [
+        "La falta de fusión adecuada puede producir hendiduras",
+        45,
+        []
+      ],
+      [
+        "La migración y proliferación celular son necesarias para la unión",
+        35,
+        []
+      ],
+      [
+        "La región afectada depende del proceso embrionario alterado",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo embrionario facial y palatino; PMID 10925768; PMID 32151371."
+  },
+  {
+    "id": "ORG5-077",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "extremo",
+    "q": "¿Qué mecanismos explican la expansión de la bóveda craneal?",
+    "a": [
+      [
+        "Crecimiento encefálico",
+        45,
+        []
+      ],
+      [
+        "Actividad sutural",
+        35,
+        []
+      ],
+      [
+        "Remodelado de las superficies óseas",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: crecimiento craneofacial, suturas, base craneal y crecimiento maxilomandibular; PMID 32151371; PMID 33723764."
+  },
+  {
+    "id": "ORG5-078",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "extremo",
+    "q": "¿Qué mecanismos explican el crecimiento de la base craneal?",
+    "a": [
+      [
+        "Crecimiento de sincondrosis",
+        45,
+        []
+      ],
+      [
+        "Osificación endocondral",
+        35,
+        []
+      ],
+      [
+        "Remodelado posterior",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: crecimiento craneofacial, suturas, base craneal y crecimiento maxilomandibular; PMID 32151371; PMID 33723764."
+  },
+  {
+    "id": "ORG5-079",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "extremo",
+    "q": "¿Qué característica distingue a las sincondrosis de la base craneal?",
+    "a": [
+      [
+        "Son uniones cartilaginosas",
+        45,
+        []
+      ],
+      [
+        "Permiten crecimiento mediante cartílago",
+        35,
+        []
+      ],
+      [
+        "Participan en el crecimiento anteroposterior de la base",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: crecimiento craneofacial, suturas, base craneal y crecimiento maxilomandibular; PMID 32151371; PMID 33723764."
+  },
+  {
+    "id": "ORG5-080",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "extremo",
+    "q": "¿Qué relación existe entre base craneal y patrón facial?",
+    "a": [
+      [
+        "La longitud y angulación de la base influyen en relaciones faciales",
+        45,
+        []
+      ],
+      [
+        "Puede modificar la posición relativa de maxila y mandíbula",
+        35,
+        []
+      ],
+      [
+        "Debe interpretarse junto con crecimiento facial",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: crecimiento craneofacial, suturas, base craneal y crecimiento maxilomandibular; PMID 32151371; PMID 33723764."
+  },
+  {
+    "id": "ORG5-081",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "extremo",
+    "q": "¿Qué mecanismos pueden modificar la posición de la mandíbula durante el crecimiento?",
+    "a": [
+      [
+        "Crecimiento condilar",
+        45,
+        []
+      ],
+      [
+        "Remodelado mandibular",
+        35,
+        []
+      ],
+      [
+        "Desplazamiento espacial de la mandíbula",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: crecimiento craneofacial, suturas, base craneal y crecimiento maxilomandibular; PMID 32151371; PMID 33723764."
+  },
+  {
+    "id": "ORG5-082",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "extremo",
+    "q": "¿Qué cambios ocurren en el complejo maxilomandibular durante la adolescencia?",
+    "a": [
+      [
+        "Aumento de dimensiones esqueléticas",
+        45,
+        []
+      ],
+      [
+        "Remodelado continuo",
+        35,
+        []
+      ],
+      [
+        "Cambios en relaciones sagitales, verticales y transversales",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: crecimiento craneofacial, suturas, base craneal y crecimiento maxilomandibular; PMID 32151371; PMID 33723764."
+  },
+  {
+    "id": "ORG5-083",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "extremo",
+    "q": "¿Qué factores explican que dos pacientes de la misma edad tengan diferente patrón facial?",
+    "a": [
+      [
+        "Genética",
+        45,
+        []
+      ],
+      [
+        "Maduración biológica",
+        35,
+        []
+      ],
+      [
+        "Ambiente y función",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo craneofacial y cresta neural; PMID 32151371; PMID 33723764; PMID 35887171; PMID 18391493."
+  },
+  {
+    "id": "ORG5-084",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "extremo",
+    "q": "¿Qué diferencia existe entre crecimiento facial horizontal y vertical?",
+    "a": [
+      [
+        "Se refiere a la dirección predominante del cambio dimensional",
+        45,
+        []
+      ],
+      [
+        "Puede modificar la relación maxilomandibular",
+        35,
+        []
+      ],
+      [
+        "Se interpreta mediante múltiples medidas clínicas y cefalométricas",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: crecimiento craneofacial, suturas, base craneal y crecimiento maxilomandibular; PMID 32151371; PMID 33723764."
+  },
+  {
+    "id": "ORG5-085",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "extremo",
+    "q": "¿Qué variables pueden influir en la dirección del crecimiento mandibular?",
+    "a": [
+      [
+        "Patrón de crecimiento",
+        45,
+        []
+      ],
+      [
+        "Rotación mandibular",
+        35,
+        []
+      ],
+      [
+        "Remodelado de las superficies",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: crecimiento craneofacial, suturas, base craneal y crecimiento maxilomandibular; PMID 32151371; PMID 33723764."
+  },
+  {
+    "id": "ORG5-086",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "extremo",
+    "q": "¿Qué papel tiene la función muscular en el desarrollo craneofacial?",
+    "a": [
+      [
+        "Genera cargas mecánicas sobre estructuras",
+        45,
+        []
+      ],
+      [
+        "Interactúa con crecimiento y remodelado",
+        35,
+        []
+      ],
+      [
+        "Contribuye a la adaptación funcional del sistema",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo craneofacial y cresta neural; PMID 32151371; PMID 33723764; PMID 35887171; PMID 18391493."
+  },
+  {
+    "id": "ORG5-087",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "extremo",
+    "q": "¿Qué principio biológico relaciona carga mecánica y adaptación ósea?",
+    "a": [
+      [
+        "Mecanotransducción",
+        45,
+        []
+      ],
+      [
+        "Remodelado dependiente de carga",
+        35,
+        []
+      ],
+      [
+        "Respuesta de células óseas a estímulos mecánicos",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo craneofacial y cresta neural; PMID 32151371; PMID 33723764; PMID 35887171; PMID 18391493."
+  },
+  {
+    "id": "ORG5-088",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "extremo",
+    "q": "¿Qué papel desempeñan los osteocitos en la adaptación mecánica?",
+    "a": [
+      [
+        "Detectan estímulos mecánicos",
+        45,
+        []
+      ],
+      [
+        "Regulan señales que afectan a osteoblastos y osteoclastos",
+        35,
+        []
+      ],
+      [
+        "Participan en la homeostasis ósea",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo craneofacial y cresta neural; PMID 32151371; PMID 33723764; PMID 35887171; PMID 18391493."
+  },
+  {
+    "id": "ORG5-089",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "extremo",
+    "q": "¿Qué afirmación es correcta sobre el crecimiento craneofacial y la ortodoncia?",
+    "a": [
+      [
+        "El crecimiento modifica las relaciones dentoesqueléticas",
+        45,
+        []
+      ],
+      [
+        "El momento de tratamiento puede depender de la maduración",
+        35,
+        []
+      ],
+      [
+        "No todo crecimiento puede ser modificado ortopédicamente",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: crecimiento craneofacial, suturas, base craneal y crecimiento maxilomandibular; PMID 32151371; PMID 33723764."
+  },
+  {
+    "id": "ORG5-090",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "extremo",
+    "q": "¿Qué factores deben evaluarse antes de atribuir una alteración facial a una causa funcional?",
+    "a": [
+      [
+        "Patrón esquelético",
+        45,
+        []
+      ],
+      [
+        "Crecimiento y maduración",
+        35,
+        []
+      ],
+      [
+        "Historia clínica y función",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: crecimiento craneofacial, suturas, base craneal y crecimiento maxilomandibular; PMID 32151371; PMID 33723764."
+  },
+  {
+    "id": "ORG5-091",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "extremo",
+    "q": "¿Qué mecanismos pueden producir asimetría craneofacial?",
+    "a": [
+      [
+        "Crecimiento diferencial",
+        45,
+        []
+      ],
+      [
+        "Alteraciones funcionales o articulares",
+        35,
+        []
+      ],
+      [
+        "Diferencias de desarrollo entre lados",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: crecimiento craneofacial, suturas, base craneal y crecimiento maxilomandibular; PMID 32151371; PMID 33723764."
+  },
+  {
+    "id": "ORG5-092",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "extremo",
+    "q": "¿Qué relación puede existir entre función mandibular y crecimiento condilar?",
+    "a": [
+      [
+        "La carga funcional participa en la biología condilar",
+        45,
+        []
+      ],
+      [
+        "El cóndilo responde a señales mecánicas y biológicas",
+        35,
+        []
+      ],
+      [
+        "La relación no debe interpretarse como causalidad simple",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: crecimiento craneofacial, suturas, base craneal y crecimiento maxilomandibular; PMID 32151371; PMID 33723764."
+  },
+  {
+    "id": "ORG5-093",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "extremo",
+    "q": "¿Qué papel tienen FGF y BMP en las suturas?",
+    "a": [
+      [
+        "Regulan proliferación y diferenciación",
+        45,
+        []
+      ],
+      [
+        "Participan en homeostasis y osteogénesis sutural",
+        35,
+        []
+      ],
+      [
+        "Su equilibrio contribuye a mantener la sutura funcional",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: señalización molecular y morfogénesis craneofacial; PMID 10925768; PMID 35887171."
+  },
+  {
+    "id": "ORG5-094",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "extremo",
+    "q": "¿Qué ocurre cuando se altera la señalización que mantiene una sutura?",
+    "a": [
+      [
+        "Puede cambiar la proliferación celular",
+        45,
+        []
+      ],
+      [
+        "Puede alterarse la diferenciación osteogénica",
+        35,
+        []
+      ],
+      [
+        "Puede favorecer cierre prematuro en determinados contextos",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: señalización molecular y morfogénesis craneofacial; PMID 10925768; PMID 35887171."
+  },
+  {
+    "id": "ORG5-095",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "extremo",
+    "q": "¿Qué principio debe evitarse al interpretar una anomalía craneofacial?",
+    "a": [
+      [
+        "Atribuirla a una sola causa sin evidencia",
+        45,
+        []
+      ],
+      [
+        "Confundir asociación con causalidad",
+        35,
+        []
+      ],
+      [
+        "Ignorar factores genéticos y del desarrollo",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo craneofacial y cresta neural; PMID 32151371; PMID 33723764; PMID 35887171; PMID 18391493."
+  },
+  {
+    "id": "ORG5-096",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "extremo",
+    "q": "¿Qué herramientas pueden utilizarse para valorar crecimiento craneofacial?",
+    "a": [
+      [
+        "Exploración clínica",
+        45,
+        []
+      ],
+      [
+        "Cefalometría",
+        35,
+        []
+      ],
+      [
+        "Evaluación de maduración esquelética",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: crecimiento craneofacial, suturas, base craneal y crecimiento maxilomandibular; PMID 32151371; PMID 33723764."
+  },
+  {
+    "id": "ORG5-097",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "extremo",
+    "q": "¿Qué limitación tiene usar únicamente la edad cronológica para planificar tratamiento?",
+    "a": [
+      [
+        "No refleja exactamente la maduración individual",
+        45,
+        []
+      ],
+      [
+        "No determina por sí sola el potencial de crecimiento",
+        35,
+        []
+      ],
+      [
+        "Puede diferir de la edad dental y esquelética",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: crecimiento craneofacial, suturas, base craneal y crecimiento maxilomandibular; PMID 32151371; PMID 33723764."
+  },
+  {
+    "id": "ORG5-098",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "extremo",
+    "q": "¿Qué relación existe entre desarrollo dental y crecimiento craneofacial?",
+    "a": [
+      [
+        "Ambos procesos tienen cronologías parcialmente relacionadas",
+        45,
+        []
+      ],
+      [
+        "La edad dental aporta información sobre maduración",
+        35,
+        []
+      ],
+      [
+        "No son equivalentes ni intercambiables",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: crecimiento craneofacial, suturas, base craneal y crecimiento maxilomandibular; PMID 32151371; PMID 33723764."
+  },
+  {
+    "id": "ORG5-099",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "extremo",
+    "q": "¿Qué debe integrar una evaluación avanzada del desarrollo craneofacial?",
+    "a": [
+      [
+        "Anatomía y crecimiento",
+        45,
+        []
+      ],
+      [
+        "Maduración y función",
+        35,
+        []
+      ],
+      [
+        "Genética, clínica e imagen cuando estén indicadas",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: crecimiento craneofacial, suturas, base craneal y crecimiento maxilomandibular; PMID 32151371; PMID 33723764."
+  },
+  {
+    "id": "ORG5-100",
+    "cat": "Desarrollo craneofacial",
+    "difficulty": "extremo",
+    "q": "¿Qué principio resume mejor el desarrollo craneofacial?",
+    "a": [
+      [
+        "Es un proceso dinámico y multifactorial",
+        45,
+        []
+      ],
+      [
+        "Integra genética, señalización, crecimiento, remodelado y función",
+        35,
+        []
+      ],
+      [
+        "La expresión final depende de la interacción entre múltiples procesos",
+        20,
+        []
+      ]
+    ],
+    "source": "PubMed: desarrollo craneofacial y cresta neural; PMID 32151371; PMID 33723764; PMID 35887171; PMID 18391493."
+  },
+  {
+    "id": "ORG6-001",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "facil",
+    "q": "¿Qué prefijos expresan relaciones espaciales como dentro, entre, sobre, debajo o alrededor?",
+    "a": [
+      [
+        "intra-",
+        30,
+        []
+      ],
+      [
+        "inter-",
+        25,
+        []
+      ],
+      [
+        "supra-",
+        20,
+        []
+      ],
+      [
+        "infra-",
+        15,
+        []
+      ],
+      [
+        "peri-",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-003",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "facil",
+    "q": "¿Qué prefijos expresan tamaño, cantidad o grado?",
+    "a": [
+      [
+        "micro-",
+        30,
+        []
+      ],
+      [
+        "macro-",
+        25,
+        []
+      ],
+      [
+        "hiper-",
+        20,
+        []
+      ],
+      [
+        "hipo-",
+        15,
+        []
+      ],
+      [
+        "oligo-",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-005",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "facil",
+    "q": "¿Qué prefijos indican relaciones de interior, exterior, posición o paso a través?",
+    "a": [
+      [
+        "endo-",
+        30,
+        []
+      ],
+      [
+        "intra-",
+        25,
+        []
+      ],
+      [
+        "ecto-",
+        20,
+        []
+      ],
+      [
+        "exo-/extra-",
+        15,
+        []
+      ],
+      [
+        "trans-",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-007",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "facil",
+    "q": "¿Qué términos se usan para describir direcciones o superficies dentarias?",
+    "a": [
+      [
+        "mesio-",
+        30,
+        []
+      ],
+      [
+        "disto-",
+        25,
+        []
+      ],
+      [
+        "vestibulo-",
+        20,
+        []
+      ],
+      [
+        "linguo-",
+        15,
+        []
+      ],
+      [
+        "palatino-",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-009",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "facil",
+    "q": "¿Qué prefijos o elementos expresan avance, retroceso o relación espacial?",
+    "a": [
+      [
+        "pro-",
+        30,
+        []
+      ],
+      [
+        "retro-",
+        25,
+        []
+      ],
+      [
+        "mesio-",
+        20,
+        []
+      ],
+      [
+        "disto-",
+        15,
+        []
+      ],
+      [
+        "trans-",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-011",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "facil",
+    "q": "¿Qué raíces o formas combinantes se relacionan con dientes y tejidos dentales?",
+    "a": [
+      [
+        "odont/o",
+        30,
+        []
+      ],
+      [
+        "dent/i",
+        25,
+        []
+      ],
+      [
+        "dentin/o",
+        20,
+        []
+      ],
+      [
+        "amel/o",
+        15,
+        []
+      ],
+      [
+        "cement/o",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-013",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "facil",
+    "q": "¿Qué formas combinantes corresponden a estructuras de la cavidad oral?",
+    "a": [
+      [
+        "stomat/o",
+        30,
+        []
+      ],
+      [
+        "gingiv/o",
+        25,
+        []
+      ],
+      [
+        "glos/o (gloss/o)",
+        20,
+        []
+      ],
+      [
+        "palat/o",
+        15,
+        []
+      ],
+      [
+        "buc/o (bucc/o)",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-015",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "facil",
+    "q": "¿Qué formas combinantes se relacionan con mandíbula, maxilar, alvéolo o región apical?",
+    "a": [
+      [
+        "gnat/o (gnath/o)",
+        30,
+        []
+      ],
+      [
+        "maxil/o",
+        25,
+        []
+      ],
+      [
+        "mandibul/o",
+        20,
+        []
+      ],
+      [
+        "alveol/o",
+        15,
+        []
+      ],
+      [
+        "apic/o",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-017",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "facil",
+    "q": "¿Qué formas combinantes se relacionan con encía, pulpa, saliva, moco o labio?",
+    "a": [
+      [
+        "gingiv/o",
+        30,
+        []
+      ],
+      [
+        "pulp/o",
+        25,
+        []
+      ],
+      [
+        "sial/o",
+        20,
+        []
+      ],
+      [
+        "muc/o",
+        15,
+        []
+      ],
+      [
+        "queil/o (cheil/o)",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-019",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "facil",
+    "q": "¿Qué raíces anatómicas aparecen con frecuencia en términos odontológicos?",
+    "a": [
+      [
+        "odont/o",
+        30,
+        []
+      ],
+      [
+        "maxil/o",
+        25,
+        []
+      ],
+      [
+        "mandibul/o",
+        20,
+        []
+      ],
+      [
+        "palat/o",
+        15,
+        []
+      ],
+      [
+        "glos/o (gloss/o)",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-021",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "facil",
+    "q": "¿Qué especialidades odontológicas tienen denominaciones formadas a partir de raíces griegas o latinas?",
+    "a": [
+      [
+        "endodoncia",
+        30,
+        []
+      ],
+      [
+        "periodoncia",
+        25,
+        []
+      ],
+      [
+        "ortodoncia",
+        20,
+        []
+      ],
+      [
+        "odontopediatría",
+        15,
+        []
+      ],
+      [
+        "prostodoncia",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-023",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "facil",
+    "q": "¿Qué disciplinas biomédicas forman parte del vocabulario médico relacionado con odontología?",
+    "a": [
+      [
+        "patología",
+        30,
+        []
+      ],
+      [
+        "histología",
+        25,
+        []
+      ],
+      [
+        "citología",
+        20,
+        []
+      ],
+      [
+        "microbiología",
+        15,
+        []
+      ],
+      [
+        "hematología",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-029",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "facil",
+    "q": "¿Qué células participan en la formación de tejidos mineralizados?",
+    "a": [
+      [
+        "osteoblasto",
+        30,
+        []
+      ],
+      [
+        "odontoblasto",
+        25,
+        []
+      ],
+      [
+        "ameloblasto",
+        20,
+        []
+      ],
+      [
+        "cementoblasto",
+        15,
+        []
+      ],
+      [
+        "condroblasto",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-031",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "medio",
+    "q": "¿Qué células participan en el recambio y mantenimiento del tejido conjuntivo y óseo?",
+    "a": [
+      [
+        "osteoclasto",
+        30,
+        []
+      ],
+      [
+        "osteoblasto",
+        25,
+        []
+      ],
+      [
+        "osteocito",
+        20,
+        []
+      ],
+      [
+        "fibroblasto",
+        15,
+        []
+      ],
+      [
+        "macrófago",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-033",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "medio",
+    "q": "¿Qué células representan formas maduras de distintos tejidos corporales?",
+    "a": [
+      [
+        "osteocito",
+        30,
+        []
+      ],
+      [
+        "condrocito",
+        25,
+        []
+      ],
+      [
+        "miocito",
+        20,
+        []
+      ],
+      [
+        "eritrocito",
+        15,
+        []
+      ],
+      [
+        "queratinocito",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-035",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "medio",
+    "q": "¿Qué células participan en defensa y respuesta inmunitaria?",
+    "a": [
+      [
+        "leucocito",
+        30,
+        []
+      ],
+      [
+        "linfocito",
+        25,
+        []
+      ],
+      [
+        "macrófago",
+        20,
+        []
+      ],
+      [
+        "neutrófilo",
+        15,
+        []
+      ],
+      [
+        "monocito",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-037",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "medio",
+    "q": "¿Qué células se relacionan con formación de tejidos mineralizados y tejido conjuntivo oral?",
+    "a": [
+      [
+        "osteoblasto",
+        30,
+        []
+      ],
+      [
+        "odontoblasto",
+        25,
+        []
+      ],
+      [
+        "ameloblasto",
+        20,
+        []
+      ],
+      [
+        "cementoblasto",
+        15,
+        []
+      ],
+      [
+        "fibroblasto",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-039",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "medio",
+    "q": "¿Qué términos designan células maduras de tejidos mineralizados, musculares o sanguíneos?",
+    "a": [
+      [
+        "osteocito",
+        30,
+        []
+      ],
+      [
+        "condrocito",
+        25,
+        []
+      ],
+      [
+        "miocito",
+        20,
+        []
+      ],
+      [
+        "eritrocito",
+        15,
+        []
+      ],
+      [
+        "linfocito",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-041",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "medio",
+    "q": "¿Qué términos describen formas bacterianas o patrones de agrupación bacteriana?",
+    "a": [
+      [
+        "coco (coccus)",
+        30,
+        []
+      ],
+      [
+        "bacilo (bacillus)",
+        25,
+        []
+      ],
+      [
+        "espiro- (spiro-)",
+        20,
+        []
+      ],
+      [
+        "estafilo- (staphylo-)",
+        15,
+        []
+      ],
+      [
+        "estrepto- (strepto-)",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-043",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "medio",
+    "q": "¿Qué términos básicos aparecen al describir microorganismos y su relación con el huésped?",
+    "a": [
+      [
+        "bacteria",
+        30,
+        []
+      ],
+      [
+        "biofilm",
+        25,
+        []
+      ],
+      [
+        "patógeno",
+        20,
+        []
+      ],
+      [
+        "comensal",
+        15,
+        []
+      ],
+      [
+        "antibiótico",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-045",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "medio",
+    "q": "¿Qué raíces o términos se relacionan con bacterias, hongos y virus?",
+    "a": [
+      [
+        "bacteri/o",
+        30,
+        []
+      ],
+      [
+        "mic/o (myc/o)",
+        25,
+        []
+      ],
+      [
+        "vir/o",
+        20,
+        []
+      ],
+      [
+        "protozo/o",
+        15,
+        []
+      ],
+      [
+        "parasit/o",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-047",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "medio",
+    "q": "¿Qué términos describen relaciones de los microorganismos con oxígeno y huésped?",
+    "a": [
+      [
+        "anaerobio",
+        30,
+        []
+      ],
+      [
+        "aerobio",
+        25,
+        []
+      ],
+      [
+        "comensal",
+        20,
+        []
+      ],
+      [
+        "patógeno",
+        15,
+        []
+      ],
+      [
+        "biofilm",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-049",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "medio",
+    "q": "¿Qué términos describen alteraciones del tamaño o posición mandibular?",
+    "a": [
+      [
+        "macrognatia",
+        30,
+        []
+      ],
+      [
+        "micrognatia",
+        25,
+        []
+      ],
+      [
+        "prognatismo",
+        20,
+        []
+      ],
+      [
+        "retrognatismo",
+        15,
+        []
+      ],
+      [
+        "hipoplasia mandibular",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-051",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "dificil",
+    "q": "¿Qué términos describen relaciones sagitales y dimensionales de la mandíbula?",
+    "a": [
+      [
+        "prognatismo",
+        30,
+        []
+      ],
+      [
+        "retrognatismo",
+        25,
+        []
+      ],
+      [
+        "macrognatia",
+        20,
+        []
+      ],
+      [
+        "micrognatia",
+        15,
+        []
+      ],
+      [
+        "retrusión mandibular",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-053",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "dificil",
+    "q": "¿Qué términos describen movimientos dentarios durante el tratamiento ortodóncico?",
+    "a": [
+      [
+        "intrusión",
+        30,
+        []
+      ],
+      [
+        "extrusión",
+        25,
+        []
+      ],
+      [
+        "rotación",
+        20,
+        []
+      ],
+      [
+        "versión",
+        15,
+        []
+      ],
+      [
+        "torsión",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-055",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "dificil",
+    "q": "¿Qué términos se utilizan para describir movimientos dentarios en los tres planos del espacio?",
+    "a": [
+      [
+        "intrusión",
+        30,
+        []
+      ],
+      [
+        "extrusión",
+        25,
+        []
+      ],
+      [
+        "rotación",
+        20,
+        []
+      ],
+      [
+        "inclinación",
+        15,
+        []
+      ],
+      [
+        "traslación",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-057",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "dificil",
+    "q": "¿Qué términos describen alteraciones del número y tamaño dental?",
+    "a": [
+      [
+        "anodoncia",
+        30,
+        []
+      ],
+      [
+        "hipodoncia",
+        25,
+        []
+      ],
+      [
+        "oligodoncia",
+        20,
+        []
+      ],
+      [
+        "macrodoncia",
+        15,
+        []
+      ],
+      [
+        "microdoncia",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-061",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "dificil",
+    "q": "¿Qué términos describen cambios en la cantidad, estructura o viabilidad celular?",
+    "a": [
+      [
+        "osteítis",
+        30,
+        []
+      ],
+      [
+        "hiperplasia",
+        25,
+        []
+      ],
+      [
+        "displasia",
+        20,
+        []
+      ],
+      [
+        "necrosis",
+        15,
+        []
+      ],
+      [
+        "apoptosis",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-063",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "dificil",
+    "q": "¿Qué términos describen aumento, disminución o alteración del desarrollo tisular?",
+    "a": [
+      [
+        "hiperplasia",
+        30,
+        []
+      ],
+      [
+        "hipoplasia",
+        25,
+        []
+      ],
+      [
+        "hipertrofia",
+        20,
+        []
+      ],
+      [
+        "atrofia",
+        15,
+        []
+      ],
+      [
+        "displasia",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-065",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "dificil",
+    "q": "¿Qué diagnósticos y condiciones corresponden a enfermedad periodontal o periimplantaria?",
+    "a": [
+      [
+        "gingivitis",
+        30,
+        []
+      ],
+      [
+        "periodontitis",
+        25,
+        []
+      ],
+      [
+        "mucositis periimplantaria",
+        20,
+        []
+      ],
+      [
+        "periimplantitis",
+        15,
+        []
+      ],
+      [
+        "absceso periodontal",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-067",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "dificil",
+    "q": "¿Qué términos clínicos son frecuentes al describir tejidos periodontales?",
+    "a": [
+      [
+        "gingivitis",
+        30,
+        []
+      ],
+      [
+        "periodontitis",
+        25,
+        []
+      ],
+      [
+        "recesión gingival",
+        20,
+        []
+      ],
+      [
+        "bolsa periodontal",
+        15,
+        []
+      ],
+      [
+        "pérdida de inserción",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-069",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "dificil",
+    "q": "¿Qué diagnósticos o condiciones se utilizan en endodoncia y patología periapical?",
+    "a": [
+      [
+        "pulpitis",
+        30,
+        []
+      ],
+      [
+        "necrosis pulpar",
+        25,
+        []
+      ],
+      [
+        "periodontitis apical",
+        20,
+        []
+      ],
+      [
+        "absceso apical",
+        15,
+        []
+      ],
+      [
+        "pulpitis irreversible",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-071",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "extremo",
+    "q": "¿Qué términos anatómicos y diagnósticos aparecen con frecuencia en endodoncia?",
+    "a": [
+      [
+        "pulpitis",
+        30,
+        []
+      ],
+      [
+        "necrosis pulpar",
+        25,
+        []
+      ],
+      [
+        "conducto radicular",
+        20,
+        []
+      ],
+      [
+        "ápice",
+        15,
+        []
+      ],
+      [
+        "periodontitis apical",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-073",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "extremo",
+    "q": "¿Qué términos se relacionan con glándulas salivales y lesiones de la mucosa oral?",
+    "a": [
+      [
+        "sialadenitis",
+        30,
+        []
+      ],
+      [
+        "xerostomía",
+        25,
+        []
+      ],
+      [
+        "sialolitiasis",
+        20,
+        []
+      ],
+      [
+        "candidiasis oral",
+        15,
+        []
+      ],
+      [
+        "mucositis",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-075",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "extremo",
+    "q": "¿Qué términos distinguen alteraciones de la saliva y procesos de la mucosa oral?",
+    "a": [
+      [
+        "xerostomía",
+        30,
+        []
+      ],
+      [
+        "hiposalivación",
+        25,
+        []
+      ],
+      [
+        "sialadenitis",
+        20,
+        []
+      ],
+      [
+        "sialolitiasis",
+        15,
+        []
+      ],
+      [
+        "mucositis",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-077",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "extremo",
+    "q": "¿Qué sufijos aparecen con frecuencia en términos médicos de enfermedad o estado patológico?",
+    "a": [
+      [
+        "-itis",
+        30,
+        []
+      ],
+      [
+        "-osis",
+        25,
+        []
+      ],
+      [
+        "-oma",
+        20,
+        []
+      ],
+      [
+        "-patía",
+        15,
+        []
+      ],
+      [
+        "-emia",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-079",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "extremo",
+    "q": "¿Qué sufijos se utilizan para nombrar procedimientos quirúrgicos?",
+    "a": [
+      [
+        "-ectomía",
+        30,
+        []
+      ],
+      [
+        "-otomía",
+        25,
+        []
+      ],
+      [
+        "-plastia",
+        20,
+        []
+      ],
+      [
+        "-rafia",
+        15,
+        []
+      ],
+      [
+        "-stomía",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-081",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "extremo",
+    "q": "¿Qué raíces se relacionan con hueso, músculo, nervio, médula y tendón?",
+    "a": [
+      [
+        "oste/o",
+        30,
+        []
+      ],
+      [
+        "mi/o",
+        25,
+        []
+      ],
+      [
+        "neur/o",
+        20,
+        []
+      ],
+      [
+        "miel/o",
+        15,
+        []
+      ],
+      [
+        "ten/o",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-083",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "extremo",
+    "q": "¿Qué raíces se relacionan con sangre, vasos y arterias?",
+    "a": [
+      [
+        "hem/o",
+        30,
+        []
+      ],
+      [
+        "hemat/o",
+        25,
+        []
+      ],
+      [
+        "angi/o",
+        20,
+        []
+      ],
+      [
+        "vas/o",
+        15,
+        []
+      ],
+      [
+        "arteri/o",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-085",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "extremo",
+    "q": "¿Qué términos describen superficies o direcciones dentarias?",
+    "a": [
+      [
+        "Mesial",
+        30,
+        []
+      ],
+      [
+        "Distal",
+        25,
+        []
+      ],
+      [
+        "Vestibular",
+        20,
+        []
+      ],
+      [
+        "Lingual",
+        15,
+        []
+      ],
+      [
+        "Palatina",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-087",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "extremo",
+    "q": "¿Qué términos describen regiones anatómicas del diente?",
+    "a": [
+      [
+        "Cervical",
+        30,
+        []
+      ],
+      [
+        "Coronal",
+        25,
+        []
+      ],
+      [
+        "Apical",
+        20,
+        []
+      ],
+      [
+        "Incisal",
+        15,
+        []
+      ],
+      [
+        "Oclusal",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-089",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "extremo",
+    "q": "¿Qué prefijos indican cantidades o multiplicidades?",
+    "a": [
+      [
+        "mono-",
+        30,
+        []
+      ],
+      [
+        "bi-",
+        25,
+        []
+      ],
+      [
+        "tri-",
+        20,
+        []
+      ],
+      [
+        "tetra-",
+        15,
+        []
+      ],
+      [
+        "poli-",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-091",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "extremo",
+    "q": "¿Qué prefijos pueden expresar velocidad, tiempo, novedad o secuencia?",
+    "a": [
+      [
+        "bradi-",
+        30,
+        []
+      ],
+      [
+        "taqui-",
+        25,
+        []
+      ],
+      [
+        "crono-",
+        20,
+        []
+      ],
+      [
+        "neo-",
+        15,
+        []
+      ],
+      [
+        "post-",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-093",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "extremo",
+    "q": "¿Qué términos odontológicos terminados en -itis describen inflamación?",
+    "a": [
+      [
+        "Gingivitis",
+        30,
+        []
+      ],
+      [
+        "Periodontitis",
+        25,
+        []
+      ],
+      [
+        "Estomatitis",
+        20,
+        []
+      ],
+      [
+        "Queilitis",
+        15,
+        []
+      ],
+      [
+        "Glositis",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-095",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "extremo",
+    "q": "¿Qué términos describen dolor en regiones oral, facial, articular o muscular?",
+    "a": [
+      [
+        "Odontalgia",
+        30,
+        []
+      ],
+      [
+        "Neuralgia",
+        25,
+        []
+      ],
+      [
+        "Artralgia",
+        20,
+        []
+      ],
+      [
+        "Mialgia",
+        15,
+        []
+      ],
+      [
+        "Cefalalgia",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-097",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "extremo",
+    "q": "¿Qué términos contienen la raíz odont/o y se relacionan con dientes?",
+    "a": [
+      [
+        "Odontología",
+        30,
+        []
+      ],
+      [
+        "Odontoblasto",
+        25,
+        []
+      ],
+      [
+        "Odontogénico",
+        20,
+        []
+      ],
+      [
+        "Odontoma",
+        15,
+        []
+      ],
+      [
+        "Odontalgia",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG6-099",
+    "cat": "Nomenclatura y etimología médica",
+    "difficulty": "extremo",
+    "q": "¿Qué términos contienen la raíz gingiv/o y se relacionan con la encía?",
+    "a": [
+      [
+        "Gingivitis",
+        30,
+        []
+      ],
+      [
+        "Gingivectomía",
+        25,
+        []
+      ],
+      [
+        "Gingivoplastia",
+        20,
+        []
+      ],
+      [
+        "Gingival",
+        15,
+        []
+      ],
+      [
+        "Gingivorragia",
+        10,
+        []
+      ]
+    ],
+    "source": "Terminología médica y odontológica: NCBI Bookshelf, Medical Terminology, 2nd ed. 2024; NLM/MedlinePlus; Andrews EA. The language of dentistry. Dent Assist. 2007;76(2):56-9. PMID 17503613."
+  },
+  {
+    "id": "ORG7-1",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "facil",
+    "q": "¿Qué efecto dentoalveolar se asocia con la succión digital persistente durante la dentición en desarrollo?",
+    "a": [
+      [
+        "mordida abierta anterior",
+        45,
+        []
+      ],
+      [
+        "aumento del resalte horizontal",
+        35,
+        []
+      ],
+      [
+        "protrusión de incisivos superiores",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-3",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "facil",
+    "q": "¿Qué variables modifican la repercusión de la succión digital sobre la oclusión?",
+    "a": [
+      [
+        "Frecuencia del hábito",
+        45,
+        []
+      ],
+      [
+        "Duración y persistencia en el tiempo",
+        35,
+        []
+      ],
+      [
+        "Intensidad y posición del dedo durante la succión",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-4",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "facil",
+    "q": "¿Qué objetivo debe perseguir el manejo de una succión digital persistente?",
+    "a": [
+      [
+        "Favorecer la reducción y abandono del hábito sin castigos",
+        45,
+        []
+      ],
+      [
+        "Utilizar refuerzo positivo y participación del niño y la familia",
+        35,
+        []
+      ],
+      [
+        "Identificar y abordar factores funcionales o emocionales asociados",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-6",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "facil",
+    "q": "¿Qué datos del uso del chupón deben registrarse para valorar su posible repercusión oclusal?",
+    "a": [
+      [
+        "Edad del niño",
+        45,
+        []
+      ],
+      [
+        "Frecuencia y duración del uso",
+        35,
+        []
+      ],
+      [
+        "Persistencia del hábito durante el día y la noche",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-7",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "facil",
+    "q": "¿Qué alteración puede asociarse con un uso prolongado del chupón?",
+    "a": [
+      [
+        "mordida abierta anterior",
+        45,
+        []
+      ],
+      [
+        "mordida cruzada posterior",
+        35,
+        []
+      ],
+      [
+        "duración y frecuencia de uso",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-8",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "facil",
+    "q": "¿Qué características del hábito de chupón son relevantes para estimar su efecto sobre la oclusión?",
+    "a": [
+      [
+        "Frecuencia de uso",
+        45,
+        []
+      ],
+      [
+        "Duración y persistencia",
+        35,
+        []
+      ],
+      [
+        "Edad y etapa de desarrollo dentario",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-9",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "facil",
+    "q": "¿Qué conducta forma parte del manejo del uso prolongado del chupón?",
+    "a": [
+      [
+        "Orientar a la familia para reducir y retirar el hábito de forma planificada",
+        45,
+        []
+      ],
+      [
+        "Emplear refuerzo positivo apropiado para la edad",
+        35,
+        []
+      ],
+      [
+        "Evitar amenazas, castigos o humillación",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-10",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "facil",
+    "q": "¿Qué alteraciones oclusales se han asociado con el uso prolongado del chupón?",
+    "a": [
+      [
+        "Mordida abierta anterior",
+        45,
+        []
+      ],
+      [
+        "Mordida cruzada posterior",
+        35,
+        []
+      ],
+      [
+        "La probabilidad depende de la duración, frecuencia y edad de abandono",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-11",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "facil",
+    "q": "¿Qué patrón puede observarse en una deglución con interposición lingual anterior?",
+    "a": [
+      [
+        "interposición de la lengua entre incisivos",
+        45,
+        []
+      ],
+      [
+        "mordida abierta anterior",
+        35,
+        []
+      ],
+      [
+        "sellado labial y función lingual",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-12",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "facil",
+    "q": "¿Qué alteración oclusal puede coexistir con una postura lingual anterior persistente?",
+    "a": [
+      [
+        "Mordida abierta anterior",
+        45,
+        []
+      ],
+      [
+        "Alteraciones de inclinación o posición incisiva",
+        35,
+        []
+      ],
+      [
+        "La postura lingual puede ser adaptativa y no demuestra por sí sola causalidad",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-13",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "facil",
+    "q": "¿Qué debe evaluarse además de la posición de la lengua cuando se sospecha interposición lingual?",
+    "a": [
+      [
+        "Patrón de deglución",
+        45,
+        []
+      ],
+      [
+        "Articulación del habla",
+        35,
+        []
+      ],
+      [
+        "Sellado labial y respiración",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-14",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "facil",
+    "q": "¿Qué hallazgos funcionales pueden acompañar a una interposición lingual anterior?",
+    "a": [
+      [
+        "Empuje lingual durante la deglución",
+        45,
+        []
+      ],
+      [
+        "Contracción o actividad compensatoria de labios",
+        35,
+        []
+      ],
+      [
+        "Alteraciones articulatorias en algunos pacientes",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-15",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "facil",
+    "q": "¿Qué principio debe guiar el manejo de una alteración funcional lingual?",
+    "a": [
+      [
+        "Identificar la causa y evaluar las funciones orofaciales",
+        45,
+        []
+      ],
+      [
+        "Indicar terapia miofuncional o fonoaudiológica cuando esté justificada",
+        35,
+        []
+      ],
+      [
+        "Coordinar la atención de obstrucción respiratoria si está presente",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-16",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "facil",
+    "q": "¿Qué debe evaluarse ante un niño con respiración oral habitual?",
+    "a": [
+      [
+        "permeabilidad nasal",
+        45,
+        []
+      ],
+      [
+        "obstrucción nasal o nasofaríngea",
+        35,
+        []
+      ],
+      [
+        "postura labial abierta",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-17",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "facil",
+    "q": "¿Qué factor etiológico debe investigarse ante respiración oral persistente?",
+    "a": [
+      [
+        "Obstrucción nasal",
+        45,
+        []
+      ],
+      [
+        "Hipertrofia adenoidea o amigdalar",
+        35,
+        []
+      ],
+      [
+        "Rinitis u otra condición que limite la respiración nasal",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-18",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "facil",
+    "q": "¿Qué manifestaciones pueden observarse en algunos niños con respiración oral persistente?",
+    "a": [
+      [
+        "Postura labial entreabierta o incompetencia labial",
+        45,
+        []
+      ],
+      [
+        "Postura baja de la lengua en algunos casos",
+        35,
+        []
+      ],
+      [
+        "Cambios dentofaciales asociados que requieren evaluación individual",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-19",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "facil",
+    "q": "¿Qué estructuras deben valorarse ante sospecha de obstrucción de la vía aérea superior?",
+    "a": [
+      [
+        "Cavidad nasal y permeabilidad de las fosas nasales",
+        45,
+        []
+      ],
+      [
+        "Nasofaringe y tejido adenoideo",
+        35,
+        []
+      ],
+      [
+        "Amígdalas y otras estructuras orofaríngeas",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-20",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "facil",
+    "q": "¿Cuál es un principio correcto de manejo de la respiración oral persistente?",
+    "a": [
+      [
+        "Investigar y tratar la causa respiratoria cuando corresponda",
+        45,
+        []
+      ],
+      [
+        "Solicitar valoración médica u otorrinolaringológica si se sospecha obstrucción",
+        35,
+        []
+      ],
+      [
+        "Coordinar el abordaje odontológico y funcional sin asumir causalidad única",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-21",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "facil",
+    "q": "¿Qué fenómeno caracteriza al bruxismo del sueño?",
+    "a": [
+      [
+        "actividad repetitiva de los músculos masticatorios durante el sueño",
+        45,
+        []
+      ],
+      [
+        "desgaste dental",
+        35,
+        []
+      ],
+      [
+        "fatiga o dolor muscular",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-22",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "facil",
+    "q": "¿Qué hallazgo dental puede observarse en algunos niños con bruxismo?",
+    "a": [
+      [
+        "Facetas de desgaste compatibles con actividad repetitiva",
+        45,
+        []
+      ],
+      [
+        "Fracturas o pérdida de estructura en casos seleccionados",
+        35,
+        []
+      ],
+      [
+        "El desgaste aislado no confirma bruxismo activo",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-23",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "facil",
+    "q": "¿Qué manifestaciones musculares pueden acompañar al bruxismo del sueño?",
+    "a": [
+      [
+        "Fatiga o dolor de músculos masticatorios al despertar",
+        45,
+        []
+      ],
+      [
+        "Sensibilidad muscular a la palpación",
+        35,
+        []
+      ],
+      [
+        "Cefalea temporal asociada en algunos pacientes",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-24",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "facil",
+    "q": "¿Qué debe evitarse al interpretar el desgaste dental en un niño?",
+    "a": [
+      [
+        "Diagnosticar bruxismo únicamente por facetas de desgaste",
+        45,
+        []
+      ],
+      [
+        "Atribuir todo desgaste a una sola causa sin diagnóstico diferencial",
+        35,
+        []
+      ],
+      [
+        "Indicar tratamiento irreversible sin valorar síntomas y contexto",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-25",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "facil",
+    "q": "¿Qué enfoque es apropiado ante sospecha de bruxismo infantil?",
+    "a": [
+      [
+        "Valorar síntomas, signos y posibles consecuencias clínicas",
+        45,
+        []
+      ],
+      [
+        "Explorar factores de sueño, medicamentos y condiciones asociadas",
+        35,
+        []
+      ],
+      [
+        "Individualizar el seguimiento y evitar intervenciones innecesarias",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-26",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "facil",
+    "q": "¿Qué conducta corresponde a la onicofagia?",
+    "a": [
+      [
+        "Morderse las uñas de forma repetitiva",
+        45,
+        []
+      ],
+      [
+        "Hábito de mordedura de uñas",
+        35,
+        []
+      ],
+      [
+        "Parafunción oral que implica contacto repetido de los dientes con las uñas",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-27",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "facil",
+    "q": "¿Qué estructuras pueden sufrir microtraumatismos por onicofagia?",
+    "a": [
+      [
+        "Lámina ungueal y tejidos periungueales",
+        45,
+        []
+      ],
+      [
+        "Bordes incisales y superficies dentarias",
+        35,
+        []
+      ],
+      [
+        "Mucosa oral o tejidos blandos por contacto traumático",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-28",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "facil",
+    "q": "¿Qué aspectos deben explorarse en la historia clínica de un niño con onicofagia?",
+    "a": [
+      [
+        "Frecuencia y duración del hábito",
+        45,
+        []
+      ],
+      [
+        "Situaciones desencadenantes o factores emocionales asociados",
+        35,
+        []
+      ],
+      [
+        "Lesiones dentales, periungueales o de tejidos blandos",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-29",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "facil",
+    "q": "¿Qué estrategia puede ser razonable ante un hábito repetitivo de mordedura de uñas?",
+    "a": [
+      [
+        "Identificar desencadenantes y establecer objetivos graduales",
+        45,
+        []
+      ],
+      [
+        "Utilizar refuerzo positivo y estrategias conductuales",
+        35,
+        []
+      ],
+      [
+        "Derivar para apoyo adicional si existe afectación emocional significativa",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-30",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "facil",
+    "q": "¿Qué debe distinguirse al valorar la repercusión oral de la onicofagia?",
+    "a": [
+      [
+        "Hábito referido frente a signos clínicos atribuibles",
+        45,
+        []
+      ],
+      [
+        "Desgaste o trauma localizado frente a maloclusión de otra causa",
+        35,
+        []
+      ],
+      [
+        "Frecuencia, duración y relación temporal con los hallazgos",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-31",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "medio",
+    "q": "¿Qué debe considerarse cuando un niño muerde lápices u otros objetos de forma repetida?",
+    "a": [
+      [
+        "frecuencia y duración del hábito",
+        45,
+        []
+      ],
+      [
+        "trauma o desgaste localizado",
+        35,
+        []
+      ],
+      [
+        "qué objeto, cuándo y con qué frecuencia lo muerde",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-32",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "medio",
+    "q": "¿Qué efectos puede producir una fuerza repetitiva localizada sobre los dientes?",
+    "a": [
+      [
+        "Desgaste o abrasión localizada",
+        45,
+        []
+      ],
+      [
+        "Microfracturas o daño de restauraciones",
+        35,
+        []
+      ],
+      [
+        "Movilidad o desplazamiento si la fuerza y exposición son suficientes",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-34",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "medio",
+    "q": "¿Qué intervención inicial puede ser apropiada para un hábito de morder objetos?",
+    "a": [
+      [
+        "Explicar los riesgos y ayudar a reconocer el hábito",
+        45,
+        []
+      ],
+      [
+        "Proponer conductas alternativas y refuerzo positivo",
+        35,
+        []
+      ],
+      [
+        "Valorar factores desencadenantes y lesiones existentes",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-35",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "medio",
+    "q": "¿Qué variables biomecánicas son relevantes ante fuerzas repetitivas sobre los dientes?",
+    "a": [
+      [
+        "Magnitud y dirección de la fuerza",
+        45,
+        []
+      ],
+      [
+        "Frecuencia y duración de la exposición",
+        35,
+        []
+      ],
+      [
+        "Distribución de la carga y respuesta de los tejidos",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-36",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "medio",
+    "q": "¿Qué características pueden describir una mordedura crónica del labio inferior?",
+    "a": [
+      [
+        "Presión o atrapamiento repetido del labio contra los incisivos",
+        45,
+        []
+      ],
+      [
+        "Alteración de la posición incisiva en casos persistentes",
+        35,
+        []
+      ],
+      [
+        "Irritación o lesión del tejido labial",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-37",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "medio",
+    "q": "¿Qué alteraciones dentoalveolares pueden asociarse con una presión labial anormal persistente?",
+    "a": [
+      [
+        "Cambios en la inclinación de los incisivos",
+        45,
+        []
+      ],
+      [
+        "Alteración del resalte horizontal",
+        35,
+        []
+      ],
+      [
+        "Cambios dependientes de la dirección y magnitud de la fuerza",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-38",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "medio",
+    "q": "¿Qué hallazgos de tejidos blandos pueden acompañar a la mordedura crónica del labio?",
+    "a": [
+      [
+        "Eritema o irritación localizada",
+        45,
+        []
+      ],
+      [
+        "Hiperqueratosis por fricción",
+        35,
+        []
+      ],
+      [
+        "Ulceración o fisuras recurrentes",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-39",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "medio",
+    "q": "¿Qué debe investigarse antes de atribuir una maloclusión a la mordedura del labio?",
+    "a": [
+      [
+        "Relación esquelética y dentoalveolar preexistente",
+        45,
+        []
+      ],
+      [
+        "Frecuencia, duración y patrón del hábito",
+        35,
+        []
+      ],
+      [
+        "Otros factores funcionales y evolución temporal",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-40",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "medio",
+    "q": "¿Qué enfoque es adecuado para manejar una mordedura labial persistente?",
+    "a": [
+      [
+        "Identificar desencadenantes y educar al paciente",
+        45,
+        []
+      ],
+      [
+        "Aplicar estrategias conductuales y refuerzo positivo",
+        35,
+        []
+      ],
+      [
+        "Tratar alteraciones dentofaciales solo tras diagnóstico individual",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-41",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "medio",
+    "q": "¿Qué debe registrarse ante un patrón de masticación predominantemente unilateral?",
+    "a": [
+      [
+        "lado preferido de masticación",
+        45,
+        []
+      ],
+      [
+        "asimetría funcional de los contactos",
+        35,
+        []
+      ],
+      [
+        "dolor o interferencia oclusal",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-42",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "medio",
+    "q": "¿Qué cambios deben explorarse en los contactos oclusales ante masticación unilateral persistente?",
+    "a": [
+      [
+        "Distribución y simetría de los contactos",
+        45,
+        []
+      ],
+      [
+        "Facetas de desgaste o interferencias",
+        35,
+        []
+      ],
+      [
+        "Dolor o limitación durante la función",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-43",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "medio",
+    "q": "¿Qué causa local debe descartarse primero ante una masticación unilateral persistente?",
+    "a": [
+      [
+        "Dolor dental o periodontal",
+        45,
+        []
+      ],
+      [
+        "Restauración alta, interferencia o alteración oclusal",
+        35,
+        []
+      ],
+      [
+        "Limitación o dolor relacionado con músculos o ATM",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-44",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "medio",
+    "q": "¿Qué diferencia debe hacerse entre preferencia masticatoria y alteración funcional?",
+    "a": [
+      [
+        "Una preferencia sin síntomas ni limitación puede ser una variación funcional",
+        45,
+        []
+      ],
+      [
+        "Dolor, limitación o asimetría requieren evaluación clínica",
+        35,
+        []
+      ],
+      [
+        "Debe investigarse una causa dental, muscular o articular antes de concluir",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-45",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "medio",
+    "q": "¿Qué evaluación complementaria puede ser útil ante una masticación unilateral persistente?",
+    "a": [
+      [
+        "Examen dental y periodontal",
+        45,
+        []
+      ],
+      [
+        "Evaluación de músculos masticatorios y ATM",
+        35,
+        []
+      ],
+      [
+        "Análisis de oclusión y función mandibular",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-46",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "medio",
+    "q": "¿Qué dato del sueño puede ser relevante al evaluar parafunciones infantiles?",
+    "a": [
+      [
+        "calidad y patrón del sueño",
+        45,
+        []
+      ],
+      [
+        "ronquido habitual o pausas respiratorias",
+        35,
+        []
+      ],
+      [
+        "coexistencia temporal y clínica",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-47",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "medio",
+    "q": "¿Qué síntoma nocturno debe motivar una evaluación adicional del sueño infantil?",
+    "a": [
+      [
+        "Ronquido habitual",
+        45,
+        []
+      ],
+      [
+        "Pausas respiratorias observadas o jadeos nocturnos",
+        35,
+        []
+      ],
+      [
+        "Sueño fragmentado o inquieto con síntomas diurnos",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-48",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "medio",
+    "q": "¿Qué relación clínica debe explorarse entre sueño y bruxismo infantil?",
+    "a": [
+      [
+        "Coexistencia con ronquido o síntomas de trastorno respiratorio del sueño",
+        45,
+        []
+      ],
+      [
+        "Despertares o fragmentación del sueño",
+        35,
+        []
+      ],
+      [
+        "La coexistencia no demuestra que el bruxismo sea causado por un trastorno específico",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-49",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "medio",
+    "q": "¿Qué conducta debe evitarse al evaluar un posible trastorno respiratorio del sueño en un niño?",
+    "a": [
+      [
+        "Diagnosticarlo solo por la presencia de bruxismo",
+        45,
+        []
+      ],
+      [
+        "Ignorar ronquido habitual o pausas respiratorias referidas",
+        35,
+        []
+      ],
+      [
+        "Sustituir la valoración médica por una impresión odontológica aislada",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-50",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "medio",
+    "q": "¿Qué fuentes de información pueden complementar la historia clínica del sueño infantil?",
+    "a": [
+      [
+        "Relato de padres o cuidadores sobre ronquido y pausas respiratorias",
+        45,
+        []
+      ],
+      [
+        "Registro de sueño y síntomas diurnos",
+        35,
+        []
+      ],
+      [
+        "Valoración médica y estudio de sueño cuando estén indicados",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-51",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "dificil",
+    "q": "¿Qué características describen una deglución funcional madura?",
+    "a": [
+      [
+        "Coordinación de lengua, labios y musculatura orofacial",
+        45,
+        []
+      ],
+      [
+        "Propulsión del bolo con contacto lingual adecuado y sin empuje interdental persistente",
+        35,
+        []
+      ],
+      [
+        "Coordinación con la fase faríngea y protección de la vía aérea",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-52",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "dificil",
+    "q": "¿Qué hallazgo puede indicar una deglución atípica con empuje lingual?",
+    "a": [
+      [
+        "Interposición o empuje anterior de la lengua durante la deglución",
+        45,
+        []
+      ],
+      [
+        "Persistencia del patrón más allá de la etapa de maduración esperada",
+        35,
+        []
+      ],
+      [
+        "Asociación con alteraciones oclusales que deben evaluarse individualmente",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-53",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "dificil",
+    "q": "¿Qué estructuras participan en la deglución además de la lengua?",
+    "a": [
+      [
+        "Labios y músculos buccinadores",
+        45,
+        []
+      ],
+      [
+        "Músculos suprahioideos y faríngeos",
+        35,
+        []
+      ],
+      [
+        "Paladar, mandíbula y estructuras laríngeas coordinadas",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-54",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "dificil",
+    "q": "¿Por qué conviene evaluar la deglución junto con la oclusión?",
+    "a": [
+      [
+        "La postura y función lingual pueden relacionarse con la posición dentoalveolar",
+        45,
+        []
+      ],
+      [
+        "La evaluación conjunta permite identificar alteraciones funcionales",
+        35,
+        []
+      ],
+      [
+        "La asociación no demuestra por sí sola una relación causal",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-55",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "dificil",
+    "q": "¿Qué principio ayuda a evitar el sobrediagnóstico de una deglución atípica?",
+    "a": [
+      [
+        "Considerar la edad y la maduración funcional",
+        45,
+        []
+      ],
+      [
+        "Valorar el patrón durante la función y no solo en reposo",
+        35,
+        []
+      ],
+      [
+        "Correlacionar hallazgos con síntomas, habla y oclusión",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-56",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "dificil",
+    "q": "¿Qué debe observarse al valorar la postura lingual en reposo?",
+    "a": [
+      [
+        "posición de la lengua y contacto con estructuras orales",
+        45,
+        []
+      ],
+      [
+        "equilibrio entre fuerzas musculares intra y extraorales",
+        35,
+        []
+      ],
+      [
+        "una posición aislada no demuestra causalidad",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-59",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "dificil",
+    "q": "¿Qué otras funciones deben explorarse si se sospecha una alteración lingual?",
+    "a": [
+      [
+        "Deglución",
+        45,
+        []
+      ],
+      [
+        "Articulación del habla",
+        35,
+        []
+      ],
+      [
+        "Respiración y sellado labial",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-61",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "dificil",
+    "q": "¿Qué debe observarse al evaluar el sellado labial en reposo?",
+    "a": [
+      [
+        "contacto labial espontáneo",
+        45,
+        []
+      ],
+      [
+        "obstrucción nasal o patrón facial",
+        35,
+        []
+      ],
+      [
+        "la respiración oral puede favorecer labios entreabiertos",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-62",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "dificil",
+    "q": "¿Qué factores pueden dificultar un sellado labial espontáneo?",
+    "a": [
+      [
+        "Obstrucción nasal o respiración oral",
+        45,
+        []
+      ],
+      [
+        "Patrón esquelético vertical o protrusión dentoalveolar",
+        35,
+        []
+      ],
+      [
+        "Longitud, tono o función de los labios",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-64",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "dificil",
+    "q": "¿Qué debe descartarse ante incompetencia labial persistente?",
+    "a": [
+      [
+        "Obstrucción nasal o nasofaríngea",
+        45,
+        []
+      ],
+      [
+        "Alteraciones dentoalveolares o esqueléticas",
+        35,
+        []
+      ],
+      [
+        "Características anatómicas o funcionales de los labios",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-65",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "dificil",
+    "q": "¿Por qué el sellado labial no debe evaluarse de forma aislada?",
+    "a": [
+      [
+        "Debe relacionarse con permeabilidad de la vía aérea",
+        45,
+        []
+      ],
+      [
+        "Se interpreta junto con patrón facial y posición dentaria",
+        35,
+        []
+      ],
+      [
+        "Requiere valorar tono, movilidad y función orofacial",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-66",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "dificil",
+    "q": "¿Por qué la edad es relevante al valorar un hábito oral?",
+    "a": [
+      [
+        "maduración de la dentición",
+        45,
+        []
+      ],
+      [
+        "duración y frecuencia",
+        35,
+        []
+      ],
+      [
+        "los efectos dependen del periodo de desarrollo",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-69",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "dificil",
+    "q": "¿Qué factor puede aumentar la probabilidad de repercusión oclusal de un hábito oral?",
+    "a": [
+      [
+        "Mayor frecuencia de exposición",
+        45,
+        []
+      ],
+      [
+        "Mayor duración y persistencia",
+        35,
+        []
+      ],
+      [
+        "Intensidad, dirección de la fuerza y etapa de desarrollo",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-70",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "dificil",
+    "q": "¿Qué debe considerarse al comparar un hábito oral entre niños de diferentes edades?",
+    "a": [
+      [
+        "Etapa de desarrollo dentario y crecimiento",
+        45,
+        []
+      ],
+      [
+        "Frecuencia, duración e intensidad del hábito",
+        35,
+        []
+      ],
+      [
+        "Variabilidad individual y presencia de otros factores",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-71",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "extremo",
+    "q": "¿Qué dos variables describen mejor la exposición a un hábito oral?",
+    "a": [
+      [
+        "frecuencia y duración",
+        45,
+        []
+      ],
+      [
+        "la exposición acumulada puede modificar la repercusión",
+        35,
+        []
+      ],
+      [
+        "periodicidad y tiempo de permanencia",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-75",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "extremo",
+    "q": "¿Qué error debe evitarse al valorar la intensidad de un hábito oral?",
+    "a": [
+      [
+        "Confundir intensidad con frecuencia o duración",
+        45,
+        []
+      ],
+      [
+        "No considerar la magnitud y dirección de la fuerza",
+        35,
+        []
+      ],
+      [
+        "Asumir que todos los hábitos producen el mismo efecto",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-76",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "extremo",
+    "q": "¿Qué puede ocurrir cuando el labio se interpone repetidamente entre los incisivos?",
+    "a": [
+      [
+        "alteración de la posición incisiva",
+        45,
+        []
+      ],
+      [
+        "relación labial con los incisivos durante cierre",
+        35,
+        []
+      ],
+      [
+        "resalte o sobremordida alterados",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-78",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "extremo",
+    "q": "¿Qué factores pueden favorecer una interposición labial persistente?",
+    "a": [
+      [
+        "Resalte horizontal aumentado",
+        45,
+        []
+      ],
+      [
+        "Incompetencia labial o dificultad para el sellado",
+        35,
+        []
+      ],
+      [
+        "Hábito adquirido o patrón funcional asociado",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-79",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "extremo",
+    "q": "¿Qué diferencia debe hacerse entre una interposición labial ocasional y una persistente?",
+    "a": [
+      [
+        "Frecuencia y duración",
+        45,
+        []
+      ],
+      [
+        "Presencia de cambios dentoalveolares o lesiones",
+        35,
+        []
+      ],
+      [
+        "Relación temporal y funcional entre hábito y hallazgos",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-80",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "extremo",
+    "q": "¿Qué objetivo tiene el manejo de una interposición labial asociada a maloclusión?",
+    "a": [
+      [
+        "Reducir el hábito mediante estrategias conductuales",
+        45,
+        []
+      ],
+      [
+        "Identificar y abordar factores funcionales o anatómicos",
+        35,
+        []
+      ],
+      [
+        "Valorar tratamiento ortodóncico solo si existe indicación diagnóstica",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-81",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "extremo",
+    "q": "¿Qué debe hacerse cuando un niño presenta más de un hábito oral?",
+    "a": [
+      [
+        "registrar cada hábito por separado",
+        45,
+        []
+      ],
+      [
+        "permite identificar factores predominantes",
+        35,
+        []
+      ],
+      [
+        "tipo, frecuencia, duración y contexto",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-85",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "extremo",
+    "q": "¿Qué ventaja tiene evaluar los hábitos dentro de un examen orofacial completo?",
+    "a": [
+      [
+        "Relacionar el hábito con estructuras y funciones",
+        45,
+        []
+      ],
+      [
+        "Identificar factores respiratorios, musculares y dentoesqueléticos",
+        35,
+        []
+      ],
+      [
+        "Evitar atribuir causalidad a un hallazgo aislado",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-86",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "extremo",
+    "q": "¿Qué cambios dentales pueden asociarse con hábitos orales persistentes?",
+    "a": [
+      [
+        "cambios en posición incisiva",
+        45,
+        []
+      ],
+      [
+        "mordida cruzada posterior",
+        35,
+        []
+      ],
+      [
+        "aumento del resalte",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-87",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "extremo",
+    "q": "¿Qué alteración transversal puede relacionarse con determinados hábitos de succión persistentes?",
+    "a": [
+      [
+        "Mordida cruzada posterior",
+        45,
+        []
+      ],
+      [
+        "Compresión del arco maxilar en algunos casos",
+        35,
+        []
+      ],
+      [
+        "La asociación depende del patrón, duración y etapa de desarrollo",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-88",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "extremo",
+    "q": "¿Qué cambio sagital puede observarse en algunos hábitos de succión persistentes?",
+    "a": [
+      [
+        "Aumento del resalte horizontal",
+        45,
+        []
+      ],
+      [
+        "Proclinación de incisivos superiores",
+        35,
+        []
+      ],
+      [
+        "Retroinclinación de incisivos inferiores en algunos patrones",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-89",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "extremo",
+    "q": "¿Qué alteración vertical es clásica en hábitos de succión persistentes?",
+    "a": [
+      [
+        "Mordida abierta anterior",
+        45,
+        []
+      ],
+      [
+        "Alteración de la erupción o inclinación incisiva",
+        35,
+        []
+      ],
+      [
+        "La magnitud depende de la exposición y del crecimiento",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-90",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "extremo",
+    "q": "¿Qué debe determinarse antes de atribuir una maloclusión a un hábito oral?",
+    "a": [
+      [
+        "Relación temporal entre el hábito y la alteración",
+        45,
+        []
+      ],
+      [
+        "Presencia de factores esqueléticos, dentarios o hereditarios",
+        35,
+        []
+      ],
+      [
+        "Frecuencia, duración, intensidad y etapa de desarrollo",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-91",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "extremo",
+    "q": "¿Qué tejido debe revisarse ante un hábito de mordedura repetitiva?",
+    "a": [
+      [
+        "labios, mejillas o mucosa",
+        45,
+        []
+      ],
+      [
+        "eritema, ulceración o hiperqueratosis",
+        35,
+        []
+      ],
+      [
+        "localización, duración y posible desencadenante",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-94",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "extremo",
+    "q": "¿Qué conducta es apropiada ante una lesión de tejidos blandos que persiste?",
+    "a": [
+      [
+        "Identificar y eliminar posibles factores traumáticos",
+        45,
+        []
+      ],
+      [
+        "Reevaluar en un plazo clínico apropiado y documentar evolución",
+        35,
+        []
+      ],
+      [
+        "Derivar o realizar estudio adicional si no cicatriza o presenta signos de alarma",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-95",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "extremo",
+    "q": "¿Qué principio ayuda a diferenciar una lesión traumática de otra patología?",
+    "a": [
+      [
+        "Correlacionar localización y causa traumática probable",
+        45,
+        []
+      ],
+      [
+        "Comprobar evolución tras eliminar el irritante",
+        35,
+        []
+      ],
+      [
+        "Investigar y derivar lesiones persistentes o sospechosas",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG7-96",
+    "cat": "Hábitos y parafunciones",
+    "difficulty": "extremo",
+    "q": "¿Qué principio es esencial al diagnosticar una parafunción?",
+    "a": [
+      [
+        "historia clínica más examen funcional",
+        45,
+        []
+      ],
+      [
+        "conducta repetitiva frente a alteración anatómica",
+        35,
+        []
+      ],
+      [
+        "temporalidad, frecuencia y coherencia clínica",
+        20,
+        []
+      ]
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion; literatura indexada sobre hábitos orales, parafunciones y desarrollo orofacial."
+  },
+  {
+    "id": "ORG8-001",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "facil",
+    "q": "Menciona un material de impresión que pueda utilizarse en procedimientos odontológicos u ortodóncicos según la indicación.",
+    "a": [
+      [
+        "Alginato",
+        30,
+        []
+      ],
+      [
+        "silicona por adición",
+        25,
+        []
+      ],
+      [
+        "silicona por condensación",
+        20,
+        []
+      ],
+      [
+        "poliéter",
+        15,
+        []
+      ],
+      [
+        "compuesto termoplástico",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-003",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "facil",
+    "q": "Menciona un tipo de cubeta que pueda emplearse para tomar una impresión.",
+    "a": [
+      [
+        "cubeta metálica perforada",
+        30,
+        []
+      ],
+      [
+        "cubeta plástica perforada",
+        25,
+        []
+      ],
+      [
+        "cubeta rim-lock",
+        20,
+        []
+      ],
+      [
+        "cubeta individual",
+        15,
+        []
+      ],
+      [
+        "cubeta seccional",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-005",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "facil",
+    "q": "Menciona un paso correcto durante el vaciado y confección de un modelo de estudio.",
+    "a": [
+      [
+        "yeso piedra",
+        30,
+        []
+      ],
+      [
+        "vibrado del yeso",
+        25,
+        []
+      ],
+      [
+        "vaciado sin burbujas",
+        20,
+        []
+      ],
+      [
+        "formación de base",
+        15,
+        []
+      ],
+      [
+        "recorte del modelo",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-007",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "facil",
+    "q": "Menciona un componente o registro relacionado con los modelos de estudio ortodóncicos.",
+    "a": [
+      [
+        "modelo superior",
+        30,
+        []
+      ],
+      [
+        "modelo inferior",
+        25,
+        []
+      ],
+      [
+        "zócalo o base",
+        20,
+        []
+      ],
+      [
+        "registro intermaxilar",
+        15,
+        []
+      ],
+      [
+        "modelo de trabajo",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-009",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "facil",
+    "q": "Menciona un análisis o medición de modelos que ayude a valorar discrepancia de espacio.",
+    "a": [
+      [
+        "Nance",
+        30,
+        []
+      ],
+      [
+        "Moyers",
+        25,
+        []
+      ],
+      [
+        "Tanaka-Johnston",
+        20,
+        []
+      ],
+      [
+        "Carey",
+        15,
+        []
+      ],
+      [
+        "perímetro de arco",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-011",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "facil",
+    "q": "Menciona un análisis cefalométrico usado en ortodoncia.",
+    "a": [
+      [
+        "Steiner",
+        30,
+        []
+      ],
+      [
+        "Ricketts",
+        25,
+        []
+      ],
+      [
+        "McNamara",
+        20,
+        []
+      ],
+      [
+        "Downs",
+        15,
+        []
+      ],
+      [
+        "Tweed",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-013",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "facil",
+    "q": "Menciona un aspecto que puede evaluarse durante el análisis de modelos ortodóncicos.",
+    "a": [
+      [
+        "discrepancia de espacio",
+        30,
+        []
+      ],
+      [
+        "forma de arco",
+        25,
+        []
+      ],
+      [
+        "simetría transversal",
+        20,
+        []
+      ],
+      [
+        "relación molar",
+        15,
+        []
+      ],
+      [
+        "relación canina",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-015",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "facil",
+    "q": "Menciona una fotografía clínica habitual en los registros ortodóncicos.",
+    "a": [
+      [
+        "fotografía frontal",
+        30,
+        []
+      ],
+      [
+        "perfil",
+        25,
+        []
+      ],
+      [
+        "sonrisa",
+        20,
+        []
+      ],
+      [
+        "intraoral frontal",
+        15,
+        []
+      ],
+      [
+        "intraoral lateral",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-017",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "facil",
+    "q": "Menciona un mantenedor de espacio que pueda indicarse después de una pérdida prematura dental según el caso.",
+    "a": [
+      [
+        "banda y asa",
+        30,
+        []
+      ],
+      [
+        "corona y asa",
+        25,
+        []
+      ],
+      [
+        "arco lingual",
+        20,
+        []
+      ],
+      [
+        "botón de Nance",
+        15,
+        []
+      ],
+      [
+        "arco transpalatino",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-021",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "facil",
+    "q": "Menciona un mantenedor de espacio bilateral que pueda utilizarse según la arcada y el diagnóstico.",
+    "a": [
+      [
+        "arco lingual",
+        30,
+        []
+      ],
+      [
+        "banda y asa",
+        25,
+        []
+      ],
+      [
+        "botón de Nance",
+        20,
+        []
+      ],
+      [
+        "arco transpalatino",
+        15,
+        []
+      ],
+      [
+        "placa removible mantenedora",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-023",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "facil",
+    "q": "Menciona un aparato fijo palatino que conecte o controle molares superiores.",
+    "a": [
+      [
+        "arco transpalatino",
+        30,
+        []
+      ],
+      [
+        "botón de Nance",
+        25,
+        []
+      ],
+      [
+        "quad-helix",
+        20,
+        []
+      ],
+      [
+        "barra palatina",
+        15,
+        []
+      ],
+      [
+        "placa removible",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-025",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "facil",
+    "q": "Menciona un mantenedor de espacio que pueda considerarse ante pérdida prematura antes de la erupción del primer molar permanente.",
+    "a": [
+      [
+        "zapato distal",
+        30,
+        []
+      ],
+      [
+        "banda y asa",
+        25,
+        []
+      ],
+      [
+        "corona y asa",
+        20,
+        []
+      ],
+      [
+        "botón de Nance",
+        15,
+        []
+      ],
+      [
+        "arco lingual",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-027",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "facil",
+    "q": "Menciona un elemento activo que pueda utilizarse para recuperar espacio o mover un diente de forma localizada.",
+    "a": [
+      [
+        "resorte de dedo",
+        30,
+        []
+      ],
+      [
+        "resorte helicoidal",
+        25,
+        []
+      ],
+      [
+        "tornillo sagital",
+        20,
+        []
+      ],
+      [
+        "arco vestibular activo",
+        15,
+        []
+      ],
+      [
+        "resorte en Z",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-029",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "facil",
+    "q": "Menciona un resorte o elemento activo que pueda producir movimiento dentario en una placa removible.",
+    "a": [
+      [
+        "resorte en Z",
+        30,
+        []
+      ],
+      [
+        "resorte de dedo",
+        25,
+        []
+      ],
+      [
+        "resorte de Coffin",
+        20,
+        []
+      ],
+      [
+        "arco vestibular",
+        15,
+        []
+      ],
+      [
+        "tornillo de expansión",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-031",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "medio",
+    "q": "Menciona un elemento activo que pueda incorporarse a una placa para recuperar espacio.",
+    "a": [
+      [
+        "tornillo sagital",
+        30,
+        []
+      ],
+      [
+        "tornillo transversal",
+        25,
+        []
+      ],
+      [
+        "resorte de dedo",
+        20,
+        []
+      ],
+      [
+        "resorte en Z",
+        15,
+        []
+      ],
+      [
+        "arco vestibular",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-033",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "medio",
+    "q": "Menciona un tipo de corte o seccionamiento acrílico usado para dirigir movimientos en una placa activa.",
+    "a": [
+      [
+        "corte sagital",
+        30,
+        []
+      ],
+      [
+        "corte transversal",
+        25,
+        []
+      ],
+      [
+        "corte en abanico",
+        20,
+        []
+      ],
+      [
+        "corte asimétrico",
+        15,
+        []
+      ],
+      [
+        "corte sectorial",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-035",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "medio",
+    "q": "Menciona un tipo de tornillo que pueda incorporarse a un aparato removible de expansión o movimiento.",
+    "a": [
+      [
+        "tornillo medio",
+        30,
+        []
+      ],
+      [
+        "tornillo sectorial",
+        25,
+        []
+      ],
+      [
+        "tornillo en abanico",
+        20,
+        []
+      ],
+      [
+        "tornillo sagital",
+        15,
+        []
+      ],
+      [
+        "tornillo tridireccional",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-037",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "medio",
+    "q": "Menciona un aparato que pueda producir expansión transversal según el diagnóstico.",
+    "a": [
+      [
+        "quad-helix",
+        30,
+        []
+      ],
+      [
+        "bi-helix",
+        25,
+        []
+      ],
+      [
+        "arco transpalatino activado",
+        20,
+        []
+      ],
+      [
+        "placa de expansión",
+        15,
+        []
+      ],
+      [
+        "disyuntor tipo Haas",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-039",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "medio",
+    "q": "Menciona un aparato o diseño con hélices que pueda utilizarse para expansión o control transversal.",
+    "a": [
+      [
+        "bi-helix",
+        30,
+        []
+      ],
+      [
+        "quad-helix",
+        25,
+        []
+      ],
+      [
+        "arco lingual activado",
+        20,
+        []
+      ],
+      [
+        "placa de expansión",
+        15,
+        []
+      ],
+      [
+        "tornillo transversal",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-041",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "medio",
+    "q": "Menciona un disyuntor o expansor maxilar usado para expansión rápida o control transversal.",
+    "a": [
+      [
+        "Hyrax",
+        30,
+        []
+      ],
+      [
+        "Haas",
+        25,
+        []
+      ],
+      [
+        "McNamara",
+        20,
+        []
+      ],
+      [
+        "quad-helix",
+        15,
+        []
+      ],
+      [
+        "placa de expansión",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-043",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "medio",
+    "q": "Menciona un tipo de expansor rápido maxilar.",
+    "a": [
+      [
+        "Haas",
+        30,
+        []
+      ],
+      [
+        "Hyrax",
+        25,
+        []
+      ],
+      [
+        "McNamara",
+        20,
+        []
+      ],
+      [
+        "quad-helix",
+        15,
+        []
+      ],
+      [
+        "placa Schwarz",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-045",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "medio",
+    "q": "Menciona un aparato de expansión maxilar con cobertura oclusal o férulas acrílicas.",
+    "a": [
+      [
+        "McNamara",
+        30,
+        []
+      ],
+      [
+        "Hyrax",
+        25,
+        []
+      ],
+      [
+        "Haas",
+        20,
+        []
+      ],
+      [
+        "quad-helix",
+        15,
+        []
+      ],
+      [
+        "placa en abanico",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-047",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "medio",
+    "q": "Menciona un diseño que permita expansión diferencial o sectorial.",
+    "a": [
+      [
+        "tornillo en abanico",
+        30,
+        []
+      ],
+      [
+        "placa fan-type",
+        25,
+        []
+      ],
+      [
+        "tornillo sectorial",
+        20,
+        []
+      ],
+      [
+        "placa seccionada",
+        15,
+        []
+      ],
+      [
+        "expansor diferencial",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-049",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "medio",
+    "q": "Menciona un componente acrílico pasivo presente en aparatos removibles u ortopédicos.",
+    "a": [
+      [
+        "acrílico base",
+        30,
+        []
+      ],
+      [
+        "placa palatina",
+        25,
+        []
+      ],
+      [
+        "placa lingual",
+        20,
+        []
+      ],
+      [
+        "bloque acrílico",
+        15,
+        []
+      ],
+      [
+        "férula acrílica",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-051",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "dificil",
+    "q": "Menciona un componente activo capaz de generar fuerza en un aparato ortodóncico u ortopédico.",
+    "a": [
+      [
+        "tornillo",
+        30,
+        []
+      ],
+      [
+        "resorte",
+        25,
+        []
+      ],
+      [
+        "arco vestibular activo",
+        20,
+        []
+      ],
+      [
+        "elástico",
+        15,
+        []
+      ],
+      [
+        "hélice activada",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-053",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "dificil",
+    "q": "Menciona un elemento retentivo usado para estabilizar un aparato removible.",
+    "a": [
+      [
+        "gancho Adams",
+        30,
+        []
+      ],
+      [
+        "gancho circunferencial",
+        25,
+        []
+      ],
+      [
+        "gancho bola",
+        20,
+        []
+      ],
+      [
+        "gancho en flecha",
+        15,
+        []
+      ],
+      [
+        "gancho C",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-055",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "dificil",
+    "q": "Menciona un tipo de gancho usado para retención en aparatos removibles.",
+    "a": [
+      [
+        "Adams",
+        30,
+        []
+      ],
+      [
+        "circunferencial",
+        25,
+        []
+      ],
+      [
+        "bola",
+        20,
+        []
+      ],
+      [
+        "flecha",
+        15,
+        []
+      ],
+      [
+        "C",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-059",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "dificil",
+    "q": "Menciona un gancho que pueda aprovechar zonas interproximales o retentivas.",
+    "a": [
+      [
+        "gancho bola",
+        30,
+        []
+      ],
+      [
+        "Adams",
+        25,
+        []
+      ],
+      [
+        "circunferencial",
+        20,
+        []
+      ],
+      [
+        "flecha",
+        15,
+        []
+      ],
+      [
+        "C",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-061",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "dificil",
+    "q": "Menciona un diseño de gancho o retenedor empleado en aparatología removible.",
+    "a": [
+      [
+        "gancho en flecha",
+        30,
+        []
+      ],
+      [
+        "Adams",
+        25,
+        []
+      ],
+      [
+        "bola",
+        20,
+        []
+      ],
+      [
+        "circunferencial",
+        15,
+        []
+      ],
+      [
+        "C",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-063",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "dificil",
+    "q": "Menciona un gancho simple que pueda utilizarse para retención de una placa.",
+    "a": [
+      [
+        "gancho C",
+        30,
+        []
+      ],
+      [
+        "circunferencial",
+        25,
+        []
+      ],
+      [
+        "Adams",
+        20,
+        []
+      ],
+      [
+        "bola",
+        15,
+        []
+      ],
+      [
+        "flecha",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-065",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "dificil",
+    "q": "Menciona un tipo de alambre empleado en ortodoncia o en fabricación de aparatos.",
+    "a": [
+      [
+        "acero inoxidable",
+        30,
+        []
+      ],
+      [
+        "níquel-titanio",
+        25,
+        []
+      ],
+      [
+        "beta-titanio",
+        20,
+        []
+      ],
+      [
+        "cromo-cobalto",
+        15,
+        []
+      ],
+      [
+        "alambre trenzado",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-067",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "dificil",
+    "q": "Menciona un doblez o elemento de alambre que aumente longitud efectiva, flexibilidad o permita activación.",
+    "a": [
+      [
+        "hélice",
+        30,
+        []
+      ],
+      [
+        "loop",
+        25,
+        []
+      ],
+      [
+        "omega",
+        20,
+        []
+      ],
+      [
+        "U-loop",
+        15,
+        []
+      ],
+      [
+        "doblez de ajuste",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-069",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "dificil",
+    "q": "Menciona un tipo de loop o doblez utilizado para activación o elasticidad del alambre.",
+    "a": [
+      [
+        "U-loop",
+        30,
+        []
+      ],
+      [
+        "omega loop",
+        25,
+        []
+      ],
+      [
+        "hélice",
+        20,
+        []
+      ],
+      [
+        "loop vertical",
+        15,
+        []
+      ],
+      [
+        "loop horizontal",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-071",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "extremo",
+    "q": "Menciona un doblez de alambre empleado para ajuste o activación.",
+    "a": [
+      [
+        "omega loop",
+        30,
+        []
+      ],
+      [
+        "U-loop",
+        25,
+        []
+      ],
+      [
+        "hélice",
+        20,
+        []
+      ],
+      [
+        "doblez de compensación",
+        15,
+        []
+      ],
+      [
+        "doblez de ajuste",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-073",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "extremo",
+    "q": "Menciona un tipo de arco vestibular usado en placas removibles o retenedores.",
+    "a": [
+      [
+        "arco Hawley",
+        30,
+        []
+      ],
+      [
+        "arco vestibular corto",
+        25,
+        []
+      ],
+      [
+        "arco vestibular largo",
+        20,
+        []
+      ],
+      [
+        "arco con asas",
+        15,
+        []
+      ],
+      [
+        "arco labial activo",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-075",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "extremo",
+    "q": "Menciona un diseño de arco vestibular que pueda emplearse para control o retención anterior.",
+    "a": [
+      [
+        "arco vestibular largo",
+        30,
+        []
+      ],
+      [
+        "arco Hawley",
+        25,
+        []
+      ],
+      [
+        "arco corto",
+        20,
+        []
+      ],
+      [
+        "arco con loops",
+        15,
+        []
+      ],
+      [
+        "arco activo",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-077",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "extremo",
+    "q": "Menciona un elemento expansivo que pueda incorporarse a un aparato removible o fijo.",
+    "a": [
+      [
+        "resorte de Coffin",
+        30,
+        []
+      ],
+      [
+        "tornillo de expansión",
+        25,
+        []
+      ],
+      [
+        "quad-helix",
+        20,
+        []
+      ],
+      [
+        "bi-helix",
+        15,
+        []
+      ],
+      [
+        "resorte helicoidal",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-079",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "extremo",
+    "q": "Menciona un doblez usado para adaptar, compensar o ajustar un alambre alrededor de dientes.",
+    "a": [
+      [
+        "doblez de adaptación",
+        30,
+        []
+      ],
+      [
+        "doblez de compensación",
+        25,
+        []
+      ],
+      [
+        "doblez en bayoneta",
+        20,
+        []
+      ],
+      [
+        "step-up",
+        15,
+        []
+      ],
+      [
+        "step-down",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-083",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "extremo",
+    "q": "Menciona un aparato que pueda conservar espacio después de una pérdida prematura unilateral según el diente y etapa de erupción.",
+    "a": [
+      [
+        "banda y asa",
+        30,
+        []
+      ],
+      [
+        "corona y asa",
+        25,
+        []
+      ],
+      [
+        "zapato distal",
+        20,
+        []
+      ],
+      [
+        "placa removible mantenedora",
+        15,
+        []
+      ],
+      [
+        "mantenedor funcional",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-085",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "extremo",
+    "q": "Menciona una opción de mantenedor bilateral inferior según la dentición y el diagnóstico.",
+    "a": [
+      [
+        "arco lingual",
+        30,
+        []
+      ],
+      [
+        "placa removible",
+        25,
+        []
+      ],
+      [
+        "mantenedor bilateral",
+        20,
+        []
+      ],
+      [
+        "arco lingual soldado",
+        15,
+        []
+      ],
+      [
+        "placa acrílica retenida",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-087",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "extremo",
+    "q": "Menciona una verificación importante al seleccionar una cubeta de impresión.",
+    "a": [
+      [
+        "probar cubeta",
+        30,
+        []
+      ],
+      [
+        "verificar extensión vestibular",
+        25,
+        []
+      ],
+      [
+        "comprobar espacio",
+        20,
+        []
+      ],
+      [
+        "centrar la cubeta",
+        15,
+        []
+      ],
+      [
+        "evitar contacto traumático",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-089",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "extremo",
+    "q": "Menciona un paso correcto durante la manipulación y carga del alginato.",
+    "a": [
+      [
+        "medir agua",
+        30,
+        []
+      ],
+      [
+        "medir polvo",
+        25,
+        []
+      ],
+      [
+        "espatular vigorosamente",
+        20,
+        []
+      ],
+      [
+        "cargar la cubeta",
+        15,
+        []
+      ],
+      [
+        "tiempo de trabajo",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-091",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "extremo",
+    "q": "Menciona una medida correcta de desinfección y manejo de una impresión.",
+    "a": [
+      [
+        "enjuague inicial",
+        30,
+        []
+      ],
+      [
+        "desinfección compatible",
+        25,
+        []
+      ],
+      [
+        "tiempo de contacto",
+        20,
+        []
+      ],
+      [
+        "enjuague posterior",
+        15,
+        []
+      ],
+      [
+        "identificar impresión",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-093",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "extremo",
+    "q": "Menciona un tipo de registro intermaxilar o de mordida que pueda usarse en ortodoncia.",
+    "a": [
+      [
+        "cera de mordida",
+        30,
+        []
+      ],
+      [
+        "silicona de registro",
+        25,
+        []
+      ],
+      [
+        "máxima intercuspidación",
+        20,
+        []
+      ],
+      [
+        "relación céntrica",
+        15,
+        []
+      ],
+      [
+        "registro constructivo",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-095",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "extremo",
+    "q": "Menciona un análisis útil para valorar espacio disponible o requerido en dentición mixta.",
+    "a": [
+      [
+        "Moyers",
+        30,
+        []
+      ],
+      [
+        "Tanaka-Johnston",
+        25,
+        []
+      ],
+      [
+        "Nance",
+        20,
+        []
+      ],
+      [
+        "Carey",
+        15,
+        []
+      ],
+      [
+        "análisis de espacio",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-097",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "extremo",
+    "q": "Menciona un método útil para predecir el tamaño de dientes no erupcionados o valorar discrepancia de espacio.",
+    "a": [
+      [
+        "Tanaka-Johnston",
+        30,
+        []
+      ],
+      [
+        "Moyers",
+        25,
+        []
+      ],
+      [
+        "Nance",
+        20,
+        []
+      ],
+      [
+        "Carey",
+        15,
+        []
+      ],
+      [
+        "discrepancia dentoalveolar",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  },
+  {
+    "id": "ORG8-099",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "extremo",
+    "q": "Menciona una medición o análisis útil para valorar proporciones de tamaño dentario entre arcadas.",
+    "a": [
+      [
+        "Bolton total",
+        30,
+        []
+      ],
+      [
+        "Bolton anterior",
+        25,
+        []
+      ],
+      [
+        "medición mesiodistal",
+        20,
+        []
+      ],
+      [
+        "proporción interarcada",
+        15,
+        []
+      ],
+      [
+        "discrepancia dental",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura odontológica y de materiales dentales; evidencia indexada sobre modelos, impresiones, aparatos ortodóncicos y mantenimiento de espacio."
+  }
+]

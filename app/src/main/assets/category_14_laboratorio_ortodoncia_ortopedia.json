@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "LAB14-001",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "facil",
+    "q": "Menciona un material de impresión que pueda utilizarse en procedimientos odontológicos u ortodóncicos según la indicación.",
+    "q_en": "Name one valid example or step related to impression taking in orthodontic laboratory work.",
+    "a": [
+      [
+        "Alginato",
+        40,
+        []
+      ],
+      [
+        "silicona por adición",
+        35,
+        []
+      ],
+      [
+        "silicona por condensación",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Alginate",
+      "silicona por adición",
+      "silicona por condensación"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Anusavice KJ, Shen C, Rawls HR. Phillips' Science of Dental Materials. 12th ed. Elsevier; 2013.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-002",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "facil",
+    "q": "Menciona un tipo de cubeta que pueda emplearse para tomar una impresión.",
+    "q_en": "Name one valid example or step related to impression taking in orthodontic laboratory work.",
+    "a": [
+      [
+        "cubeta metálica perforada",
+        40,
+        []
+      ],
+      [
+        "cubeta plástica perforada",
+        35,
+        []
+      ],
+      [
+        "cubeta rim-lock",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "perforated metal impression tray",
+      "cubeta plástica perforada",
+      "cubeta rim-lock"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Anusavice KJ, Shen C, Rawls HR. Phillips' Science of Dental Materials. 12th ed. Elsevier; 2013.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-003",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "facil",
+    "q": "Menciona una verificación importante al seleccionar una cubeta de impresión.",
+    "q_en": "Name one valid example or step related to impression taking in orthodontic laboratory work.",
+    "a": [
+      [
+        "probar tamaño de cubeta",
+        40,
+        []
+      ],
+      [
+        "verificar extensión vestibular",
+        35,
+        []
+      ],
+      [
+        "comprobar espacio para material",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "checking impression tray size",
+      "verificar extensión vestibular",
+      "comprobar espacio para material"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Anusavice KJ, Shen C, Rawls HR. Phillips' Science of Dental Materials. 12th ed. Elsevier; 2013.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-004",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "facil",
+    "q": "Menciona un paso correcto durante la manipulación y carga del alginato siguiendo las instrucciones del fabricante.",
+    "q_en": "Name one valid example or step related to impression taking in orthodontic laboratory work.",
+    "a": [
+      [
+        "medir el agua con la proporción indicada por el fabricante",
+        40,
+        []
+      ],
+      [
+        "medir el polvo según la dosificación indicada",
+        35,
+        []
+      ],
+      [
+        "espatular de manera uniforme durante el tiempo recomendado",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "measuring water according to the manufacturer's ratio",
+      "medir el polvo según la dosificación indicada",
+      "espatular de manera uniforme durante el tiempo recomendado"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Anusavice KJ, Shen C, Rawls HR. Phillips' Science of Dental Materials. 12th ed. Elsevier; 2013.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-005",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "facil",
+    "q": "Indica un paso correcto durante la manipulación y carga del alginato.",
+    "q_en": "Name one valid example or step related to impression taking in orthodontic laboratory work.",
+    "a": [
+      [
+        "medir agua",
+        40,
+        []
+      ],
+      [
+        "medir polvo",
+        35,
+        []
+      ],
+      [
+        "espatular vigorosamente",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "measuring water",
+      "medir polvo",
+      "espatular vigorosamente"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Anusavice KJ, Shen C, Rawls HR. Phillips' Science of Dental Materials. 12th ed. Elsevier; 2013.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-006",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "facil",
+    "q": "Menciona un paso correcto durante el vaciado y confección de un modelo de estudio.",
+    "q_en": "Name one valid example or step related to impression taking in orthodontic laboratory work.",
+    "a": [
+      [
+        "yeso piedra",
+        40,
+        []
+      ],
+      [
+        "vibrado del yeso",
+        35,
+        []
+      ],
+      [
+        "vaciado sin burbujas",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "dental stone",
+      "vibrado del yeso",
+      "vaciado sin burbujas"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Anusavice KJ, Shen C, Rawls HR. Phillips' Science of Dental Materials. 12th ed. Elsevier; 2013.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-007",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "facil",
+    "q": "Menciona una medida correcta de desinfección y manejo de una impresión.",
+    "q_en": "Name one valid example or step related to impression taking in orthodontic laboratory work.",
+    "a": [
+      [
+        "enjuague inicial",
+        40,
+        []
+      ],
+      [
+        "desinfección compatible",
+        35,
+        []
+      ],
+      [
+        "tiempo de contacto",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "initial rinsing",
+      "desinfección compatible",
+      "tiempo de contacto"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Anusavice KJ, Shen C, Rawls HR. Phillips' Science of Dental Materials. 12th ed. Elsevier; 2013.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-008",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "facil",
+    "q": "Menciona un tipo de registro intermaxilar o de mordida que pueda usarse en ortodoncia.",
+    "q_en": "Name one valid example or step related to impression taking in orthodontic laboratory work.",
+    "a": [
+      [
+        "cera de mordida",
+        40,
+        []
+      ],
+      [
+        "silicona de registro",
+        35,
+        []
+      ],
+      [
+        "registro en máxima intercuspidación",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "bite wax",
+      "silicona de registro",
+      "registro en máxima intercuspidación"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Anusavice KJ, Shen C, Rawls HR. Phillips' Science of Dental Materials. 12th ed. Elsevier; 2013.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-009",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "facil",
+    "q": "Menciona un componente o registro relacionado con los modelos de estudio ortodóncicos.",
+    "q_en": "Name one valid example or step related to impression taking in orthodontic laboratory work.",
+    "a": [
+      [
+        "modelo superior",
+        40,
+        []
+      ],
+      [
+        "modelo inferior",
+        35,
+        []
+      ],
+      [
+        "zócalo o base",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "upper model",
+      "modelo inferior",
+      "zócalo o base"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Anusavice KJ, Shen C, Rawls HR. Phillips' Science of Dental Materials. 12th ed. Elsevier; 2013.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-010",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "facil",
+    "q": "Menciona un análisis útil para valorar espacio disponible o requerido en dentición mixta.",
+    "q_en": "Name one valid example or step related to analysis and diagnosis in orthodontic laboratory work.",
+    "a": [
+      [
+        "Moyers",
+        40,
+        []
+      ],
+      [
+        "Tanaka-Johnston",
+        35,
+        []
+      ],
+      [
+        "Nance",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Moyers analysis",
+      "Tanaka-Johnston analysis",
+      "Nance analysis"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR, Fields HW, Larson B, Sarver DM. Contemporary Orthodontics. 6th ed. Elsevier; 2018.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-011",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "facil",
+    "q": "Menciona un método útil para predecir el tamaño de dientes no erupcionados o valorar discrepancia de espacio.",
+    "q_en": "Name one valid example or step related to analysis and diagnosis in orthodontic laboratory work.",
+    "a": [
+      [
+        "Tanaka-Johnston",
+        40,
+        []
+      ],
+      [
+        "Moyers",
+        35,
+        []
+      ],
+      [
+        "Nance",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Tanaka-Johnston analysis",
+      "Moyers analysis",
+      "Nance analysis"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR, Fields HW, Larson B, Sarver DM. Contemporary Orthodontics. 6th ed. Elsevier; 2018.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-012",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "facil",
+    "q": "Menciona un análisis o medición de modelos que ayude a valorar discrepancia de espacio.",
+    "q_en": "Name one valid example or step related to analysis and diagnosis in orthodontic laboratory work.",
+    "a": [
+      [
+        "Nance",
+        40,
+        []
+      ],
+      [
+        "Moyers",
+        35,
+        []
+      ],
+      [
+        "Tanaka-Johnston",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Nance analysis",
+      "Moyers analysis",
+      "Tanaka-Johnston analysis"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR, Fields HW, Larson B, Sarver DM. Contemporary Orthodontics. 6th ed. Elsevier; 2018.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-013",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "facil",
+    "q": "Menciona una medición o análisis útil para valorar proporciones de tamaño dentario entre arcadas.",
+    "q_en": "Name one valid example or step related to analysis and diagnosis in orthodontic laboratory work.",
+    "a": [
+      [
+        "Bolton total",
+        40,
+        []
+      ],
+      [
+        "Bolton anterior",
+        35,
+        []
+      ],
+      [
+        "medición mesiodistal",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "overall Bolton analysis",
+      "Bolton anterior",
+      "medición mesiodistal"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR, Fields HW, Larson B, Sarver DM. Contemporary Orthodontics. 6th ed. Elsevier; 2018.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-014",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "facil",
+    "q": "Menciona un análisis cefalométrico usado en ortodoncia.",
+    "q_en": "Name one valid example or step related to analysis and diagnosis in orthodontic laboratory work.",
+    "a": [
+      [
+        "Steiner",
+        40,
+        []
+      ],
+      [
+        "Ricketts",
+        35,
+        []
+      ],
+      [
+        "McNamara",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Steiner analysis",
+      "Ricketts",
+      "McNamara expander"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR, Fields HW, Larson B, Sarver DM. Contemporary Orthodontics. 6th ed. Elsevier; 2018.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-015",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "facil",
+    "q": "Menciona un aspecto que puede evaluarse durante el análisis de modelos ortodóncicos.",
+    "q_en": "Name one valid example or step related to analysis and diagnosis in orthodontic laboratory work.",
+    "a": [
+      [
+        "discrepancia de espacio",
+        40,
+        []
+      ],
+      [
+        "forma de arco",
+        35,
+        []
+      ],
+      [
+        "simetría transversal",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "space discrepancy",
+      "forma de arco",
+      "simetría transversal"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR, Fields HW, Larson B, Sarver DM. Contemporary Orthodontics. 6th ed. Elsevier; 2018.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-016",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "facil",
+    "q": "Menciona una fotografía clínica habitual en los registros ortodóncicos.",
+    "q_en": "Name one valid example or step related to analysis and diagnosis in orthodontic laboratory work.",
+    "a": [
+      [
+        "fotografía frontal",
+        40,
+        []
+      ],
+      [
+        "perfil",
+        35,
+        []
+      ],
+      [
+        "sonrisa",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "frontal photograph",
+      "perfil",
+      "sonrisa"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR, Fields HW, Larson B, Sarver DM. Contemporary Orthodontics. 6th ed. Elsevier; 2018.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-017",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "facil",
+    "q": "Menciona un estudio radiográfico que pueda formar parte del diagnóstico ortodóncico según la indicación.",
+    "q_en": "Name one valid example or step related to analysis and diagnosis in orthodontic laboratory work.",
+    "a": [
+      [
+        "panorámica",
+        40,
+        []
+      ],
+      [
+        "lateral de cráneo",
+        35,
+        []
+      ],
+      [
+        "periapical",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "panoramic radiograph",
+      "lateral de cráneo",
+      "periapical"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR, Fields HW, Larson B, Sarver DM. Contemporary Orthodontics. 6th ed. Elsevier; 2018.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-018",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "facil",
+    "q": "Menciona un mantenedor de espacio que pueda indicarse después de una pérdida prematura dental según el caso.",
+    "q_en": "Name one valid example or step related to space maintainers in orthodontic laboratory work.",
+    "a": [
+      [
+        "banda y asa",
+        40,
+        []
+      ],
+      [
+        "corona y asa",
+        35,
+        []
+      ],
+      [
+        "arco lingual",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "band-and-loop",
+      "crown-and-loop",
+      "lingual arch"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Dean JA, editor. McDonald and Avery's Dentistry for the Child and Adolescent. 11th ed. Elsevier; 2022.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-019",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "facil",
+    "q": "Menciona un mantenedor de espacio unilateral que pueda indicarse según el diente perdido y la etapa de erupción.",
+    "q_en": "Name one valid example or step related to space maintainers in orthodontic laboratory work.",
+    "a": [
+      [
+        "corona y asa",
+        40,
+        []
+      ],
+      [
+        "banda y asa",
+        35,
+        []
+      ],
+      [
+        "zapato distal cuando está indicado por la pérdida prematura del segundo molar temporal antes de la erupción del primer molar permanente",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "crown-and-loop",
+      "band-and-loop",
+      "zapato distal cuando está indicado por la pérdida prematura del segundo molar temporal antes de la erupción del primer molar permanente"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Dean JA, editor. McDonald and Avery's Dentistry for the Child and Adolescent. 11th ed. Elsevier; 2022.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-020",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "facil",
+    "q": "Menciona un mantenedor de espacio bilateral que pueda utilizarse según la arcada y el diagnóstico.",
+    "q_en": "Name one valid example or step related to space maintainers in orthodontic laboratory work.",
+    "a": [
+      [
+        "arco lingual",
+        40,
+        []
+      ],
+      [
+        "banda y asa",
+        35,
+        []
+      ],
+      [
+        "botón de Nance",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "lingual arch",
+      "band-and-loop",
+      "Nance button"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Dean JA, editor. McDonald and Avery's Dentistry for the Child and Adolescent. 11th ed. Elsevier; 2022.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-021",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "medio",
+    "q": "Menciona un aparato superior que pueda ayudar a conservar espacio o controlar molares.",
+    "q_en": "Name one valid example or step related to space maintainers in orthodontic laboratory work.",
+    "a": [
+      [
+        "botón de Nance",
+        40,
+        []
+      ],
+      [
+        "arco transpalatino",
+        35,
+        []
+      ],
+      [
+        "banda y asa en arcada superior",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Nance button",
+      "transpalatal arch",
+      "banda y asa en arcada superior"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Dean JA, editor. McDonald and Avery's Dentistry for the Child and Adolescent. 11th ed. Elsevier; 2022.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-022",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "medio",
+    "q": "Menciona un aparato fijo palatino que conecte o controle molares superiores.",
+    "q_en": "Name one valid example or step related to space maintainers in orthodontic laboratory work.",
+    "a": [
+      [
+        "arco transpalatino",
+        40,
+        []
+      ],
+      [
+        "botón de Nance",
+        35,
+        []
+      ],
+      [
+        "quad-helix",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "transpalatal arch",
+      "Nance button",
+      "quad-helix"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Dean JA, editor. McDonald and Avery's Dentistry for the Child and Adolescent. 11th ed. Elsevier; 2022.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-023",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "medio",
+    "q": "¿Qué mantenedor está específicamente indicado cuando se pierde prematuramente el segundo molar temporal antes de la erupción del primer molar permanente?",
+    "q_en": "Name one valid example or step related to space maintainers in orthodontic laboratory work.",
+    "a": [
+      [
+        "zapato distal",
+        40,
+        []
+      ],
+      [
+        "zapata distal",
+        35,
+        []
+      ],
+      [
+        "mantenedor tipo zapata distal",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "distal shoe",
+      "zapata distal",
+      "mantenedor tipo zapata distal"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Dean JA, editor. McDonald and Avery's Dentistry for the Child and Adolescent. 11th ed. Elsevier; 2022.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-024",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "medio",
+    "q": "Menciona una modalidad de mantenedor removible de espacio.",
+    "q_en": "Name one valid example or step related to space maintainers in orthodontic laboratory work.",
+    "a": [
+      [
+        "placa acrílica",
+        40,
+        []
+      ],
+      [
+        "Hawley modificada",
+        35,
+        []
+      ],
+      [
+        "placa con diente protésico",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "acrylic plate",
+      "Hawley modificada",
+      "placa con diente protésico"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Dean JA, editor. McDonald and Avery's Dentistry for the Child and Adolescent. 11th ed. Elsevier; 2022.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-025",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "medio",
+    "q": "Menciona una situación clínica que puede justificar conservar longitud o espacio de arco.",
+    "q_en": "Name one valid example or step related to space maintainers in orthodontic laboratory work.",
+    "a": [
+      [
+        "pérdida prematura de temporal",
+        40,
+        []
+      ],
+      [
+        "riesgo de cierre de espacio",
+        35,
+        []
+      ],
+      [
+        "erupción tardía del sucesor",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "pérdida prematura de temporal",
+      "riesgo de cierre de espacio",
+      "erupción tardía del sucesor"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Dean JA, editor. McDonald and Avery's Dentistry for the Child and Adolescent. 11th ed. Elsevier; 2022.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-026",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "medio",
+    "q": "Menciona un elemento activo que pueda utilizarse para recuperar espacio o mover un diente de forma localizada.",
+    "q_en": "Name one valid example or step related to space regainers in orthodontic laboratory work.",
+    "a": [
+      [
+        "resorte de dedo",
+        40,
+        []
+      ],
+      [
+        "resorte helicoidal",
+        35,
+        []
+      ],
+      [
+        "tornillo sagital",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "finger spring",
+      "resorte helicoidal",
+      "sagittal screw"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Graber LW, Vanarsdall RL, Vig KWL, Huang GJ. Orthodontics: Current Principles and Techniques. 6th ed. Elsevier; 2017.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-027",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "medio",
+    "q": "Menciona un resorte o elemento activo que pueda producir movimiento dentario en una placa removible.",
+    "q_en": "Name one valid example or step related to space regainers in orthodontic laboratory work.",
+    "a": [
+      [
+        "resorte en Z",
+        40,
+        []
+      ],
+      [
+        "resorte de dedo",
+        35,
+        []
+      ],
+      [
+        "resorte de Coffin",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Z-spring",
+      "finger spring",
+      "Coffin spring"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Graber LW, Vanarsdall RL, Vig KWL, Huang GJ. Orthodontics: Current Principles and Techniques. 6th ed. Elsevier; 2017.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-028",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "medio",
+    "q": "Menciona un elemento activo que pueda incorporarse a una placa para recuperar espacio.",
+    "q_en": "Name one valid example or step related to space regainers in orthodontic laboratory work.",
+    "a": [
+      [
+        "tornillo sagital",
+        40,
+        []
+      ],
+      [
+        "tornillo transversal",
+        35,
+        []
+      ],
+      [
+        "resorte de dedo",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "sagittal screw",
+      "tornillo transversal",
+      "finger spring"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Graber LW, Vanarsdall RL, Vig KWL, Huang GJ. Orthodontics: Current Principles and Techniques. 6th ed. Elsevier; 2017.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-029",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "medio",
+    "q": "Menciona un diseño de placa activa que pueda emplearse para recuperar o redistribuir espacio.",
+    "q_en": "Name one valid example or step related to space regainers in orthodontic laboratory work.",
+    "a": [
+      [
+        "placa con tornillo",
+        40,
+        []
+      ],
+      [
+        "placa con resorte",
+        35,
+        []
+      ],
+      [
+        "placa seccionada",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "screw plate",
+      "placa con resorte",
+      "placa seccionada"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Graber LW, Vanarsdall RL, Vig KWL, Huang GJ. Orthodontics: Current Principles and Techniques. 6th ed. Elsevier; 2017.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-030",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "medio",
+    "q": "Menciona un tipo de corte o seccionamiento acrílico usado para dirigir movimientos en una placa activa.",
+    "q_en": "Name one valid example or step related to space regainers in orthodontic laboratory work.",
+    "a": [
+      [
+        "corte sagital",
+        40,
+        []
+      ],
+      [
+        "corte transversal",
+        35,
+        []
+      ],
+      [
+        "corte en abanico",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "sagittal cut",
+      "corte transversal",
+      "corte en abanico"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Graber LW, Vanarsdall RL, Vig KWL, Huang GJ. Orthodontics: Current Principles and Techniques. 6th ed. Elsevier; 2017.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-031",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "medio",
+    "q": "Menciona una estrategia para mejorar el anclaje y reducir movimientos no deseados en un aparato removible.",
+    "q_en": "Name one valid example or step related to space regainers in orthodontic laboratory work.",
+    "a": [
+      [
+        "mayor superficie acrílica",
+        40,
+        []
+      ],
+      [
+        "ganchos adecuados",
+        35,
+        []
+      ],
+      [
+        "apoyo dentario múltiple",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "increased acrylic coverage",
+      "ganchos adecuados",
+      "apoyo dentario múltiple"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Graber LW, Vanarsdall RL, Vig KWL, Huang GJ. Orthodontics: Current Principles and Techniques. 6th ed. Elsevier; 2017.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-032",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "medio",
+    "q": "Menciona un tipo de tornillo que pueda incorporarse a un aparato removible de expansión o movimiento.",
+    "q_en": "Name one valid example or step related to expanders in orthodontic laboratory work.",
+    "a": [
+      [
+        "tornillo medio",
+        40,
+        []
+      ],
+      [
+        "tornillo sectorial",
+        35,
+        []
+      ],
+      [
+        "tornillo en abanico",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "midline expansion screw",
+      "tornillo sectorial",
+      "fan-type expansion screw"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Graber LW, Vanarsdall RL, Vig KWL, Huang GJ. Orthodontics: Current Principles and Techniques. 6th ed. Elsevier; 2017.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-033",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "medio",
+    "q": "Menciona un tipo de placa removible utilizada para expansión dentoalveolar.",
+    "q_en": "Name one valid example or step related to expanders in orthodontic laboratory work.",
+    "a": [
+      [
+        "placa Schwarz",
+        40,
+        []
+      ],
+      [
+        "placa con tornillo medio",
+        35,
+        []
+      ],
+      [
+        "placa en abanico",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Schwarz plate",
+      "placa con tornillo medio",
+      "placa en abanico"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Graber LW, Vanarsdall RL, Vig KWL, Huang GJ. Orthodontics: Current Principles and Techniques. 6th ed. Elsevier; 2017.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-034",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "medio",
+    "q": "Menciona un aparato que pueda producir expansión transversal según el diagnóstico.",
+    "q_en": "Name one valid example or step related to expanders in orthodontic laboratory work.",
+    "a": [
+      [
+        "quad-helix",
+        40,
+        []
+      ],
+      [
+        "bi-helix",
+        35,
+        []
+      ],
+      [
+        "arco transpalatino activado",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "quad-helix",
+      "bi-helix",
+      "arco transpalatino activado"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Graber LW, Vanarsdall RL, Vig KWL, Huang GJ. Orthodontics: Current Principles and Techniques. 6th ed. Elsevier; 2017.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-035",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "medio",
+    "q": "Menciona un aparato o diseño con hélices que pueda utilizarse para expansión o control transversal.",
+    "q_en": "Name one valid example or step related to expanders in orthodontic laboratory work.",
+    "a": [
+      [
+        "bi-helix",
+        40,
+        []
+      ],
+      [
+        "quad-helix",
+        35,
+        []
+      ],
+      [
+        "arco lingual activado",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "bi-helix",
+      "quad-helix",
+      "arco lingual activado"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Graber LW, Vanarsdall RL, Vig KWL, Huang GJ. Orthodontics: Current Principles and Techniques. 6th ed. Elsevier; 2017.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-036",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "medio",
+    "q": "Menciona un disyuntor o expansor maxilar usado para expansión rápida o control transversal.",
+    "q_en": "Name one valid example or step related to expanders in orthodontic laboratory work.",
+    "a": [
+      [
+        "Hyrax",
+        40,
+        []
+      ],
+      [
+        "Haas",
+        35,
+        []
+      ],
+      [
+        "McNamara",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Hyrax",
+      "Haas",
+      "McNamara expander"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Graber LW, Vanarsdall RL, Vig KWL, Huang GJ. Orthodontics: Current Principles and Techniques. 6th ed. Elsevier; 2017.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-037",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "medio",
+    "q": "Menciona un tipo de expansor rápido maxilar.",
+    "q_en": "Name one valid example or step related to expanders in orthodontic laboratory work.",
+    "a": [
+      [
+        "Haas",
+        40,
+        []
+      ],
+      [
+        "Hyrax",
+        35,
+        []
+      ],
+      [
+        "McNamara",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Haas",
+      "Hyrax",
+      "McNamara expander"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Graber LW, Vanarsdall RL, Vig KWL, Huang GJ. Orthodontics: Current Principles and Techniques. 6th ed. Elsevier; 2017.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-038",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "medio",
+    "q": "Menciona un aparato de expansión maxilar con cobertura oclusal o férulas acrílicas.",
+    "q_en": "Name one valid example or step related to expanders in orthodontic laboratory work.",
+    "a": [
+      [
+        "McNamara",
+        40,
+        []
+      ],
+      [
+        "Hyrax",
+        35,
+        []
+      ],
+      [
+        "Haas",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "McNamara expander",
+      "Hyrax",
+      "Haas"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Graber LW, Vanarsdall RL, Vig KWL, Huang GJ. Orthodontics: Current Principles and Techniques. 6th ed. Elsevier; 2017.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-039",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "medio",
+    "q": "Menciona un diseño que permita expansión diferencial o sectorial.",
+    "q_en": "Name one valid example or step related to expanders in orthodontic laboratory work.",
+    "a": [
+      [
+        "tornillo en abanico",
+        40,
+        []
+      ],
+      [
+        "placa fan-type",
+        35,
+        []
+      ],
+      [
+        "tornillo sectorial",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "fan-type expansion screw",
+      "placa fan-type",
+      "tornillo sectorial"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Graber LW, Vanarsdall RL, Vig KWL, Huang GJ. Orthodontics: Current Principles and Techniques. 6th ed. Elsevier; 2017.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-040",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "medio",
+    "q": "Menciona un componente acrílico pasivo presente en aparatos removibles u ortopédicos.",
+    "q_en": "Name one valid example or step related to appliance components in orthodontic laboratory work.",
+    "a": [
+      [
+        "acrílico base",
+        40,
+        []
+      ],
+      [
+        "placa palatina",
+        35,
+        []
+      ],
+      [
+        "placa lingual",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "acrylic baseplate",
+      "placa palatina",
+      "placa lingual"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Graber LW, Vanarsdall RL, Vig KWL, Huang GJ. Orthodontics: Current Principles and Techniques. 6th ed. Elsevier; 2017.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-041",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "dificil",
+    "q": "Menciona un componente activo capaz de generar fuerza en un aparato ortodóncico u ortopédico.",
+    "q_en": "Name one valid example or step related to appliance components in orthodontic laboratory work.",
+    "a": [
+      [
+        "tornillo",
+        40,
+        []
+      ],
+      [
+        "resorte",
+        35,
+        []
+      ],
+      [
+        "arco vestibular activo",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "screw",
+      "resorte",
+      "arco vestibular activo"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Graber LW, Vanarsdall RL, Vig KWL, Huang GJ. Orthodontics: Current Principles and Techniques. 6th ed. Elsevier; 2017.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-042",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "dificil",
+    "q": "Menciona un elemento retentivo usado para estabilizar un aparato removible.",
+    "q_en": "Name one valid example or step related to appliance components in orthodontic laboratory work.",
+    "a": [
+      [
+        "gancho Adams",
+        40,
+        []
+      ],
+      [
+        "gancho circunferencial",
+        35,
+        []
+      ],
+      [
+        "gancho bola",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Adams clasp",
+      "gancho circunferencial",
+      "ball clasp"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Graber LW, Vanarsdall RL, Vig KWL, Huang GJ. Orthodontics: Current Principles and Techniques. 6th ed. Elsevier; 2017.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-043",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "dificil",
+    "q": "Menciona un tipo de gancho usado para retención en aparatos removibles.",
+    "q_en": "Name one valid example or step related to clasps in orthodontic laboratory work.",
+    "a": [
+      [
+        "Adams",
+        40,
+        []
+      ],
+      [
+        "circunferencial",
+        35,
+        []
+      ],
+      [
+        "bola",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Adams clasp",
+      "circumferential clasp",
+      "bola"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Anusavice KJ, Shen C, Rawls HR. Phillips' Science of Dental Materials. 12th ed. Elsevier; 2013.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-044",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "dificil",
+    "q": "Menciona un tipo de retenedor de alambre empleado en aparatos removibles.",
+    "q_en": "Name one valid example or step related to clasps in orthodontic laboratory work.",
+    "a": [
+      [
+        "circunferencial",
+        40,
+        []
+      ],
+      [
+        "Adams",
+        35,
+        []
+      ],
+      [
+        "bola",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "circumferential clasp",
+      "Adams clasp",
+      "bola"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Anusavice KJ, Shen C, Rawls HR. Phillips' Science of Dental Materials. 12th ed. Elsevier; 2013.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-045",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "dificil",
+    "q": "Menciona un gancho que pueda aprovechar zonas interproximales o retentivas.",
+    "q_en": "Name one valid example or step related to clasps in orthodontic laboratory work.",
+    "a": [
+      [
+        "gancho bola",
+        40,
+        []
+      ],
+      [
+        "Adams",
+        35,
+        []
+      ],
+      [
+        "circunferencial",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "ball clasp",
+      "Adams clasp",
+      "circumferential clasp"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Anusavice KJ, Shen C, Rawls HR. Phillips' Science of Dental Materials. 12th ed. Elsevier; 2013.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-046",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "dificil",
+    "q": "Menciona un diseño de gancho o retenedor empleado en aparatología removible.",
+    "q_en": "Name one valid example or step related to clasps in orthodontic laboratory work.",
+    "a": [
+      [
+        "gancho en flecha",
+        40,
+        []
+      ],
+      [
+        "Adams",
+        35,
+        []
+      ],
+      [
+        "bola",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "arrowhead clasp",
+      "Adams clasp",
+      "bola"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Anusavice KJ, Shen C, Rawls HR. Phillips' Science of Dental Materials. 12th ed. Elsevier; 2013.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-047",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "dificil",
+    "q": "Menciona un gancho simple que pueda utilizarse para retención de una placa.",
+    "q_en": "Name one valid example or step related to clasps in orthodontic laboratory work.",
+    "a": [
+      [
+        "gancho C",
+        40,
+        []
+      ],
+      [
+        "circunferencial",
+        35,
+        []
+      ],
+      [
+        "Adams",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "C clasp",
+      "circumferential clasp",
+      "Adams clasp"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Anusavice KJ, Shen C, Rawls HR. Phillips' Science of Dental Materials. 12th ed. Elsevier; 2013.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-048",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "dificil",
+    "q": "Menciona un tipo de alambre empleado en ortodoncia o en fabricación de aparatos.",
+    "q_en": "Name one valid example or step related to wires and bends in orthodontic laboratory work.",
+    "a": [
+      [
+        "acero inoxidable",
+        40,
+        []
+      ],
+      [
+        "níquel-titanio",
+        35,
+        []
+      ],
+      [
+        "beta-titanio",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "stainless steel",
+      "níquel-titanio",
+      "beta-titanio"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR, Fields HW, Larson B, Sarver DM. Contemporary Orthodontics. 6th ed. Elsevier; 2018.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-049",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "dificil",
+    "q": "Menciona un doblez o elemento de alambre que aumente longitud efectiva, flexibilidad o permita activación.",
+    "q_en": "Name one valid example or step related to wires and bends in orthodontic laboratory work.",
+    "a": [
+      [
+        "hélice",
+        40,
+        []
+      ],
+      [
+        "loop",
+        35,
+        []
+      ],
+      [
+        "omega",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "helix",
+      "loop",
+      "omega"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR, Fields HW, Larson B, Sarver DM. Contemporary Orthodontics. 6th ed. Elsevier; 2018.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "LAB14-050",
+    "cat": "Laboratorio de ortodoncia y ortopedia",
+    "difficulty": "dificil",
+    "q": "Menciona un tipo de loop o doblez utilizado para activación o elasticidad del alambre.",
+    "q_en": "Name one valid example or step related to wires and bends in orthodontic laboratory work.",
+    "a": [
+      [
+        "U-loop",
+        40,
+        []
+      ],
+      [
+        "omega loop",
+        35,
+        []
+      ],
+      [
+        "hélice",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "U-loop",
+      "omega loop",
+      "helix"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR, Fields HW, Larson B, Sarver DM. Contemporary Orthodontics. 6th ed. Elsevier; 2018.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  }
+]

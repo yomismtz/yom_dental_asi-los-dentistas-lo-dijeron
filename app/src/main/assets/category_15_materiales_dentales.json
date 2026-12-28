@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "MAT-001",
+    "cat": "Materiales dentales",
+    "difficulty": "medio",
+    "q": "¿Qué yesos se emplean en modelos y troqueles?",
+    "q_en": "Which gypsum products are used for casts and dies?",
+    "a": [
+      [
+        "Yeso tipo III",
+        40,
+        []
+      ],
+      [
+        "Yeso tipo IV",
+        35,
+        []
+      ],
+      [
+        "Yeso tipo V",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Type III stone",
+      "Type IV stone",
+      "Type V stone"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Anusavice KJ, Shen C, Rawls HR. Phillips' Science of Dental Materials. 12th ed. Elsevier; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-002",
+    "cat": "Materiales dentales",
+    "difficulty": "facil",
+    "q": "¿Qué modifica el tiempo de fraguado del yeso?",
+    "q_en": "What modifies gypsum setting time?",
+    "a": [
+      [
+        "Relación agua/polvo",
+        40,
+        []
+      ],
+      [
+        "Temperatura",
+        35,
+        []
+      ],
+      [
+        "Espatulado",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Water/powder ratio",
+      "Temperature",
+      "Mixing"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Anusavice KJ, Shen C, Rawls HR. Phillips' Science of Dental Materials. 12th ed. Elsevier; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-003",
+    "cat": "Materiales dentales",
+    "difficulty": "facil",
+    "q": "¿Qué ocurre al aumentar el agua en la mezcla de yeso?",
+    "q_en": "What happens when water is increased in a gypsum mix?",
+    "a": [
+      [
+        "Disminuye resistencia",
+        40,
+        []
+      ],
+      [
+        "Aumenta porosidad",
+        35,
+        []
+      ],
+      [
+        "Se prolonga el fraguado",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Strength decreases",
+      "Porosity increases",
+      "Setting is prolonged"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Anusavice KJ, Shen C, Rawls HR. Phillips' Science of Dental Materials. 12th ed. Elsevier; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-004",
+    "cat": "Materiales dentales",
+    "difficulty": "facil",
+    "q": "¿Qué propiedades requiere un yeso para troqueles?",
+    "q_en": "What properties does die stone require?",
+    "a": [
+      [
+        "Resistencia",
+        40,
+        []
+      ],
+      [
+        "Precisión",
+        35,
+        []
+      ],
+      [
+        "Detalle superficial",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Strength",
+      "Accuracy",
+      "Surface detail"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Anusavice KJ, Shen C, Rawls HR. Phillips' Science of Dental Materials. 12th ed. Elsevier; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-005",
+    "cat": "Materiales dentales",
+    "difficulty": "medio",
+    "q": "¿Qué elastómeros se usan para impresiones?",
+    "q_en": "Which elastomers are used for impressions?",
+    "a": [
+      [
+        "Silicona por adición",
+        40,
+        []
+      ],
+      [
+        "Silicona por condensación",
+        35,
+        []
+      ],
+      [
+        "Poliéter",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Addition silicone",
+      "Condensation silicone",
+      "Polyether"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Sakaguchi RL, Ferracane JL, Powers JM. Craig's Restorative Dental Materials. 14th ed. Elsevier; 2019.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-006",
+    "cat": "Materiales dentales",
+    "difficulty": "facil",
+    "q": "¿Qué propiedades se exigen a una impresión precisa?",
+    "q_en": "Which properties are required for an accurate impression?",
+    "a": [
+      [
+        "Estabilidad dimensional",
+        40,
+        []
+      ],
+      [
+        "Recuperación elástica",
+        35,
+        []
+      ],
+      [
+        "Reproducción de detalle",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Dimensional stability",
+      "Elastic recovery",
+      "Detail reproduction"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Sakaguchi RL, Ferracane JL, Powers JM. Craig's Restorative Dental Materials. 14th ed. Elsevier; 2019.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-007",
+    "cat": "Materiales dentales",
+    "difficulty": "facil",
+    "q": "¿Qué factores deforman impresiones elastoméricas?",
+    "q_en": "Which factors distort elastomeric impressions?",
+    "a": [
+      [
+        "Desprendimiento de cubeta",
+        40,
+        []
+      ],
+      [
+        "Contaminación",
+        35,
+        []
+      ],
+      [
+        "Vaciado tardío",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Tray separation",
+      "Contamination",
+      "Delayed pouring"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Sakaguchi RL, Ferracane JL, Powers JM. Craig's Restorative Dental Materials. 14th ed. Elsevier; 2019.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-008",
+    "cat": "Materiales dentales",
+    "difficulty": "facil",
+    "q": "¿Qué materiales sirven para registrar mordida?",
+    "q_en": "Which materials can record a bite?",
+    "a": [
+      [
+        "Cera de mordida",
+        40,
+        []
+      ],
+      [
+        "Silicona de registro",
+        35,
+        []
+      ],
+      [
+        "Poliéter indicado",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Bite wax",
+      "Bite registration silicone",
+      "Indicated polyether"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Sakaguchi RL, Ferracane JL, Powers JM. Craig's Restorative Dental Materials. 14th ed. Elsevier; 2019.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-009",
+    "cat": "Materiales dentales",
+    "difficulty": "medio",
+    "q": "¿Qué ceras se usan en laboratorio dental?",
+    "q_en": "Which waxes are used in dental laboratories?",
+    "a": [
+      [
+        "Cera para incrustaciones",
+        40,
+        []
+      ],
+      [
+        "Cera base",
+        35,
+        []
+      ],
+      [
+        "Cera de utilidad",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Inlay wax",
+      "Baseplate wax",
+      "Utility wax"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Van Noort R, Barbour ME. Introduction to Dental Materials. 4th ed. Elsevier; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-010",
+    "cat": "Materiales dentales",
+    "difficulty": "facil",
+    "q": "¿Qué se busca en una cera para patrones?",
+    "q_en": "What is sought in a pattern wax?",
+    "a": [
+      [
+        "Estabilidad dimensional",
+        40,
+        []
+      ],
+      [
+        "Manipulación controlable",
+        35,
+        []
+      ],
+      [
+        "Eliminación limpia",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Dimensional stability",
+      "Controllable handling",
+      "Clean elimination"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Van Noort R, Barbour ME. Introduction to Dental Materials. 4th ed. Elsevier; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-011",
+    "cat": "Materiales dentales",
+    "difficulty": "facil",
+    "q": "¿Qué integra una resina acrílica convencional?",
+    "q_en": "What makes up conventional acrylic resin?",
+    "a": [
+      [
+        "Polímero",
+        40,
+        []
+      ],
+      [
+        "Monómero",
+        35,
+        []
+      ],
+      [
+        "Iniciador",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Polymer",
+      "Monomer",
+      "Initiator"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Van Noort R, Barbour ME. Introduction to Dental Materials. 4th ed. Elsevier; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-012",
+    "cat": "Materiales dentales",
+    "difficulty": "facil",
+    "q": "¿Qué influye en el procesamiento del acrílico?",
+    "q_en": "What influences acrylic processing?",
+    "a": [
+      [
+        "Proporción polvo/líquido",
+        40,
+        []
+      ],
+      [
+        "Ciclo térmico",
+        35,
+        []
+      ],
+      [
+        "Tiempo de curado",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Powder/liquid ratio",
+      "Thermal cycle",
+      "Curing time"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Van Noort R, Barbour ME. Introduction to Dental Materials. 4th ed. Elsevier; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-013",
+    "cat": "Materiales dentales",
+    "difficulty": "medio",
+    "q": "¿Qué defectos pueden aparecer en acrílico?",
+    "q_en": "Which defects may occur in acrylic?",
+    "a": [
+      [
+        "Porosidad",
+        40,
+        []
+      ],
+      [
+        "Deformación",
+        35,
+        []
+      ],
+      [
+        "Polimerización incompleta",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Porosity",
+      "Distortion",
+      "Incomplete polymerization"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Van Noort R, Barbour ME. Introduction to Dental Materials. 4th ed. Elsevier; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-014",
+    "cat": "Materiales dentales",
+    "difficulty": "facil",
+    "q": "¿Qué componentes tiene una resina compuesta?",
+    "q_en": "What components does composite resin contain?",
+    "a": [
+      [
+        "Matriz orgánica",
+        40,
+        []
+      ],
+      [
+        "Relleno inorgánico",
+        35,
+        []
+      ],
+      [
+        "Silano",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Organic matrix",
+      "Inorganic filler",
+      "Silane"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 4049:2019. Dentistry — Polymer-based restorative materials.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-015",
+    "cat": "Materiales dentales",
+    "difficulty": "facil",
+    "q": "¿Qué función tiene el silano en composites?",
+    "q_en": "What is silane's function in composites?",
+    "a": [
+      [
+        "Acoplar matriz y relleno",
+        40,
+        []
+      ],
+      [
+        "Transferir esfuerzos",
+        35,
+        []
+      ],
+      [
+        "Mejorar integridad",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Couple matrix and filler",
+      "Transfer stresses",
+      "Improve integrity"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 4049:2019. Dentistry — Polymer-based restorative materials.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-016",
+    "cat": "Materiales dentales",
+    "difficulty": "facil",
+    "q": "¿Qué afecta el curado de una resina fotopolimerizable?",
+    "q_en": "What affects light-curing of resin?",
+    "a": [
+      [
+        "Irradiancia",
+        40,
+        []
+      ],
+      [
+        "Tiempo de exposición",
+        35,
+        []
+      ],
+      [
+        "Opacidad",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Irradiance",
+      "Exposure time",
+      "Opacity"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 4049:2019. Dentistry — Polymer-based restorative materials.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-017",
+    "cat": "Materiales dentales",
+    "difficulty": "medio",
+    "q": "¿Qué propiedades se buscan en composites?",
+    "q_en": "Which properties are sought in composites?",
+    "a": [
+      [
+        "Resistencia al desgaste",
+        40,
+        []
+      ],
+      [
+        "Estabilidad de color",
+        35,
+        []
+      ],
+      [
+        "Pulibilidad",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Wear resistance",
+      "Color stability",
+      "Polishability"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 4049:2019. Dentistry — Polymer-based restorative materials.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-018",
+    "cat": "Materiales dentales",
+    "difficulty": "facil",
+    "q": "¿Qué estrategias adhesivas se emplean?",
+    "q_en": "Which adhesive strategies are used?",
+    "a": [
+      [
+        "Grabado y lavado",
+        40,
+        []
+      ],
+      [
+        "Autograbado",
+        35,
+        []
+      ],
+      [
+        "Universal",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Etch-and-rinse",
+      "Self-etch",
+      "Universal"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 4049:2019. Dentistry — Polymer-based restorative materials.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-019",
+    "cat": "Materiales dentales",
+    "difficulty": "facil",
+    "q": "¿Qué compromete la adhesión a dentina?",
+    "q_en": "What compromises dentin bonding?",
+    "a": [
+      [
+        "Contaminación",
+        40,
+        []
+      ],
+      [
+        "Humedad inadecuada",
+        35,
+        []
+      ],
+      [
+        "Colapso de colágeno",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Contamination",
+      "Inadequate moisture",
+      "Collagen collapse"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 4049:2019. Dentistry — Polymer-based restorative materials.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-020",
+    "cat": "Materiales dentales",
+    "difficulty": "facil",
+    "q": "¿Qué compone el ionómero de vidrio convencional?",
+    "q_en": "What composes conventional glass ionomer?",
+    "a": [
+      [
+        "Vidrio fluoroaluminosilicato",
+        40,
+        []
+      ],
+      [
+        "Poliácido",
+        35,
+        []
+      ],
+      [
+        "Reacción ácido-base",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Fluoroaluminosilicate glass",
+      "Polyacid",
+      "Acid-base reaction"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 9917-1:2020. Dentistry — Water-based cements.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-021",
+    "cat": "Materiales dentales",
+    "difficulty": "medio",
+    "q": "¿Qué propiedades presenta el ionómero?",
+    "q_en": "Which properties does glass ionomer have?",
+    "a": [
+      [
+        "Adhesión química",
+        40,
+        []
+      ],
+      [
+        "Liberación de fluoruro",
+        35,
+        []
+      ],
+      [
+        "Expansión térmica compatible",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Chemical adhesion",
+      "Fluoride release",
+      "Compatible thermal expansion"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 9917-1:2020. Dentistry — Water-based cements.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-022",
+    "cat": "Materiales dentales",
+    "difficulty": "facil",
+    "q": "¿Qué altera el fraguado inicial del ionómero?",
+    "q_en": "What alters initial glass ionomer setting?",
+    "a": [
+      [
+        "Exceso de humedad",
+        40,
+        []
+      ],
+      [
+        "Desecación",
+        35,
+        []
+      ],
+      [
+        "Falta de protección",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Excess moisture",
+      "Desiccation",
+      "Lack of protection"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 9917-1:2020. Dentistry — Water-based cements.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-023",
+    "cat": "Materiales dentales",
+    "difficulty": "facil",
+    "q": "¿Qué distingue al ionómero modificado con resina?",
+    "q_en": "What distinguishes resin-modified glass ionomer?",
+    "a": [
+      [
+        "Monómeros resinosos",
+        40,
+        []
+      ],
+      [
+        "Fotopolimerización posible",
+        35,
+        []
+      ],
+      [
+        "Doble mecanismo de fraguado",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Resin monomers",
+      "Possible light-curing",
+      "Dual setting mechanism"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 9917-1:2020. Dentistry — Water-based cements.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-024",
+    "cat": "Materiales dentales",
+    "difficulty": "facil",
+    "q": "¿Qué cementos fijan restauraciones indirectas?",
+    "q_en": "Which cements lute indirect restorations?",
+    "a": [
+      [
+        "Cemento de resina",
+        40,
+        []
+      ],
+      [
+        "Ionómero modificado",
+        35,
+        []
+      ],
+      [
+        "Fosfato de zinc",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Resin cement",
+      "Modified glass ionomer",
+      "Zinc phosphate"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 9917-1:2020. Dentistry — Water-based cements.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-025",
+    "cat": "Materiales dentales",
+    "difficulty": "medio",
+    "q": "¿Qué propiedades requiere un cemento de fijación?",
+    "q_en": "What properties does a luting cement require?",
+    "a": [
+      [
+        "Película delgada",
+        40,
+        []
+      ],
+      [
+        "Retención",
+        35,
+        []
+      ],
+      [
+        "Biocompatibilidad",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Thin film",
+      "Retention",
+      "Biocompatibility"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 9917-1:2020. Dentistry — Water-based cements.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-026",
+    "cat": "Materiales dentales",
+    "difficulty": "facil",
+    "q": "¿Qué elementos forman amalgama dental?",
+    "q_en": "Which elements form dental amalgam?",
+    "a": [
+      [
+        "Mercurio",
+        40,
+        []
+      ],
+      [
+        "Plata",
+        35,
+        []
+      ],
+      [
+        "Estaño y cobre",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Mercury",
+      "Silver",
+      "Tin and copper"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 6872:2015. Dentistry — Ceramic materials.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-027",
+    "cat": "Materiales dentales",
+    "difficulty": "facil",
+    "q": "¿Qué propiedades explican el uso histórico de amalgama?",
+    "q_en": "Which properties explain amalgam's historical use?",
+    "a": [
+      [
+        "Resistencia compresiva",
+        40,
+        []
+      ],
+      [
+        "Durabilidad",
+        35,
+        []
+      ],
+      [
+        "Tolerancia operatoria",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Compressive strength",
+      "Durability",
+      "Operative tolerance"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 6872:2015. Dentistry — Ceramic materials.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-028",
+    "cat": "Materiales dentales",
+    "difficulty": "facil",
+    "q": "¿Qué precauciones exige el manejo de amalgama?",
+    "q_en": "Which precautions are required when handling amalgam?",
+    "a": [
+      [
+        "Evitar exposición al mercurio",
+        40,
+        []
+      ],
+      [
+        "Cápsulas predosificadas",
+        35,
+        []
+      ],
+      [
+        "Gestión de residuos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Avoid mercury exposure",
+      "Predosed capsules",
+      "Waste management"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 6872:2015. Dentistry — Ceramic materials.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-029",
+    "cat": "Materiales dentales",
+    "difficulty": "medio",
+    "q": "¿Qué cerámicas se usan en restauraciones?",
+    "q_en": "Which ceramics are used in restorations?",
+    "a": [
+      [
+        "Feldespática",
+        40,
+        []
+      ],
+      [
+        "Disilicato de litio",
+        35,
+        []
+      ],
+      [
+        "Circonia",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Feldspathic",
+      "Lithium disilicate",
+      "Zirconia"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 6872:2015. Dentistry — Ceramic materials.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-030",
+    "cat": "Materiales dentales",
+    "difficulty": "facil",
+    "q": "¿Qué criterios guían la selección de cerámica?",
+    "q_en": "Which criteria guide ceramic selection?",
+    "a": [
+      [
+        "Resistencia a fractura",
+        40,
+        []
+      ],
+      [
+        "Translucidez",
+        35,
+        []
+      ],
+      [
+        "Cementación compatible",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Fracture resistance",
+      "Translucency",
+      "Compatible cementation"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 6872:2015. Dentistry — Ceramic materials.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-031",
+    "cat": "Materiales dentales",
+    "difficulty": "facil",
+    "q": "¿Qué tratamientos superficiales dependen del tipo de cerámica?",
+    "q_en": "Which surface treatments depend on ceramic type?",
+    "a": [
+      [
+        "Grabado de cerámica vítrea",
+        40,
+        []
+      ],
+      [
+        "Silano",
+        35,
+        []
+      ],
+      [
+        "Arenado indicado en circonia",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Glass ceramic etching",
+      "Silane",
+      "Indicated zirconia abrasion"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 6872:2015. Dentistry — Ceramic materials.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-032",
+    "cat": "Materiales dentales",
+    "difficulty": "facil",
+    "q": "¿Qué propiedades generales se evalúan en materiales?",
+    "q_en": "Which general properties are evaluated in materials?",
+    "a": [
+      [
+        "Resistencia mecánica",
+        40,
+        []
+      ],
+      [
+        "Solubilidad",
+        35,
+        []
+      ],
+      [
+        "Biocompatibilidad",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Mechanical strength",
+      "Solubility",
+      "Biocompatibility"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Anusavice KJ, Shen C, Rawls HR. Phillips' Science of Dental Materials. 12th ed. Elsevier; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-033",
+    "cat": "Materiales dentales",
+    "difficulty": "medio",
+    "q": "¿Qué ensayos mecánicos se aplican a materiales dentales?",
+    "q_en": "Which mechanical tests are applied to dental materials?",
+    "a": [
+      [
+        "Compresión",
+        40,
+        []
+      ],
+      [
+        "Flexión",
+        35,
+        []
+      ],
+      [
+        "Dureza",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Compression",
+      "Flexure",
+      "Hardness"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Anusavice KJ, Shen C, Rawls HR. Phillips' Science of Dental Materials. 12th ed. Elsevier; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-034",
+    "cat": "Materiales dentales",
+    "difficulty": "facil",
+    "q": "¿Qué propiedades térmicas importan en materiales dentales?",
+    "q_en": "Which thermal properties matter in dental materials?",
+    "a": [
+      [
+        "Conductividad",
+        40,
+        []
+      ],
+      [
+        "Expansión",
+        35,
+        []
+      ],
+      [
+        "Difusividad",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Conductivity",
+      "Expansion",
+      "Diffusivity"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Anusavice KJ, Shen C, Rawls HR. Phillips' Science of Dental Materials. 12th ed. Elsevier; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-035",
+    "cat": "Materiales dentales",
+    "difficulty": "facil",
+    "q": "¿Qué se espera de un protector pulpar?",
+    "q_en": "What is expected of a pulp-protective material?",
+    "a": [
+      [
+        "Biocompatibilidad",
+        40,
+        []
+      ],
+      [
+        "Sellado",
+        35,
+        []
+      ],
+      [
+        "Compatibilidad restauradora",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Biocompatibility",
+      "Sealing",
+      "Restorative compatibility"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 9917-1:2020. Dentistry — Water-based cements.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-036",
+    "cat": "Materiales dentales",
+    "difficulty": "facil",
+    "q": "¿Qué materiales pueden proteger la pulpa?",
+    "q_en": "Which materials can protect the pulp?",
+    "a": [
+      [
+        "Hidróxido de calcio",
+        40,
+        []
+      ],
+      [
+        "Silicato de calcio",
+        35,
+        []
+      ],
+      [
+        "MTA",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Calcium hydroxide",
+      "Calcium silicate",
+      "MTA"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 9917-1:2020. Dentistry — Water-based cements.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-037",
+    "cat": "Materiales dentales",
+    "difficulty": "medio",
+    "q": "¿Qué características se asocian con MTA?",
+    "q_en": "Which characteristics are associated with MTA?",
+    "a": [
+      [
+        "Biocompatibilidad",
+        40,
+        []
+      ],
+      [
+        "Sellado",
+        35,
+        []
+      ],
+      [
+        "Bioactividad",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Biocompatibility",
+      "Sealing",
+      "Bioactivity"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 9917-1:2020. Dentistry — Water-based cements.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-038",
+    "cat": "Materiales dentales",
+    "difficulty": "facil",
+    "q": "¿Qué factores determinan la elección de impresión?",
+    "q_en": "Which factors determine impression material selection?",
+    "a": [
+      [
+        "Precisión requerida",
+        40,
+        []
+      ],
+      [
+        "Tiempo de trabajo",
+        35,
+        []
+      ],
+      [
+        "Condición clínica",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Required accuracy",
+      "Working time",
+      "Clinical condition"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Sakaguchi RL, Ferracane JL, Powers JM. Craig's Restorative Dental Materials. 14th ed. Elsevier; 2019.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-039",
+    "cat": "Materiales dentales",
+    "difficulty": "facil",
+    "q": "¿Qué requiere una impresión para prótesis fija?",
+    "q_en": "What does a fixed prosthodontic impression require?",
+    "a": [
+      [
+        "Registro de márgenes",
+        40,
+        []
+      ],
+      [
+        "Estabilidad",
+        35,
+        []
+      ],
+      [
+        "Recuperación elástica",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Margin recording",
+      "Stability",
+      "Elastic recovery"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Sakaguchi RL, Ferracane JL, Powers JM. Craig's Restorative Dental Materials. 14th ed. Elsevier; 2019.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-040",
+    "cat": "Materiales dentales",
+    "difficulty": "facil",
+    "q": "¿Qué cualidades requiere un registro de mordida?",
+    "q_en": "Which qualities does a bite registration require?",
+    "a": [
+      [
+        "Estabilidad",
+        40,
+        []
+      ],
+      [
+        "Rigidez final",
+        35,
+        []
+      ],
+      [
+        "Ausencia de interferencias",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Stability",
+      "Final rigidity",
+      "No interferences"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Sakaguchi RL, Ferracane JL, Powers JM. Craig's Restorative Dental Materials. 14th ed. Elsevier; 2019.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-041",
+    "cat": "Materiales dentales",
+    "difficulty": "medio",
+    "q": "¿Qué provoca sensibilidad tras restauración adhesiva?",
+    "q_en": "What causes sensitivity after adhesive restoration?",
+    "a": [
+      [
+        "Estrés de contracción",
+        40,
+        []
+      ],
+      [
+        "Sellado deficiente",
+        35,
+        []
+      ],
+      [
+        "Adhesión inadecuada",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Shrinkage stress",
+      "Poor sealing",
+      "Inadequate bonding"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 4049:2019. Dentistry — Polymer-based restorative materials.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-042",
+    "cat": "Materiales dentales",
+    "difficulty": "facil",
+    "q": "¿Qué funciones tiene un adhesivo dental?",
+    "q_en": "What functions does a dental adhesive have?",
+    "a": [
+      [
+        "Infiltración",
+        40,
+        []
+      ],
+      [
+        "Retención",
+        35,
+        []
+      ],
+      [
+        "Sellado",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Infiltration",
+      "Retention",
+      "Sealing"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 4049:2019. Dentistry — Polymer-based restorative materials.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-043",
+    "cat": "Materiales dentales",
+    "difficulty": "facil",
+    "q": "¿Qué componentes pueden tener cementos resinosos?",
+    "q_en": "Which components may resin cements contain?",
+    "a": [
+      [
+        "Matriz dimetacrilato",
+        40,
+        []
+      ],
+      [
+        "Relleno",
+        35,
+        []
+      ],
+      [
+        "Iniciador",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Dimethacrylate matrix",
+      "Filler",
+      "Initiator"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 9917-1:2020. Dentistry — Water-based cements.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-044",
+    "cat": "Materiales dentales",
+    "difficulty": "facil",
+    "q": "¿Qué propiedades se requieren en material provisional?",
+    "q_en": "Which properties are required in a provisional material?",
+    "a": [
+      [
+        "Manipulación sencilla",
+        40,
+        []
+      ],
+      [
+        "Resistencia",
+        35,
+        []
+      ],
+      [
+        "Estabilidad",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Easy handling",
+      "Strength",
+      "Stability"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Van Noort R, Barbour ME. Introduction to Dental Materials. 4th ed. Elsevier; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-045",
+    "cat": "Materiales dentales",
+    "difficulty": "medio",
+    "q": "¿Qué materiales se usan para provisionales?",
+    "q_en": "Which materials are used for provisionals?",
+    "a": [
+      [
+        "Bis-acrílica",
+        40,
+        []
+      ],
+      [
+        "PMMA",
+        35,
+        []
+      ],
+      [
+        "Metacrilato",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Bis-acryl",
+      "PMMA",
+      "Methacrylate"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Van Noort R, Barbour ME. Introduction to Dental Materials. 4th ed. Elsevier; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-046",
+    "cat": "Materiales dentales",
+    "difficulty": "facil",
+    "q": "¿Qué materiales se usan como selladores de fosetas?",
+    "q_en": "Which materials are used as pit and fissure sealants?",
+    "a": [
+      [
+        "Resina selladora",
+        40,
+        []
+      ],
+      [
+        "Ionómero",
+        35,
+        []
+      ],
+      [
+        "Ionómero modificado",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Resin sealant",
+      "Glass ionomer",
+      "Modified glass ionomer"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 4049:2019. Dentistry — Polymer-based restorative materials.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-047",
+    "cat": "Materiales dentales",
+    "difficulty": "facil",
+    "q": "¿Qué propiedades requiere un sellador de fosetas?",
+    "q_en": "Which properties does a pit and fissure sealant require?",
+    "a": [
+      [
+        "Fluidez",
+        40,
+        []
+      ],
+      [
+        "Adhesión",
+        35,
+        []
+      ],
+      [
+        "Resistencia al desgaste",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Flow",
+      "Adhesion",
+      "Wear resistance"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 4049:2019. Dentistry — Polymer-based restorative materials.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-048",
+    "cat": "Materiales dentales",
+    "difficulty": "facil",
+    "q": "¿Qué influye en elegir material restaurador?",
+    "q_en": "What influences restorative material selection?",
+    "a": [
+      [
+        "Ubicación de lesión",
+        40,
+        []
+      ],
+      [
+        "Carga oclusal",
+        35,
+        []
+      ],
+      [
+        "Control de humedad",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Lesion location",
+      "Occlusal load",
+      "Moisture control"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Anusavice KJ, Shen C, Rawls HR. Phillips' Science of Dental Materials. 12th ed. Elsevier; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-049",
+    "cat": "Materiales dentales",
+    "difficulty": "medio",
+    "q": "¿Qué documentos orientan el uso seguro de materiales?",
+    "q_en": "Which documents guide safe material use?",
+    "a": [
+      [
+        "Instrucciones de uso",
+        40,
+        []
+      ],
+      [
+        "Ficha de seguridad",
+        35,
+        []
+      ],
+      [
+        "Ficha técnica",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Instructions for use",
+      "Safety data sheet",
+      "Technical data sheet"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Anusavice KJ, Shen C, Rawls HR. Phillips' Science of Dental Materials. 12th ed. Elsevier; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "MAT-050",
+    "cat": "Materiales dentales",
+    "difficulty": "facil",
+    "q": "¿Qué normas se relacionan con materiales dentales?",
+    "q_en": "Which standards relate to dental materials?",
+    "a": [
+      [
+        "ISO 4049",
+        40,
+        []
+      ],
+      [
+        "ISO 9917",
+        35,
+        []
+      ],
+      [
+        "ISO 6872",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "ISO 4049",
+      "ISO 9917",
+      "ISO 6872"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Anusavice KJ, Shen C, Rawls HR. Phillips' Science of Dental Materials. 12th ed. Elsevier; 2013.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  }
+]

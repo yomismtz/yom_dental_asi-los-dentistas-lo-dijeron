@@ -1,0 +1,2020 @@
+[
+  {
+    "id": "HNC-001",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "facil",
+    "q": "¿Cuáles son los huesos que forman el neurocráneo?",
+    "a": [
+      [
+        "Frontal",
+        18,
+        []
+      ],
+      [
+        "Parietales y temporales",
+        35,
+        []
+      ],
+      [
+        "Occipital",
+        17,
+        []
+      ],
+      [
+        "Esfenoides",
+        15,
+        []
+      ],
+      [
+        "Etmoides",
+        15,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Skull. NCBI Bookshelf, NBK499834. https://www.ncbi.nlm.nih.gov/books/NBK499834/",
+    "q_en": "Which bones form the neurocranium?",
+    "a_en": [
+      "Frontal",
+      "Parietal and temporal bones",
+      "Occipital",
+      "Sphenoid",
+      "Ethmoid"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-002",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "medio",
+    "q": "¿Cuáles de los siguientes son huesos pares del viscerocráneo?",
+    "a": [
+      [
+        "Maxilares y cigomáticos",
+        40,
+        []
+      ],
+      [
+        "Nasales",
+        15,
+        []
+      ],
+      [
+        "Lagrimales",
+        15,
+        []
+      ],
+      [
+        "Palatinos",
+        15,
+        []
+      ],
+      [
+        "Cornetes nasales inferiores",
+        15,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Skull. NCBI Bookshelf, NBK499834. https://www.ncbi.nlm.nih.gov/books/NBK499834/",
+    "q_en": "Which of the following are paired bones of the viscerocranium?",
+    "a_en": [
+      "Maxillary and zygomatic bones",
+      "Nasal bones",
+      "Lacrimal bones",
+      "Palatine bones",
+      "Inferior nasal conchae"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-003",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "facil",
+    "q": "¿Cuáles son los huesos impares del viscerocráneo?",
+    "a": [
+      [
+        "Mandíbula",
+        50,
+        [
+          "maxilar inferior"
+        ]
+      ],
+      [
+        "Vómer",
+        50,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Skull. NCBI Bookshelf, NBK499834. https://www.ncbi.nlm.nih.gov/books/NBK499834/",
+    "q_en": "Which are the unpaired bones of the viscerocranium?",
+    "a_en": [
+      "Mandible",
+      "Vomer"
+    ],
+    "a_aliases_en": [
+      [
+        "lower jaw"
+      ],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-004",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "facil",
+    "q": "¿Cuáles son las principales suturas de la bóveda craneal?",
+    "a": [
+      [
+        "Coronal",
+        25,
+        []
+      ],
+      [
+        "Sagital",
+        25,
+        []
+      ],
+      [
+        "Lambdoidea",
+        25,
+        []
+      ],
+      [
+        "Escamosa",
+        25,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Skull. NCBI Bookshelf, NBK499834. https://www.ncbi.nlm.nih.gov/books/NBK499834/",
+    "q_en": "What are the main sutures of the cranial vault?",
+    "a_en": [
+      "Coronal",
+      "Sagittal",
+      "Lambdoid",
+      "Squamous"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-005",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "facil",
+    "q": "¿Cuáles son las tres fosas de la base interna del cráneo?",
+    "a": [
+      [
+        "Fosa craneal anterior",
+        34,
+        []
+      ],
+      [
+        "Fosa craneal media",
+        33,
+        []
+      ],
+      [
+        "Fosa craneal posterior",
+        33,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Skull. NCBI Bookshelf, NBK499834. https://www.ncbi.nlm.nih.gov/books/NBK499834/",
+    "q_en": "What are the three fossae of the internal cranial base?",
+    "a_en": [
+      "Anterior cranial fossa",
+      "Middle cranial fossa",
+      "Posterior cranial fossa"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-006",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "dificil",
+    "q": "¿Qué estructuras neurovasculares atraviesan el foramen magno?",
+    "a": [
+      [
+        "Unión bulbomedular y médula espinal",
+        30,
+        []
+      ],
+      [
+        "Arterias vertebrales",
+        25,
+        []
+      ],
+      [
+        "Arterias espinales anterior y posteriores",
+        25,
+        []
+      ],
+      [
+        "Raíces espinales del nervio accesorio",
+        20,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Skull Foramen. NCBI Bookshelf, NBK546621. https://www.ncbi.nlm.nih.gov/books/NBK546621/",
+    "q_en": "Which neurovascular structures pass through the foramen magnum?",
+    "a_en": [
+      "Medullary-spinal cord junction",
+      "Vertebral arteries",
+      "Anterior and posterior spinal arteries",
+      "Spinal roots of the accessory nerve"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-007",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "dificil",
+    "q": "¿Qué estructuras pueden atravesar el foramen oval?",
+    "a": [
+      [
+        "Nervio mandibular (V3)",
+        40,
+        []
+      ],
+      [
+        "Nervio petroso menor",
+        25,
+        []
+      ],
+      [
+        "Arteria meníngea accesoria",
+        20,
+        []
+      ],
+      [
+        "Vena emisaria",
+        15,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Skull Foramen. NCBI Bookshelf, NBK546621. https://www.ncbi.nlm.nih.gov/books/NBK546621/",
+    "q_en": "Which structures may pass through the foramen ovale?",
+    "a_en": [
+      "Mandibular nerve (V3)",
+      "Lesser petrosal nerve",
+      "Accessory meningeal artery",
+      "Emissary vein"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-008",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "medio",
+    "q": "¿Qué relación existe entre las divisiones del trigémino y sus principales vías de salida del cráneo?",
+    "a": [
+      [
+        "V1, nervio oftálmico, por la fisura orbitaria superior",
+        34,
+        []
+      ],
+      [
+        "V2, nervio maxilar, por el foramen redondo",
+        33,
+        []
+      ],
+      [
+        "V3, nervio mandibular, por el foramen oval",
+        33,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Skull Foramen. NCBI Bookshelf, NBK546621. https://www.ncbi.nlm.nih.gov/books/NBK546621/",
+    "q_en": "What is the relationship between the trigeminal divisions and their main exits from the skull?",
+    "a_en": [
+      "V1, ophthalmic nerve, through the superior orbital fissure",
+      "V2, maxillary nerve, through the foramen rotundum",
+      "V3, mandibular nerve, through the foramen ovale"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-009",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "dificil",
+    "q": "¿Qué estructuras pasan por la fisura orbitaria superior?",
+    "a": [
+      [
+        "Nervio oculomotor (III)",
+        22,
+        []
+      ],
+      [
+        "Nervio troclear (IV)",
+        18,
+        []
+      ],
+      [
+        "Nervio oftálmico (V1)",
+        22,
+        []
+      ],
+      [
+        "Nervio abducens (VI)",
+        18,
+        []
+      ],
+      [
+        "Vena oftálmica superior",
+        20,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Skull Foramen. NCBI Bookshelf, NBK546621. https://www.ncbi.nlm.nih.gov/books/NBK546621/",
+    "q_en": "Which structures pass through the superior orbital fissure?",
+    "a_en": [
+      "Oculomotor nerve (III)",
+      "Trochlear nerve (IV)",
+      "Ophthalmic nerve (V1)",
+      "Abducens nerve (VI)",
+      "Superior ophthalmic vein"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-010",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "facil",
+    "q": "¿Cuáles son las tres divisiones principales del nervio trigémino?",
+    "a": [
+      [
+        "Oftálmica (V1)",
+        34,
+        []
+      ],
+      [
+        "Maxilar (V2)",
+        33,
+        []
+      ],
+      [
+        "Mandibular (V3)",
+        33,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Face. NCBI Bookshelf, NBK551530. https://www.ncbi.nlm.nih.gov/books/NBK551530/",
+    "q_en": "What are the three main divisions of the trigeminal nerve?",
+    "a_en": [
+      "Ophthalmic (V1)",
+      "Maxillary (V2)",
+      "Mandibular (V3)"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-011",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "medio",
+    "q": "¿Qué territorios sensitivos corresponden a las divisiones del nervio trigémino?",
+    "a": [
+      [
+        "V1: frente y región orbitaria superior",
+        34,
+        []
+      ],
+      [
+        "V2: región media de la cara",
+        33,
+        []
+      ],
+      [
+        "V3: región inferior de la cara",
+        33,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Face. NCBI Bookshelf, NBK551530. https://www.ncbi.nlm.nih.gov/books/NBK551530/",
+    "q_en": "Which sensory territories correspond to the divisions of the trigeminal nerve?",
+    "a_en": [
+      "V1: forehead and upper orbital region",
+      "V2: midfacial region",
+      "V3: lower facial region"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-012",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "medio",
+    "q": "¿Qué modalidades funcionales transporta el nervio facial (VII) en la región de cabeza y cuello?",
+    "a": [
+      [
+        "Inervación motora de los músculos de la expresión facial",
+        40,
+        []
+      ],
+      [
+        "Gusto de los dos tercios anteriores de la lengua mediante la cuerda del tímpano",
+        30,
+        []
+      ],
+      [
+        "Fibras parasimpáticas para glándulas lagrimal, submandibular y sublingual",
+        30,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Face. NCBI Bookshelf, NBK551530. https://www.ncbi.nlm.nih.gov/books/NBK551530/",
+    "q_en": "Which functional modalities does the facial nerve (VII) carry in the head and neck?",
+    "a_en": [
+      "Motor innervation to the muscles of facial expression",
+      "Taste from the anterior two-thirds of the tongue via the chorda tympani",
+      "Parasympathetic fibers to the lacrimal, submandibular, and sublingual glands"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-013",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "medio",
+    "q": "¿Cuáles son las cinco ramas terminales clásicas del nervio facial dentro de la parótida?",
+    "a": [
+      [
+        "Temporal",
+        20,
+        []
+      ],
+      [
+        "Cigomática",
+        20,
+        []
+      ],
+      [
+        "Bucal",
+        20,
+        []
+      ],
+      [
+        "Marginal mandibular",
+        20,
+        []
+      ],
+      [
+        "Cervical",
+        20,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Face. NCBI Bookshelf, NBK551530. https://www.ncbi.nlm.nih.gov/books/NBK551530/",
+    "q_en": "What are the five classic terminal branches of the facial nerve within the parotid gland?",
+    "a_en": [
+      "Temporal",
+      "Zygomatic",
+      "Buccal",
+      "Marginal mandibular",
+      "Cervical"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-014",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "facil",
+    "q": "¿Qué músculos participan en la expresión de la región frontal y periocular?",
+    "a": [
+      [
+        "Vientre frontal del músculo occipitofrontal",
+        30,
+        []
+      ],
+      [
+        "Orbicular del ojo",
+        30,
+        []
+      ],
+      [
+        "Corrugador superciliar",
+        20,
+        []
+      ],
+      [
+        "Prócer",
+        20,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Facial Muscles. NCBI Bookshelf, NBK493209. https://www.ncbi.nlm.nih.gov/books/NBK493209/",
+    "q_en": "Which muscles contribute to expression in the forehead and periocular region?",
+    "a_en": [
+      "Frontal belly of the occipitofrontalis muscle",
+      "Orbicularis oculi",
+      "Corrugator supercilii",
+      "Procerus"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-015",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "medio",
+    "q": "¿Qué músculos participan en los movimientos de los labios y las mejillas?",
+    "a": [
+      [
+        "Orbicular de la boca",
+        25,
+        []
+      ],
+      [
+        "Buccinador",
+        25,
+        []
+      ],
+      [
+        "Cigomático mayor",
+        20,
+        []
+      ],
+      [
+        "Cigomático menor",
+        15,
+        []
+      ],
+      [
+        "Risorio",
+        15,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Facial Muscles. NCBI Bookshelf, NBK493209. https://www.ncbi.nlm.nih.gov/books/NBK493209/",
+    "q_en": "Which muscles contribute to movements of the lips and cheeks?",
+    "a_en": [
+      "Orbicularis oris",
+      "Buccinator",
+      "Zygomaticus major",
+      "Zygomaticus minor",
+      "Risorius"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-016",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "facil",
+    "q": "¿Cuáles son los cuatro músculos principales de la masticación?",
+    "a": [
+      [
+        "Masetero",
+        25,
+        []
+      ],
+      [
+        "Músculo temporal",
+        25,
+        []
+      ],
+      [
+        "Pterigoideo medial",
+        25,
+        []
+      ],
+      [
+        "Pterigoideo lateral",
+        25,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Mastication Muscles. NCBI Bookshelf, NBK541027. https://www.ncbi.nlm.nih.gov/books/NBK541027/",
+    "q_en": "What are the four primary muscles of mastication?",
+    "a_en": [
+      "Masseter",
+      "Temporalis muscle",
+      "Medial pterygoid",
+      "Lateral pterygoid"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-017",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "medio",
+    "q": "¿Cuáles son los principales puntos de fijación del músculo masetero?",
+    "a": [
+      [
+        "Arco cigomático como origen",
+        50,
+        []
+      ],
+      [
+        "Cara lateral de la rama y ángulo mandibular como inserción",
+        50,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Mastication Muscles. NCBI Bookshelf, NBK541027. https://www.ncbi.nlm.nih.gov/books/NBK541027/",
+    "q_en": "What are the main attachments of the masseter muscle?",
+    "a_en": [
+      "Zygomatic arch as its origin",
+      "Lateral surface of the mandibular ramus and angle as its insertion"
+    ],
+    "a_aliases_en": [
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-018",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "medio",
+    "q": "¿Dónde se origina y dónde se inserta principalmente el músculo temporal?",
+    "a": [
+      [
+        "Fosa temporal y fascia temporal",
+        50,
+        []
+      ],
+      [
+        "Apófisis coronoides y borde anterior de la rama mandibular",
+        50,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Mastication Muscles. NCBI Bookshelf, NBK541027. https://www.ncbi.nlm.nih.gov/books/NBK541027/",
+    "q_en": "Where does the temporalis muscle primarily originate and insert?",
+    "a_en": [
+      "Temporal fossa and temporal fascia",
+      "Coronoid process and anterior border of the mandibular ramus"
+    ],
+    "a_aliases_en": [
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-019",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "medio",
+    "q": "¿Qué acciones se asocian principalmente con el músculo pterigoideo medial?",
+    "a": [
+      [
+        "Elevación mandibular",
+        40,
+        []
+      ],
+      [
+        "Protrusión mandibular",
+        30,
+        []
+      ],
+      [
+        "Contribución a los movimientos de lateralidad",
+        30,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Mastication Muscles. NCBI Bookshelf, NBK541027. https://www.ncbi.nlm.nih.gov/books/NBK541027/",
+    "q_en": "Which actions are primarily associated with the medial pterygoid muscle?",
+    "a_en": [
+      "Mandibular elevation",
+      "Mandibular protrusion",
+      "Contribution to lateral excursion"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-020",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "medio",
+    "q": "¿Qué acciones se asocian con el músculo pterigoideo lateral?",
+    "a": [
+      [
+        "Protrusión mandibular",
+        40,
+        []
+      ],
+      [
+        "Asistencia en la apertura mandibular",
+        30,
+        []
+      ],
+      [
+        "Desplazamiento contralateral durante la excursión lateral",
+        30,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Mastication Muscles. NCBI Bookshelf, NBK541027. https://www.ncbi.nlm.nih.gov/books/NBK541027/",
+    "q_en": "Which actions are associated with the lateral pterygoid muscle?",
+    "a_en": [
+      "Mandibular protrusion",
+      "Assistance with mandibular opening",
+      "Contralateral movement during lateral excursion"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-021",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "dificil",
+    "q": "¿Qué músculos reciben inervación motora del nervio mandibular (V3), además de los músculos de la masticación?",
+    "a": [
+      [
+        "Milohioideo",
+        25,
+        []
+      ],
+      [
+        "Vientre anterior del digástrico",
+        25,
+        []
+      ],
+      [
+        "Tensor del velo del paladar",
+        25,
+        []
+      ],
+      [
+        "Tensor del tímpano",
+        25,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Mastication Muscles. NCBI Bookshelf, NBK541027. https://www.ncbi.nlm.nih.gov/books/NBK541027/",
+    "q_en": "Which muscles receive motor innervation from the mandibular nerve (V3), in addition to the muscles of mastication?",
+    "a_en": [
+      "Mylohyoid",
+      "Anterior belly of the digastric",
+      "Tensor veli palatini",
+      "Tensor tympani"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-022",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "facil",
+    "q": "¿Cuáles son los cuatro músculos suprahioideos?",
+    "a": [
+      [
+        "Digástrico",
+        25,
+        []
+      ],
+      [
+        "Estilohioideo",
+        25,
+        []
+      ],
+      [
+        "Milohioideo",
+        25,
+        []
+      ],
+      [
+        "Genihioideo",
+        25,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Suprahyoid Muscle. NCBI Bookshelf, NBK546710. https://www.ncbi.nlm.nih.gov/books/NBK546710/",
+    "q_en": "What are the four suprahyoid muscles?",
+    "a_en": [
+      "Digastric",
+      "Stylohyoid",
+      "Mylohyoid",
+      "Geniohyoid"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-023",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "medio",
+    "q": "¿Cuáles son los cuatro músculos infrahioideos?",
+    "a": [
+      [
+        "Esternohioideo",
+        25,
+        []
+      ],
+      [
+        "Omohioideo",
+        25,
+        []
+      ],
+      [
+        "Esternotiroideo",
+        25,
+        []
+      ],
+      [
+        "Tirohioideo",
+        25,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Anterior Cervical Region. NCBI Bookshelf, NBK557475. https://www.ncbi.nlm.nih.gov/books/NBK557475/",
+    "q_en": "What are the four infrahyoid muscles?",
+    "a_en": [
+      "Sternohyoid",
+      "Omohyoid",
+      "Sternothyroid",
+      "Thyrohyoid"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-024",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "medio",
+    "q": "¿Cuáles son los músculos intrínsecos de la lengua?",
+    "a": [
+      [
+        "Longitudinal superior",
+        25,
+        []
+      ],
+      [
+        "Longitudinal inferior",
+        25,
+        []
+      ],
+      [
+        "Transverso",
+        25,
+        []
+      ],
+      [
+        "Vertical",
+        25,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Tongue. NCBI Bookshelf, NBK507782. https://www.ncbi.nlm.nih.gov/books/NBK507782/",
+    "q_en": "Which are the intrinsic muscles of the tongue?",
+    "a_en": [
+      "Superior longitudinal",
+      "Inferior longitudinal",
+      "Transverse",
+      "Vertical"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-025",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "medio",
+    "q": "¿Cuáles son los músculos extrínsecos principales de la lengua?",
+    "a": [
+      [
+        "Geniogloso",
+        25,
+        []
+      ],
+      [
+        "Hiogloso",
+        25,
+        []
+      ],
+      [
+        "Estilogloso",
+        25,
+        []
+      ],
+      [
+        "Palatogloso",
+        25,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Tongue. NCBI Bookshelf, NBK507782. https://www.ncbi.nlm.nih.gov/books/NBK507782/",
+    "q_en": "Which are the main extrinsic muscles of the tongue?",
+    "a_en": [
+      "Genioglossus",
+      "Hyoglossus",
+      "Styloglossus",
+      "Palatoglossus"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-026",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "medio",
+    "q": "¿Qué nervio proporciona la inervación motora de la lengua y cuál es la excepción?",
+    "a": [
+      [
+        "Hipogloso (XII) para la mayoría de los músculos",
+        60,
+        []
+      ],
+      [
+        "Vago (X) para el palatogloso",
+        40,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Tongue. NCBI Bookshelf, NBK507782. https://www.ncbi.nlm.nih.gov/books/NBK507782/",
+    "q_en": "Which nerve provides motor innervation to the tongue, and what is the exception?",
+    "a_en": [
+      "Hypoglossal nerve (XII) for most muscles",
+      "Vagus nerve (X) for the palatoglossus"
+    ],
+    "a_aliases_en": [
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-027",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "medio",
+    "q": "¿Qué nervios craneales conducen la sensibilidad gustativa de la lengua y la epiglotis?",
+    "a": [
+      [
+        "Facial (VII), mediante la cuerda del tímpano, para los dos tercios anteriores",
+        40,
+        []
+      ],
+      [
+        "Glosofaríngeo (IX) para el tercio posterior",
+        40,
+        []
+      ],
+      [
+        "Vago (X) para la región epiglótica",
+        20,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Tongue. NCBI Bookshelf, NBK507782. https://www.ncbi.nlm.nih.gov/books/NBK507782/",
+    "q_en": "Which cranial nerves carry taste sensation from the tongue and epiglottis?",
+    "a_en": [
+      "Facial nerve (VII), via the chorda tympani, for the anterior two-thirds",
+      "Glossopharyngeal nerve (IX) for the posterior third",
+      "Vagus nerve (X) for the epiglottic region"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-028",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "medio",
+    "q": "¿Qué nervios conducen la sensibilidad general de la lengua?",
+    "a": [
+      [
+        "Nervio lingual (V3) para los dos tercios anteriores",
+        50,
+        []
+      ],
+      [
+        "Glosofaríngeo (IX) para el tercio posterior",
+        40,
+        []
+      ],
+      [
+        "Vago (X) para la región epiglótica",
+        10,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Tongue. NCBI Bookshelf, NBK507782. https://www.ncbi.nlm.nih.gov/books/NBK507782/",
+    "q_en": "Which nerves carry general sensation from the tongue?",
+    "a_en": [
+      "Lingual nerve (V3) for the anterior two-thirds",
+      "Glossopharyngeal nerve (IX) for the posterior third",
+      "Vagus nerve (X) for the epiglottic region"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-029",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "facil",
+    "q": "¿Qué estructuras delimitan la cavidad oral?",
+    "a": [
+      [
+        "Paladar duro y blando como techo",
+        20,
+        []
+      ],
+      [
+        "Piso muscular oral como límite inferior",
+        20,
+        []
+      ],
+      [
+        "Carrillos y arcadas dentoalveolares como límites laterales",
+        20,
+        []
+      ],
+      [
+        "Istmo de las fauces como comunicación posterior",
+        20,
+        []
+      ],
+      [
+        "Labios como límite anterior",
+        20,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Oral Cavity. NCBI Bookshelf, NBK545271. https://www.ncbi.nlm.nih.gov/books/NBK545271/",
+    "q_en": "Which structures form the boundaries of the oral cavity?",
+    "a_en": [
+      "Hard and soft palate as the roof",
+      "Muscular floor of the mouth as the inferior boundary",
+      "Cheeks and dentoalveolar arches as lateral boundaries",
+      "Oropharyngeal isthmus as the posterior opening",
+      "Lips as the anterior boundary"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-030",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "medio",
+    "q": "¿Qué huesos contribuyen a formar el paladar duro?",
+    "a": [
+      [
+        "Procesos palatinos de los maxilares",
+        60,
+        []
+      ],
+      [
+        "Láminas horizontales de los huesos palatinos",
+        40,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Oral Cavity. NCBI Bookshelf, NBK545271. https://www.ncbi.nlm.nih.gov/books/NBK545271/",
+    "q_en": "Which bones contribute to the formation of the hard palate?",
+    "a_en": [
+      "Palatine processes of the maxillae",
+      "Horizontal plates of the palatine bones"
+    ],
+    "a_aliases_en": [
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-031",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son los músculos que forman el paladar blando?",
+    "a": [
+      [
+        "Tensor del velo del paladar",
+        20,
+        []
+      ],
+      [
+        "Elevador del velo del paladar",
+        20,
+        []
+      ],
+      [
+        "Palatogloso",
+        20,
+        []
+      ],
+      [
+        "Palatofaríngeo",
+        20,
+        []
+      ],
+      [
+        "Músculo de la úvula",
+        20,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Oral Cavity. NCBI Bookshelf, NBK545271. https://www.ncbi.nlm.nih.gov/books/NBK545271/",
+    "q_en": "Which muscles form the soft palate?",
+    "a_en": [
+      "Tensor veli palatini",
+      "Levator veli palatini",
+      "Palatoglossus",
+      "Palatopharyngeus",
+      "Musculus uvulae"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-032",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "medio",
+    "q": "¿Qué estructuras anatómicas se encuentran en el piso de la boca?",
+    "a": [
+      [
+        "Músculo milohioideo",
+        25,
+        []
+      ],
+      [
+        "Músculo genihioideo",
+        20,
+        []
+      ],
+      [
+        "Glándula sublingual",
+        20,
+        []
+      ],
+      [
+        "Conducto submandibular",
+        20,
+        []
+      ],
+      [
+        "Nervio lingual",
+        15,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Oral Cavity. NCBI Bookshelf, NBK545271. https://www.ncbi.nlm.nih.gov/books/NBK545271/",
+    "q_en": "Which anatomical structures are found in the floor of the mouth?",
+    "a_en": [
+      "Mylohyoid muscle",
+      "Geniohyoid muscle",
+      "Sublingual gland",
+      "Submandibular duct",
+      "Lingual nerve"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-033",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "facil",
+    "q": "¿Cuáles son las tres glándulas salivales mayores pares?",
+    "a": [
+      [
+        "Parótidas",
+        34,
+        []
+      ],
+      [
+        "Submandibulares",
+        33,
+        [
+          "glándula submaxilar"
+        ]
+      ],
+      [
+        "Sublinguales",
+        33,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Salivary Glands. NCBI Bookshelf, NBK538325. https://www.ncbi.nlm.nih.gov/books/NBK538325/",
+    "q_en": "What are the three paired major salivary glands?",
+    "a_en": [
+      "Parotid glands",
+      "Submandibular glands",
+      "Sublingual glands"
+    ],
+    "a_aliases_en": [
+      [],
+      [
+        "submaxillary gland"
+      ],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-034",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "medio",
+    "q": "¿Qué recorrido sigue el conducto parotídeo antes de desembocar en la cavidad oral?",
+    "a": [
+      [
+        "Cruza superficialmente el músculo masetero",
+        35,
+        []
+      ],
+      [
+        "Perfora el músculo buccinador",
+        35,
+        []
+      ],
+      [
+        "Desemboca en la papila parotídea frente al segundo molar superior",
+        30,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Salivary Glands. NCBI Bookshelf, NBK538325. https://www.ncbi.nlm.nih.gov/books/NBK538325/",
+    "q_en": "What course does the parotid duct follow before opening into the oral cavity?",
+    "a_en": [
+      "Crosses superficially over the masseter muscle",
+      "Pierces the buccinator muscle",
+      "Opens at the parotid papilla opposite the maxillary second molar"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-035",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "medio",
+    "q": "¿Qué características describen el trayecto y la desembocadura del conducto submandibular?",
+    "a": [
+      [
+        "Se dirige anteriormente desde la glándula submandibular",
+        30,
+        []
+      ],
+      [
+        "Se abre en la carúncula sublingual",
+        40,
+        []
+      ],
+      [
+        "La carúncula se encuentra junto al frenillo lingual",
+        30,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Salivary Glands. NCBI Bookshelf, NBK538325. https://www.ncbi.nlm.nih.gov/books/NBK538325/",
+    "q_en": "Which features describe the course and opening of the submandibular duct?",
+    "a_en": [
+      "Runs anteriorly from the submandibular gland",
+      "Opens at the sublingual caruncle",
+      "The caruncle lies beside the lingual frenulum"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-036",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "dificil",
+    "q": "¿Qué características anatómicas describen la glándula sublingual?",
+    "a": [
+      [
+        "Se localiza en el piso de la boca, bajo la mucosa",
+        35,
+        []
+      ],
+      [
+        "Se sitúa superior al músculo milohioideo",
+        35,
+        []
+      ],
+      [
+        "Presenta múltiples conductos pequeños de Rivinus",
+        30,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Salivary Glands. NCBI Bookshelf, NBK538325. https://www.ncbi.nlm.nih.gov/books/NBK538325/",
+    "q_en": "Which anatomical features describe the sublingual gland?",
+    "a_en": [
+      "It is located in the floor of the mouth beneath the mucosa",
+      "It lies superior to the mylohyoid muscle",
+      "It has multiple small ducts of Rivinus"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-037",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "medio",
+    "q": "¿Qué recorrido anatómico caracteriza a la arteria facial en la cara?",
+    "a": [
+      [
+        "Cruza el borde inferior de la mandíbula cerca del borde anterior del masetero",
+        40,
+        []
+      ],
+      [
+        "Asciende de forma tortuosa hacia la comisura oral",
+        30,
+        []
+      ],
+      [
+        "Continúa hacia la región angular junto a la nariz",
+        30,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Face. NCBI Bookshelf, NBK551530. https://www.ncbi.nlm.nih.gov/books/NBK551530/",
+    "q_en": "Which anatomical course characterizes the facial artery in the face?",
+    "a_en": [
+      "Crosses the inferior border of the mandible near the anterior border of the masseter",
+      "Ascends tortuously toward the oral commissure",
+      "Continues toward the angular region beside the nose"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-038",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "facil",
+    "q": "¿Cuáles son las dos ramas terminales de la arteria carótida externa?",
+    "a": [
+      [
+        "Arteria maxilar",
+        50,
+        []
+      ],
+      [
+        "Arteria temporal superficial",
+        50,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Face. NCBI Bookshelf, NBK551530. https://www.ncbi.nlm.nih.gov/books/NBK551530/",
+    "q_en": "What are the two terminal branches of the external carotid artery?",
+    "a_en": [
+      "Maxillary artery",
+      "Superficial temporal artery"
+    ],
+    "a_aliases_en": [
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-039",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "medio",
+    "q": "¿Cuáles son las ramas anteriores clásicas de la arteria carótida externa?",
+    "a": [
+      [
+        "Tiroidea superior",
+        34,
+        []
+      ],
+      [
+        "Lingual",
+        33,
+        []
+      ],
+      [
+        "Facial",
+        33,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Face. NCBI Bookshelf, NBK551530. https://www.ncbi.nlm.nih.gov/books/NBK551530/",
+    "q_en": "What are the classic anterior branches of the external carotid artery?",
+    "a_en": [
+      "Superior thyroid",
+      "Lingual",
+      "Facial"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-040",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "medio",
+    "q": "¿Cuáles son las ramas posteriores clásicas de la arteria carótida externa?",
+    "a": [
+      [
+        "Occipital",
+        50,
+        []
+      ],
+      [
+        "Auricular posterior",
+        50,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Face. NCBI Bookshelf, NBK551530. https://www.ncbi.nlm.nih.gov/books/NBK551530/",
+    "q_en": "What are the classic posterior branches of the external carotid artery?",
+    "a_en": [
+      "Occipital",
+      "Posterior auricular"
+    ],
+    "a_aliases_en": [
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-041",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "dificil",
+    "q": "¿Qué estructuras principales contiene la vaina carotídea?",
+    "a": [
+      [
+        "Arteria carótida común o interna",
+        34,
+        []
+      ],
+      [
+        "Vena yugular interna",
+        33,
+        []
+      ],
+      [
+        "Nervio vago (X)",
+        33,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Anterior Cervical Region. NCBI Bookshelf, NBK557475. https://www.ncbi.nlm.nih.gov/books/NBK557475/",
+    "q_en": "Which major structures are contained within the carotid sheath?",
+    "a_en": [
+      "Common or internal carotid artery",
+      "Internal jugular vein",
+      "Vagus nerve (X)"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-042",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "medio",
+    "q": "¿Cuáles son las ramas cutáneas superficiales del plexo cervical?",
+    "a": [
+      [
+        "Nervio occipital menor",
+        25,
+        []
+      ],
+      [
+        "Nervio auricular mayor",
+        25,
+        []
+      ],
+      [
+        "Nervio cervical transverso",
+        25,
+        []
+      ],
+      [
+        "Nervios supraclaviculares",
+        25,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Posterior Cervical Region. NCBI Bookshelf, NBK551521. https://www.ncbi.nlm.nih.gov/books/NBK551521/",
+    "q_en": "Which are the superficial cutaneous branches of the cervical plexus?",
+    "a_en": [
+      "Lesser occipital nerve",
+      "Great auricular nerve",
+      "Transverse cervical nerve",
+      "Supraclavicular nerves"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-043",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "dificil",
+    "q": "¿Qué músculos infrahioideos reciben inervación del asa cervical?",
+    "a": [
+      [
+        "Esternohioideo",
+        34,
+        []
+      ],
+      [
+        "Esternotiroideo",
+        33,
+        []
+      ],
+      [
+        "Omohioideo",
+        33,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Anterior Cervical Region. NCBI Bookshelf, NBK557475. https://www.ncbi.nlm.nih.gov/books/NBK557475/",
+    "q_en": "Which infrahyoid muscles receive innervation from the ansa cervicalis?",
+    "a_en": [
+      "Sternohyoid",
+      "Sternothyroid",
+      "Omohyoid"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-044",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "facil",
+    "q": "¿Qué estructuras delimitan el triángulo anterior del cuello?",
+    "a": [
+      [
+        "Línea media del cuello",
+        34,
+        []
+      ],
+      [
+        "Borde anterior del esternocleidomastoideo",
+        33,
+        []
+      ],
+      [
+        "Borde inferior de la mandíbula",
+        33,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Anterior Cervical Region. NCBI Bookshelf, NBK557475. https://www.ncbi.nlm.nih.gov/books/NBK557475/",
+    "q_en": "Which structures define the anterior triangle of the neck?",
+    "a_en": [
+      "Midline of the neck",
+      "Anterior border of the sternocleidomastoid",
+      "Inferior border of the mandible"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-045",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "facil",
+    "q": "¿Qué estructuras delimitan el triángulo posterior del cuello?",
+    "a": [
+      [
+        "Borde posterior del esternocleidomastoideo",
+        34,
+        []
+      ],
+      [
+        "Borde anterior del trapecio",
+        33,
+        []
+      ],
+      [
+        "Tercio medio de la clavícula",
+        33,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Posterior Cervical Region. NCBI Bookshelf, NBK551521. https://www.ncbi.nlm.nih.gov/books/NBK551521/",
+    "q_en": "Which structures define the posterior triangle of the neck?",
+    "a_en": [
+      "Posterior border of the sternocleidomastoid",
+      "Anterior border of the trapezius",
+      "Middle third of the clavicle"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-046",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "facil",
+    "q": "¿Qué características anatómicas distinguen al atlas (C1)?",
+    "a": [
+      [
+        "Carece de cuerpo vertebral típico",
+        40,
+        []
+      ],
+      [
+        "Presenta arcos anterior y posterior",
+        30,
+        []
+      ],
+      [
+        "Posee masas laterales que soportan los cóndilos occipitales",
+        30,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Posterior Cervical Region. NCBI Bookshelf, NBK551521. https://www.ncbi.nlm.nih.gov/books/NBK551521/",
+    "q_en": "Which anatomical features distinguish the atlas (C1)?",
+    "a_en": [
+      "Lacks a typical vertebral body",
+      "Has anterior and posterior arches",
+      "Has lateral masses that support the occipital condyles"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-047",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "facil",
+    "q": "¿Qué características anatómicas distinguen al axis (C2)?",
+    "a": [
+      [
+        "Presenta el diente o apófisis odontoides",
+        40,
+        [
+          "apófisis odontoides",
+          "diente del axis"
+        ]
+      ],
+      [
+        "El diente articula con el arco anterior del atlas",
+        30,
+        []
+      ],
+      [
+        "Permite la rotación atlantoaxial de la cabeza",
+        30,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Posterior Cervical Region. NCBI Bookshelf, NBK551521. https://www.ncbi.nlm.nih.gov/books/NBK551521/",
+    "q_en": "Which anatomical features distinguish the axis (C2)?",
+    "a_en": [
+      "Has the dens or odontoid process",
+      "The dens articulates with the anterior arch of the atlas",
+      "Allows atlanto-axial rotation of the head"
+    ],
+    "a_aliases_en": [
+      [
+        "odontoid process",
+        "dens"
+      ],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-048",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "facil",
+    "q": "¿Cuáles son los cuatro pares de senos paranasales?",
+    "a": [
+      [
+        "Maxilares",
+        25,
+        []
+      ],
+      [
+        "Frontales",
+        25,
+        []
+      ],
+      [
+        "Etmoidales",
+        25,
+        []
+      ],
+      [
+        "Esfenoidales",
+        25,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Skull. NCBI Bookshelf, NBK499834. https://www.ncbi.nlm.nih.gov/books/NBK499834/",
+    "q_en": "What are the four paired paranasal sinuses?",
+    "a_en": [
+      "Maxillary",
+      "Frontal",
+      "Ethmoidal",
+      "Sphenoidal"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-049",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "dificil",
+    "q": "¿Qué huesos contribuyen a formar la pared medial de la órbita?",
+    "a": [
+      [
+        "Etmoides",
+        30,
+        []
+      ],
+      [
+        "Lagrimal",
+        25,
+        []
+      ],
+      [
+        "Maxilar",
+        25,
+        []
+      ],
+      [
+        "Esfenoides",
+        20,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Skull. NCBI Bookshelf, NBK499834. https://www.ncbi.nlm.nih.gov/books/NBK499834/",
+    "q_en": "Which bones contribute to the medial wall of the orbit?",
+    "a_en": [
+      "Ethmoid",
+      "Lacrimal",
+      "Maxilla",
+      "Sphenoid"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "HNC-050",
+    "cat": "Anatomía de cabeza y cuello",
+    "difficulty": "medio",
+    "q": "¿Qué estructuras óseas forman la articulación temporomandibular?",
+    "a": [
+      [
+        "Cabeza o cóndilo de la mandíbula",
+        40,
+        []
+      ],
+      [
+        "Fosa mandibular del temporal",
+        30,
+        []
+      ],
+      [
+        "Eminencia articular del temporal",
+        30,
+        []
+      ]
+    ],
+    "source": "StatPearls. Anatomy, Head and Neck: Skull. NCBI Bookshelf, NBK499834. https://www.ncbi.nlm.nih.gov/books/NBK499834/",
+    "q_en": "Which bony structures form the temporomandibular joint?",
+    "a_en": [
+      "Head or condyle of the mandible",
+      "Mandibular fossa of the temporal bone",
+      "Articular eminence of the temporal bone"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  }
+]

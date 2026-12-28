@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "OPE-001",
+    "cat": "Operatoria dental",
+    "difficulty": "facil",
+    "q": "¿Objetivo de la operatoria dental?",
+    "q_en": "Main goal of operative dentistry",
+    "a": [
+      [
+        "Restablecer forma, función y estética preservando tejido sano",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: restablecer forma, función y estética preservando tejido sano",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: restablecer forma, función y estética preservando tejido sano",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Restore form, function, and esthetics while preserving sound tissue",
+      "This refers to restore form, function, and esthetics while preserving sound tissue",
+      "Clinically, this means restore form, function, and esthetics while preserving sound tissue"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Sturdevant. Art and Science of Operative Dentistry, 7th ed.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-002",
+    "cat": "Operatoria dental",
+    "difficulty": "facil",
+    "q": "¿Principio en lesiones cariosas profundas?",
+    "q_en": "Principle for deep carious lesions",
+    "a": [
+      [
+        "Eliminar selectivamente y conservar dentina pulpar cuando sea apropiado, con sellado periférico",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: eliminar selectivamente y conservar dentina pulpar cuando sea apropiado, con sellado periférico",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: eliminar selectivamente y conservar dentina pulpar cuando sea apropiado, con sellado periférico",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Remove selectively and preserve pulpal dentin when appropriate, with peripheral sealing",
+      "This refers to remove selectively and preserve pulpal dentin when appropriate, with peripheral sealing",
+      "Clinically, this means remove selectively and preserve pulpal dentin when appropriate, with peripheral sealing"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ICCC. Managing Carious Lesions, 2016.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-003",
+    "cat": "Operatoria dental",
+    "difficulty": "facil",
+    "q": "¿Definición de lesión de caries activa?",
+    "q_en": "Definition of an active caries lesion",
+    "a": [
+      [
+        "Lesión con signos clínicos de progresión, como superficie mate y rugosa en zona de biofilm",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: lesión con signos clínicos de progresión, como superficie mate y rugosa en zona de biofilm",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: lesión con signos clínicos de progresión, como superficie mate y rugosa en zona de biofilm",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Lesion with clinical signs of progression, such as a matte, rough surface in a plaque area",
+      "This refers to lesion with clinical signs of progression, such as a matte, rough surface in a plaque area",
+      "Clinically, this means lesion with clinical signs of progression, such as a matte, rough surface in a plaque area"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ICDAS II Criteria, 2005.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-004",
+    "cat": "Operatoria dental",
+    "difficulty": "facil",
+    "q": "¿Característica de lesión de caries inactiva?",
+    "q_en": "Feature of an inactive caries lesion",
+    "a": [
+      [
+        "Superficie dura, lisa y brillante, a menudo pigmentada",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: superficie dura, lisa y brillante, a menudo pigmentada",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: superficie dura, lisa y brillante, a menudo pigmentada",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "A hard, smooth, and shiny surface, often stained",
+      "This refers to a hard, smooth, and shiny surface, often stained",
+      "Clinically, this means a hard, smooth, and shiny surface, often stained"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAE Vital Pulp Therapy Position Statement, 2021.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-005",
+    "cat": "Operatoria dental",
+    "difficulty": "facil",
+    "q": "¿Instrumentos para valoración visual de caries?",
+    "q_en": "Tools for visual caries assessment",
+    "a": [
+      [
+        "Espejo, buena iluminación, superficie limpia y secado controlado",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: espejo, buena iluminación, superficie limpia y secado controlado",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: espejo, buena iluminación, superficie limpia y secado controlado",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Mirror, adequate lighting, clean surface, and controlled drying",
+      "This refers to mirror, adequate lighting, clean surface, and controlled drying",
+      "Clinically, this means mirror, adequate lighting, clean surface, and controlled drying"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Ferracane JL. Resin composite—state of the art. Dent Mater, 2011.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-006",
+    "cat": "Operatoria dental",
+    "difficulty": "facil",
+    "q": "¿Finalidad del aislamiento absoluto?",
+    "q_en": "Purpose of rubber dam isolation",
+    "a": [
+      [
+        "Controlar humedad y contaminación, mejorar visibilidad y proteger al paciente",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: controlar humedad y contaminación, mejorar visibilidad y proteger al paciente",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: controlar humedad y contaminación, mejorar visibilidad y proteger al paciente",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Control moisture and contamination, improve visibility, and protect the patient",
+      "This refers to control moisture and contamination, improve visibility, and protect the patient",
+      "Clinically, this means control moisture and contamination, improve visibility, and protect the patient"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 4049: Dentistry—Polymer-based restorative materials.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-007",
+    "cat": "Operatoria dental",
+    "difficulty": "facil",
+    "q": "¿Finalidad del bisel en esmalte?",
+    "q_en": "Purpose of an enamel bevel",
+    "a": [
+      [
+        "Aumentar el área adhesiva y mejorar la transición estética del margen",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: aumentar el área adhesiva y mejorar la transición estética del margen",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: aumentar el área adhesiva y mejorar la transición estética del margen",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Increase bonding area and improve the esthetic margin transition",
+      "This refers to increase bonding area and improve the esthetic margin transition",
+      "Clinically, this means increase bonding area and improve the esthetic margin transition"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Sturdevant. Art and Science of Operative Dentistry, 7th ed.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-008",
+    "cat": "Operatoria dental",
+    "difficulty": "facil",
+    "q": "¿Efecto del grabado ácido del esmalte?",
+    "q_en": "Effect of enamel acid etching",
+    "a": [
+      [
+        "Crear microporosidades para la infiltración y retención micromecánica de resina",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: crear microporosidades para la infiltración y retención micromecánica de resina",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: crear microporosidades para la infiltración y retención micromecánica de resina",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Create microporosities for resin infiltration and micromechanical retention",
+      "This refers to create microporosities for resin infiltration and micromechanical retention",
+      "Clinically, this means create microporosities for resin infiltration and micromechanical retention"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ICCC. Managing Carious Lesions, 2016.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-009",
+    "cat": "Operatoria dental",
+    "difficulty": "facil",
+    "q": "¿Función del adhesivo dentinario?",
+    "q_en": "Function of dentin adhesive",
+    "a": [
+      [
+        "Unir el sustrato dentario con el material restaurador resinoso",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: unir el sustrato dentario con el material restaurador resinoso",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: unir el sustrato dentario con el material restaurador resinoso",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Bond tooth structure to the resin restorative material",
+      "This refers to bond tooth structure to the resin restorative material",
+      "Clinically, this means bond tooth structure to the resin restorative material"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ICDAS II Criteria, 2005.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-010",
+    "cat": "Operatoria dental",
+    "difficulty": "facil",
+    "q": "¿Definición de capa híbrida?",
+    "q_en": "Definition of the hybrid layer",
+    "a": [
+      [
+        "Dentina desmineralizada infiltrada por monómeros resinosos polimerizados",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: dentina desmineralizada infiltrada por monómeros resinosos polimerizados",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: dentina desmineralizada infiltrada por monómeros resinosos polimerizados",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Demineralized dentin infiltrated by polymerized resin monomers",
+      "This refers to demineralized dentin infiltrated by polymerized resin monomers",
+      "Clinically, this means demineralized dentin infiltrated by polymerized resin monomers"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAE Vital Pulp Therapy Position Statement, 2021.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-011",
+    "cat": "Operatoria dental",
+    "difficulty": "facil",
+    "q": "¿Importancia del control de humedad en adhesión?",
+    "q_en": "Importance of moisture control in bonding",
+    "a": [
+      [
+        "Evitar contaminación o desecación excesiva que comprometa la unión",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: evitar contaminación o desecación excesiva que comprometa la unión",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: evitar contaminación o desecación excesiva que comprometa la unión",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Prevent contamination or excessive drying that compromises bonding",
+      "This refers to prevent contamination or excessive drying that compromises bonding",
+      "Clinically, this means prevent contamination or excessive drying that compromises bonding"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Ferracane JL. Resin composite—state of the art. Dent Mater, 2011.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-012",
+    "cat": "Operatoria dental",
+    "difficulty": "facil",
+    "q": "¿Definición del factor C?",
+    "q_en": "Definition of the C-factor",
+    "a": [
+      [
+        "Relación entre superficies adheridas y superficies libres de una cavidad",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: relación entre superficies adheridas y superficies libres de una cavidad",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: relación entre superficies adheridas y superficies libres de una cavidad",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Ratio of bonded surfaces to free surfaces in a cavity",
+      "This refers to ratio of bonded surfaces to free surfaces in a cavity",
+      "Clinically, this means ratio of bonded surfaces to free surfaces in a cavity"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 4049: Dentistry—Polymer-based restorative materials.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-013",
+    "cat": "Operatoria dental",
+    "difficulty": "facil",
+    "q": "¿Efecto de la contracción de polimerización?",
+    "q_en": "Effect of polymerization shrinkage",
+    "a": [
+      [
+        "Generar tensiones interfaciales con riesgo de brechas marginales o sensibilidad",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: generar tensiones interfaciales con riesgo de brechas marginales o sensibilidad",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: generar tensiones interfaciales con riesgo de brechas marginales o sensibilidad",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Generate interfacial stress with risk of marginal gaps or sensitivity",
+      "This refers to generate interfacial stress with risk of marginal gaps or sensitivity",
+      "Clinically, this means generate interfacial stress with risk of marginal gaps or sensitivity"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Sturdevant. Art and Science of Operative Dentistry, 7th ed.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-014",
+    "cat": "Operatoria dental",
+    "difficulty": "facil",
+    "q": "¿Ventaja de la técnica incremental?",
+    "q_en": "Advantage of incremental placement",
+    "a": [
+      [
+        "Facilitar adaptación y fotocurado en porciones controladas",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: facilitar adaptación y fotocurado en porciones controladas",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: facilitar adaptación y fotocurado en porciones controladas",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Facilitate adaptation and light curing in controlled portions",
+      "This refers to facilitate adaptation and light curing in controlled portions",
+      "Clinically, this means facilitate adaptation and light curing in controlled portions"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ICCC. Managing Carious Lesions, 2016.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-015",
+    "cat": "Operatoria dental",
+    "difficulty": "facil",
+    "q": "¿Función de la lámpara de fotopolimerización?",
+    "q_en": "Function of a curing light",
+    "a": [
+      [
+        "Activar el fotoiniciador para polimerizar materiales resinosos fotosensibles",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: activar el fotoiniciador para polimerizar materiales resinosos fotosensibles",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: activar el fotoiniciador para polimerizar materiales resinosos fotosensibles",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Activate the photoinitiator to polymerize light-sensitive resin materials",
+      "This refers to activate the photoinitiator to polymerize light-sensitive resin materials",
+      "Clinically, this means activate the photoinitiator to polymerize light-sensitive resin materials"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ICDAS II Criteria, 2005.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-016",
+    "cat": "Operatoria dental",
+    "difficulty": "medio",
+    "q": "¿Factores que afectan el fotocurado?",
+    "q_en": "Factors affecting light curing",
+    "a": [
+      [
+        "Irradiancia, tiempo, distancia, orientación, espectro y espesor del material",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: irradiancia, tiempo, distancia, orientación, espectro y espesor del material",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: irradiancia, tiempo, distancia, orientación, espectro y espesor del material",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Irradiance, time, distance, orientation, spectrum, and material thickness",
+      "This refers to irradiance, time, distance, orientation, spectrum, and material thickness",
+      "Clinically, this means irradiance, time, distance, orientation, spectrum, and material thickness"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAE Vital Pulp Therapy Position Statement, 2021.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-017",
+    "cat": "Operatoria dental",
+    "difficulty": "medio",
+    "q": "¿Definición de profundidad de curado?",
+    "q_en": "Definition of depth of cure",
+    "a": [
+      [
+        "Espesor que alcanza polimerización adecuada bajo condiciones definidas",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: espesor que alcanza polimerización adecuada bajo condiciones definidas",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: espesor que alcanza polimerización adecuada bajo condiciones definidas",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Thickness that achieves adequate polymerization under defined conditions",
+      "This refers to thickness that achieves adequate polymerization under defined conditions",
+      "Clinically, this means thickness that achieves adequate polymerization under defined conditions"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Ferracane JL. Resin composite—state of the art. Dent Mater, 2011.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-018",
+    "cat": "Operatoria dental",
+    "difficulty": "medio",
+    "q": "¿Función de la matriz proximal?",
+    "q_en": "Function of a proximal matrix",
+    "a": [
+      [
+        "Reconstruir la pared ausente y obtener contorno y contacto proximal adecuados",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: reconstruir la pared ausente y obtener contorno y contacto proximal adecuados",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: reconstruir la pared ausente y obtener contorno y contacto proximal adecuados",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Rebuild the missing wall and obtain proper contour and proximal contact",
+      "This refers to rebuild the missing wall and obtain proper contour and proximal contact",
+      "Clinically, this means rebuild the missing wall and obtain proper contour and proximal contact"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 4049: Dentistry—Polymer-based restorative materials.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-019",
+    "cat": "Operatoria dental",
+    "difficulty": "medio",
+    "q": "¿Función de la cuña interdental?",
+    "q_en": "Function of an interproximal wedge",
+    "a": [
+      [
+        "Adaptar la matriz al margen gingival y proporcionar separación dentaria leve",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: adaptar la matriz al margen gingival y proporcionar separación dentaria leve",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: adaptar la matriz al margen gingival y proporcionar separación dentaria leve",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Adapt the matrix at the gingival margin and provide slight tooth separation",
+      "This refers to adapt the matrix at the gingival margin and provide slight tooth separation",
+      "Clinically, this means adapt the matrix at the gingival margin and provide slight tooth separation"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Sturdevant. Art and Science of Operative Dentistry, 7th ed.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-020",
+    "cat": "Operatoria dental",
+    "difficulty": "medio",
+    "q": "¿Características de un contacto proximal adecuado?",
+    "q_en": "Features of an adequate proximal contact",
+    "a": [
+      [
+        "Evitar impactación alimentaria y permitir higiene interdental",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: evitar impactación alimentaria y permitir higiene interdental",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: evitar impactación alimentaria y permitir higiene interdental",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Prevent food impaction and permit interdental cleaning",
+      "This refers to prevent food impaction and permit interdental cleaning",
+      "Clinically, this means prevent food impaction and permit interdental cleaning"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ICCC. Managing Carious Lesions, 2016.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-021",
+    "cat": "Operatoria dental",
+    "difficulty": "medio",
+    "q": "¿Definición de perfil de emergencia?",
+    "q_en": "Definition of emergence profile",
+    "a": [
+      [
+        "Forma en que la restauración emerge del margen gingival hacia la corona",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: forma en que la restauración emerge del margen gingival hacia la corona",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: forma en que la restauración emerge del margen gingival hacia la corona",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "The way a restoration emerges from the gingival margin toward the crown",
+      "This refers to the way a restoration emerges from the gingival margin toward the crown",
+      "Clinically, this means the way a restoration emerges from the gingival margin toward the crown"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ICDAS II Criteria, 2005.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-022",
+    "cat": "Operatoria dental",
+    "difficulty": "medio",
+    "q": "¿Objetivo del ajuste oclusal de una restauración?",
+    "q_en": "Goal of occlusal adjustment of a restoration",
+    "a": [
+      [
+        "Eliminar contactos prematuros y mantener contactos funcionales estables",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: eliminar contactos prematuros y mantener contactos funcionales estables",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: eliminar contactos prematuros y mantener contactos funcionales estables",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Eliminate premature contacts and maintain stable functional contacts",
+      "This refers to eliminate premature contacts and maintain stable functional contacts",
+      "Clinically, this means eliminate premature contacts and maintain stable functional contacts"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAE Vital Pulp Therapy Position Statement, 2021.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-023",
+    "cat": "Operatoria dental",
+    "difficulty": "medio",
+    "q": "¿Evaluación de sensibilidad posoperatoria persistente?",
+    "q_en": "Assessment of persistent postoperative sensitivity",
+    "a": [
+      [
+        "Reevaluar oclusión, sellado, técnica adhesiva y estado pulpar",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: reevaluar oclusión, sellado, técnica adhesiva y estado pulpar",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: reevaluar oclusión, sellado, técnica adhesiva y estado pulpar",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Reassess occlusion, sealing, bonding technique, and pulp status",
+      "This refers to reassess occlusion, sealing, bonding technique, and pulp status",
+      "Clinically, this means reassess occlusion, sealing, bonding technique, and pulp status"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Ferracane JL. Resin composite—state of the art. Dent Mater, 2011.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-024",
+    "cat": "Operatoria dental",
+    "difficulty": "medio",
+    "q": "¿Característica de la operatoria mínimamente invasiva?",
+    "q_en": "Feature of minimally invasive operative dentistry",
+    "a": [
+      [
+        "Preservar tejido sano y limitar la preparación a lo necesario",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: preservar tejido sano y limitar la preparación a lo necesario",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: preservar tejido sano y limitar la preparación a lo necesario",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Preserve sound tissue and limit preparation to what is necessary",
+      "This refers to preserve sound tissue and limit preparation to what is necessary",
+      "Clinically, this means preserve sound tissue and limit preparation to what is necessary"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 4049: Dentistry—Polymer-based restorative materials.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-025",
+    "cat": "Operatoria dental",
+    "difficulty": "medio",
+    "q": "¿Definición de remineralización del esmalte?",
+    "q_en": "Definition of enamel remineralization",
+    "a": [
+      [
+        "Reposición de minerales en tejido desmineralizado favorecida por saliva y fluoruro",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: reposición de minerales en tejido desmineralizado favorecida por saliva y fluoruro",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: reposición de minerales en tejido desmineralizado favorecida por saliva y fluoruro",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Replacement of minerals in demineralized tissue supported by saliva and fluoride",
+      "This refers to replacement of minerals in demineralized tissue supported by saliva and fluoride",
+      "Clinically, this means replacement of minerals in demineralized tissue supported by saliva and fluoride"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Sturdevant. Art and Science of Operative Dentistry, 7th ed.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-026",
+    "cat": "Operatoria dental",
+    "difficulty": "medio",
+    "q": "¿Papel del fluoruro en el control de caries?",
+    "q_en": "Role of fluoride in caries control",
+    "a": [
+      [
+        "Favorecer remineralización e inhibir desmineralización durante desafíos ácidos",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: favorecer remineralización e inhibir desmineralización durante desafíos ácidos",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: favorecer remineralización e inhibir desmineralización durante desafíos ácidos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Promote remineralization and inhibit demineralization during acid challenges",
+      "This refers to promote remineralization and inhibit demineralization during acid challenges",
+      "Clinically, this means promote remineralization and inhibit demineralization during acid challenges"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ICCC. Managing Carious Lesions, 2016.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-027",
+    "cat": "Operatoria dental",
+    "difficulty": "medio",
+    "q": "¿Definición de lesión no cavitada?",
+    "q_en": "Definition of a noncavitated lesion",
+    "a": [
+      [
+        "Desmineralización sin pérdida macroscópica de continuidad superficial",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: desmineralización sin pérdida macroscópica de continuidad superficial",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: desmineralización sin pérdida macroscópica de continuidad superficial",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Demineralization without macroscopic loss of surface continuity",
+      "This refers to demineralization without macroscopic loss of surface continuity",
+      "Clinically, this means demineralization without macroscopic loss of surface continuity"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ICDAS II Criteria, 2005.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-028",
+    "cat": "Operatoria dental",
+    "difficulty": "medio",
+    "q": "¿Indicación de infiltración resinosa?",
+    "q_en": "Indication for resin infiltration",
+    "a": [
+      [
+        "Tratar lesiones seleccionadas no cavitadas después de diagnóstico y evaluación de riesgo",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: tratar lesiones seleccionadas no cavitadas después de diagnóstico y evaluación de riesgo",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: tratar lesiones seleccionadas no cavitadas después de diagnóstico y evaluación de riesgo",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Treat selected noncavitated lesions after diagnosis and risk assessment",
+      "This refers to treat selected noncavitated lesions after diagnosis and risk assessment",
+      "Clinically, this means treat selected noncavitated lesions after diagnosis and risk assessment"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAE Vital Pulp Therapy Position Statement, 2021.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-029",
+    "cat": "Operatoria dental",
+    "difficulty": "medio",
+    "q": "¿Objetivo del sellado de una lesión cariosa?",
+    "q_en": "Purpose of sealing a carious lesion",
+    "a": [
+      [
+        "Aislar el biofilm de nutrientes mediante un sellado durable",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: aislar el biofilm de nutrientes mediante un sellado durable",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: aislar el biofilm de nutrientes mediante un sellado durable",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Isolate lesion biofilm from nutrients through a durable seal",
+      "This refers to isolate lesion biofilm from nutrients through a durable seal",
+      "Clinically, this means isolate lesion biofilm from nutrients through a durable seal"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Ferracane JL. Resin composite—state of the art. Dent Mater, 2011.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-030",
+    "cat": "Operatoria dental",
+    "difficulty": "medio",
+    "q": "¿Característica de dentina afectada por caries?",
+    "q_en": "Feature of caries-affected dentin",
+    "a": [
+      [
+        "Dentina desmineralizada potencialmente remineralizable con colágeno relativamente conservado",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: dentina desmineralizada potencialmente remineralizable con colágeno relativamente conservado",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: dentina desmineralizada potencialmente remineralizable con colágeno relativamente conservado",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Demineralized dentin that may remineralize with relatively preserved collagen",
+      "This refers to demineralized dentin that may remineralize with relatively preserved collagen",
+      "Clinically, this means demineralized dentin that may remineralize with relatively preserved collagen"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 4049: Dentistry—Polymer-based restorative materials.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-031",
+    "cat": "Operatoria dental",
+    "difficulty": "medio",
+    "q": "¿Característica de dentina infectada?",
+    "q_en": "Feature of infected dentin",
+    "a": [
+      [
+        "Tejido contaminado y desorganizado con colágeno degradado",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: tejido contaminado y desorganizado con colágeno degradado",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: tejido contaminado y desorganizado con colágeno degradado",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Contaminated, disorganized tissue with degraded collagen",
+      "This refers to contaminated, disorganized tissue with degraded collagen",
+      "Clinically, this means contaminated, disorganized tissue with degraded collagen"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Sturdevant. Art and Science of Operative Dentistry, 7th ed.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-032",
+    "cat": "Operatoria dental",
+    "difficulty": "medio",
+    "q": "¿Definición de excavación selectiva de caries?",
+    "q_en": "Definition of selective caries removal",
+    "a": [
+      [
+        "Retirar tejido según profundidad y consistencia preservando dentina pulpar cuando conviene",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: retirar tejido según profundidad y consistencia preservando dentina pulpar cuando conviene",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: retirar tejido según profundidad y consistencia preservando dentina pulpar cuando conviene",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Remove tissue according to depth and texture while preserving pulpal dentin when appropriate",
+      "This refers to remove tissue according to depth and texture while preserving pulpal dentin when appropriate",
+      "Clinically, this means remove tissue according to depth and texture while preserving pulpal dentin when appropriate"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ICCC. Managing Carious Lesions, 2016.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-033",
+    "cat": "Operatoria dental",
+    "difficulty": "medio",
+    "q": "¿Función de una base cavitaria?",
+    "q_en": "Function of a cavity base",
+    "a": [
+      [
+        "Material colocado en zonas seleccionadas para protección o reemplazo dentinario",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: material colocado en zonas seleccionadas para protección o reemplazo dentinario",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: material colocado en zonas seleccionadas para protección o reemplazo dentinario",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Material placed in selected areas for protection or dentin replacement",
+      "This refers to material placed in selected areas for protection or dentin replacement",
+      "Clinically, this means material placed in selected areas for protection or dentin replacement"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ICDAS II Criteria, 2005.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-034",
+    "cat": "Operatoria dental",
+    "difficulty": "medio",
+    "q": "¿Indicación de recubrimiento pulpar directo?",
+    "q_en": "Indication for direct pulp capping",
+    "a": [
+      [
+        "Exposición pulpar seleccionada con diagnóstico favorable y control de contaminación",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: exposición pulpar seleccionada con diagnóstico favorable y control de contaminación",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: exposición pulpar seleccionada con diagnóstico favorable y control de contaminación",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Selected pulp exposure with favorable diagnosis and contamination control",
+      "This refers to selected pulp exposure with favorable diagnosis and contamination control",
+      "Clinically, this means selected pulp exposure with favorable diagnosis and contamination control"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAE Vital Pulp Therapy Position Statement, 2021.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-035",
+    "cat": "Operatoria dental",
+    "difficulty": "medio",
+    "q": "¿Definición de recubrimiento pulpar indirecto?",
+    "q_en": "Definition of indirect pulp capping",
+    "a": [
+      [
+        "Colocar material protector sobre dentina profunda sin exponer la pulpa",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: colocar material protector sobre dentina profunda sin exponer la pulpa",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: colocar material protector sobre dentina profunda sin exponer la pulpa",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Place protective material over deep dentin without exposing the pulp",
+      "This refers to place protective material over deep dentin without exposing the pulp",
+      "Clinically, this means place protective material over deep dentin without exposing the pulp"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Ferracane JL. Resin composite—state of the art. Dent Mater, 2011.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-036",
+    "cat": "Operatoria dental",
+    "difficulty": "medio",
+    "q": "¿Función del hidróxido de calcio?",
+    "q_en": "Function of calcium hydroxide",
+    "a": [
+      [
+        "Estimular formación de tejido duro en indicaciones específicas, considerando sus limitaciones",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: estimular formación de tejido duro en indicaciones específicas, considerando sus limitaciones",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: estimular formación de tejido duro en indicaciones específicas, considerando sus limitaciones",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Stimulate hard-tissue formation in selected indications, considering its limitations",
+      "This refers to stimulate hard-tissue formation in selected indications, considering its limitations",
+      "Clinically, this means stimulate hard-tissue formation in selected indications, considering its limitations"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 4049: Dentistry—Polymer-based restorative materials.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-037",
+    "cat": "Operatoria dental",
+    "difficulty": "medio",
+    "q": "¿Ventaja de los silicatos de calcio en terapia pulpar?",
+    "q_en": "Advantage of calcium silicates in pulp therapy",
+    "a": [
+      [
+        "Biocompatibilidad y potencial para favorecer tejido mineralizado",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: biocompatibilidad y potencial para favorecer tejido mineralizado",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: biocompatibilidad y potencial para favorecer tejido mineralizado",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Biocompatibility and potential to support mineralized tissue",
+      "This refers to biocompatibility and potential to support mineralized tissue",
+      "Clinically, this means biocompatibility and potential to support mineralized tissue"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Sturdevant. Art and Science of Operative Dentistry, 7th ed.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-038",
+    "cat": "Operatoria dental",
+    "difficulty": "medio",
+    "q": "¿Definición de restauración provisional?",
+    "q_en": "Definition of a provisional restoration",
+    "a": [
+      [
+        "Restauración temporal que protege el diente y mantiene función y sellado",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: restauración temporal que protege el diente y mantiene función y sellado",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: restauración temporal que protege el diente y mantiene función y sellado",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Temporary restoration that protects the tooth and maintains function and sealing",
+      "This refers to temporary restoration that protects the tooth and maintains function and sealing",
+      "Clinically, this means temporary restoration that protects the tooth and maintains function and sealing"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ICCC. Managing Carious Lesions, 2016.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-039",
+    "cat": "Operatoria dental",
+    "difficulty": "dificil",
+    "q": "¿Propiedad importante de un material restaurador posterior?",
+    "q_en": "Important property of a posterior restorative material",
+    "a": [
+      [
+        "Resistencia al desgaste y fractura, adaptación y biocompatibilidad",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: resistencia al desgaste y fractura, adaptación y biocompatibilidad",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: resistencia al desgaste y fractura, adaptación y biocompatibilidad",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Wear and fracture resistance, adaptation, and biocompatibility",
+      "This refers to wear and fracture resistance, adaptation, and biocompatibility",
+      "Clinically, this means wear and fracture resistance, adaptation, and biocompatibility"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ICDAS II Criteria, 2005.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-040",
+    "cat": "Operatoria dental",
+    "difficulty": "dificil",
+    "q": "¿Definición de módulo de elasticidad?",
+    "q_en": "Definition of elastic modulus",
+    "a": [
+      [
+        "Medida de rigidez definida por la relación entre esfuerzo y deformación elástica",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: medida de rigidez definida por la relación entre esfuerzo y deformación elástica",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: medida de rigidez definida por la relación entre esfuerzo y deformación elástica",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Measure of stiffness defined by the relationship between stress and elastic strain",
+      "This refers to measure of stiffness defined by the relationship between stress and elastic strain",
+      "Clinically, this means measure of stiffness defined by the relationship between stress and elastic strain"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAE Vital Pulp Therapy Position Statement, 2021.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-041",
+    "cat": "Operatoria dental",
+    "difficulty": "dificil",
+    "q": "¿Definición de resistencia flexural?",
+    "q_en": "Definition of flexural strength",
+    "a": [
+      [
+        "Capacidad de soportar esfuerzos de flexión antes de fracturarse",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: capacidad de soportar esfuerzos de flexión antes de fracturarse",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: capacidad de soportar esfuerzos de flexión antes de fracturarse",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Ability to withstand bending stresses before fracture",
+      "This refers to ability to withstand bending stresses before fracture",
+      "Clinically, this means ability to withstand bending stresses before fracture"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Ferracane JL. Resin composite—state of the art. Dent Mater, 2011.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-042",
+    "cat": "Operatoria dental",
+    "difficulty": "dificil",
+    "q": "¿Significado de radiopacidad restauradora?",
+    "q_en": "Meaning of restorative radiopacity",
+    "a": [
+      [
+        "Capacidad de distinguir el material de tejidos dentarios en una radiografía",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: capacidad de distinguir el material de tejidos dentarios en una radiografía",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: capacidad de distinguir el material de tejidos dentarios en una radiografía",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Ability to distinguish the material from tooth tissues on a radiograph",
+      "This refers to ability to distinguish the material from tooth tissues on a radiograph",
+      "Clinically, this means ability to distinguish the material from tooth tissues on a radiograph"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 4049: Dentistry—Polymer-based restorative materials.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-043",
+    "cat": "Operatoria dental",
+    "difficulty": "dificil",
+    "q": "¿Definición de microfiltración marginal?",
+    "q_en": "Definition of marginal microleakage",
+    "a": [
+      [
+        "Paso de fluidos o microorganismos entre restauración y estructura dental",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: paso de fluidos o microorganismos entre restauración y estructura dental",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: paso de fluidos o microorganismos entre restauración y estructura dental",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Passage of fluids or microorganisms between restoration and tooth structure",
+      "This refers to passage of fluids or microorganisms between restoration and tooth structure",
+      "Clinically, this means passage of fluids or microorganisms between restoration and tooth structure"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Sturdevant. Art and Science of Operative Dentistry, 7th ed.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-044",
+    "cat": "Operatoria dental",
+    "difficulty": "dificil",
+    "q": "¿Definición de adaptación marginal?",
+    "q_en": "Definition of marginal adaptation",
+    "a": [
+      [
+        "Continuidad y ajuste entre el margen restaurador y el tejido dentario",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: continuidad y ajuste entre el margen restaurador y el tejido dentario",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: continuidad y ajuste entre el margen restaurador y el tejido dentario",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Continuity and fit between the restoration margin and tooth tissue",
+      "This refers to continuity and fit between the restoration margin and tooth tissue",
+      "Clinically, this means continuity and fit between the restoration margin and tooth tissue"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ICCC. Managing Carious Lesions, 2016.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-045",
+    "cat": "Operatoria dental",
+    "difficulty": "dificil",
+    "q": "¿Finalidad del acabado restaurador?",
+    "q_en": "Purpose of restoration finishing",
+    "a": [
+      [
+        "Definir contornos, eliminar excesos y corregir irregularidades",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: definir contornos, eliminar excesos y corregir irregularidades",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: definir contornos, eliminar excesos y corregir irregularidades",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Establish contours, remove excess, and correct irregularities",
+      "This refers to establish contours, remove excess, and correct irregularities",
+      "Clinically, this means establish contours, remove excess, and correct irregularities"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ICDAS II Criteria, 2005.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-046",
+    "cat": "Operatoria dental",
+    "difficulty": "dificil",
+    "q": "¿Finalidad del pulido restaurador?",
+    "q_en": "Purpose of restoration polishing",
+    "a": [
+      [
+        "Reducir rugosidad y mejorar brillo, higiene y resistencia a retención de placa",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: reducir rugosidad y mejorar brillo, higiene y resistencia a retención de placa",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: reducir rugosidad y mejorar brillo, higiene y resistencia a retención de placa",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Reduce roughness and improve gloss, hygiene, and resistance to plaque retention",
+      "This refers to reduce roughness and improve gloss, hygiene, and resistance to plaque retention",
+      "Clinically, this means reduce roughness and improve gloss, hygiene, and resistance to plaque retention"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAE Vital Pulp Therapy Position Statement, 2021.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-047",
+    "cat": "Operatoria dental",
+    "difficulty": "dificil",
+    "q": "¿Consecuencias del sobrecontorno restaurador?",
+    "q_en": "Consequences of restoration overcontour",
+    "a": [
+      [
+        "Retención de biofilm, inflamación gingival y dificultad de higiene",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: retención de biofilm, inflamación gingival y dificultad de higiene",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: retención de biofilm, inflamación gingival y dificultad de higiene",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Biofilm retention, gingival inflammation, and difficulty with oral hygiene",
+      "This refers to biofilm retention, gingival inflammation, and difficulty with oral hygiene",
+      "Clinically, this means biofilm retention, gingival inflammation, and difficulty with oral hygiene"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Ferracane JL. Resin composite—state of the art. Dent Mater, 2011.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-048",
+    "cat": "Operatoria dental",
+    "difficulty": "dificil",
+    "q": "¿Requisitos de un margen proximal?",
+    "q_en": "Requirements of a proximal margin",
+    "a": [
+      [
+        "Continuidad, adaptación y ubicación que permita higiene interdental",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: continuidad, adaptación y ubicación que permita higiene interdental",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: continuidad, adaptación y ubicación que permita higiene interdental",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Continuity, adaptation, and a location that permits interdental hygiene",
+      "This refers to continuity, adaptation, and a location that permits interdental hygiene",
+      "Clinically, this means continuity, adaptation, and a location that permits interdental hygiene"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ISO 4049: Dentistry—Polymer-based restorative materials.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-049",
+    "cat": "Operatoria dental",
+    "difficulty": "dificil",
+    "q": "¿Definición de restauración clase I de Black?",
+    "q_en": "Definition of a Black Class I restoration",
+    "a": [
+      [
+        "Restauración de fosetas y fisuras, principalmente en superficies oclusales",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: restauración de fosetas y fisuras, principalmente en superficies oclusales",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: restauración de fosetas y fisuras, principalmente en superficies oclusales",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Restoration of pits and fissures, mainly on occlusal surfaces",
+      "This refers to restoration of pits and fissures, mainly on occlusal surfaces",
+      "Clinically, this means restoration of pits and fissures, mainly on occlusal surfaces"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Sturdevant. Art and Science of Operative Dentistry, 7th ed.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPE-050",
+    "cat": "Operatoria dental",
+    "difficulty": "dificil",
+    "q": "¿Característica de cavidad clase II?",
+    "q_en": "Feature of a Class II cavity",
+    "a": [
+      [
+        "Compromiso proximal de dientes posteriores",
+        40,
+        []
+      ],
+      [
+        "Se refiere a: compromiso proximal de dientes posteriores",
+        35,
+        []
+      ],
+      [
+        "En términos clínicos: compromiso proximal de dientes posteriores",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Proximal involvement of posterior teeth",
+      "This refers to proximal involvement of posterior teeth",
+      "Clinically, this means proximal involvement of posterior teeth"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "ICCC. Managing Carious Lesions, 2016.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  }
+]

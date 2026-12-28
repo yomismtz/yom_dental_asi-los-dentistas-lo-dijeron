@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "URG-001",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "facil",
+    "q": "¿Cuál es una consideración importante ante triaje odontológico?",
+    "q_en": "What is an important consideration in dental triage?",
+    "a": [
+      [
+        "Prioriza la atención según gravedad, riesgo vital, evolución y necesidad de derivación.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: prioriza la atención según gravedad, riesgo vital, evolución y necesidad de derivación.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que prioriza la atención según gravedad, riesgo vital, evolución y necesidad de derivación.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Prioritizes care according to severity, life-threatening risk, progression, and need for referral.",
+      "In emergency care: prioritizes care according to severity, life-threatening risk, progression, and need for referral.",
+      "Clinical management considers that prioritizes care according to severity, life-threatening risk, progression, and need for referral."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-002",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "facil",
+    "q": "¿Cuál es una consideración importante ante evaluación primaria abcde?",
+    "q_en": "What is an important consideration in abcde primary assessment?",
+    "a": [
+      [
+        "En una emergencia médica, valorar vía aérea, respiración, circulación, estado neurológico y exposición.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: en una emergencia médica, valorar vía aérea, respiración, circulación, estado neurológico y exposición.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que en una emergencia médica, valorar vía aérea, respiración, circulación, estado neurológico y exposición.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "In a medical emergency, assess airway, breathing, circulation, disability, and exposure.",
+      "In emergency care: in a medical emergency, assess airway, breathing, circulation, disability, and exposure.",
+      "Clinical management considers that in a medical emergency, assess airway, breathing, circulation, disability, and exposure."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-003",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "facil",
+    "q": "¿Cuál es una consideración importante ante síncope vasovagal?",
+    "q_en": "What is an important consideration in vasovagal syncope?",
+    "a": [
+      [
+        "Pérdida transitoria de conciencia por hipoperfusión cerebral; colocar en decúbito supino y evaluar recuperación y signos vitales.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: pérdida transitoria de conciencia por hipoperfusión cerebral; colocar en decúbito supino y evaluar recuperación y signos vitales.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que pérdida transitoria de conciencia por hipoperfusión cerebral; colocar en decúbito supino y evaluar recuperación y signos vitales.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Transient loss of consciousness due to cerebral hypoperfusion; place supine and assess recovery and vital signs.",
+      "In emergency care: transient loss of consciousness due to cerebral hypoperfusion; place supine and assess recovery and vital signs.",
+      "Clinical management considers that transient loss of consciousness due to cerebral hypoperfusion; place supine and assess recovery and vital signs."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-004",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "facil",
+    "q": "¿Cuál es una consideración importante ante hipoglucemia?",
+    "q_en": "What is an important consideration in hypoglycemia?",
+    "a": [
+      [
+        "En paciente consciente capaz de deglutir, administrar glucosa oral de acción rápida y reevaluar; si no puede deglutir, activar ayuda de emergencia.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: en paciente consciente capaz de deglutir, administrar glucosa oral de acción rápida y reevaluar; si no puede deglutir, activar ayuda de emergencia.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que en paciente consciente capaz de deglutir, administrar glucosa oral de acción rápida y reevaluar; si no puede deglutir, activar ayuda de emergencia.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "In a conscious patient able to swallow, give fast-acting oral glucose and reassess; if unable to swallow, activate emergency assistance.",
+      "In emergency care: in a conscious patient able to swallow, give fast-acting oral glucose and reassess; if unable to swallow, activate emergency assistance.",
+      "Clinical management considers that in a conscious patient able to swallow, give fast-acting oral glucose and reassess; if unable to swallow, activate emergency assistance."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-005",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "facil",
+    "q": "¿Cuál es una consideración importante ante hiperglucemia y cetoacidosis?",
+    "q_en": "What is an important consideration in hyperglycemia and ketoacidosis?",
+    "a": [
+      [
+        "Alteración metabólica con posible deshidratación, vómitos y respiración anormal; requiere evaluación médica urgente.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: alteración metabólica con posible deshidratación, vómitos y respiración anormal; requiere evaluación médica urgente.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que alteración metabólica con posible deshidratación, vómitos y respiración anormal; requiere evaluación médica urgente.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Metabolic disturbance with possible dehydration, vomiting, and abnormal breathing; urgent medical assessment is required.",
+      "In emergency care: metabolic disturbance with possible dehydration, vomiting, and abnormal breathing; urgent medical assessment is required.",
+      "Clinical management considers that metabolic disturbance with possible dehydration, vomiting, and abnormal breathing; urgent medical assessment is required."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-006",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "facil",
+    "q": "¿Cuál es una consideración importante ante anafilaxia?",
+    "q_en": "What is an important consideration in anaphylaxis?",
+    "a": [
+      [
+        "Reacción sistémica grave; administrar adrenalina intramuscular en muslo sin demora y activar servicios de emergencia.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: reacción sistémica grave; administrar adrenalina intramuscular en muslo sin demora y activar servicios de emergencia.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que reacción sistémica grave; administrar adrenalina intramuscular en muslo sin demora y activar servicios de emergencia.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Severe systemic reaction; administer intramuscular epinephrine into the thigh without delay and activate emergency services.",
+      "In emergency care: severe systemic reaction; administer intramuscular epinephrine into the thigh without delay and activate emergency services.",
+      "Clinical management considers that severe systemic reaction; administer intramuscular epinephrine into the thigh without delay and activate emergency services."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-007",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "facil",
+    "q": "¿Cuál es una consideración importante ante crisis asmática?",
+    "q_en": "What is an important consideration in asthma attack?",
+    "a": [
+      [
+        "Dificultad respiratoria y sibilancias; ayudar con broncodilatador de rescate prescrito y solicitar emergencia si es grave o no responde.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: dificultad respiratoria y sibilancias; ayudar con broncodilatador de rescate prescrito y solicitar emergencia si es grave o no responde.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que dificultad respiratoria y sibilancias; ayudar con broncodilatador de rescate prescrito y solicitar emergencia si es grave o no responde.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Breathlessness and wheezing; assist with the prescribed rescue bronchodilator and seek emergency help if severe or unresponsive.",
+      "In emergency care: breathlessness and wheezing; assist with the prescribed rescue bronchodilator and seek emergency help if severe or unresponsive.",
+      "Clinical management considers that breathlessness and wheezing; assist with the prescribed rescue bronchodilator and seek emergency help if severe or unresponsive."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-008",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "facil",
+    "q": "¿Cuál es una consideración importante ante convulsión?",
+    "q_en": "What is an important consideration in seizure?",
+    "a": [
+      [
+        "Proteger de lesiones, retirar objetos cercanos, no sujetar ni introducir objetos en la boca y controlar duración.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: proteger de lesiones, retirar objetos cercanos, no sujetar ni introducir objetos en la boca y controlar duración.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que proteger de lesiones, retirar objetos cercanos, no sujetar ni introducir objetos en la boca y controlar duración.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Protect from injury, move nearby objects, do not restrain or put anything in the mouth, and time the event.",
+      "In emergency care: protect from injury, move nearby objects, do not restrain or put anything in the mouth, and time the event.",
+      "Clinical management considers that protect from injury, move nearby objects, do not restrain or put anything in the mouth, and time the event."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-009",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "facil",
+    "q": "¿Cuál es una consideración importante ante paro cardiorrespiratorio?",
+    "q_en": "What is an important consideration in cardiac arrest?",
+    "a": [
+      [
+        "Iniciar RCP de alta calidad, solicitar DEA y seguir instrucciones del dispositivo y del sistema de emergencias.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: iniciar RCP de alta calidad, solicitar DEA y seguir instrucciones del dispositivo y del sistema de emergencias.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que iniciar RCP de alta calidad, solicitar DEA y seguir instrucciones del dispositivo y del sistema de emergencias.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Start high-quality CPR, obtain an AED, and follow the device and emergency-system instructions.",
+      "In emergency care: start high-quality CPR, obtain an AED, and follow the device and emergency-system instructions.",
+      "Clinical management considers that start high-quality CPR, obtain an AED, and follow the device and emergency-system instructions."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-010",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "facil",
+    "q": "¿Cuál es una consideración importante ante dolor torácico sospechoso de síndrome coronario?",
+    "q_en": "What is an important consideration in chest pain suspicious for acute coronary syndrome?",
+    "a": [
+      [
+        "Suspender tratamiento, activar emergencias y vigilar; no permitir que el paciente conduzca por sí mismo.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: suspender tratamiento, activar emergencias y vigilar; no permitir que el paciente conduzca por sí mismo.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que suspender tratamiento, activar emergencias y vigilar; no permitir que el paciente conduzca por sí mismo.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Stop treatment, activate emergency services, and monitor; do not allow the patient to drive themselves.",
+      "In emergency care: stop treatment, activate emergency services, and monitor; do not allow the patient to drive themselves.",
+      "Clinical management considers that stop treatment, activate emergency services, and monitor; do not allow the patient to drive themselves."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-011",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "facil",
+    "q": "¿Cuál es una consideración importante ante accidente cerebrovascular?",
+    "q_en": "What is an important consideration in stroke?",
+    "a": [
+      [
+        "Reconocer asimetría facial, debilidad de brazo y alteración del habla; registrar inicio y activar emergencias inmediatamente.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: reconocer asimetría facial, debilidad de brazo y alteración del habla; registrar inicio y activar emergencias inmediatamente.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que reconocer asimetría facial, debilidad de brazo y alteración del habla; registrar inicio y activar emergencias inmediatamente.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Recognize facial droop, arm weakness, and speech disturbance; note onset time and activate emergency services immediately.",
+      "In emergency care: recognize facial droop, arm weakness, and speech disturbance; note onset time and activate emergency services immediately.",
+      "Clinical management considers that recognize facial droop, arm weakness, and speech disturbance; note onset time and activate emergency services immediately."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-012",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "facil",
+    "q": "¿Cuál es una consideración importante ante obstrucción de vía aérea por cuerpo extraño?",
+    "q_en": "What is an important consideration in foreign-body airway obstruction?",
+    "a": [
+      [
+        "Si la tos es ineficaz o no puede hablar o respirar, aplicar maniobras de desobstrucción apropiadas y activar emergencias.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: si la tos es ineficaz o no puede hablar o respirar, aplicar maniobras de desobstrucción apropiadas y activar emergencias.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que si la tos es ineficaz o no puede hablar o respirar, aplicar maniobras de desobstrucción apropiadas y activar emergencias.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "If coughing is ineffective or the person cannot speak or breathe, perform appropriate choking-relief maneuvers and activate emergency services.",
+      "In emergency care: if coughing is ineffective or the person cannot speak or breathe, perform appropriate choking-relief maneuvers and activate emergency services.",
+      "Clinical management considers that if coughing is ineffective or the person cannot speak or breathe, perform appropriate choking-relief maneuvers and activate emergency services."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-013",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "facil",
+    "q": "¿Cuál es una consideración importante ante hemorragia postextracción?",
+    "q_en": "What is an important consideration in post-extraction bleeding?",
+    "a": [
+      [
+        "Aplicar presión firme con gasa sobre el sitio y valorar causa, estabilidad y necesidad de intervención urgente.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: aplicar presión firme con gasa sobre el sitio y valorar causa, estabilidad y necesidad de intervención urgente.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que aplicar presión firme con gasa sobre el sitio y valorar causa, estabilidad y necesidad de intervención urgente.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Apply firm gauze pressure to the site and assess cause, stability, and need for urgent intervention.",
+      "In emergency care: apply firm gauze pressure to the site and assess cause, stability, and need for urgent intervention.",
+      "Clinical management considers that apply firm gauze pressure to the site and assess cause, stability, and need for urgent intervention."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-014",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "facil",
+    "q": "¿Cuál es una consideración importante ante hemorragia oral en paciente anticoagulado?",
+    "q_en": "What is an important consideration in oral bleeding in an anticoagulated patient?",
+    "a": [
+      [
+        "Usar medidas locales de hemostasia y evaluar gravedad; no suspender anticoagulantes sin indicación del médico tratante.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: usar medidas locales de hemostasia y evaluar gravedad; no suspender anticoagulantes sin indicación del médico tratante.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que usar medidas locales de hemostasia y evaluar gravedad; no suspender anticoagulantes sin indicación del médico tratante.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Use local hemostatic measures and assess severity; do not stop anticoagulants without direction from the treating physician.",
+      "In emergency care: use local hemostatic measures and assess severity; do not stop anticoagulants without direction from the treating physician.",
+      "Clinical management considers that use local hemostatic measures and assess severity; do not stop anticoagulants without direction from the treating physician."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-015",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "facil",
+    "q": "¿Cuál es una consideración importante ante traumatismo dentoalveolar?",
+    "q_en": "What is an important consideration in dentoalveolar trauma?",
+    "a": [
+      [
+        "Evaluar tejidos blandos, dientes, oclusión y posible lesión ósea; documentar y obtener imágenes según indicación.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: evaluar tejidos blandos, dientes, oclusión y posible lesión ósea; documentar y obtener imágenes según indicación.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que evaluar tejidos blandos, dientes, oclusión y posible lesión ósea; documentar y obtener imágenes según indicación.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Assess soft tissues, teeth, occlusion, and possible bone injury; document and obtain imaging when indicated.",
+      "In emergency care: assess soft tissues, teeth, occlusion, and possible bone injury; document and obtain imaging when indicated.",
+      "Clinical management considers that assess soft tissues, teeth, occlusion, and possible bone injury; document and obtain imaging when indicated."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-016",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "media",
+    "q": "¿Cuál es una consideración importante ante avulsión de diente permanente?",
+    "q_en": "What is an important consideration in permanent tooth avulsion?",
+    "a": [
+      [
+        "Reimplantar cuanto antes si es seguro y factible; manipular por la corona y mantener húmedo en medio apropiado durante el traslado.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: reimplantar cuanto antes si es seguro y factible; manipular por la corona y mantener húmedo en medio apropiado durante el traslado.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que reimplantar cuanto antes si es seguro y factible; manipular por la corona y mantener húmedo en medio apropiado durante el traslado.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Replant as soon as possible if safe and feasible; handle by the crown and keep moist in an appropriate medium during transport.",
+      "In emergency care: replant as soon as possible if safe and feasible; handle by the crown and keep moist in an appropriate medium during transport.",
+      "Clinical management considers that replant as soon as possible if safe and feasible; handle by the crown and keep moist in an appropriate medium during transport."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-017",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "media",
+    "q": "¿Cuál es una consideración importante ante avulsión de diente primario?",
+    "q_en": "What is an important consideration in primary tooth avulsion?",
+    "a": [
+      [
+        "No reimplantar un diente primario avulsionado; evaluar al niño y posibles lesiones asociadas.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: no reimplantar un diente primario avulsionado; evaluar al niño y posibles lesiones asociadas.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que no reimplantar un diente primario avulsionado; evaluar al niño y posibles lesiones asociadas.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Do not replant an avulsed primary tooth; assess the child and possible associated injuries.",
+      "In emergency care: do not replant an avulsed primary tooth; assess the child and possible associated injuries.",
+      "Clinical management considers that do not replant an avulsed primary tooth; assess the child and possible associated injuries."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-018",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "media",
+    "q": "¿Cuál es una consideración importante ante fractura coronaria no complicada?",
+    "q_en": "What is an important consideration in uncomplicated crown fracture?",
+    "a": [
+      [
+        "Involucra esmalte y dentina sin exposición pulpar; proteger dentina y realizar evaluación clínica y radiográfica indicada.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: involucra esmalte y dentina sin exposición pulpar; proteger dentina y realizar evaluación clínica y radiográfica indicada.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que involucra esmalte y dentina sin exposición pulpar; proteger dentina y realizar evaluación clínica y radiográfica indicada.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Involves enamel and dentin without pulp exposure; protect dentin and perform indicated clinical and radiographic assessment.",
+      "In emergency care: involves enamel and dentin without pulp exposure; protect dentin and perform indicated clinical and radiographic assessment.",
+      "Clinical management considers that involves enamel and dentin without pulp exposure; protect dentin and perform indicated clinical and radiographic assessment."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-019",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "media",
+    "q": "¿Cuál es una consideración importante ante fractura coronaria complicada?",
+    "q_en": "What is an important consideration in complicated crown fracture?",
+    "a": [
+      [
+        "Existe exposición pulpar; valorar madurez radicular, tiempo, contaminación y tratamiento pulpar conservador cuando esté indicado.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: existe exposición pulpar; valorar madurez radicular, tiempo, contaminación y tratamiento pulpar conservador cuando esté indicado.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que existe exposición pulpar; valorar madurez radicular, tiempo, contaminación y tratamiento pulpar conservador cuando esté indicado.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Pulp is exposed; assess root maturity, time, contamination, and conservative pulp treatment when indicated.",
+      "In emergency care: pulp is exposed; assess root maturity, time, contamination, and conservative pulp treatment when indicated.",
+      "Clinical management considers that pulp is exposed; assess root maturity, time, contamination, and conservative pulp treatment when indicated."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-020",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "media",
+    "q": "¿Cuál es una consideración importante ante luxación dental?",
+    "q_en": "What is an important consideration in tooth luxation?",
+    "a": [
+      [
+        "Lesión de tejidos de soporte con desplazamiento o movilidad; reposicionar y estabilizar según tipo y guías de trauma.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: lesión de tejidos de soporte con desplazamiento o movilidad; reposicionar y estabilizar según tipo y guías de trauma.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que lesión de tejidos de soporte con desplazamiento o movilidad; reposicionar y estabilizar según tipo y guías de trauma.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Injury to supporting tissues with displacement or mobility; reposition and stabilize according to injury type and trauma guidelines.",
+      "In emergency care: injury to supporting tissues with displacement or mobility; reposition and stabilize according to injury type and trauma guidelines.",
+      "Clinical management considers that injury to supporting tissues with displacement or mobility; reposition and stabilize according to injury type and trauma guidelines."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-021",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "media",
+    "q": "¿Cuál es una consideración importante ante intrusión dental?",
+    "q_en": "What is an important consideration in tooth intrusion?",
+    "a": [
+      [
+        "Desplazamiento apical del diente dentro del alveolo; requiere diagnóstico, evaluación radiográfica y manejo según dentición y desarrollo radicular.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: desplazamiento apical del diente dentro del alveolo; requiere diagnóstico, evaluación radiográfica y manejo según dentición y desarrollo radicular.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que desplazamiento apical del diente dentro del alveolo; requiere diagnóstico, evaluación radiográfica y manejo según dentición y desarrollo radicular.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Apical displacement of the tooth into the socket; requires diagnosis, radiographic assessment, and management based on dentition and root development.",
+      "In emergency care: apical displacement of the tooth into the socket; requires diagnosis, radiographic assessment, and management based on dentition and root development.",
+      "Clinical management considers that apical displacement of the tooth into the socket; requires diagnosis, radiographic assessment, and management based on dentition and root development."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-022",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "media",
+    "q": "¿Cuál es una consideración importante ante fractura radicular?",
+    "q_en": "What is an important consideration in root fracture?",
+    "a": [
+      [
+        "Confirmar con exploración y radiografías en diferentes angulaciones; el tratamiento depende del nivel y desplazamiento del fragmento.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: confirmar con exploración y radiografías en diferentes angulaciones; el tratamiento depende del nivel y desplazamiento del fragmento.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que confirmar con exploración y radiografías en diferentes angulaciones; el tratamiento depende del nivel y desplazamiento del fragmento.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Confirm with examination and radiographs at different angulations; treatment depends on fracture level and fragment displacement.",
+      "In emergency care: confirm with examination and radiographs at different angulations; treatment depends on fracture level and fragment displacement.",
+      "Clinical management considers that confirm with examination and radiographs at different angulations; treatment depends on fracture level and fragment displacement."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-023",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "media",
+    "q": "¿Cuál es una consideración importante ante absceso apical agudo?",
+    "q_en": "What is an important consideration in acute apical abscess?",
+    "a": [
+      [
+        "Infección de origen endodóntico con dolor y tumefacción; controlar el foco mediante tratamiento definitivo y valorar diseminación sistémica.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: infección de origen endodóntico con dolor y tumefacción; controlar el foco mediante tratamiento definitivo y valorar diseminación sistémica.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que infección de origen endodóntico con dolor y tumefacción; controlar el foco mediante tratamiento definitivo y valorar diseminación sistémica.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Endodontic infection with pain and swelling; control the source with definitive treatment and assess systemic spread.",
+      "In emergency care: endodontic infection with pain and swelling; control the source with definitive treatment and assess systemic spread.",
+      "Clinical management considers that endodontic infection with pain and swelling; control the source with definitive treatment and assess systemic spread."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-024",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "media",
+    "q": "¿Cuál es una consideración importante ante celulitis odontógena?",
+    "q_en": "What is an important consideration in odontogenic cellulitis?",
+    "a": [
+      [
+        "Infección difusa de tejidos blandos; valorar vía aérea, fiebre, progresión y signos sistémicos para derivación urgente.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: infección difusa de tejidos blandos; valorar vía aérea, fiebre, progresión y signos sistémicos para derivación urgente.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que infección difusa de tejidos blandos; valorar vía aérea, fiebre, progresión y signos sistémicos para derivación urgente.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Diffuse soft-tissue infection; assess airway, fever, progression, and systemic signs for urgent referral.",
+      "In emergency care: diffuse soft-tissue infection; assess airway, fever, progression, and systemic signs for urgent referral.",
+      "Clinical management considers that diffuse soft-tissue infection; assess airway, fever, progression, and systemic signs for urgent referral."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-025",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "media",
+    "q": "¿Cuál es una consideración importante ante angina de ludwig?",
+    "q_en": "What is an important consideration in ludwig's angina?",
+    "a": [
+      [
+        "Celulitis potencialmente mortal del piso de boca con riesgo de obstrucción de vía aérea; requiere atención hospitalaria inmediata.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: celulitis potencialmente mortal del piso de boca con riesgo de obstrucción de vía aérea; requiere atención hospitalaria inmediata.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que celulitis potencialmente mortal del piso de boca con riesgo de obstrucción de vía aérea; requiere atención hospitalaria inmediata.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Potentially life-threatening floor-of-mouth cellulitis with risk of airway obstruction; immediate hospital care is required.",
+      "In emergency care: potentially life-threatening floor-of-mouth cellulitis with risk of airway obstruction; immediate hospital care is required.",
+      "Clinical management considers that potentially life-threatening floor-of-mouth cellulitis with risk of airway obstruction; immediate hospital care is required."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-026",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "media",
+    "q": "¿Cuál es una consideración importante ante infección de espacios profundos?",
+    "q_en": "What is an important consideration in deep-space infection?",
+    "a": [
+      [
+        "Trismus, disfagia, fiebre o tumefacción cervical pueden indicar extensión a espacios profundos y requieren derivación urgente.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: trismus, disfagia, fiebre o tumefacción cervical pueden indicar extensión a espacios profundos y requieren derivación urgente.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que trismus, disfagia, fiebre o tumefacción cervical pueden indicar extensión a espacios profundos y requieren derivación urgente.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Trismus, dysphagia, fever, or neck swelling may indicate deep-space spread and require urgent referral.",
+      "In emergency care: trismus, dysphagia, fever, or neck swelling may indicate deep-space spread and require urgent referral.",
+      "Clinical management considers that trismus, dysphagia, fever, or neck swelling may indicate deep-space spread and require urgent referral."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-027",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "media",
+    "q": "¿Cuál es una consideración importante ante pericoronitis aguda?",
+    "q_en": "What is an important consideration in acute pericoronitis?",
+    "a": [
+      [
+        "Inflamación alrededor de un diente parcialmente erupcionado; irrigar y desbridar localmente y evaluar signos de diseminación.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: inflamación alrededor de un diente parcialmente erupcionado; irrigar y desbridar localmente y evaluar signos de diseminación.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que inflamación alrededor de un diente parcialmente erupcionado; irrigar y desbridar localmente y evaluar signos de diseminación.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Inflammation around a partially erupted tooth; irrigate and locally debride, and assess for signs of spread.",
+      "In emergency care: inflammation around a partially erupted tooth; irrigate and locally debride, and assess for signs of spread.",
+      "Clinical management considers that inflammation around a partially erupted tooth; irrigate and locally debride, and assess for signs of spread."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-028",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "media",
+    "q": "¿Cuál es una consideración importante ante alveolitis seca?",
+    "q_en": "What is an important consideration in alveolar osteitis?",
+    "a": [
+      [
+        "Dolor postextracción asociado a pérdida o desintegración del coágulo; irrigación cuidadosa y analgesia según necesidad.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: dolor postextracción asociado a pérdida o desintegración del coágulo; irrigación cuidadosa y analgesia según necesidad.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que dolor postextracción asociado a pérdida o desintegración del coágulo; irrigación cuidadosa y analgesia según necesidad.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Post-extraction pain associated with loss or breakdown of the clot; careful irrigation and analgesia as needed.",
+      "In emergency care: post-extraction pain associated with loss or breakdown of the clot; careful irrigation and analgesia as needed.",
+      "Clinical management considers that post-extraction pain associated with loss or breakdown of the clot; careful irrigation and analgesia as needed."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-029",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "media",
+    "q": "¿Cuál es una consideración importante ante dolor pulpar irreversible?",
+    "q_en": "What is an important consideration in irreversible pulpitis pain?",
+    "a": [
+      [
+        "Dolor espontáneo o persistente que requiere diagnóstico pulpar y tratamiento definitivo, no solo antibióticos.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: dolor espontáneo o persistente que requiere diagnóstico pulpar y tratamiento definitivo, no solo antibióticos.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que dolor espontáneo o persistente que requiere diagnóstico pulpar y tratamiento definitivo, no solo antibióticos.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Spontaneous or lingering pain requiring pulpal diagnosis and definitive treatment, not antibiotics alone.",
+      "In emergency care: spontaneous or lingering pain requiring pulpal diagnosis and definitive treatment, not antibiotics alone.",
+      "Clinical management considers that spontaneous or lingering pain requiring pulpal diagnosis and definitive treatment, not antibiotics alone."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-030",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "media",
+    "q": "¿Cuál es una consideración importante ante fractura mandibular?",
+    "q_en": "What is an important consideration in mandibular fracture?",
+    "a": [
+      [
+        "Maloclusión nueva, movilidad ósea, parestesia o dolor tras trauma requieren evaluación maxilofacial urgente.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: maloclusión nueva, movilidad ósea, parestesia o dolor tras trauma requieren evaluación maxilofacial urgente.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que maloclusión nueva, movilidad ósea, parestesia o dolor tras trauma requieren evaluación maxilofacial urgente.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "New malocclusion, bony mobility, paresthesia, or pain after trauma require urgent maxillofacial assessment.",
+      "In emergency care: new malocclusion, bony mobility, paresthesia, or pain after trauma require urgent maxillofacial assessment.",
+      "Clinical management considers that new malocclusion, bony mobility, paresthesia, or pain after trauma require urgent maxillofacial assessment."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-031",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "media",
+    "q": "¿Cuál es una consideración importante ante fractura del tercio medio facial?",
+    "q_en": "What is an important consideration in midface fracture?",
+    "a": [
+      [
+        "Diplopía, alteración de sensibilidad, deformidad o epistaxis tras trauma requieren evaluación hospitalaria.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: diplopía, alteración de sensibilidad, deformidad o epistaxis tras trauma requieren evaluación hospitalaria.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que diplopía, alteración de sensibilidad, deformidad o epistaxis tras trauma requieren evaluación hospitalaria.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Diplopia, sensory changes, deformity, or epistaxis after trauma require hospital assessment.",
+      "In emergency care: diplopia, sensory changes, deformity, or epistaxis after trauma require hospital assessment.",
+      "Clinical management considers that diplopia, sensory changes, deformity, or epistaxis after trauma require hospital assessment."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-032",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "media",
+    "q": "¿Cuál es una consideración importante ante lesión de tejidos blandos?",
+    "q_en": "What is an important consideration in soft-tissue injury?",
+    "a": [
+      [
+        "Controlar hemorragia, irrigar, explorar cuerpos extraños y valorar profundidad, contaminación y estructuras comprometidas.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: controlar hemorragia, irrigar, explorar cuerpos extraños y valorar profundidad, contaminación y estructuras comprometidas.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que controlar hemorragia, irrigar, explorar cuerpos extraños y valorar profundidad, contaminación y estructuras comprometidas.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Control bleeding, irrigate, explore for foreign bodies, and assess depth, contamination, and involved structures.",
+      "In emergency care: control bleeding, irrigate, explore for foreign bodies, and assess depth, contamination, and involved structures.",
+      "Clinical management considers that control bleeding, irrigate, explore for foreign bodies, and assess depth, contamination, and involved structures."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-033",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "media",
+    "q": "¿Cuál es una consideración importante ante quemadura química oral?",
+    "q_en": "What is an important consideration in oral chemical burn?",
+    "a": [
+      [
+        "Retirar el agente, irrigar abundantemente con agua y no intentar neutralizar químicamente la sustancia.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: retirar el agente, irrigar abundantemente con agua y no intentar neutralizar químicamente la sustancia.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que retirar el agente, irrigar abundantemente con agua y no intentar neutralizar químicamente la sustancia.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Remove the agent, irrigate thoroughly with water, and do not attempt chemical neutralization.",
+      "In emergency care: remove the agent, irrigate thoroughly with water, and do not attempt chemical neutralization.",
+      "Clinical management considers that remove the agent, irrigate thoroughly with water, and do not attempt chemical neutralization."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-034",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "media",
+    "q": "¿Cuál es una consideración importante ante quemadura térmica oral?",
+    "q_en": "What is an important consideration in oral thermal burn?",
+    "a": [
+      [
+        "Enfriar suavemente con agua fresca, evaluar extensión y controlar dolor; derivar si es extensa o profunda.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: enfriar suavemente con agua fresca, evaluar extensión y controlar dolor; derivar si es extensa o profunda.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que enfriar suavemente con agua fresca, evaluar extensión y controlar dolor; derivar si es extensa o profunda.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Gently cool with cool water, assess extent, and manage pain; refer if extensive or deep.",
+      "In emergency care: gently cool with cool water, assess extent, and manage pain; refer if extensive or deep.",
+      "Clinical management considers that gently cool with cool water, assess extent, and manage pain; refer if extensive or deep."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-035",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "media",
+    "q": "¿Cuál es una consideración importante ante reacción adversa a anestésico local?",
+    "q_en": "What is an important consideration in adverse reaction to local anesthetic?",
+    "a": [
+      [
+        "Distinguir reacción psicógena, toxicidad sistémica, alergia y efectos vasovagales; detener administración y tratar según cuadro.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: distinguir reacción psicógena, toxicidad sistémica, alergia y efectos vasovagales; detener administración y tratar según cuadro.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que distinguir reacción psicógena, toxicidad sistémica, alergia y efectos vasovagales; detener administración y tratar según cuadro.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Differentiate psychogenic reaction, systemic toxicity, allergy, and vasovagal effects; stop administration and manage according to presentation.",
+      "In emergency care: differentiate psychogenic reaction, systemic toxicity, allergy, and vasovagal effects; stop administration and manage according to presentation.",
+      "Clinical management considers that differentiate psychogenic reaction, systemic toxicity, allergy, and vasovagal effects; stop administration and manage according to presentation."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-036",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "media",
+    "q": "¿Cuál es una consideración importante ante toxicidad sistémica por anestésico local?",
+    "q_en": "What is an important consideration in local anesthetic systemic toxicity?",
+    "a": [
+      [
+        "Puede causar síntomas neurológicos y cardiovasculares; suspender anestésico, activar emergencias y seguir protocolo de LAST.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: puede causar síntomas neurológicos y cardiovasculares; suspender anestésico, activar emergencias y seguir protocolo de LAST.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que puede causar síntomas neurológicos y cardiovasculares; suspender anestésico, activar emergencias y seguir protocolo de LAST.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "May cause neurologic and cardiovascular symptoms; stop the anesthetic, activate emergency services, and follow the LAST protocol.",
+      "In emergency care: may cause neurologic and cardiovascular symptoms; stop the anesthetic, activate emergency services, and follow the LAST protocol.",
+      "Clinical management considers that may cause neurologic and cardiovascular symptoms; stop the anesthetic, activate emergency services, and follow the LAST protocol."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-037",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "media",
+    "q": "¿Cuál es una consideración importante ante sobredosis accidental de anestésico local?",
+    "q_en": "What is an important consideration in accidental local anesthetic overdose?",
+    "a": [
+      [
+        "Calcular dosis total por peso y concentración; detener administración y monitorizar signos de toxicidad.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: calcular dosis total por peso y concentración; detener administración y monitorizar signos de toxicidad.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que calcular dosis total por peso y concentración; detener administración y monitorizar signos de toxicidad.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Calculate total dose by weight and concentration; stop administration and monitor for signs of toxicity.",
+      "In emergency care: calculate total dose by weight and concentration; stop administration and monitor for signs of toxicity.",
+      "Clinical management considers that calculate total dose by weight and concentration; stop administration and monitor for signs of toxicity."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-038",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "media",
+    "q": "¿Cuál es una consideración importante ante reacción alérgica a medicamento?",
+    "q_en": "What is an important consideration in medication allergic reaction?",
+    "a": [
+      [
+        "Suspender el agente sospechoso, evaluar vía aérea y circulación y tratar según gravedad; anafilaxia requiere adrenalina IM.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: suspender el agente sospechoso, evaluar vía aérea y circulación y tratar según gravedad; anafilaxia requiere adrenalina IM.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que suspender el agente sospechoso, evaluar vía aérea y circulación y tratar según gravedad; anafilaxia requiere adrenalina IM.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Stop the suspected agent, assess airway and circulation, and treat according to severity; anaphylaxis requires IM epinephrine.",
+      "In emergency care: stop the suspected agent, assess airway and circulation, and treat according to severity; anaphylaxis requires IM epinephrine.",
+      "Clinical management considers that stop the suspected agent, assess airway and circulation, and treat according to severity; anaphylaxis requires IM epinephrine."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-039",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "dificil",
+    "q": "¿Cuál es una consideración importante ante intoxicación por ingestión accidental?",
+    "q_en": "What is an important consideration in accidental ingestion poisoning?",
+    "a": [
+      [
+        "Identificar sustancia, cantidad y tiempo; contactar centro toxicológico o emergencias y no inducir vómito.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: identificar sustancia, cantidad y tiempo; contactar centro toxicológico o emergencias y no inducir vómito.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que identificar sustancia, cantidad y tiempo; contactar centro toxicológico o emergencias y no inducir vómito.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Identify the substance, amount, and time; contact poison control or emergency services and do not induce vomiting.",
+      "In emergency care: identify the substance, amount, and time; contact poison control or emergency services and do not induce vomiting.",
+      "Clinical management considers that identify the substance, amount, and time; contact poison control or emergency services and do not induce vomiting."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-040",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "dificil",
+    "q": "¿Cuál es una consideración importante ante crisis hipertensiva?",
+    "q_en": "What is an important consideration in hypertensive crisis?",
+    "a": [
+      [
+        "Repetir medición correctamente y valorar síntomas de daño agudo de órgano; con signos de alarma activar atención médica urgente.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: repetir medición correctamente y valorar síntomas de daño agudo de órgano; con signos de alarma activar atención médica urgente.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que repetir medición correctamente y valorar síntomas de daño agudo de órgano; con signos de alarma activar atención médica urgente.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Repeat the measurement correctly and assess symptoms of acute organ injury; activate urgent medical care if warning signs are present.",
+      "In emergency care: repeat the measurement correctly and assess symptoms of acute organ injury; activate urgent medical care if warning signs are present.",
+      "Clinical management considers that repeat the measurement correctly and assess symptoms of acute organ injury; activate urgent medical care if warning signs are present."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-041",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "dificil",
+    "q": "¿Cuál es una consideración importante ante reacción de hiperventilación?",
+    "q_en": "What is an important consideration in hyperventilation episode?",
+    "a": [
+      [
+        "Tranquilizar, detener procedimiento y evaluar causas; no usar bolsa de papel por riesgo de hipoxia y diagnósticos alternativos.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: tranquilizar, detener procedimiento y evaluar causas; no usar bolsa de papel por riesgo de hipoxia y diagnósticos alternativos.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que tranquilizar, detener procedimiento y evaluar causas; no usar bolsa de papel por riesgo de hipoxia y diagnósticos alternativos.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Reassure, stop the procedure, and assess causes; do not use a paper bag because of hypoxia risk and alternative diagnoses.",
+      "In emergency care: reassure, stop the procedure, and assess causes; do not use a paper bag because of hypoxia risk and alternative diagnoses.",
+      "Clinical management considers that reassure, stop the procedure, and assess causes; do not use a paper bag because of hypoxia risk and alternative diagnoses."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-042",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "dificil",
+    "q": "¿Cuál es una consideración importante ante náusea y vómito durante atención?",
+    "q_en": "What is an important consideration in nausea and vomiting during care?",
+    "a": [
+      [
+        "Interrumpir el procedimiento, colocar al paciente de forma segura, proteger vía aérea y limpiar contaminación con precauciones.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: interrumpir el procedimiento, colocar al paciente de forma segura, proteger vía aérea y limpiar contaminación con precauciones.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que interrumpir el procedimiento, colocar al paciente de forma segura, proteger vía aérea y limpiar contaminación con precauciones.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Stop the procedure, position the patient safely, protect the airway, and clean contamination using precautions.",
+      "In emergency care: stop the procedure, position the patient safely, protect the airway, and clean contamination using precautions.",
+      "Clinical management considers that stop the procedure, position the patient safely, protect the airway, and clean contamination using precautions."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-043",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "dificil",
+    "q": "¿Cuál es una consideración importante ante aspiración de objeto o material dental?",
+    "q_en": "What is an important consideration in aspiration of a dental object or material?",
+    "a": [
+      [
+        "Si hay tos, disnea o sospecha de aspiración, evaluar vía aérea y derivar para valoración médica urgente.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: si hay tos, disnea o sospecha de aspiración, evaluar vía aérea y derivar para valoración médica urgente.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que si hay tos, disnea o sospecha de aspiración, evaluar vía aérea y derivar para valoración médica urgente.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "If coughing, dyspnea, or suspected aspiration occurs, assess the airway and refer for urgent medical evaluation.",
+      "In emergency care: if coughing, dyspnea, or suspected aspiration occurs, assess the airway and refer for urgent medical evaluation.",
+      "Clinical management considers that if coughing, dyspnea, or suspected aspiration occurs, assess the airway and refer for urgent medical evaluation."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-044",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "dificil",
+    "q": "¿Cuál es una consideración importante ante ingestión de objeto dental?",
+    "q_en": "What is an important consideration in ingestion of a dental object?",
+    "a": [
+      [
+        "Identificar objeto y riesgo de perforación o batería/imán; solicitar valoración médica y no inducir vómito.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: identificar objeto y riesgo de perforación o batería/imán; solicitar valoración médica y no inducir vómito.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que identificar objeto y riesgo de perforación o batería/imán; solicitar valoración médica y no inducir vómito.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Identify the object and risk of perforation or battery/magnet ingestion; seek medical assessment and do not induce vomiting.",
+      "In emergency care: identify the object and risk of perforation or battery/magnet ingestion; seek medical assessment and do not induce vomiting.",
+      "Clinical management considers that identify the object and risk of perforation or battery/magnet ingestion; seek medical assessment and do not induce vomiting."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-045",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "dificil",
+    "q": "¿Cuál es una consideración importante ante complicación postoperatoria?",
+    "q_en": "What is an important consideration in postoperative complication?",
+    "a": [
+      [
+        "Dolor progresivo, fiebre, sangrado persistente, edema creciente o disfagia requieren reevaluación y posible derivación.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: dolor progresivo, fiebre, sangrado persistente, edema creciente o disfagia requieren reevaluación y posible derivación.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que dolor progresivo, fiebre, sangrado persistente, edema creciente o disfagia requieren reevaluación y posible derivación.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Progressive pain, fever, persistent bleeding, increasing swelling, or dysphagia require reassessment and possible referral.",
+      "In emergency care: progressive pain, fever, persistent bleeding, increasing swelling, or dysphagia require reassessment and possible referral.",
+      "Clinical management considers that progressive pain, fever, persistent bleeding, increasing swelling, or dysphagia require reassessment and possible referral."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-046",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "dificil",
+    "q": "¿Cuál es una consideración importante ante prescripción de antibióticos en urgencias?",
+    "q_en": "What is an important consideration in antibiotic prescribing in emergencies?",
+    "a": [
+      [
+        "Indicar antibióticos solo cuando exista indicación clínica; no sustituyen drenaje ni eliminación del foco infeccioso.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: indicar antibióticos solo cuando exista indicación clínica; no sustituyen drenaje ni eliminación del foco infeccioso.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que indicar antibióticos solo cuando exista indicación clínica; no sustituyen drenaje ni eliminación del foco infeccioso.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Prescribe antibiotics only when clinically indicated; they do not replace drainage or elimination of the infectious source.",
+      "In emergency care: prescribe antibiotics only when clinically indicated; they do not replace drainage or elimination of the infectious source.",
+      "Clinical management considers that prescribe antibiotics only when clinically indicated; they do not replace drainage or elimination of the infectious source."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-047",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "dificil",
+    "q": "¿Cuál es una consideración importante ante analgesia en urgencias odontológicas?",
+    "q_en": "What is an important consideration in analgesia in dental emergencies?",
+    "a": [
+      [
+        "Elegir analgésico según edad, antecedentes, embarazo, alergias, comorbilidades e interacciones farmacológicas.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: elegir analgésico según edad, antecedentes, embarazo, alergias, comorbilidades e interacciones farmacológicas.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que elegir analgésico según edad, antecedentes, embarazo, alergias, comorbilidades e interacciones farmacológicas.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Choose analgesics according to age, history, pregnancy, allergies, comorbidities, and drug interactions.",
+      "In emergency care: choose analgesics according to age, history, pregnancy, allergies, comorbidities, and drug interactions.",
+      "Clinical management considers that choose analgesics according to age, history, pregnancy, allergies, comorbidities, and drug interactions."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-048",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "dificil",
+    "q": "¿Cuál es una consideración importante ante criterios de derivación hospitalaria?",
+    "q_en": "What is an important consideration in hospital referral criteria?",
+    "a": [
+      [
+        "Dificultad respiratoria o deglutoria, infección rápidamente progresiva, toxicidad sistémica o inestabilidad requieren derivación inmediata.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: dificultad respiratoria o deglutoria, infección rápidamente progresiva, toxicidad sistémica o inestabilidad requieren derivación inmediata.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que dificultad respiratoria o deglutoria, infección rápidamente progresiva, toxicidad sistémica o inestabilidad requieren derivación inmediata.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Respiratory or swallowing difficulty, rapidly spreading infection, systemic toxicity, or instability require immediate referral.",
+      "In emergency care: respiratory or swallowing difficulty, rapidly spreading infection, systemic toxicity, or instability require immediate referral.",
+      "Clinical management considers that respiratory or swallowing difficulty, rapidly spreading infection, systemic toxicity, or instability require immediate referral."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-049",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "dificil",
+    "q": "¿Cuál es una consideración importante ante documentación de una urgencia?",
+    "q_en": "What is an important consideration in emergency documentation?",
+    "a": [
+      [
+        "Registrar hora, signos vitales, hallazgos, evolución, medidas aplicadas, respuesta y comunicaciones o derivaciones.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: registrar hora, signos vitales, hallazgos, evolución, medidas aplicadas, respuesta y comunicaciones o derivaciones.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que registrar hora, signos vitales, hallazgos, evolución, medidas aplicadas, respuesta y comunicaciones o derivaciones.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Record time, vital signs, findings, progression, interventions, response, and communications or referrals.",
+      "In emergency care: record time, vital signs, findings, progression, interventions, response, and communications or referrals.",
+      "Clinical management considers that record time, vital signs, findings, progression, interventions, response, and communications or referrals."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "URG-050",
+    "cat": "Urgencias odontológicas",
+    "difficulty": "dificil",
+    "q": "¿Cuál es una consideración importante ante botiquín y equipo de emergencias?",
+    "q_en": "What is an important consideration in emergency kit and equipment?",
+    "a": [
+      [
+        "Mantener equipo accesible, revisar caducidades, capacitación del personal y protocolos de respuesta periódicamente.",
+        40,
+        []
+      ],
+      [
+        "En el contexto de urgencias: mantener equipo accesible, revisar caducidades, capacitación del personal y protocolos de respuesta periódicamente.",
+        35,
+        []
+      ],
+      [
+        "La conducta clínica considera que mantener equipo accesible, revisar caducidades, capacitación del personal y protocolos de respuesta periódicamente.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Keep equipment accessible, check expiration dates, and periodically review staff training and response protocols.",
+      "In emergency care: keep equipment accessible, check expiration dates, and periodically review staff training and response protocols.",
+      "Clinical management considers that keep equipment accessible, check expiration dates, and periodically review staff training and response protocols."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Malamed. Medical Emergencies in the Dental Office, 8th ed.; American Heart Association Guidelines for CPR and ECC; IADT Guidelines for the Management of Traumatic Dental Injuries (2020).",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  }
+]

@@ -1,0 +1,1652 @@
+[
+  {
+    "id": "ORC-001",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "facil",
+    "q": "Objetivo de la ortodoncia correctiva",
+    "q_en": "Goal of corrective orthodontics",
+    "a": [
+      [
+        "Corregir maloclusiones establecidas y mejorar función, estabilidad y estética dentofacial",
+        40,
+        []
+      ],
+      [
+        "Tratar alteraciones oclusales presentes mediante movimientos dentarios planificados",
+        35,
+        []
+      ],
+      [
+        "Restablecer relaciones dentarias y maxilares alteradas cuando está indicado",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al. Contemporary Orthodontics, 6th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-002",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "facil",
+    "q": "¿En qué consiste el diagnóstico ortodóncico integral?",
+    "q_en": "What does comprehensive orthodontic diagnosis involve?",
+    "a": [
+      [
+        "Integrar historia clínica, examen facial e intraoral, análisis oclusal y registros complementarios",
+        40,
+        []
+      ],
+      [
+        "Relacionar antecedentes, exploración clínica y estudios diagnósticos para definir el problema",
+        35,
+        []
+      ],
+      [
+        "Valorar al paciente de forma global antes de establecer objetivos terapéuticos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al. Contemporary Orthodontics, 6th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-003",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "facil",
+    "q": "¿Qué evalúa el análisis facial frontal?",
+    "q_en": "What does frontal facial analysis assess?",
+    "a": [
+      [
+        "Simetría, proporciones verticales y relaciones transversales faciales",
+        40,
+        []
+      ],
+      [
+        "Equilibrio entre hemicaras, tercios faciales y anchuras",
+        35,
+        []
+      ],
+      [
+        "Armonía facial vista de frente y posibles asimetrías",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al. Contemporary Orthodontics, 6th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-004",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "facil",
+    "q": "¿Qué evalúa el análisis del perfil facial?",
+    "q_en": "What does facial profile analysis assess?",
+    "a": [
+      [
+        "Convexidad o concavidad del perfil y relación sagital de tejidos blandos",
+        40,
+        []
+      ],
+      [
+        "Proyección relativa de maxilar, mandíbula, nariz, labios y mentón",
+        35,
+        []
+      ],
+      [
+        "Balance anteroposterior del perfil facial",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al. Contemporary Orthodontics, 6th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-005",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "facil",
+    "q": "¿Qué representa el ángulo ANB?",
+    "q_en": "What does the ANB angle represent?",
+    "a": [
+      [
+        "Relación sagital entre maxila y mandíbula respecto a la base craneal",
+        40,
+        []
+      ],
+      [
+        "Discrepancia anteroposterior maxilomandibular estimada cefalométricamente",
+        35,
+        []
+      ],
+      [
+        "Relación esquelética sagital entre los puntos A, N y B",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Steiner CC. Cephalometrics for you and me. Am J Orthod, 1953.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-006",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "facil",
+    "q": "¿Qué limitación tiene el ángulo ANB?",
+    "q_en": "What is a limitation of the ANB angle?",
+    "a": [
+      [
+        "Puede modificarse por la posición de nasion y la rotación de los maxilares",
+        40,
+        []
+      ],
+      [
+        "No depende exclusivamente de la discrepancia maxilomandibular",
+        35,
+        []
+      ],
+      [
+        "Su interpretación se altera por geometría craneofacial y posición de puntos cefalométricos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Jacobson A. The Wits appraisal of jaw disharmony. Am J Orthod, 1975.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-007",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "facil",
+    "q": "¿Qué mide la evaluación Wits?",
+    "q_en": "What does the Wits appraisal measure?",
+    "a": [
+      [
+        "Relación sagital maxilomandibular proyectando A y B sobre el plano oclusal",
+        40,
+        []
+      ],
+      [
+        "Discrepancia anteroposterior de las bases apicales en relación con el plano oclusal",
+        35,
+        []
+      ],
+      [
+        "Distancia entre las proyecciones AO y BO sobre el plano oclusal",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Jacobson A. Am J Orthod, 1975.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-008",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "facil",
+    "q": "¿Qué es una maloclusión clase II de Angle?",
+    "q_en": "What is an Angle Class II malocclusion?",
+    "a": [
+      [
+        "Relación molar con posición distal relativa del primer molar inferior respecto al superior",
+        40,
+        []
+      ],
+      [
+        "Relación sagital distal de la arcada inferior respecto a la superior",
+        35,
+        []
+      ],
+      [
+        "Discrepancia molar caracterizada por posición distal mandibular relativa",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Angle EH. Classification of malocclusion. Dental Cosmos, 1899.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-009",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "facil",
+    "q": "¿Qué es una maloclusión clase III de Angle?",
+    "q_en": "What is an Angle Class III malocclusion?",
+    "a": [
+      [
+        "Relación molar con posición mesial relativa del primer molar inferior respecto al superior",
+        40,
+        []
+      ],
+      [
+        "Relación sagital mesial de la arcada inferior según la clasificación molar",
+        35,
+        []
+      ],
+      [
+        "Discrepancia molar con posición mesial mandibular relativa",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Angle EH. Classification of malocclusion. Dental Cosmos, 1899.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-010",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "facil",
+    "q": "¿Qué caracteriza una sobremordida horizontal aumentada?",
+    "q_en": "What characterizes increased overjet?",
+    "a": [
+      [
+        "Distancia horizontal excesiva entre incisivos superiores e inferiores",
+        40,
+        []
+      ],
+      [
+        "Mayor proyección horizontal de incisivos maxilares respecto a mandibulares",
+        35,
+        []
+      ],
+      [
+        "Resalte incisal superior al rango clínico esperado",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al. Contemporary Orthodontics, 6th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-011",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "facil",
+    "q": "¿Qué caracteriza una sobremordida vertical profunda?",
+    "q_en": "What characterizes deep overbite?",
+    "a": [
+      [
+        "Solapamiento vertical excesivo de incisivos superiores sobre inferiores",
+        40,
+        []
+      ],
+      [
+        "Cobertura vertical aumentada de incisivos mandibulares",
+        35,
+        []
+      ],
+      [
+        "Superposición vertical incisal mayor a la habitual",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al. Contemporary Orthodontics, 6th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-012",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "facil",
+    "q": "¿Qué es una mordida abierta anterior?",
+    "q_en": "What is an anterior open bite?",
+    "a": [
+      [
+        "Falta de contacto vertical entre incisivos superiores e inferiores al ocluir",
+        40,
+        []
+      ],
+      [
+        "Ausencia de solapamiento incisal en el sector anterior",
+        35,
+        []
+      ],
+      [
+        "Relación vertical negativa o sin contacto entre dientes anteriores",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al. Contemporary Orthodontics, 6th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-013",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "facil",
+    "q": "¿Qué es una mordida cruzada posterior?",
+    "q_en": "What is a posterior crossbite?",
+    "a": [
+      [
+        "Relación transversal invertida de dientes posteriores respecto a sus antagonistas",
+        40,
+        []
+      ],
+      [
+        "Dientes posteriores superiores que ocluyen por dentro de los inferiores",
+        35,
+        []
+      ],
+      [
+        "Discrepancia transversal con inversión de la relación bucolingual posterior",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al. Contemporary Orthodontics, 6th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-014",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "facil",
+    "q": "¿Qué diferencia existe entre mordida cruzada dental y esquelética?",
+    "q_en": "What is the difference between dental and skeletal crossbite?",
+    "a": [
+      [
+        "La dental deriva de inclinaciones dentarias y la esquelética de discrepancia basal transversal",
+        40,
+        []
+      ],
+      [
+        "La forma dental afecta posición de dientes; la esquelética involucra anchura de bases maxilares",
+        35,
+        []
+      ],
+      [
+        "Se distinguen por origen dentoalveolar o por dimensión transversal de los maxilares",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al. Contemporary Orthodontics, 6th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-015",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "facil",
+    "q": "¿Qué es el apiñamiento dentario?",
+    "q_en": "What is dental crowding?",
+    "a": [
+      [
+        "Discrepancia negativa entre espacio disponible y requerido para alinear los dientes",
+        40,
+        []
+      ],
+      [
+        "Falta de longitud de arcada para acomodar correctamente las piezas",
+        35,
+        []
+      ],
+      [
+        "Desproporción entre tamaño dentario y perímetro de arcada disponible",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al. Contemporary Orthodontics, 6th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-016",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "medio",
+    "q": "¿Qué expresa el análisis de espacio?",
+    "q_en": "What does space analysis indicate?",
+    "a": [
+      [
+        "Diferencia entre espacio disponible en la arcada y espacio requerido por los dientes",
+        40,
+        []
+      ],
+      [
+        "Balance entre perímetro de arcada y suma de diámetros mesiodistales",
+        35,
+        []
+      ],
+      [
+        "Discrepancia de longitud de arcada para alinear la dentición",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al. Contemporary Orthodontics, 6th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-017",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "medio",
+    "q": "¿Qué es la discrepancia de Bolton?",
+    "q_en": "What is Bolton discrepancy?",
+    "a": [
+      [
+        "Desproporción entre tamaño mesiodistal de dientes superiores e inferiores",
+        40,
+        []
+      ],
+      [
+        "Diferencia de proporciones dentarias entre ambas arcadas",
+        35,
+        []
+      ],
+      [
+        "Desequilibrio entre ancho mesiodistal total mandibular y maxilar",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Bolton WA. Angle Orthod, 1958.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-018",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "medio",
+    "q": "¿Qué analiza el índice de Bolton anterior?",
+    "q_en": "What does the anterior Bolton ratio analyze?",
+    "a": [
+      [
+        "Proporción entre suma mesiodistal de seis dientes anteriores inferiores y superiores",
+        40,
+        []
+      ],
+      [
+        "Relación de tamaño entre segmentos incisivo-caninos de ambas arcadas",
+        35,
+        []
+      ],
+      [
+        "Discrepancia de tamaño dentario en el sector anterior",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Bolton WA. Angle Orthod, 1958.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-019",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "medio",
+    "q": "¿Qué es la curva de Spee?",
+    "q_en": "What is the curve of Spee?",
+    "a": [
+      [
+        "Curvatura anteroposterior del plano oclusal mandibular",
+        40,
+        []
+      ],
+      [
+        "Línea curva de cúspides vestibulares posteriores y bordes incisales inferiores en sentido sagital",
+        35,
+        []
+      ],
+      [
+        "Concavidad oclusal observada de perfil en la arcada inferior",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Spee FG. The gliding path of the mandible along the skull, 1890.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-020",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "medio",
+    "q": "¿Qué es la curva de Wilson?",
+    "q_en": "What is the curve of Wilson?",
+    "a": [
+      [
+        "Curvatura mediolateral del plano oclusal posterior",
+        40,
+        []
+      ],
+      [
+        "Inclinación transversal de cúspides posteriores en una arcada",
+        35,
+        []
+      ],
+      [
+        "Curva frontal formada por cúspides vestibulares y linguales posteriores",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al. Contemporary Orthodontics, 6th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-021",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "medio",
+    "q": "¿Qué es el anclaje ortodóncico?",
+    "q_en": "What is orthodontic anchorage?",
+    "a": [
+      [
+        "Resistencia al movimiento no deseado de unidades dentarias o estructuras de soporte",
+        40,
+        []
+      ],
+      [
+        "Control de fuerzas reactivas para limitar desplazamientos no planeados",
+        35,
+        []
+      ],
+      [
+        "Capacidad de una unidad de soporte para resistir fuerzas de reacción",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al. Contemporary Orthodontics, 6th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-022",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "medio",
+    "q": "¿Qué es el anclaje máximo?",
+    "q_en": "What is maximum anchorage?",
+    "a": [
+      [
+        "Plan terapéutico que busca minimizar el desplazamiento de dientes de anclaje",
+        40,
+        []
+      ],
+      [
+        "Preservar casi por completo la posición del segmento posterior de soporte",
+        35,
+        []
+      ],
+      [
+        "Estrategia que limita la pérdida de anclaje durante la retracción",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al. Contemporary Orthodontics, 6th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-023",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "medio",
+    "q": "¿Qué es el anclaje esquelético temporal?",
+    "q_en": "What is temporary skeletal anchorage?",
+    "a": [
+      [
+        "Uso de dispositivos fijados al hueso para proporcionar anclaje ortodóncico",
+        40,
+        []
+      ],
+      [
+        "Empleo de miniimplantes o miniplacas como soporte para aplicar fuerzas",
+        35,
+        []
+      ],
+      [
+        "Anclaje obtenido mediante dispositivos óseos temporales",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al. Contemporary Orthodontics, 6th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-024",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "medio",
+    "q": "¿Qué es un miniimplante ortodóncico?",
+    "q_en": "What is an orthodontic miniscrew?",
+    "a": [
+      [
+        "Dispositivo pequeño insertado temporalmente en hueso para proporcionar anclaje",
+        40,
+        []
+      ],
+      [
+        "Tornillo de anclaje esquelético provisional para movimientos dentarios",
+        35,
+        []
+      ],
+      [
+        "Elemento de fijación ósea temporal utilizado como apoyo biomecánico",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al. Contemporary Orthodontics, 6th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-025",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "medio",
+    "q": "¿Qué es la fuerza ortodóncica óptima?",
+    "q_en": "What is optimal orthodontic force?",
+    "a": [
+      [
+        "Fuerza que produce movimiento eficiente con daño tisular y efectos adversos mínimos",
+        40,
+        []
+      ],
+      [
+        "Carga adecuada para inducir remodelación periodontal sin compresión excesiva",
+        35,
+        []
+      ],
+      [
+        "Nivel de fuerza compatible con movimiento controlado y respuesta biológica favorable",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al. Contemporary Orthodontics, 6th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-026",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "medio",
+    "q": "¿Qué es la hialinización del ligamento periodontal?",
+    "q_en": "What is periodontal ligament hyalinization?",
+    "a": [
+      [
+        "Zona de tejido comprimido con pérdida temporal de organización celular y vascular",
+        40,
+        []
+      ],
+      [
+        "Área de degeneración estéril del ligamento por compresión intensa",
+        35,
+        []
+      ],
+      [
+        "Cambio tisular local que puede retrasar el movimiento dentario",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Krishnan V, Davidovitch Z. Am J Orthod, 2006.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-027",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "medio",
+    "q": "¿Qué células participan en la remodelación ósea ortodóncica?",
+    "q_en": "Which cells participate in orthodontic bone remodeling?",
+    "a": [
+      [
+        "Osteoclastos en resorción y osteoblastos en formación ósea",
+        40,
+        []
+      ],
+      [
+        "Células resortivas y formadoras coordinan la adaptación alveolar",
+        35,
+        []
+      ],
+      [
+        "Osteoclastos y osteoblastos regulan la remodelación del hueso alveolar",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Krishnan V, Davidovitch Z. Am J Orthod, 2006.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-028",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "medio",
+    "q": "¿Qué es la inclinación dental controlada?",
+    "q_en": "What is controlled tipping?",
+    "a": [
+      [
+        "Movimiento en que la corona se desplaza más que la raíz alrededor de un centro de rotación",
+        40,
+        []
+      ],
+      [
+        "Desplazamiento angular con mayor recorrido coronario que radicular",
+        35,
+        []
+      ],
+      [
+        "Rotación dentaria donde la corona cambia de posición respecto a la raíz",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al. Contemporary Orthodontics, 6th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-029",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "medio",
+    "q": "¿Qué es el movimiento de traslación ortodóncica?",
+    "q_en": "What is orthodontic translation?",
+    "a": [
+      [
+        "Desplazamiento de corona y raíz en la misma dirección y magnitud aproximada",
+        40,
+        []
+      ],
+      [
+        "Movimiento corporal del diente sin inclinación significativa",
+        35,
+        []
+      ],
+      [
+        "Traslado dentario en el que corona y ápice avanzan conjuntamente",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al. Contemporary Orthodontics, 6th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-030",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "medio",
+    "q": "¿Qué es el torque en ortodoncia?",
+    "q_en": "What is orthodontic torque?",
+    "a": [
+      [
+        "Control de inclinación vestibulolingual de la raíz mediante un momento aplicado al diente",
+        40,
+        []
+      ],
+      [
+        "Movimiento radicular bucolingual controlando la posición de la corona",
+        35,
+        []
+      ],
+      [
+        "Acción biomecánica que modifica la inclinación de la raíz",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al. Contemporary Orthodontics, 6th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-031",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "medio",
+    "q": "¿Qué es la rotación dentaria?",
+    "q_en": "What is tooth rotation?",
+    "a": [
+      [
+        "Giro del diente alrededor de su eje longitudinal",
+        40,
+        []
+      ],
+      [
+        "Movimiento angular alrededor del eje largo de la pieza",
+        35,
+        []
+      ],
+      [
+        "Cambio de orientación axial de un diente dentro de la arcada",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al. Contemporary Orthodontics, 6th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-032",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "medio",
+    "q": "¿Qué función tiene un arco ortodóncico?",
+    "q_en": "What is the function of an orthodontic archwire?",
+    "a": [
+      [
+        "Transmitir fuerzas y momentos a los dientes mediante brackets o aditamentos",
+        40,
+        []
+      ],
+      [
+        "Conectar elementos adheridos y generar la mecánica planificada",
+        35,
+        []
+      ],
+      [
+        "Actuar como elemento activo que guía el movimiento dentario",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al. Contemporary Orthodontics, 6th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-033",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "medio",
+    "q": "¿Qué caracteriza a los alambres superelásticos de níquel-titanio?",
+    "q_en": "What characterizes superelastic nickel-titanium wires?",
+    "a": [
+      [
+        "Recuperar grandes deformaciones mediante transformación de fase",
+        40,
+        []
+      ],
+      [
+        "Presentar descarga con fuerzas relativamente constantes en un rango de activación",
+        35,
+        []
+      ],
+      [
+        "Permitir amplias deflexiones con recuperación de forma",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al. Contemporary Orthodontics, 6th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-034",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "medio",
+    "q": "¿Qué ventaja ofrecen los alambres de beta-titanio?",
+    "q_en": "What is an advantage of beta-titanium wires?",
+    "a": [
+      [
+        "Módulo elástico intermedio y buena conformabilidad para dobleces clínicos",
+        40,
+        []
+      ],
+      [
+        "Permitir dobleces con propiedades mecánicas útiles para control",
+        35,
+        []
+      ],
+      [
+        "Combinar elasticidad, formabilidad y utilidad clínica",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Burstone CJ, Goldberg AJ. Am J Orthod, 1980.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-035",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "medio",
+    "q": "¿Qué función tiene un bracket ortodóncico?",
+    "q_en": "What is the function of an orthodontic bracket?",
+    "a": [
+      [
+        "Transmitir al diente fuerzas y momentos generados por el arco",
+        40,
+        []
+      ],
+      [
+        "Servir de interfaz entre el arco y la corona dentaria",
+        35,
+        []
+      ],
+      [
+        "Permitir la expresión de la prescripción ortodóncica sobre cada diente",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al. Contemporary Orthodontics, 6th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-036",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "medio",
+    "q": "¿Qué es la prescripción de un bracket?",
+    "q_en": "What is bracket prescription?",
+    "a": [
+      [
+        "Conjunto de valores incorporados de torque, angulación e inclinación",
+        40,
+        []
+      ],
+      [
+        "Parámetros geométricos que determinan la orientación dental buscada",
+        35,
+        []
+      ],
+      [
+        "Información de torque y angulación contenida en el diseño del bracket",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Andrews LF. The six keys to normal occlusion. Am J Orthod, 1972.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-037",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "medio",
+    "q": "¿Qué es el posicionamiento indirecto de brackets?",
+    "q_en": "What is indirect bracket bonding?",
+    "a": [
+      [
+        "Colocar brackets en una guía y transferirlos simultáneamente a los dientes",
+        40,
+        []
+      ],
+      [
+        "Usar una férula de transferencia para ubicar múltiples brackets",
+        35,
+        []
+      ],
+      [
+        "Técnica donde la posición se planifica fuera de boca y se transfiere",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al. Contemporary Orthodontics, 6th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-038",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "medio",
+    "q": "¿Qué es el stripping interproximal?",
+    "q_en": "What is interproximal enamel reduction?",
+    "a": [
+      [
+        "Reducción controlada de esmalte proximal para obtener espacio o ajustar proporciones",
+        40,
+        []
+      ],
+      [
+        "Desgaste interproximal selectivo y limitado de esmalte",
+        35,
+        []
+      ],
+      [
+        "Procedimiento de reducción mesiodistal de esmalte entre dientes",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al. Contemporary Orthodontics, 6th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-039",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "dificil",
+    "q": "¿Qué debe valorarse antes del stripping?",
+    "q_en": "What should be assessed before interproximal enamel reduction?",
+    "a": [
+      [
+        "Espesor de esmalte, forma dental, higiene, riesgo de caries y cantidad segura a reducir",
+        40,
+        []
+      ],
+      [
+        "Planificar desgaste según anatomía, salud periodontal y necesidad de espacio",
+        35,
+        []
+      ],
+      [
+        "Confirmar indicación y límites biológicos antes de reducir esmalte",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Zachrisson BU. World J Orthod, 2004.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-040",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "dificil",
+    "q": "¿Qué es la distalización molar?",
+    "q_en": "What is molar distalization?",
+    "a": [
+      [
+        "Movimiento de molares hacia distal para ganar espacio o corregir relación sagital",
+        40,
+        []
+      ],
+      [
+        "Desplazamiento posterior de los molares dentro de la arcada",
+        35,
+        []
+      ],
+      [
+        "Traslado distal del segmento molar como parte de la corrección",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al. Contemporary Orthodontics, 6th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-041",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "dificil",
+    "q": "¿Qué es la mesialización dental?",
+    "q_en": "What is dental mesialization?",
+    "a": [
+      [
+        "Movimiento de dientes hacia la línea media de la arcada",
+        40,
+        []
+      ],
+      [
+        "Desplazamiento anterior de piezas dentarias en dirección mesial",
+        35,
+        []
+      ],
+      [
+        "Traslado de dientes hacia el frente de la arcada",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al. Contemporary Orthodontics, 6th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-042",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "dificil",
+    "q": "¿Qué es la extrusión ortodóncica?",
+    "q_en": "What is orthodontic extrusion?",
+    "a": [
+      [
+        "Movimiento del diente en dirección coronal, hacia el plano oclusal",
+        40,
+        []
+      ],
+      [
+        "Desplazamiento dentario hacia la corona",
+        35,
+        []
+      ],
+      [
+        "Tracción de una pieza en sentido coronal dentro del alveolo",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al. Contemporary Orthodontics, 6th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-043",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "dificil",
+    "q": "¿Qué es la intrusión ortodóncica?",
+    "q_en": "What is orthodontic intrusion?",
+    "a": [
+      [
+        "Movimiento del diente en dirección apical dentro del alveolo",
+        40,
+        []
+      ],
+      [
+        "Desplazamiento de la pieza hacia el hueso alveolar",
+        35,
+        []
+      ],
+      [
+        "Movimiento axial hacia apical para reducir su exposición oclusal",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al. Contemporary Orthodontics, 6th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-044",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "dificil",
+    "q": "¿Qué es la retención ortodóncica?",
+    "q_en": "What is orthodontic retention?",
+    "a": [
+      [
+        "Fase destinada a mantener la posición dental obtenida tras el tratamiento activo",
+        40,
+        []
+      ],
+      [
+        "Control posterior para reducir la tendencia a la recidiva",
+        35,
+        []
+      ],
+      [
+        "Periodo de estabilización que conserva los resultados de la corrección",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al. Contemporary Orthodontics, 6th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-045",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "dificil",
+    "q": "¿Por qué ocurre la recidiva ortodóncica?",
+    "q_en": "Why does orthodontic relapse occur?",
+    "a": [
+      [
+        "Por memoria periodontal, crecimiento, cambios de tejidos blandos y fuerzas oclusales",
+        40,
+        []
+      ],
+      [
+        "Por factores biológicos y funcionales que tienden a modificar la nueva posición",
+        35,
+        []
+      ],
+      [
+        "Debido a adaptación incompleta y cambios continuos del sistema dentofacial",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al. Contemporary Orthodontics, 6th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-046",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "dificil",
+    "q": "¿Qué función tiene un retenedor fijo?",
+    "q_en": "What is the function of a fixed retainer?",
+    "a": [
+      [
+        "Mantener alineación mediante un alambre adherido a superficies dentarias",
+        40,
+        []
+      ],
+      [
+        "Estabilizar dientes anteriores con un dispositivo cementado",
+        35,
+        []
+      ],
+      [
+        "Limitar desplazamientos posteriores mediante una contención adherida",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Littlewood SJ et al. Cochrane, 2016.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-047",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "dificil",
+    "q": "¿Qué función tiene un retenedor removible?",
+    "q_en": "What is the function of a removable retainer?",
+    "a": [
+      [
+        "Conservar la posición dental mediante un aparato que el paciente puede retirar",
+        40,
+        []
+      ],
+      [
+        "Mantener alineación con una placa o férula de uso indicado",
+        35,
+        []
+      ],
+      [
+        "Proporcionar contención postratamiento de uso extraíble",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Littlewood SJ et al. Cochrane, 2016.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-048",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "dificil",
+    "q": "¿Qué es la recidiva rotacional?",
+    "q_en": "What is rotational relapse?",
+    "a": [
+      [
+        "Tendencia de un diente previamente rotado a recuperar parcialmente su orientación original",
+        40,
+        []
+      ],
+      [
+        "Retorno parcial del giro dentario después de corregirlo",
+        35,
+        []
+      ],
+      [
+        "Reaparición de una rotación tras retirar la aparatología activa",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit et al. Contemporary Orthodontics, 6th ed.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-049",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "dificil",
+    "q": "¿Qué es la reabsorción radicular externa asociada a ortodoncia?",
+    "q_en": "What is orthodontically induced external root resorption?",
+    "a": [
+      [
+        "Pérdida de tejido radicular externo relacionada con factores biológicos y mecánicos durante el movimiento",
+        40,
+        []
+      ],
+      [
+        "Acortamiento o irregularidad apical por remodelación resortiva durante el tratamiento",
+        35,
+        []
+      ],
+      [
+        "Daño radicular externo que puede acompañar a la mecánica ortodóncica",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Weltman B et al. Am J Orthod, 2010.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ORC-050",
+    "cat": "Ortodoncia correctiva",
+    "difficulty": "dificil",
+    "q": "¿Qué factores aumentan la preocupación por reabsorción radicular?",
+    "q_en": "Which factors increase concern about root resorption?",
+    "a": [
+      [
+        "Antecedentes de reabsorción, raíces susceptibles, movimientos extensos y duración prolongada",
+        40,
+        []
+      ],
+      [
+        "Riesgo individual, anatomía radicular y magnitud o tiempo de fuerzas",
+        35,
+        []
+      ],
+      [
+        "Historia clínica, forma de raíz y exigencia biomecánica del tratamiento",
+        25,
+        []
+      ]
+    ],
+    "a_en": [],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Weltman B et al. Am J Orthod, 2010.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  }
+]

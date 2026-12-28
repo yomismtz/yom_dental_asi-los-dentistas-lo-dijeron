@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "ODP-001",
+    "cat": "Odontopediatría",
+    "difficulty": "medio",
+    "q": "¿Cuándo se recomienda la primera visita odontológica infantil?",
+    "q_en": "When is the first dental visit recommended?",
+    "a": [
+      [
+        "Al erupcionar el primer diente y no después de los 12 meses",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: al erupcionar el primer diente y no después de los 12 meses",
+        35,
+        []
+      ],
+      [
+        "Definición: al erupcionar el primer diente y no después de los 12 meses",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "When the first tooth erupts and no later than 12 months",
+      "In other words: when the first tooth erupts and no later than 12 months",
+      "Definition: when the first tooth erupts and no later than 12 months"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Reference Manual of Pediatric Dentistry, 2024-2025. American Academy of Pediatric Dentistry.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-002",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Cuál es el objetivo de la primera consulta odontopediátrica?",
+    "q_en": "What is the goal of the first pediatric dental visit?",
+    "a": [
+      [
+        "Evaluar la salud bucal, orientar a la familia y establecer una relación positiva",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: evaluar la salud bucal, orientar a la familia y establecer una relación positiva",
+        35,
+        []
+      ],
+      [
+        "Definición: evaluar la salud bucal, orientar a la familia y establecer una relación positiva",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Assess oral health, guide the family, and establish a positive relationship",
+      "In other words: assess oral health, guide the family, and establish a positive relationship",
+      "Definition: assess oral health, guide the family, and establish a positive relationship"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Reference Manual of Pediatric Dentistry, 2024-2025. American Academy of Pediatric Dentistry.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-003",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Qué se entiende por caries de la primera infancia?",
+    "q_en": "What is early childhood caries?",
+    "a": [
+      [
+        "Una o más superficies de dientes temporales cariadas, perdidas por caries u obturadas en menores de seis años",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: una o más superficies de dientes temporales cariadas, perdidas por caries u obturadas en menores de seis años",
+        35,
+        []
+      ],
+      [
+        "Definición: una o más superficies de dientes temporales cariadas, perdidas por caries u obturadas en menores de seis años",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "One or more decayed, caries-missing, or filled primary tooth surfaces in a child younger than six",
+      "In other words: one or more decayed, caries-missing, or filled primary tooth surfaces in a child younger than six",
+      "Definition: one or more decayed, caries-missing, or filled primary tooth surfaces in a child younger than six"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Policy on Early Childhood Caries: Classifications, Consequences, and Preventive Strategies. Reference Manual of Pediatric Dentistry, 2024-2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-004",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Qué factor dietético aumenta el riesgo de caries infantil?",
+    "q_en": "Which dietary factor increases childhood caries risk?",
+    "a": [
+      [
+        "La exposición frecuente a azúcares libres, especialmente entre comidas",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: la exposición frecuente a azúcares libres, especialmente entre comidas",
+        35,
+        []
+      ],
+      [
+        "Definición: la exposición frecuente a azúcares libres, especialmente entre comidas",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Frequent exposure to free sugars, especially between meals",
+      "In other words: frequent exposure to free sugars, especially between meals",
+      "Definition: frequent exposure to free sugars, especially between meals"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Policy on Early Childhood Caries: Classifications, Consequences, and Preventive Strategies. Reference Manual of Pediatric Dentistry, 2024-2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-005",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Qué recomendación reduce el riesgo de caries por biberón nocturno?",
+    "q_en": "Which recommendation reduces nighttime bottle caries risk?",
+    "a": [
+      [
+        "Evitar que el niño duerma con biberones que contengan bebidas azucaradas o leche",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: evitar que el niño duerma con biberones que contengan bebidas azucaradas o leche",
+        35,
+        []
+      ],
+      [
+        "Definición: evitar que el niño duerma con biberones que contengan bebidas azucaradas o leche",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Avoid letting the child sleep with bottles containing sugary drinks or milk",
+      "In other words: avoid letting the child sleep with bottles containing sugary drinks or milk",
+      "Definition: avoid letting the child sleep with bottles containing sugary drinks or milk"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Policy on Early Childhood Caries: Classifications, Consequences, and Preventive Strategies. Reference Manual of Pediatric Dentistry, 2024-2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-006",
+    "cat": "Odontopediatría",
+    "difficulty": "medio",
+    "q": "¿Desde cuándo debe iniciarse el cepillado con pasta fluorurada?",
+    "q_en": "When should brushing with fluoride toothpaste begin?",
+    "a": [
+      [
+        "Desde la erupción del primer diente",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: desde la erupción del primer diente",
+        35,
+        []
+      ],
+      [
+        "Definición: desde la erupción del primer diente",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "From eruption of the first tooth",
+      "In other words: from eruption of the first tooth",
+      "Definition: from eruption of the first tooth"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Fluoride Therapy. Reference Manual of Pediatric Dentistry, 2024-2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-007",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Qué cantidad de pasta fluorurada se recomienda para menores de tres años?",
+    "q_en": "How much fluoride toothpaste is recommended under age three?",
+    "a": [
+      [
+        "Una cantidad equivalente a un grano de arroz o una mancha delgada",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: una cantidad equivalente a un grano de arroz o una mancha delgada",
+        35,
+        []
+      ],
+      [
+        "Definición: una cantidad equivalente a un grano de arroz o una mancha delgada",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "A rice-grain-sized amount or thin smear",
+      "In other words: a rice-grain-sized amount or thin smear",
+      "Definition: a rice-grain-sized amount or thin smear"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Fluoride Therapy. Reference Manual of Pediatric Dentistry, 2024-2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-008",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Qué cantidad de pasta fluorurada se recomienda entre tres y seis años?",
+    "q_en": "How much fluoride toothpaste is recommended from ages three to six?",
+    "a": [
+      [
+        "Una cantidad del tamaño de un chícharo o guisante",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: una cantidad del tamaño de un chícharo o guisante",
+        35,
+        []
+      ],
+      [
+        "Definición: una cantidad del tamaño de un chícharo o guisante",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "A pea-sized amount",
+      "In other words: a pea-sized amount",
+      "Definition: a pea-sized amount"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Fluoride Therapy. Reference Manual of Pediatric Dentistry, 2024-2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-009",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Qué concentración de fluoruro suele recomendarse en dentífricos para prevenir caries infantil?",
+    "q_en": "What fluoride concentration is commonly recommended in toothpaste to prevent childhood caries?",
+    "a": [
+      [
+        "Al menos 1000 ppm de fluoruro, según guías y riesgo individual",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: al menos 1000 ppm de fluoruro, según guías y riesgo individual",
+        35,
+        []
+      ],
+      [
+        "Definición: al menos 1000 ppm de fluoruro, según guías y riesgo individual",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "At least 1000 ppm fluoride, according to guidance and individual risk",
+      "In other words: at least 1000 ppm fluoride, according to guidance and individual risk",
+      "Definition: at least 1000 ppm fluoride, according to guidance and individual risk"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Fluoride Therapy. Reference Manual of Pediatric Dentistry, 2024-2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-010",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Cuál es el objetivo del barniz de fluoruro?",
+    "q_en": "What is the purpose of fluoride varnish?",
+    "a": [
+      [
+        "Favorecer la remineralización y reducir el riesgo de desarrollo y progresión de caries",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: favorecer la remineralización y reducir el riesgo de desarrollo y progresión de caries",
+        35,
+        []
+      ],
+      [
+        "Definición: favorecer la remineralización y reducir el riesgo de desarrollo y progresión de caries",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Promote remineralization and reduce the risk of caries development and progression",
+      "In other words: promote remineralization and reduce the risk of caries development and progression",
+      "Definition: promote remineralization and reduce the risk of caries development and progression"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Fluoride Therapy. Reference Manual of Pediatric Dentistry, 2024-2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-011",
+    "cat": "Odontopediatría",
+    "difficulty": "medio",
+    "q": "¿En qué superficies se indican principalmente los selladores?",
+    "q_en": "On which surfaces are sealants mainly indicated?",
+    "a": [
+      [
+        "En fosetas y fisuras susceptibles, especialmente de molares",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: en fosetas y fisuras susceptibles, especialmente de molares",
+        35,
+        []
+      ],
+      [
+        "Definición: en fosetas y fisuras susceptibles, especialmente de molares",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "On susceptible pits and fissures, especially on molars",
+      "In other words: on susceptible pits and fissures, especially on molars",
+      "Definition: on susceptible pits and fissures, especially on molars"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Pit and Fissure Sealants. Reference Manual of Pediatric Dentistry, 2024-2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-012",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Cuál es la función de un sellador de fosetas y fisuras?",
+    "q_en": "What is the function of a pit and fissure sealant?",
+    "a": [
+      [
+        "Crear una barrera que dificulte la retención de biofilm y sustratos",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: crear una barrera que dificulte la retención de biofilm y sustratos",
+        35,
+        []
+      ],
+      [
+        "Definición: crear una barrera que dificulte la retención de biofilm y sustratos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Create a barrier that limits biofilm and substrate retention",
+      "In other words: create a barrier that limits biofilm and substrate retention",
+      "Definition: create a barrier that limits biofilm and substrate retention"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Pit and Fissure Sealants. Reference Manual of Pediatric Dentistry, 2024-2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-013",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Qué es la técnica de Hall?",
+    "q_en": "What is the Hall Technique?",
+    "a": [
+      [
+        "Colocar una corona metálica preformada en un molar temporal sin eliminación convencional de caries ni preparación dentaria",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: colocar una corona metálica preformada en un molar temporal sin eliminación convencional de caries ni preparación dentaria",
+        35,
+        []
+      ],
+      [
+        "Definición: colocar una corona metálica preformada en un molar temporal sin eliminación convencional de caries ni preparación dentaria",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Place a preformed metal crown on a primary molar without conventional caries removal or tooth preparation",
+      "In other words: place a preformed metal crown on a primary molar without conventional caries removal or tooth preparation",
+      "Definition: place a preformed metal crown on a primary molar without conventional caries removal or tooth preparation"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Pit and Fissure Sealants. Reference Manual of Pediatric Dentistry, 2024-2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-014",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Cuándo puede considerarse una corona metálica preformada en un molar temporal?",
+    "q_en": "When may a preformed metal crown be considered for a primary molar?",
+    "a": [
+      [
+        "En lesiones extensas o cuando una restauración intracoronaria tiene alto riesgo de fracaso, si el caso es adecuado",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: en lesiones extensas o cuando una restauración intracoronaria tiene alto riesgo de fracaso, si el caso es adecuado",
+        35,
+        []
+      ],
+      [
+        "Definición: en lesiones extensas o cuando una restauración intracoronaria tiene alto riesgo de fracaso, si el caso es adecuado",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "For extensive lesions or when an intracoronal restoration has high failure risk, if the case is suitable",
+      "In other words: for extensive lesions or when an intracoronal restoration has high failure risk, if the case is suitable",
+      "Definition: for extensive lesions or when an intracoronal restoration has high failure risk, if the case is suitable"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Pit and Fissure Sealants. Reference Manual of Pediatric Dentistry, 2024-2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-015",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿En qué consiste la terapia pulpar indirecta?",
+    "q_en": "What does indirect pulp treatment involve?",
+    "a": [
+      [
+        "Conservar dentina afectada cercana a la pulpa bajo un sellado restaurador adecuado, sin exposición pulpar",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: conservar dentina afectada cercana a la pulpa bajo un sellado restaurador adecuado, sin exposición pulpar",
+        35,
+        []
+      ],
+      [
+        "Definición: conservar dentina afectada cercana a la pulpa bajo un sellado restaurador adecuado, sin exposición pulpar",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Leave affected dentin near the pulp beneath an adequate restorative seal, without pulp exposure",
+      "In other words: leave affected dentin near the pulp beneath an adequate restorative seal, without pulp exposure",
+      "Definition: leave affected dentin near the pulp beneath an adequate restorative seal, without pulp exposure"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Pulp Therapy for Primary and Immature Permanent Teeth. Reference Manual of Pediatric Dentistry, 2024-2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-016",
+    "cat": "Odontopediatría",
+    "difficulty": "medio",
+    "q": "¿Cuál es el objetivo de una pulpotomía en un diente temporal?",
+    "q_en": "What is the goal of pulpotomy in a primary tooth?",
+    "a": [
+      [
+        "Retirar la pulpa cameral inflamada y conservar la pulpa radicular vital cuando está indicado",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: retirar la pulpa cameral inflamada y conservar la pulpa radicular vital cuando está indicado",
+        35,
+        []
+      ],
+      [
+        "Definición: retirar la pulpa cameral inflamada y conservar la pulpa radicular vital cuando está indicado",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Remove inflamed coronal pulp and preserve vital radicular pulp when indicated",
+      "In other words: remove inflamed coronal pulp and preserve vital radicular pulp when indicated",
+      "Definition: remove inflamed coronal pulp and preserve vital radicular pulp when indicated"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Pulp Therapy for Primary and Immature Permanent Teeth. Reference Manual of Pediatric Dentistry, 2024-2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-017",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿En qué consiste una pulpectomía en un diente temporal?",
+    "q_en": "What does pulpectomy in a primary tooth involve?",
+    "a": [
+      [
+        "Eliminar tejido pulpar de cámara y conductos, limpiar y obturar con material reabsorbible apropiado",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: eliminar tejido pulpar de cámara y conductos, limpiar y obturar con material reabsorbible apropiado",
+        35,
+        []
+      ],
+      [
+        "Definición: eliminar tejido pulpar de cámara y conductos, limpiar y obturar con material reabsorbible apropiado",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Remove pulp tissue from chamber and canals, clean, and fill with an appropriate resorbable material",
+      "In other words: remove pulp tissue from chamber and canals, clean, and fill with an appropriate resorbable material",
+      "Definition: remove pulp tissue from chamber and canals, clean, and fill with an appropriate resorbable material"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Pulp Therapy for Primary and Immature Permanent Teeth. Reference Manual of Pediatric Dentistry, 2024-2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-018",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Qué debe valorarse antes de realizar terapia pulpar en un diente temporal?",
+    "q_en": "What should be assessed before pulp therapy in a primary tooth?",
+    "a": [
+      [
+        "Restaurabilidad, estado pulpar y periapical, y tiempo esperado hasta la exfoliación",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: restaurabilidad, estado pulpar y periapical, y tiempo esperado hasta la exfoliación",
+        35,
+        []
+      ],
+      [
+        "Definición: restaurabilidad, estado pulpar y periapical, y tiempo esperado hasta la exfoliación",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Restorability, pulpal and periapical status, and expected time until exfoliation",
+      "In other words: restorability, pulpal and periapical status, and expected time until exfoliation",
+      "Definition: restorability, pulpal and periapical status, and expected time until exfoliation"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Pulp Therapy for Primary and Immature Permanent Teeth. Reference Manual of Pediatric Dentistry, 2024-2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-019",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Qué es un mantenedor de espacio?",
+    "q_en": "What is a space maintainer?",
+    "a": [
+      [
+        "Un aparato que conserva el espacio tras la pérdida prematura de un diente temporal",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: un aparato que conserva el espacio tras la pérdida prematura de un diente temporal",
+        35,
+        []
+      ],
+      [
+        "Definición: un aparato que conserva el espacio tras la pérdida prematura de un diente temporal",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "An appliance that preserves space after premature loss of a primary tooth",
+      "In other words: an appliance that preserves space after premature loss of a primary tooth",
+      "Definition: an appliance that preserves space after premature loss of a primary tooth"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry. Reference Manual of Pediatric Dentistry, 2024-2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-020",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Cuál es una indicación para colocar un mantenedor de espacio?",
+    "q_en": "What is an indication for placing a space maintainer?",
+    "a": [
+      [
+        "Pérdida prematura de un diente temporal con riesgo de pérdida de longitud de arco",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: pérdida prematura de un diente temporal con riesgo de pérdida de longitud de arco",
+        35,
+        []
+      ],
+      [
+        "Definición: pérdida prematura de un diente temporal con riesgo de pérdida de longitud de arco",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Premature loss of a primary tooth with risk of arch length loss",
+      "In other words: premature loss of a primary tooth with risk of arch length loss",
+      "Definition: premature loss of a primary tooth with risk of arch length loss"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry. Reference Manual of Pediatric Dentistry, 2024-2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-021",
+    "cat": "Odontopediatría",
+    "difficulty": "medio",
+    "q": "¿Qué debe evaluarse antes de indicar un mantenedor de espacio?",
+    "q_en": "What should be assessed before prescribing a space maintainer?",
+    "a": [
+      [
+        "Diente perdido, tiempo desde la pérdida, oclusión, espacio, desarrollo y erupción del sucesor",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: diente perdido, tiempo desde la pérdida, oclusión, espacio, desarrollo y erupción del sucesor",
+        35,
+        []
+      ],
+      [
+        "Definición: diente perdido, tiempo desde la pérdida, oclusión, espacio, desarrollo y erupción del sucesor",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Tooth lost, time since loss, occlusion, space, development, and successor eruption",
+      "In other words: tooth lost, time since loss, occlusion, space, development, and successor eruption",
+      "Definition: tooth lost, time since loss, occlusion, space, development, and successor eruption"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry. Reference Manual of Pediatric Dentistry, 2024-2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-022",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Qué caracteriza a la dentición mixta?",
+    "q_en": "What characterizes mixed dentition?",
+    "a": [
+      [
+        "La coexistencia de dientes temporales y permanentes en la boca",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: la coexistencia de dientes temporales y permanentes en la boca",
+        35,
+        []
+      ],
+      [
+        "Definición: la coexistencia de dientes temporales y permanentes en la boca",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "The coexistence of primary and permanent teeth in the mouth",
+      "In other words: the coexistence of primary and permanent teeth in the mouth",
+      "Definition: the coexistence of primary and permanent teeth in the mouth"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Reference Manual of Pediatric Dentistry, 2024-2025. American Academy of Pediatric Dentistry.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-023",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Qué función tiene el primer molar permanente en el desarrollo oclusal?",
+    "q_en": "What is the role of the first permanent molar in occlusal development?",
+    "a": [
+      [
+        "Contribuir al establecimiento de la relación molar y de las dimensiones de la oclusión",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: contribuir al establecimiento de la relación molar y de las dimensiones de la oclusión",
+        35,
+        []
+      ],
+      [
+        "Definición: contribuir al establecimiento de la relación molar y de las dimensiones de la oclusión",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Contribute to establishing the molar relationship and occlusal dimensions",
+      "In other words: contribute to establishing the molar relationship and occlusal dimensions",
+      "Definition: contribute to establishing the molar relationship and occlusal dimensions"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Reference Manual of Pediatric Dentistry, 2024-2025. American Academy of Pediatric Dentistry.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-024",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Qué es la erupción ectópica del primer molar permanente?",
+    "q_en": "What is ectopic eruption of the first permanent molar?",
+    "a": [
+      [
+        "Una trayectoria eruptiva anómala que puede causar reabsorción o atrapamiento del segundo molar temporal",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: una trayectoria eruptiva anómala que puede causar reabsorción o atrapamiento del segundo molar temporal",
+        35,
+        []
+      ],
+      [
+        "Definición: una trayectoria eruptiva anómala que puede causar reabsorción o atrapamiento del segundo molar temporal",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "An abnormal eruption path that may cause resorption or locking of the second primary molar",
+      "In other words: an abnormal eruption path that may cause resorption or locking of the second primary molar",
+      "Definition: an abnormal eruption path that may cause resorption or locking of the second primary molar"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry. Reference Manual of Pediatric Dentistry, 2024-2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-025",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Qué caracteriza a la hipomineralización molar-incisivo?",
+    "q_en": "What characterizes molar-incisor hypomineralization?",
+    "a": [
+      [
+        "Defecto cualitativo del esmalte que afecta al menos un primer molar permanente y puede afectar incisivos",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: defecto cualitativo del esmalte que afecta al menos un primer molar permanente y puede afectar incisivos",
+        35,
+        []
+      ],
+      [
+        "Definición: defecto cualitativo del esmalte que afecta al menos un primer molar permanente y puede afectar incisivos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "A qualitative enamel defect affecting at least one first permanent molar and possibly incisors",
+      "In other words: a qualitative enamel defect affecting at least one first permanent molar and possibly incisors",
+      "Definition: a qualitative enamel defect affecting at least one first permanent molar and possibly incisors"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Enamel Defects and Hypomineralization. Reference Manual of Pediatric Dentistry, 2024-2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-026",
+    "cat": "Odontopediatría",
+    "difficulty": "medio",
+    "q": "¿Qué hallazgo es típico de la hipomineralización molar-incisivo?",
+    "q_en": "Which finding is typical of molar-incisor hypomineralization?",
+    "a": [
+      [
+        "Opacidades demarcadas blancas, crema o amarillo-marrón en el esmalte",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: opacidades demarcadas blancas, crema o amarillo-marrón en el esmalte",
+        35,
+        []
+      ],
+      [
+        "Definición: opacidades demarcadas blancas, crema o amarillo-marrón en el esmalte",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Demarcated white, cream, or yellow-brown enamel opacities",
+      "In other words: demarcated white, cream, or yellow-brown enamel opacities",
+      "Definition: demarcated white, cream, or yellow-brown enamel opacities"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Enamel Defects and Hypomineralization. Reference Manual of Pediatric Dentistry, 2024-2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-027",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Qué es la hipoplasia del esmalte?",
+    "q_en": "What is enamel hypoplasia?",
+    "a": [
+      [
+        "Un defecto cuantitativo del desarrollo con reducción del espesor del esmalte",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: un defecto cuantitativo del desarrollo con reducción del espesor del esmalte",
+        35,
+        []
+      ],
+      [
+        "Definición: un defecto cuantitativo del desarrollo con reducción del espesor del esmalte",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "A quantitative developmental defect with reduced enamel thickness",
+      "In other words: a quantitative developmental defect with reduced enamel thickness",
+      "Definition: a quantitative developmental defect with reduced enamel thickness"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Enamel Defects and Hypomineralization. Reference Manual of Pediatric Dentistry, 2024-2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-028",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Cuál es la diferencia entre hipoplasia e hipomineralización?",
+    "q_en": "What is the difference between hypoplasia and hypomineralization?",
+    "a": [
+      [
+        "La hipoplasia afecta la cantidad o espesor; la hipomineralización afecta la calidad mineral",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: la hipoplasia afecta la cantidad o espesor; la hipomineralización afecta la calidad mineral",
+        35,
+        []
+      ],
+      [
+        "Definición: la hipoplasia afecta la cantidad o espesor; la hipomineralización afecta la calidad mineral",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Hypoplasia affects enamel amount or thickness; hypomineralization affects mineral quality",
+      "In other words: hypoplasia affects enamel amount or thickness; hypomineralization affects mineral quality",
+      "Definition: hypoplasia affects enamel amount or thickness; hypomineralization affects mineral quality"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Enamel Defects and Hypomineralization. Reference Manual of Pediatric Dentistry, 2024-2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-029",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Qué es la fluorosis dental?",
+    "q_en": "What is dental fluorosis?",
+    "a": [
+      [
+        "Una alteración del esmalte por exposición excesiva a fluoruro durante su formación",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: una alteración del esmalte por exposición excesiva a fluoruro durante su formación",
+        35,
+        []
+      ],
+      [
+        "Definición: una alteración del esmalte por exposición excesiva a fluoruro durante su formación",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "An enamel alteration caused by excessive fluoride exposure during its formation",
+      "In other words: an enamel alteration caused by excessive fluoride exposure during its formation",
+      "Definition: an enamel alteration caused by excessive fluoride exposure during its formation"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Fluoride Therapy. Reference Manual of Pediatric Dentistry, 2024-2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-030",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Qué aspecto suele presentar la fluorosis dental leve?",
+    "q_en": "What does mild dental fluorosis usually look like?",
+    "a": [
+      [
+        "Opacidades difusas blanquecinas, con frecuencia simétricas",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: opacidades difusas blanquecinas, con frecuencia simétricas",
+        35,
+        []
+      ],
+      [
+        "Definición: opacidades difusas blanquecinas, con frecuencia simétricas",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Diffuse whitish opacities, often symmetrical",
+      "In other words: diffuse whitish opacities, often symmetrical",
+      "Definition: diffuse whitish opacities, often symmetrical"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Fluoride Therapy. Reference Manual of Pediatric Dentistry, 2024-2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-031",
+    "cat": "Odontopediatría",
+    "difficulty": "medio",
+    "q": "¿Qué debe hacerse ante la avulsión de un diente temporal?",
+    "q_en": "What should be done when a primary tooth is avulsed?",
+    "a": [
+      [
+        "No reimplantarlo y acudir a valoración odontológica",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: no reimplantarlo y acudir a valoración odontológica",
+        35,
+        []
+      ],
+      [
+        "Definición: no reimplantarlo y acudir a valoración odontológica",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Do not replant it and seek dental assessment",
+      "In other words: do not replant it and seek dental assessment",
+      "Definition: do not replant it and seek dental assessment"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "International Association of Dental Traumatology. Guidelines for the Management of Traumatic Dental Injuries: 2020. Dental Traumatology. 2020;36(Suppl 1).",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-032",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Qué conducta inicial se recomienda ante la avulsión de un diente permanente?",
+    "q_en": "What initial action is recommended for an avulsed permanent tooth?",
+    "a": [
+      [
+        "Reimplantarlo de inmediato si es posible y seguro, o conservarlo en medio adecuado y buscar atención urgente",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: reimplantarlo de inmediato si es posible y seguro, o conservarlo en medio adecuado y buscar atención urgente",
+        35,
+        []
+      ],
+      [
+        "Definición: reimplantarlo de inmediato si es posible y seguro, o conservarlo en medio adecuado y buscar atención urgente",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Replant immediately if possible and safe, or store in a suitable medium and seek urgent care",
+      "In other words: replant immediately if possible and safe, or store in a suitable medium and seek urgent care",
+      "Definition: replant immediately if possible and safe, or store in a suitable medium and seek urgent care"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "International Association of Dental Traumatology. Guidelines for the Management of Traumatic Dental Injuries: 2020. Dental Traumatology. 2020;36(Suppl 1).",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-033",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Por qué no debe reimplantarse un diente temporal avulsionado?",
+    "q_en": "Why should an avulsed primary tooth not be replanted?",
+    "a": [
+      [
+        "Para evitar daño al germen del diente permanente en desarrollo",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: para evitar daño al germen del diente permanente en desarrollo",
+        35,
+        []
+      ],
+      [
+        "Definición: para evitar daño al germen del diente permanente en desarrollo",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "To avoid damage to the developing permanent tooth germ",
+      "In other words: to avoid damage to the developing permanent tooth germ",
+      "Definition: to avoid damage to the developing permanent tooth germ"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "International Association of Dental Traumatology. Guidelines for the Management of Traumatic Dental Injuries: 2020. Dental Traumatology. 2020;36(Suppl 1).",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-034",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Qué debe hacerse ante una intrusión de un diente temporal?",
+    "q_en": "What should be done for an intruded primary tooth?",
+    "a": [
+      [
+        "Evaluar la lesión y vigilarla; el manejo depende de su gravedad y dirección",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: evaluar la lesión y vigilarla; el manejo depende de su gravedad y dirección",
+        35,
+        []
+      ],
+      [
+        "Definición: evaluar la lesión y vigilarla; el manejo depende de su gravedad y dirección",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Assess and monitor the injury; management depends on its severity and direction",
+      "In other words: assess and monitor the injury; management depends on its severity and direction",
+      "Definition: assess and monitor the injury; management depends on its severity and direction"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "International Association of Dental Traumatology. Guidelines for the Management of Traumatic Dental Injuries: 2020. Dental Traumatology. 2020;36(Suppl 1).",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-035",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Qué es una fractura complicada de corona?",
+    "q_en": "What is a complicated crown fracture?",
+    "a": [
+      [
+        "Una fractura de esmalte y dentina con exposición pulpar",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: una fractura de esmalte y dentina con exposición pulpar",
+        35,
+        []
+      ],
+      [
+        "Definición: una fractura de esmalte y dentina con exposición pulpar",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "A fracture of enamel and dentin with pulp exposure",
+      "In other words: a fracture of enamel and dentin with pulp exposure",
+      "Definition: a fracture of enamel and dentin with pulp exposure"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "International Association of Dental Traumatology. Guidelines for the Management of Traumatic Dental Injuries: 2020. Dental Traumatology. 2020;36(Suppl 1).",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-036",
+    "cat": "Odontopediatría",
+    "difficulty": "medio",
+    "q": "¿Por qué es importante preservar la vitalidad pulpar en dientes permanentes inmaduros?",
+    "q_en": "Why is preserving pulp vitality important in immature permanent teeth?",
+    "a": [
+      [
+        "Para permitir la continuación del desarrollo radicular y el engrosamiento de sus paredes",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: para permitir la continuación del desarrollo radicular y el engrosamiento de sus paredes",
+        35,
+        []
+      ],
+      [
+        "Definición: para permitir la continuación del desarrollo radicular y el engrosamiento de sus paredes",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "To allow continued root development and thickening of its walls",
+      "In other words: to allow continued root development and thickening of its walls",
+      "Definition: to allow continued root development and thickening of its walls"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "International Association of Dental Traumatology. Guidelines for the Management of Traumatic Dental Injuries: 2020. Dental Traumatology. 2020;36(Suppl 1).",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-037",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Qué es la técnica decir-mostrar-hacer?",
+    "q_en": "What is the tell-show-do technique?",
+    "a": [
+      [
+        "Explicar con palabras adecuadas, mostrar el procedimiento y después realizarlo",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: explicar con palabras adecuadas, mostrar el procedimiento y después realizarlo",
+        35,
+        []
+      ],
+      [
+        "Definición: explicar con palabras adecuadas, mostrar el procedimiento y después realizarlo",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Explain in age-appropriate words, demonstrate the procedure, and then perform it",
+      "In other words: explain in age-appropriate words, demonstrate the procedure, and then perform it",
+      "Definition: explain in age-appropriate words, demonstrate the procedure, and then perform it"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Behavior Guidance for the Pediatric Dental Patient. Reference Manual of Pediatric Dentistry, 2024-2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-038",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Qué busca el refuerzo positivo en odontopediatría?",
+    "q_en": "What is the purpose of positive reinforcement in pediatric dentistry?",
+    "a": [
+      [
+        "Fortalecer conductas cooperadoras mediante reconocimiento inmediato y apropiado",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: fortalecer conductas cooperadoras mediante reconocimiento inmediato y apropiado",
+        35,
+        []
+      ],
+      [
+        "Definición: fortalecer conductas cooperadoras mediante reconocimiento inmediato y apropiado",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Strengthen cooperative behaviors through immediate and appropriate recognition",
+      "In other words: strengthen cooperative behaviors through immediate and appropriate recognition",
+      "Definition: strengthen cooperative behaviors through immediate and appropriate recognition"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Behavior Guidance for the Pediatric Dental Patient. Reference Manual of Pediatric Dentistry, 2024-2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-039",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Qué caracteriza a la desensibilización gradual?",
+    "q_en": "What characterizes gradual desensitization?",
+    "a": [
+      [
+        "Exponer progresivamente al niño a estímulos que generan ansiedad en pasos tolerables",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: exponer progresivamente al niño a estímulos que generan ansiedad en pasos tolerables",
+        35,
+        []
+      ],
+      [
+        "Definición: exponer progresivamente al niño a estímulos que generan ansiedad en pasos tolerables",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Gradually expose the child to anxiety-provoking stimuli in tolerable steps",
+      "In other words: gradually expose the child to anxiety-provoking stimuli in tolerable steps",
+      "Definition: gradually expose the child to anxiety-provoking stimuli in tolerable steps"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Behavior Guidance for the Pediatric Dental Patient. Reference Manual of Pediatric Dentistry, 2024-2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-040",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Qué es la estabilización protectora?",
+    "q_en": "What is protective stabilization?",
+    "a": [
+      [
+        "La limitación temporal de movimientos mediante métodos apropiados para proteger al paciente durante la atención",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: la limitación temporal de movimientos mediante métodos apropiados para proteger al paciente durante la atención",
+        35,
+        []
+      ],
+      [
+        "Definición: la limitación temporal de movimientos mediante métodos apropiados para proteger al paciente durante la atención",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Temporary restriction of movement using appropriate methods to protect the patient during care",
+      "In other words: temporary restriction of movement using appropriate methods to protect the patient during care",
+      "Definition: temporary restriction of movement using appropriate methods to protect the patient during care"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Behavior Guidance for the Pediatric Dental Patient. Reference Manual of Pediatric Dentistry, 2024-2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-041",
+    "cat": "Odontopediatría",
+    "difficulty": "medio",
+    "q": "¿Qué debe preceder al uso de estabilización protectora?",
+    "q_en": "What should precede the use of protective stabilization?",
+    "a": [
+      [
+        "Valoración individual, indicación justificada, consentimiento informado y explicación apropiada",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: valoración individual, indicación justificada, consentimiento informado y explicación apropiada",
+        35,
+        []
+      ],
+      [
+        "Definición: valoración individual, indicación justificada, consentimiento informado y explicación apropiada",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Individual assessment, justified indication, informed consent, and appropriate explanation",
+      "In other words: individual assessment, justified indication, informed consent, and appropriate explanation",
+      "Definition: individual assessment, justified indication, informed consent, and appropriate explanation"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Behavior Guidance for the Pediatric Dental Patient. Reference Manual of Pediatric Dentistry, 2024-2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-042",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Qué es la sedación inhalatoria con óxido nitroso y oxígeno?",
+    "q_en": "What is inhalation sedation with nitrous oxide and oxygen?",
+    "a": [
+      [
+        "Una técnica de sedación mínima que administra una mezcla titulable de óxido nitroso y oxígeno",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: una técnica de sedación mínima que administra una mezcla titulable de óxido nitroso y oxígeno",
+        35,
+        []
+      ],
+      [
+        "Definición: una técnica de sedación mínima que administra una mezcla titulable de óxido nitroso y oxígeno",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "A minimal sedation technique administering a titratable mixture of nitrous oxide and oxygen",
+      "In other words: a minimal sedation technique administering a titratable mixture of nitrous oxide and oxygen",
+      "Definition: a minimal sedation technique administering a titratable mixture of nitrous oxide and oxygen"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Behavior Guidance for the Pediatric Dental Patient. Reference Manual of Pediatric Dentistry, 2024-2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-043",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Cuál es el objetivo del dique de hule en odontopediatría?",
+    "q_en": "What is the purpose of rubber dam in pediatric dentistry?",
+    "a": [
+      [
+        "Aislar el campo, controlar humedad y reducir riesgo de aspiración o ingestión de objetos",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: aislar el campo, controlar humedad y reducir riesgo de aspiración o ingestión de objetos",
+        35,
+        []
+      ],
+      [
+        "Definición: aislar el campo, controlar humedad y reducir riesgo de aspiración o ingestión de objetos",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Isolate the field, control moisture, and reduce aspiration or ingestion risk",
+      "In other words: isolate the field, control moisture, and reduce aspiration or ingestion risk",
+      "Definition: isolate the field, control moisture, and reduce aspiration or ingestion risk"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Pit and Fissure Sealants. Reference Manual of Pediatric Dentistry, 2024-2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-044",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Qué radiografía intraoral es útil para evaluar caries interproximales?",
+    "q_en": "Which intraoral radiograph is useful for assessing interproximal caries?",
+    "a": [
+      [
+        "La radiografía de aleta de mordida",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: la radiografía de aleta de mordida",
+        35,
+        []
+      ],
+      [
+        "Definición: la radiografía de aleta de mordida",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "The bitewing radiograph",
+      "In other words: the bitewing radiograph",
+      "Definition: the bitewing radiograph"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Prescribing Dental Radiographs for Infants, Children, Adolescents, and Individuals with Special Health Care Needs. Reference Manual of Pediatric Dentistry, 2024-2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-045",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Qué debe considerarse al indicar radiografías en niños?",
+    "q_en": "What should be considered when prescribing radiographs for children?",
+    "a": [
+      [
+        "La necesidad clínica individual, el beneficio diagnóstico y la optimización de exposición",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: la necesidad clínica individual, el beneficio diagnóstico y la optimización de exposición",
+        35,
+        []
+      ],
+      [
+        "Definición: la necesidad clínica individual, el beneficio diagnóstico y la optimización de exposición",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Individual clinical need, diagnostic benefit, and exposure optimization",
+      "In other words: individual clinical need, diagnostic benefit, and exposure optimization",
+      "Definition: individual clinical need, diagnostic benefit, and exposure optimization"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Prescribing Dental Radiographs for Infants, Children, Adolescents, and Individuals with Special Health Care Needs. Reference Manual of Pediatric Dentistry, 2024-2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-046",
+    "cat": "Odontopediatría",
+    "difficulty": "medio",
+    "q": "¿Qué es un hábito de succión no nutritiva?",
+    "q_en": "What is a non-nutritive sucking habit?",
+    "a": [
+      [
+        "La succión de dedo, chupón u otro objeto sin finalidad alimentaria",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: la succión de dedo, chupón u otro objeto sin finalidad alimentaria",
+        35,
+        []
+      ],
+      [
+        "Definición: la succión de dedo, chupón u otro objeto sin finalidad alimentaria",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Sucking a finger, pacifier, or other object without a feeding purpose",
+      "In other words: sucking a finger, pacifier, or other object without a feeding purpose",
+      "Definition: sucking a finger, pacifier, or other object without a feeding purpose"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry. Reference Manual of Pediatric Dentistry, 2024-2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-047",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Qué factores influyen en el impacto oclusal de la succión digital?",
+    "q_en": "Which factors influence the occlusal impact of digit sucking?",
+    "a": [
+      [
+        "Frecuencia, duración, intensidad y patrón del hábito",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: frecuencia, duración, intensidad y patrón del hábito",
+        35,
+        []
+      ],
+      [
+        "Definición: frecuencia, duración, intensidad y patrón del hábito",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Frequency, duration, intensity, and pattern of the habit",
+      "In other words: frequency, duration, intensity, and pattern of the habit",
+      "Definition: frequency, duration, intensity, and pattern of the habit"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Management of the Developing Dentition and Occlusion in Pediatric Dentistry. Reference Manual of Pediatric Dentistry, 2024-2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-048",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Qué es la anquiloglosia?",
+    "q_en": "What is ankyloglossia?",
+    "a": [
+      [
+        "Limitación del movimiento lingual asociada a un frenillo lingual restrictivo",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: limitación del movimiento lingual asociada a un frenillo lingual restrictivo",
+        35,
+        []
+      ],
+      [
+        "Definición: limitación del movimiento lingual asociada a un frenillo lingual restrictivo",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Restricted tongue movement associated with a restrictive lingual frenulum",
+      "In other words: restricted tongue movement associated with a restrictive lingual frenulum",
+      "Definition: restricted tongue movement associated with a restrictive lingual frenulum"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Enamel Defects and Hypomineralization. Reference Manual of Pediatric Dentistry, 2024-2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-049",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Qué criterio debe guiar el manejo de la anquiloglosia?",
+    "q_en": "What should guide the management of ankyloglossia?",
+    "a": [
+      [
+        "La existencia de limitación funcional clínicamente significativa, no solo la apariencia del frenillo",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: la existencia de limitación funcional clínicamente significativa, no solo la apariencia del frenillo",
+        35,
+        []
+      ],
+      [
+        "Definición: la existencia de limitación funcional clínicamente significativa, no solo la apariencia del frenillo",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "The presence of clinically significant functional limitation, not merely the appearance of the frenulum",
+      "In other words: the presence of clinically significant functional limitation, not merely the appearance of the frenulum",
+      "Definition: the presence of clinically significant functional limitation, not merely the appearance of the frenulum"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Enamel Defects and Hypomineralization. Reference Manual of Pediatric Dentistry, 2024-2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "ODP-050",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Qué principio es esencial en la atención de niños con necesidades especiales de salud?",
+    "q_en": "What principle is essential when caring for children with special health care needs?",
+    "a": [
+      [
+        "Adaptar la atención a necesidades médicas, conductuales, sensoriales y funcionales individuales",
+        40,
+        []
+      ],
+      [
+        "En otras palabras: adaptar la atención a necesidades médicas, conductuales, sensoriales y funcionales individuales",
+        35,
+        []
+      ],
+      [
+        "Definición: adaptar la atención a necesidades médicas, conductuales, sensoriales y funcionales individuales",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Adapt care to individual medical, behavioral, sensory, and functional needs",
+      "In other words: adapt care to individual medical, behavioral, sensory, and functional needs",
+      "Definition: adapt care to individual medical, behavioral, sensory, and functional needs"
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "AAPD. Behavior Guidance for the Pediatric Dental Patient. Reference Manual of Pediatric Dentistry, 2024-2025.",
+    "translation_status": "complete",
+    "review_status": "requires_revision"
+  }
+]

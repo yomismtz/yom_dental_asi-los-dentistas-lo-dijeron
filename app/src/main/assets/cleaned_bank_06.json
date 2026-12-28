@@ -1,0 +1,3102 @@
+[
+  {
+    "id": "ORG21-1",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "Antes de iniciar una consulta odontológica infantil, ¿qué información debe reunirse para planear el manejo de la conducta?",
+    "a": [
+      [
+        "historia médica y dental",
+        45,
+        [
+          "antecedentes médicos"
+        ]
+      ],
+      [
+        "temperamento y desarrollo",
+        30,
+        [
+          "carácter y edad"
+        ]
+      ],
+      [
+        "necesidades de tratamiento",
+        15,
+        [
+          "tratamiento necesario"
+        ]
+      ],
+      [
+        "consentimiento informado y alternativas",
+        10,
+        [
+          "permiso informado"
+        ]
+      ]
+    ],
+    "source": "AAPD Reference Manual 2026-2027; guías AAPD de manejo conductual, terapia pulpar, fluoruro, anestesia y atención pediátrica."
+  },
+  {
+    "id": "ORG21-5",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Cómo debe adaptar el odontólogo su comunicación cuando explica un procedimiento a un niño pequeño?",
+    "a": [
+      [
+        "lenguaje apropiado para la edad",
+        45,
+        [
+          "palabras sencillas"
+        ]
+      ],
+      [
+        "explicación comprensible del procedimiento",
+        30,
+        [
+          "explicación clara"
+        ]
+      ],
+      [
+        "escucha de preocupaciones",
+        15,
+        [
+          "escuchar al niño"
+        ]
+      ],
+      [
+        "refuerzo positivo cuando está indicado",
+        10,
+        [
+          "elogios"
+        ]
+      ]
+    ],
+    "source": "AAPD Reference Manual 2026-2027; guías AAPD de manejo conductual, terapia pulpar, fluoruro, anestesia y atención pediátrica."
+  },
+  {
+    "id": "ORG21-9",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Qué señales deben observarse durante la consulta para reconocer ansiedad o falta de cooperación en un niño?",
+    "a": [
+      [
+        "conducta observada",
+        45,
+        [
+          "comportamiento"
+        ]
+      ],
+      [
+        "antecedentes de experiencias dentales",
+        30,
+        [
+          "experiencias previas"
+        ]
+      ],
+      [
+        "reacción ante procedimientos",
+        15,
+        [
+          "respuesta del niño"
+        ]
+      ],
+      [
+        "necesidades individuales de apoyo",
+        10,
+        [
+          "apoyo personalizado"
+        ]
+      ]
+    ],
+    "source": "AAPD Reference Manual 2026-2027; guías AAPD de manejo conductual, terapia pulpar, fluoruro, anestesia y atención pediátrica."
+  },
+  {
+    "id": "ORG21-13",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Qué antecedentes relacionados con caries deben investigarse al valorar a un niño con posible caries de la primera infancia?",
+    "a": [
+      [
+        "experiencia de caries",
+        45,
+        [
+          "caries previa"
+        ]
+      ],
+      [
+        "exposición frecuente a azúcares",
+        30,
+        [
+          "consumo de azúcar"
+        ]
+      ],
+      [
+        "higiene oral",
+        15,
+        [
+          "limpieza bucal"
+        ]
+      ],
+      [
+        "exposición a fluoruro",
+        10,
+        [
+          "uso de flúor"
+        ]
+      ]
+    ],
+    "source": "AAPD Reference Manual 2026-2027; guías AAPD de manejo conductual, terapia pulpar, fluoruro, anestesia y atención pediátrica."
+  },
+  {
+    "id": "ORG21-17",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Qué antecedente clínico es uno de los indicadores más importantes para clasificar el riesgo de caries infantil?",
+    "a": [
+      [
+        "experiencia previa de caries",
+        45,
+        [
+          "caries anterior"
+        ]
+      ],
+      [
+        "dieta",
+        30,
+        [
+          "alimentación"
+        ]
+      ],
+      [
+        "exposición a fluoruro",
+        15,
+        [
+          "uso de flúor"
+        ]
+      ],
+      [
+        "control de biofilm",
+        10,
+        [
+          "control de placa"
+        ]
+      ]
+    ],
+    "source": "AAPD Reference Manual 2026-2027; guías AAPD de manejo conductual, terapia pulpar, fluoruro, anestesia y atención pediátrica."
+  },
+  {
+    "id": "ORG21-21",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Qué producto de higiene debe recomendarse para aportar fluoruro de manera cotidiana a los niños?",
+    "a": [
+      [
+        "uso de dentífrico fluorado",
+        45,
+        [
+          "pasta con flúor"
+        ]
+      ],
+      [
+        "aplicación tópica según riesgo",
+        30,
+        [
+          "flúor tópico"
+        ]
+      ],
+      [
+        "concentración adecuada para la edad",
+        15,
+        [
+          "cantidad de flúor"
+        ]
+      ],
+      [
+        "supervisión para evitar ingestión excesiva",
+        10,
+        [
+          "vigilar que no trague"
+        ]
+      ]
+    ],
+    "source": "AAPD Reference Manual 2026-2027; guías AAPD de manejo conductual, terapia pulpar, fluoruro, anestesia y atención pediátrica."
+  },
+  {
+    "id": "ORG21-25",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "¿Qué característica anatómica de las superficies oclusales favorece la indicación de un sellador?",
+    "a": [
+      [
+        "anatomía oclusal retentiva",
+        45,
+        [
+          "surcos profundos"
+        ]
+      ],
+      [
+        "riesgo de caries",
+        30,
+        [
+          "posibilidad de caries"
+        ]
+      ],
+      [
+        "aislamiento adecuado",
+        15,
+        [
+          "campo seco"
+        ]
+      ],
+      [
+        "revisión periódica de retención",
+        10,
+        [
+          "revisar selladores"
+        ]
+      ]
+    ],
+    "source": "AAPD Reference Manual 2026-2027; guías AAPD de manejo conductual, terapia pulpar, fluoruro, anestesia y atención pediátrica."
+  },
+  {
+    "id": "ORG21-29",
+    "cat": "Odontopediatría",
+    "difficulty": "facil",
+    "q": "Antes de restaurar un diente temporal con caries profunda, ¿qué diagnóstico debe establecerse?",
+    "a": [
+      [
+        "diagnóstico pulpar",
+        45,
+        [
+          "estado de la pulpa"
+        ]
+      ],
+      [
+        "cantidad de tejido remanente",
+        30,
+        [
+          "diente restante"
+        ]
+      ],
+      [
+        "duración esperada del diente",
+        15,
+        [
+          "tiempo que durará"
+        ]
+      ],
+      [
+        "capacidad de mantener un buen sellado",
+        10,
+        [
+          "buen cierre"
+        ]
+      ]
+    ],
+    "source": "AAPD Reference Manual 2026-2027; guías AAPD de manejo conductual, terapia pulpar, fluoruro, anestesia y atención pediátrica."
+  },
+  {
+    "id": "ORG21-33",
+    "cat": "Odontopediatría",
+    "difficulty": "medio",
+    "q": "¿En qué situación clínica puede estar indicada una corona de acero inoxidable en un molar temporal?",
+    "a": [
+      [
+        "restauración de dientes con gran pérdida estructural",
+        45,
+        [
+          "dientes muy dañados"
+        ]
+      ],
+      [
+        "cobertura completa de la corona",
+        30,
+        [
+          "cubrir todo el diente"
+        ]
+      ],
+      [
+        "indicación frecuente tras ciertos tratamientos pulpares",
+        15,
+        [
+          "después de pulpotomía"
+        ]
+      ],
+      [
+        "ajuste y sellado adecuados",
+        10,
+        [
+          "buen ajuste"
+        ]
+      ]
+    ],
+    "source": "AAPD Reference Manual 2026-2027; guías AAPD de manejo conductual, terapia pulpar, fluoruro, anestesia y atención pediátrica."
+  },
+  {
+    "id": "ORG21-37",
+    "cat": "Odontopediatría",
+    "difficulty": "medio",
+    "q": "¿Qué diagnóstico debe guiar la elección de una técnica de terapia pulpar en un diente primario?",
+    "a": [
+      [
+        "diagnóstico del estado pulpar",
+        45,
+        [
+          "estado de la pulpa"
+        ]
+      ],
+      [
+        "restaurabilidad del diente",
+        30,
+        [
+          "posibilidad de restaurar"
+        ]
+      ],
+      [
+        "objetivo de conservar el diente cuando sea viable",
+        15,
+        [
+          "salvar el diente"
+        ]
+      ],
+      [
+        "selección de la técnica según diagnóstico",
+        10,
+        [
+          "técnica indicada"
+        ]
+      ]
+    ],
+    "source": "AAPD Reference Manual 2026-2027; guías AAPD de manejo conductual, terapia pulpar, fluoruro, anestesia y atención pediátrica."
+  },
+  {
+    "id": "ORG21-41",
+    "cat": "Odontopediatría",
+    "difficulty": "medio",
+    "q": "Durante una pulpotomía en un molar temporal, ¿qué tejido se retira para tratar la pulpa coronal afectada?",
+    "a": [
+      [
+        "remoción de la pulpa coronal",
+        45,
+        [
+          "retirar pulpa coronal"
+        ]
+      ],
+      [
+        "conservación del tejido radicular vital cuando está indicado",
+        30,
+        [
+          "mantener pulpa radicular"
+        ]
+      ],
+      [
+        "control de la hemorragia",
+        15,
+        [
+          "detener sangrado"
+        ]
+      ],
+      [
+        "restauración con buen sellado",
+        10,
+        [
+          "sellado final"
+        ]
+      ]
+    ],
+    "source": "AAPD Reference Manual 2026-2027; guías AAPD de manejo conductual, terapia pulpar, fluoruro, anestesia y atención pediátrica."
+  },
+  {
+    "id": "ORG21-45",
+    "cat": "Odontopediatría",
+    "difficulty": "medio",
+    "q": "¿En qué tipo de condición pulpar puede considerarse una pulpectomía en un diente temporal restaurable?",
+    "a": [
+      [
+        "indicada en determinados dientes no vitales",
+        45,
+        [
+          "dientes sin vitalidad"
+        ]
+      ],
+      [
+        "eliminación del tejido pulpar",
+        30,
+        [
+          "retirar la pulpa"
+        ]
+      ],
+      [
+        "instrumentación e irrigación del sistema radicular",
+        15,
+        [
+          "limpiar conductos"
+        ]
+      ],
+      [
+        "obturación con material reabsorbible apropiado",
+        10,
+        [
+          "rellenar conductos"
+        ]
+      ]
+    ],
+    "source": "AAPD Reference Manual 2026-2027; guías AAPD de manejo conductual, terapia pulpar, fluoruro, anestesia y atención pediátrica."
+  },
+  {
+    "id": "ORG21-49",
+    "cat": "Odontopediatría",
+    "difficulty": "medio",
+    "q": "Ante un traumatismo dentoalveolar infantil, ¿qué debe identificarse primero para establecer el diagnóstico?",
+    "a": [
+      [
+        "tipo de lesión",
+        45,
+        [
+          "clase de lesión"
+        ]
+      ],
+      [
+        "movilidad y desplazamiento",
+        30,
+        [
+          "movimiento dental"
+        ]
+      ],
+      [
+        "estado pulpar y periodontal",
+        15,
+        [
+          "pulpa y encía"
+        ]
+      ],
+      [
+        "evaluación radiográfica cuando está indicada",
+        10,
+        [
+          "radiografía indicada"
+        ]
+      ]
+    ],
+    "source": "AAPD Reference Manual 2026-2027; guías AAPD de manejo conductual, terapia pulpar, fluoruro, anestesia y atención pediátrica."
+  },
+  {
+    "id": "ORG21-53",
+    "cat": "Odontopediatría",
+    "difficulty": "dificil",
+    "q": "Si un niño pierde por completo un incisivo temporal por un golpe, ¿cuál es la conducta indicada respecto al reimplante?",
+    "a": [
+      [
+        "no se recomienda reimplantar el diente temporal",
+        45,
+        [
+          "no recolocar diente temporal"
+        ]
+      ],
+      [
+        "evaluar lesiones asociadas",
+        30,
+        [
+          "buscar otras lesiones"
+        ]
+      ],
+      [
+        "considerar el germen del permanente",
+        15,
+        [
+          "cuidar diente definitivo"
+        ]
+      ],
+      [
+        "dar seguimiento al desarrollo y erupción del sucesor",
+        10,
+        [
+          "vigilar erupción"
+        ]
+      ]
+    ],
+    "source": "AAPD Reference Manual 2026-2027; guías AAPD de manejo conductual, terapia pulpar, fluoruro, anestesia y atención pediátrica."
+  },
+  {
+    "id": "ORG21-57",
+    "cat": "Odontopediatría",
+    "difficulty": "dificil",
+    "q": "En un diente permanente joven que sufre un traumatismo, ¿qué objetivo debe priorizarse cuando las condiciones clínicas lo permiten?",
+    "a": [
+      [
+        "preservación de la vitalidad pulpar cuando sea posible",
+        45,
+        [
+          "conservar la pulpa"
+        ]
+      ],
+      [
+        "seguimiento del desarrollo radicular",
+        30,
+        [
+          "vigilar la raíz"
+        ]
+      ],
+      [
+        "evaluación clínica y radiográfica",
+        15,
+        [
+          "revisión clínica y radiográfica"
+        ]
+      ],
+      [
+        "tratamiento adaptado a la madurez radicular",
+        10,
+        [
+          "según desarrollo radicular"
+        ]
+      ]
+    ],
+    "source": "AAPD Reference Manual 2026-2027; guías AAPD de manejo conductual, terapia pulpar, fluoruro, anestesia y atención pediátrica."
+  },
+  {
+    "id": "ORG21-61",
+    "cat": "Odontopediatría",
+    "difficulty": "dificil",
+    "q": "¿Qué antecedente suele motivar la valoración de un mantenedor de espacio en dentición temporal?",
+    "a": [
+      [
+        "pérdida prematura de un diente temporal",
+        45,
+        [
+          "pérdida temprana"
+        ]
+      ],
+      [
+        "espacio disponible",
+        30,
+        [
+          "espacio libre"
+        ]
+      ],
+      [
+        "diente permanente sucesor",
+        15,
+        [
+          "diente definitivo"
+        ]
+      ],
+      [
+        "edad y desarrollo del paciente",
+        10,
+        [
+          "edad del niño"
+        ]
+      ]
+    ],
+    "source": "AAPD Reference Manual 2026-2027; guías AAPD de manejo conductual, terapia pulpar, fluoruro, anestesia y atención pediátrica."
+  },
+  {
+    "id": "ORG21-65",
+    "cat": "Odontopediatría",
+    "difficulty": "dificil",
+    "q": "¿En qué situación específica puede indicarse un mantenedor tipo distal shoe?",
+    "a": [
+      [
+        "pérdida prematura de un segundo molar temporal antes de erupción del primer molar permanente",
+        45,
+        [
+          "pérdida temprana del molar"
+        ]
+      ],
+      [
+        "guía de erupción del primer molar permanente",
+        30,
+        [
+          "guiar molar definitivo"
+        ]
+      ],
+      [
+        "evaluación radiográfica y clínica",
+        15,
+        [
+          "revisión con radiografía"
+        ]
+      ],
+      [
+        "seguimiento de la erupción",
+        10,
+        [
+          "vigilar salida dental"
+        ]
+      ]
+    ],
+    "source": "AAPD Reference Manual 2026-2027; guías AAPD de manejo conductual, terapia pulpar, fluoruro, anestesia y atención pediátrica."
+  },
+  {
+    "id": "ORG21-69",
+    "cat": "Odontopediatría",
+    "difficulty": "dificil",
+    "q": "¿Qué dato del paciente debe compararse con la cronología esperada al evaluar la erupción dental?",
+    "a": [
+      [
+        "edad cronológica",
+        45,
+        [
+          "edad"
+        ]
+      ],
+      [
+        "secuencia eruptiva",
+        30,
+        [
+          "orden de salida"
+        ]
+      ],
+      [
+        "espacio disponible",
+        15,
+        [
+          "espacio libre"
+        ]
+      ],
+      [
+        "posición del diente y hallazgos radiográficos cuando estén indicados",
+        10,
+        [
+          "posición dental"
+        ]
+      ]
+    ],
+    "source": "AAPD Reference Manual 2026-2027; guías AAPD de manejo conductual, terapia pulpar, fluoruro, anestesia y atención pediátrica."
+  },
+  {
+    "id": "ORG21-73",
+    "cat": "Odontopediatría",
+    "difficulty": "extremo",
+    "q": "¿Qué hallazgo define la erupción ectópica de un molar permanente?",
+    "a": [
+      [
+        "trayectoria eruptiva anormal",
+        45,
+        [
+          "salida desviada"
+        ]
+      ],
+      [
+        "relación con el segundo molar temporal",
+        30,
+        [
+          "contacto con molar temporal"
+        ]
+      ],
+      [
+        "evaluación radiográfica",
+        15,
+        [
+          "radiografía"
+        ]
+      ],
+      [
+        "posible alteración del espacio",
+        10,
+        [
+          "falta de espacio"
+        ]
+      ]
+    ],
+    "source": "AAPD Reference Manual 2026-2027; guías AAPD de manejo conductual, terapia pulpar, fluoruro, anestesia y atención pediátrica."
+  },
+  {
+    "id": "ORG21-77",
+    "cat": "Odontopediatría",
+    "difficulty": "extremo",
+    "q": "Al entrevistar a los cuidadores sobre un hábito oral, ¿qué dato permite identificar de qué conducta se trata?",
+    "a": [
+      [
+        "tipo de hábito",
+        45,
+        [
+          "clase de hábito"
+        ]
+      ],
+      [
+        "frecuencia",
+        30,
+        [
+          "cuántas veces"
+        ]
+      ],
+      [
+        "duración",
+        15,
+        [
+          "tiempo"
+        ]
+      ],
+      [
+        "efecto sobre dientes y estructuras orofaciales",
+        10,
+        [
+          "efecto en la boca"
+        ]
+      ]
+    ],
+    "source": "AAPD Reference Manual 2026-2027; guías AAPD de manejo conductual, terapia pulpar, fluoruro, anestesia y atención pediátrica."
+  },
+  {
+    "id": "ORG21-81",
+    "cat": "Odontopediatría",
+    "difficulty": "extremo",
+    "q": "¿Qué dato temporal del hábito de succión digital o de chupón debe registrarse en la historia clínica?",
+    "a": [
+      [
+        "duración del hábito",
+        45,
+        [
+          "tiempo del hábito"
+        ]
+      ],
+      [
+        "frecuencia e intensidad",
+        30,
+        [
+          "frecuencia y fuerza"
+        ]
+      ],
+      [
+        "edad del niño",
+        15,
+        [
+          "edad"
+        ]
+      ],
+      [
+        "efectos sobre la oclusión y estructuras orales",
+        10,
+        [
+          "cambios en mordida"
+        ]
+      ]
+    ],
+    "source": "AAPD Reference Manual 2026-2027; guías AAPD de manejo conductual, terapia pulpar, fluoruro, anestesia y atención pediátrica."
+  },
+  {
+    "id": "ORG21-85",
+    "cat": "Odontopediatría",
+    "difficulty": "extremo",
+    "q": "Antes de planear la atención de un niño con necesidades especiales, ¿qué condición debe conocerse sobre su salud y funcionamiento?",
+    "a": [
+      [
+        "condición médica y funcional",
+        45,
+        [
+          "estado de salud"
+        ]
+      ],
+      [
+        "comunicación y desarrollo",
+        30,
+        [
+          "forma de comunicarse"
+        ]
+      ],
+      [
+        "medicación relevante",
+        15,
+        [
+          "medicamentos"
+        ]
+      ],
+      [
+        "adaptación individual del plan de atención",
+        10,
+        [
+          "plan personalizado"
+        ]
+      ]
+    ],
+    "source": "AAPD Reference Manual 2026-2027; guías AAPD de manejo conductual, terapia pulpar, fluoruro, anestesia y atención pediátrica."
+  },
+  {
+    "id": "ORG21-89",
+    "cat": "Odontopediatría",
+    "difficulty": "extremo",
+    "q": "Antes de elegir sedación para un procedimiento pediátrico, ¿qué información médica debe revisarse?",
+    "a": [
+      [
+        "estado médico del paciente",
+        45,
+        [
+          "salud del paciente"
+        ]
+      ],
+      [
+        "nivel de ansiedad y cooperación",
+        30,
+        [
+          "miedo y cooperación"
+        ]
+      ],
+      [
+        "complejidad del procedimiento",
+        15,
+        [
+          "dificultad del tratamiento"
+        ]
+      ],
+      [
+        "monitorización y preparación requeridas",
+        10,
+        [
+          "vigilancia necesaria"
+        ]
+      ]
+    ],
+    "source": "AAPD Reference Manual 2026-2027; guías AAPD de manejo conductual, terapia pulpar, fluoruro, anestesia y atención pediátrica."
+  },
+  {
+    "id": "ORG21-93",
+    "cat": "Odontopediatría",
+    "difficulty": "extremo",
+    "q": "¿Qué dato antropométrico es indispensable para calcular la dosis máxima de anestésico local en un niño?",
+    "a": [
+      [
+        "peso corporal",
+        45,
+        [
+          "peso"
+        ]
+      ],
+      [
+        "antecedentes médicos",
+        30,
+        [
+          "historial de salud"
+        ]
+      ],
+      [
+        "procedimiento planeado",
+        15,
+        [
+          "tratamiento previsto"
+        ]
+      ],
+      [
+        "dosis mínima eficaz",
+        10,
+        [
+          "dosis necesaria"
+        ]
+      ]
+    ],
+    "source": "AAPD Reference Manual 2026-2027; guías AAPD de manejo conductual, terapia pulpar, fluoruro, anestesia y atención pediátrica."
+  },
+  {
+    "id": "ORG21-97",
+    "cat": "Odontopediatría",
+    "difficulty": "extremo",
+    "q": "¿Qué debe determinarse primero para diseñar un plan preventivo individualizado en odontopediatría?",
+    "a": [
+      [
+        "riesgo individual de caries",
+        45,
+        [
+          "riesgo de caries"
+        ]
+      ],
+      [
+        "higiene y control de biofilm",
+        30,
+        [
+          "limpieza y placa"
+        ]
+      ],
+      [
+        "dieta y azúcares",
+        15,
+        [
+          "alimentación y azúcar"
+        ]
+      ],
+      [
+        "fluoruro y medidas preventivas indicadas",
+        10,
+        [
+          "flúor y prevención"
+        ]
+      ]
+    ],
+    "source": "AAPD Reference Manual 2026-2027; guías AAPD de manejo conductual, terapia pulpar, fluoruro, anestesia y atención pediátrica."
+  },
+  {
+    "id": "ORG22-1",
+    "cat": "Prótesis dental",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en el diagnóstico y planificación protésica?",
+    "a": [
+      [
+        "historia médica y dental",
+        45,
+        []
+      ],
+      [
+        "evaluación periodontal y de pilares",
+        30,
+        []
+      ],
+      [
+        "análisis funcional y oclusal",
+        15,
+        []
+      ],
+      [
+        "objetivos, alternativas y pronóstico",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica de prostodoncia; American College of Prosthodontists; revisiones sistemáticas de prótesis fija, removible y total."
+  },
+  {
+    "id": "ORG22-5",
+    "cat": "Prótesis dental",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la planificación de una rehabilitación protésica?",
+    "a": [
+      [
+        "condición de los dientes remanentes",
+        45,
+        []
+      ],
+      [
+        "espacio protésico",
+        30,
+        []
+      ],
+      [
+        "soporte periodontal",
+        15,
+        []
+      ],
+      [
+        "necesidades funcionales y estéticas",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica de prostodoncia; American College of Prosthodontists; revisiones sistemáticas de prótesis fija, removible y total."
+  },
+  {
+    "id": "ORG22-9",
+    "cat": "Prótesis dental",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la preparación para coronas?",
+    "a": [
+      [
+        "preservación de estructura dental",
+        45,
+        []
+      ],
+      [
+        "espacio suficiente para el material",
+        30,
+        []
+      ],
+      [
+        "forma de resistencia y retención",
+        15,
+        []
+      ],
+      [
+        "línea de terminación apropiada",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica de prostodoncia; American College of Prosthodontists; revisiones sistemáticas de prótesis fija, removible y total."
+  },
+  {
+    "id": "ORG22-13",
+    "cat": "Prótesis dental",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la convergencia de las preparaciones para coronas?",
+    "a": [
+      [
+        "paredes axiales con convergencia controlada",
+        45,
+        []
+      ],
+      [
+        "retención relacionada con la geometría",
+        30,
+        []
+      ],
+      [
+        "resistencia a desplazamientos",
+        15,
+        []
+      ],
+      [
+        "conservación de estructura dental",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica de prostodoncia; American College of Prosthodontists; revisiones sistemáticas de prótesis fija, removible y total."
+  },
+  {
+    "id": "ORG22-17",
+    "cat": "Prótesis dental",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la selección de la línea de terminación?",
+    "a": [
+      [
+        "material restaurador",
+        45,
+        []
+      ],
+      [
+        "requerimientos estéticos",
+        30,
+        []
+      ],
+      [
+        "tejidos periodontales",
+        15,
+        []
+      ],
+      [
+        "adaptación marginal esperada",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica de prostodoncia; American College of Prosthodontists; revisiones sistemáticas de prótesis fija, removible y total."
+  },
+  {
+    "id": "ORG22-21",
+    "cat": "Prótesis dental",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en el efecto ferrule en dientes tratados endodónticamente?",
+    "a": [
+      [
+        "pared dentaria circunferencial remanente",
+        45,
+        []
+      ],
+      [
+        "resistencia frente a cargas funcionales",
+        30,
+        []
+      ],
+      [
+        "influencia sobre el comportamiento de la restauración",
+        15,
+        []
+      ],
+      [
+        "necesidad de evaluar la estructura remanente",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica de prostodoncia; American College of Prosthodontists; revisiones sistemáticas de prótesis fija, removible y total."
+  },
+  {
+    "id": "ORG22-25",
+    "cat": "Prótesis dental",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la obtención de impresiones para prótesis fija?",
+    "a": [
+      [
+        "reproducción precisa de la preparación",
+        45,
+        []
+      ],
+      [
+        "control de humedad y tejidos",
+        30,
+        []
+      ],
+      [
+        "material de impresión apropiado",
+        15,
+        []
+      ],
+      [
+        "manejo correcto del tiempo de trabajo y fraguado",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica de prostodoncia; American College of Prosthodontists; revisiones sistemáticas de prótesis fija, removible y total."
+  },
+  {
+    "id": "ORG22-29",
+    "cat": "Prótesis dental",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la impresión definitiva en prótesis total?",
+    "a": [
+      [
+        "reproducción de áreas de soporte",
+        45,
+        []
+      ],
+      [
+        "registro adecuado de tejidos periféricos cuando esté indicado",
+        30,
+        []
+      ],
+      [
+        "material y técnica apropiados al caso",
+        15,
+        []
+      ],
+      [
+        "evaluación de la extensión de la impresión",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica de prostodoncia; American College of Prosthodontists; revisiones sistemáticas de prótesis fija, removible y total."
+  },
+  {
+    "id": "ORG22-33",
+    "cat": "Prótesis dental",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en los registros de relaciones maxilomandibulares?",
+    "a": [
+      [
+        "posición mandibular reproducible",
+        45,
+        []
+      ],
+      [
+        "dimensión vertical cuando sea necesaria",
+        30,
+        []
+      ],
+      [
+        "estabilidad de las bases o registros",
+        15,
+        []
+      ],
+      [
+        "montaje preciso de los modelos",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica de prostodoncia; American College of Prosthodontists; revisiones sistemáticas de prótesis fija, removible y total."
+  },
+  {
+    "id": "ORG22-37",
+    "cat": "Prótesis dental",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en las restauraciones provisionales en prótesis fija?",
+    "a": [
+      [
+        "protección pulpar y periodontal",
+        45,
+        []
+      ],
+      [
+        "estabilidad y función",
+        30,
+        []
+      ],
+      [
+        "contornos adecuados",
+        15,
+        []
+      ],
+      [
+        "evaluación de estética y oclusión",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica de prostodoncia; American College of Prosthodontists; revisiones sistemáticas de prótesis fija, removible y total."
+  },
+  {
+    "id": "ORG22-41",
+    "cat": "Prótesis dental",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la cementación de restauraciones indirectas?",
+    "a": [
+      [
+        "selección del cemento según restauración y sustrato",
+        45,
+        []
+      ],
+      [
+        "aislamiento y control de humedad",
+        30,
+        []
+      ],
+      [
+        "asentamiento completo",
+        15,
+        []
+      ],
+      [
+        "eliminación de excesos",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica de prostodoncia; American College of Prosthodontists; revisiones sistemáticas de prótesis fija, removible y total."
+  },
+  {
+    "id": "ORG22-45",
+    "cat": "Prótesis dental",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en una prótesis fija dentosoportada?",
+    "a": [
+      [
+        "pilares adecuados",
+        45,
+        []
+      ],
+      [
+        "retención y resistencia",
+        30,
+        []
+      ],
+      [
+        "adaptación marginal",
+        15,
+        []
+      ],
+      [
+        "control de contactos y oclusión",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica de prostodoncia; American College of Prosthodontists; revisiones sistemáticas de prótesis fija, removible y total."
+  },
+  {
+    "id": "ORG22-49",
+    "cat": "Prótesis dental",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en el diseño de una prótesis parcial removible?",
+    "a": [
+      [
+        "soporte",
+        45,
+        []
+      ],
+      [
+        "estabilidad",
+        30,
+        []
+      ],
+      [
+        "retención",
+        15,
+        []
+      ],
+      [
+        "planificación del conector mayor y elementos auxiliares",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica de prostodoncia; American College of Prosthodontists; revisiones sistemáticas de prótesis fija, removible y total."
+  },
+  {
+    "id": "ORG22-53",
+    "cat": "Prótesis dental",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en los apoyos y retenedores de una prótesis parcial removible?",
+    "a": [
+      [
+        "los apoyos contribuyen al soporte",
+        45,
+        []
+      ],
+      [
+        "los retenedores directos contribuyen a la retención",
+        30,
+        []
+      ],
+      [
+        "la reciprocación ayuda a controlar fuerzas laterales",
+        15,
+        []
+      ],
+      [
+        "el diseño depende del caso y del eje de inserción",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica de prostodoncia; American College of Prosthodontists; revisiones sistemáticas de prótesis fija, removible y total."
+  },
+  {
+    "id": "ORG22-57",
+    "cat": "Prótesis dental",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en los conectores mayores de una prótesis parcial removible?",
+    "a": [
+      [
+        "unen componentes del armazón",
+        45,
+        []
+      ],
+      [
+        "distribuyen fuerzas",
+        30,
+        []
+      ],
+      [
+        "su diseño depende del arco y espacios edéntulos",
+        15,
+        []
+      ],
+      [
+        "deben respetar tejidos y estructuras anatómicas",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica de prostodoncia; American College of Prosthodontists; revisiones sistemáticas de prótesis fija, removible y total."
+  },
+  {
+    "id": "ORG22-61",
+    "cat": "Prótesis dental",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en las impresiones para prótesis parcial removible?",
+    "a": [
+      [
+        "reproducción de dientes y tejidos relevantes",
+        45,
+        []
+      ],
+      [
+        "selección de cubeta y material",
+        30,
+        []
+      ],
+      [
+        "extensión adecuada",
+        15,
+        []
+      ],
+      [
+        "precisión suficiente para el diseño y fabricación",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica de prostodoncia; American College of Prosthodontists; revisiones sistemáticas de prótesis fija, removible y total."
+  },
+  {
+    "id": "ORG22-65",
+    "cat": "Prótesis dental",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en los objetivos de una prótesis total?",
+    "a": [
+      [
+        "retención",
+        45,
+        []
+      ],
+      [
+        "estabilidad",
+        30,
+        []
+      ],
+      [
+        "soporte",
+        15,
+        []
+      ],
+      [
+        "función y estética",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica de prostodoncia; American College of Prosthodontists; revisiones sistemáticas de prótesis fija, removible y total."
+  },
+  {
+    "id": "ORG22-69",
+    "cat": "Prótesis dental",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en el soporte de una prótesis total?",
+    "a": [
+      [
+        "resistencia a fuerzas hacia los tejidos",
+        45,
+        []
+      ],
+      [
+        "aprovechamiento del área basal disponible",
+        30,
+        []
+      ],
+      [
+        "distribución de cargas",
+        15,
+        []
+      ],
+      [
+        "adaptación de la base",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica de prostodoncia; American College of Prosthodontists; revisiones sistemáticas de prótesis fija, removible y total."
+  },
+  {
+    "id": "ORG22-73",
+    "cat": "Prótesis dental",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la retención de una prótesis total?",
+    "a": [
+      [
+        "resistencia al desplazamiento vertical",
+        45,
+        []
+      ],
+      [
+        "adaptación de la base",
+        30,
+        []
+      ],
+      [
+        "control de la película salival",
+        15,
+        []
+      ],
+      [
+        "relación con forma y extensión de las superficies de soporte",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica de prostodoncia; American College of Prosthodontists; revisiones sistemáticas de prótesis fija, removible y total."
+  },
+  {
+    "id": "ORG22-77",
+    "cat": "Prótesis dental",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la estabilidad de una prótesis total?",
+    "a": [
+      [
+        "resistencia al movimiento horizontal o rotacional",
+        45,
+        []
+      ],
+      [
+        "posición adecuada de dientes artificiales",
+        30,
+        []
+      ],
+      [
+        "contornos de la base",
+        15,
+        []
+      ],
+      [
+        "control de fuerzas oclusales",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica de prostodoncia; American College of Prosthodontists; revisiones sistemáticas de prótesis fija, removible y total."
+  },
+  {
+    "id": "ORG22-81",
+    "cat": "Prótesis dental",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la oclusión en rehabilitación protésica?",
+    "a": [
+      [
+        "contactos funcionales controlados",
+        45,
+        []
+      ],
+      [
+        "estabilidad de la restauración",
+        30,
+        []
+      ],
+      [
+        "protección de tejidos de soporte",
+        15,
+        []
+      ],
+      [
+        "adaptación al esquema oclusal planificado",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica de prostodoncia; American College of Prosthodontists; revisiones sistemáticas de prótesis fija, removible y total."
+  },
+  {
+    "id": "ORG22-85",
+    "cat": "Prótesis dental",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en los esquemas oclusales en prótesis total?",
+    "a": [
+      [
+        "oclusión bilateral balanceada",
+        45,
+        []
+      ],
+      [
+        "oclusión lingualizada",
+        30,
+        []
+      ],
+      [
+        "oclusión monoplana",
+        15,
+        []
+      ],
+      [
+        "selección según objetivos y condiciones del paciente",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica de prostodoncia; American College of Prosthodontists; revisiones sistemáticas de prótesis fija, removible y total."
+  },
+  {
+    "id": "ORG22-89",
+    "cat": "Prótesis dental",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la selección de materiales protésicos?",
+    "a": [
+      [
+        "propiedades mecánicas",
+        45,
+        []
+      ],
+      [
+        "propiedades biológicas",
+        30,
+        []
+      ],
+      [
+        "requisitos estéticos",
+        15,
+        []
+      ],
+      [
+        "compatibilidad con la técnica de fabricación",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica de prostodoncia; American College of Prosthodontists; revisiones sistemáticas de prótesis fija, removible y total."
+  },
+  {
+    "id": "ORG22-93",
+    "cat": "Prótesis dental",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en el mantenimiento de las prótesis dentales?",
+    "a": [
+      [
+        "higiene de la prótesis y tejidos",
+        45,
+        []
+      ],
+      [
+        "controles periódicos",
+        30,
+        []
+      ],
+      [
+        "evaluación de pilares y mucosa",
+        15,
+        []
+      ],
+      [
+        "reparación o ajuste cuando esté indicado",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica de prostodoncia; American College of Prosthodontists; revisiones sistemáticas de prótesis fija, removible y total."
+  },
+  {
+    "id": "ORG22-97",
+    "cat": "Prótesis dental",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la evaluación de complicaciones protésicas?",
+    "a": [
+      [
+        "caries o enfermedad periodontal en dientes pilares",
+        45,
+        []
+      ],
+      [
+        "fractura o desgaste de componentes",
+        30,
+        []
+      ],
+      [
+        "problemas de adaptación o retención",
+        15,
+        []
+      ],
+      [
+        "alteraciones oclusales y molestias de tejidos",
+        10,
+        []
+      ]
+    ],
+    "source": "Literatura científica de prostodoncia; American College of Prosthodontists; revisiones sistemáticas de prótesis fija, removible y total."
+  },
+  {
+    "id": "ORG23-1",
+    "cat": "Odontología preventiva",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la evaluación preventiva odontológica?",
+    "a": [
+      [
+        "historia médica y dental",
+        45,
+        []
+      ],
+      [
+        "examen clínico integral",
+        30,
+        []
+      ],
+      [
+        "valoración individual del riesgo",
+        15,
+        []
+      ],
+      [
+        "plan preventivo personalizado",
+        10,
+        []
+      ]
+    ],
+    "source": "American Dental Association (ADA); American Academy of Pediatric Dentistry (AAPD); guías de prevención y literatura odontológica basada en evidencia."
+  },
+  {
+    "id": "ORG23-5",
+    "cat": "Odontología preventiva",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la valoración del riesgo de caries?",
+    "a": [
+      [
+        "factores sociales, conductuales y médicos",
+        45,
+        []
+      ],
+      [
+        "factores clínicos",
+        30,
+        []
+      ],
+      [
+        "factores protectores",
+        15,
+        []
+      ],
+      [
+        "indicadores de enfermedad",
+        10,
+        []
+      ]
+    ],
+    "source": "American Dental Association (ADA); American Academy of Pediatric Dentistry (AAPD); guías de prevención y literatura odontológica basada en evidencia."
+  },
+  {
+    "id": "ORG23-9",
+    "cat": "Odontología preventiva",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la higiene oral preventiva?",
+    "a": [
+      [
+        "cepillado dos veces al día",
+        45,
+        []
+      ],
+      [
+        "dentífrico fluorado",
+        30,
+        []
+      ],
+      [
+        "limpieza interdental cuando esté indicada",
+        15,
+        []
+      ],
+      [
+        "técnica adaptada al paciente",
+        10,
+        []
+      ]
+    ],
+    "source": "American Dental Association (ADA); American Academy of Pediatric Dentistry (AAPD); guías de prevención y literatura odontológica basada en evidencia."
+  },
+  {
+    "id": "ORG23-13",
+    "cat": "Odontología preventiva",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en el uso preventivo del dentífrico fluorado?",
+    "a": [
+      [
+        "concentración apropiada para la edad y riesgo",
+        45,
+        []
+      ],
+      [
+        "cepillado regular",
+        30,
+        []
+      ],
+      [
+        "cantidad adecuada según edad",
+        15,
+        []
+      ],
+      [
+        "evitar ingestión excesiva",
+        10,
+        []
+      ]
+    ],
+    "source": "American Dental Association (ADA); American Academy of Pediatric Dentistry (AAPD); guías de prevención y literatura odontológica basada en evidencia."
+  },
+  {
+    "id": "ORG23-17",
+    "cat": "Odontología preventiva",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la aplicación profesional de fluoruro?",
+    "a": [
+      [
+        "valoración del riesgo de caries",
+        45,
+        []
+      ],
+      [
+        "selección del vehículo apropiado",
+        30,
+        []
+      ],
+      [
+        "aplicación siguiendo las indicaciones del producto",
+        15,
+        []
+      ],
+      [
+        "periodicidad individualizada",
+        10,
+        []
+      ]
+    ],
+    "source": "American Dental Association (ADA); American Academy of Pediatric Dentistry (AAPD); guías de prevención y literatura odontológica basada en evidencia."
+  },
+  {
+    "id": "ORG23-21",
+    "cat": "Odontología preventiva",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en el barniz de fluoruro como medida preventiva?",
+    "a": [
+      [
+        "uso en pacientes con riesgo de caries",
+        45,
+        []
+      ],
+      [
+        "aplicación profesional",
+        30,
+        []
+      ],
+      [
+        "selección según edad y riesgo",
+        15,
+        []
+      ],
+      [
+        "integración con otras medidas preventivas",
+        10,
+        []
+      ]
+    ],
+    "source": "American Dental Association (ADA); American Academy of Pediatric Dentistry (AAPD); guías de prevención y literatura odontológica basada en evidencia."
+  },
+  {
+    "id": "ORG23-25",
+    "cat": "Odontología preventiva",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en los selladores de fosas y fisuras?",
+    "a": [
+      [
+        "indicación según riesgo y anatomía",
+        45,
+        []
+      ],
+      [
+        "aislamiento y control de humedad",
+        30,
+        []
+      ],
+      [
+        "sellado adecuado de fosas y fisuras",
+        15,
+        []
+      ],
+      [
+        "revisión periódica de retención",
+        10,
+        []
+      ]
+    ],
+    "source": "American Dental Association (ADA); American Academy of Pediatric Dentistry (AAPD); guías de prevención y literatura odontológica basada en evidencia."
+  },
+  {
+    "id": "ORG23-29",
+    "cat": "Odontología preventiva",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la prevención de caries mediante orientación dietética?",
+    "a": [
+      [
+        "reducir cantidad de azúcares libres",
+        45,
+        []
+      ],
+      [
+        "reducir frecuencia de exposiciones azucaradas",
+        30,
+        []
+      ],
+      [
+        "evitar picoteo frecuente entre comidas",
+        15,
+        []
+      ],
+      [
+        "promover patrones dietéticos saludables",
+        10,
+        []
+      ]
+    ],
+    "source": "American Dental Association (ADA); American Academy of Pediatric Dentistry (AAPD); guías de prevención y literatura odontológica basada en evidencia."
+  },
+  {
+    "id": "ORG23-33",
+    "cat": "Odontología preventiva",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la función preventiva de la saliva?",
+    "a": [
+      [
+        "amortiguación de ácidos",
+        45,
+        []
+      ],
+      [
+        "limpieza oral",
+        30,
+        []
+      ],
+      [
+        "aporte de minerales",
+        15,
+        []
+      ],
+      [
+        "contribución a la remineralización",
+        10,
+        []
+      ]
+    ],
+    "source": "American Dental Association (ADA); American Academy of Pediatric Dentistry (AAPD); guías de prevención y literatura odontológica basada en evidencia."
+  },
+  {
+    "id": "ORG23-37",
+    "cat": "Odontología preventiva",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la prevención de complicaciones asociadas con xerostomía?",
+    "a": [
+      [
+        "identificar medicamentos y causas",
+        45,
+        []
+      ],
+      [
+        "estimular o mantener la función salival cuando sea apropiado",
+        30,
+        []
+      ],
+      [
+        "usar medidas de protección contra caries",
+        15,
+        []
+      ],
+      [
+        "seguimiento del riesgo individual",
+        10,
+        []
+      ]
+    ],
+    "source": "American Dental Association (ADA); American Academy of Pediatric Dentistry (AAPD); guías de prevención y literatura odontológica basada en evidencia."
+  },
+  {
+    "id": "ORG23-41",
+    "cat": "Odontología preventiva",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la prevención de gingivitis y periodontitis?",
+    "a": [
+      [
+        "control de biofilm",
+        45,
+        []
+      ],
+      [
+        "higiene interdental",
+        30,
+        []
+      ],
+      [
+        "control de factores de riesgo",
+        15,
+        []
+      ],
+      [
+        "evaluación periodontal periódica",
+        10,
+        []
+      ]
+    ],
+    "source": "American Dental Association (ADA); American Academy of Pediatric Dentistry (AAPD); guías de prevención y literatura odontológica basada en evidencia."
+  },
+  {
+    "id": "ORG23-45",
+    "cat": "Odontología preventiva",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la prevención de enfermedad oral relacionada con tabaco?",
+    "a": [
+      [
+        "identificar consumo",
+        45,
+        []
+      ],
+      [
+        "educación sobre riesgos",
+        30,
+        []
+      ],
+      [
+        "intervención para cesación",
+        15,
+        []
+      ],
+      [
+        "seguimiento y referencia cuando sea necesario",
+        10,
+        []
+      ]
+    ],
+    "source": "American Dental Association (ADA); American Academy of Pediatric Dentistry (AAPD); guías de prevención y literatura odontológica basada en evidencia."
+  },
+  {
+    "id": "ORG23-49",
+    "cat": "Odontología preventiva",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la prevención de riesgos orales relacionados con alcohol?",
+    "a": [
+      [
+        "identificar consumo de riesgo",
+        45,
+        []
+      ],
+      [
+        "educación sanitaria",
+        30,
+        []
+      ],
+      [
+        "considerar riesgo de cáncer oral",
+        15,
+        []
+      ],
+      [
+        "orientar a servicios de apoyo cuando corresponda",
+        10,
+        []
+      ]
+    ],
+    "source": "American Dental Association (ADA); American Academy of Pediatric Dentistry (AAPD); guías de prevención y literatura odontológica basada en evidencia."
+  },
+  {
+    "id": "ORG23-53",
+    "cat": "Odontología preventiva",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la prevención y detección temprana del cáncer oral?",
+    "a": [
+      [
+        "identificar factores de riesgo",
+        45,
+        []
+      ],
+      [
+        "examen sistemático de mucosas",
+        30,
+        []
+      ],
+      [
+        "documentar lesiones sospechosas",
+        15,
+        []
+      ],
+      [
+        "referir lesiones persistentes o sospechosas",
+        10,
+        []
+      ]
+    ],
+    "source": "American Dental Association (ADA); American Academy of Pediatric Dentistry (AAPD); guías de prevención y literatura odontológica basada en evidencia."
+  },
+  {
+    "id": "ORG23-57",
+    "cat": "Odontología preventiva",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la prevención de traumatismos dentales?",
+    "a": [
+      [
+        "identificar actividades de riesgo",
+        45,
+        []
+      ],
+      [
+        "usar protector bucal en deportes indicados",
+        30,
+        []
+      ],
+      [
+        "educar sobre prevención de accidentes",
+        15,
+        []
+      ],
+      [
+        "establecer instrucciones de urgencia",
+        10,
+        []
+      ]
+    ],
+    "source": "American Dental Association (ADA); American Academy of Pediatric Dentistry (AAPD); guías de prevención y literatura odontológica basada en evidencia."
+  },
+  {
+    "id": "ORG23-61",
+    "cat": "Odontología preventiva",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en el uso preventivo del protector bucal deportivo?",
+    "a": [
+      [
+        "cubrir y proteger dientes y tejidos",
+        45,
+        []
+      ],
+      [
+        "adaptación adecuada",
+        30,
+        []
+      ],
+      [
+        "uso durante actividades de riesgo",
+        15,
+        []
+      ],
+      [
+        "revisión y reemplazo cuando sea necesario",
+        10,
+        []
+      ]
+    ],
+    "source": "American Dental Association (ADA); American Academy of Pediatric Dentistry (AAPD); guías de prevención y literatura odontológica basada en evidencia."
+  },
+  {
+    "id": "ORG23-65",
+    "cat": "Odontología preventiva",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la prevención odontológica desde la infancia?",
+    "a": [
+      [
+        "primera evaluación temprana",
+        45,
+        []
+      ],
+      [
+        "orientación a cuidadores",
+        30,
+        []
+      ],
+      [
+        "fluoruro apropiado",
+        15,
+        []
+      ],
+      [
+        "control de dieta y hábitos",
+        10,
+        []
+      ]
+    ],
+    "source": "American Dental Association (ADA); American Academy of Pediatric Dentistry (AAPD); guías de prevención y literatura odontológica basada en evidencia."
+  },
+  {
+    "id": "ORG23-69",
+    "cat": "Odontología preventiva",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la prevención de caries de infancia temprana?",
+    "a": [
+      [
+        "cepillado con dentífrico fluorado",
+        45,
+        []
+      ],
+      [
+        "limitar exposiciones frecuentes a azúcares",
+        30,
+        []
+      ],
+      [
+        "evitar prácticas cariogénicas de alimentación",
+        15,
+        []
+      ],
+      [
+        "controles preventivos tempranos",
+        10,
+        []
+      ]
+    ],
+    "source": "American Dental Association (ADA); American Academy of Pediatric Dentistry (AAPD); guías de prevención y literatura odontológica basada en evidencia."
+  },
+  {
+    "id": "ORG23-73",
+    "cat": "Odontología preventiva",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la prevención de alteraciones asociadas con hábitos orales?",
+    "a": [
+      [
+        "identificar duración y frecuencia",
+        45,
+        []
+      ],
+      [
+        "valorar edad y desarrollo",
+        30,
+        []
+      ],
+      [
+        "educar a paciente y cuidadores",
+        15,
+        []
+      ],
+      [
+        "vigilar efectos sobre tejidos y oclusión",
+        10,
+        []
+      ]
+    ],
+    "source": "American Dental Association (ADA); American Academy of Pediatric Dentistry (AAPD); guías de prevención y literatura odontológica basada en evidencia."
+  },
+  {
+    "id": "ORG23-77",
+    "cat": "Odontología preventiva",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la prevención del desgaste erosivo?",
+    "a": [
+      [
+        "identificar fuentes de ácidos",
+        45,
+        []
+      ],
+      [
+        "reducir frecuencia de exposición",
+        30,
+        []
+      ],
+      [
+        "evitar cepillado inmediato tras ataques ácidos",
+        15,
+        []
+      ],
+      [
+        "medidas de protección y seguimiento",
+        10,
+        []
+      ]
+    ],
+    "source": "American Dental Association (ADA); American Academy of Pediatric Dentistry (AAPD); guías de prevención y literatura odontológica basada en evidencia."
+  },
+  {
+    "id": "ORG23-81",
+    "cat": "Odontología preventiva",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la prevención del desgaste dental no cariogénico?",
+    "a": [
+      [
+        "identificar hábitos mecánicos",
+        45,
+        []
+      ],
+      [
+        "valorar fuerzas oclusales",
+        30,
+        []
+      ],
+      [
+        "reducir factores causales",
+        15,
+        []
+      ],
+      [
+        "monitorizar progresión",
+        10,
+        []
+      ]
+    ],
+    "source": "American Dental Association (ADA); American Academy of Pediatric Dentistry (AAPD); guías de prevención y literatura odontológica basada en evidencia."
+  },
+  {
+    "id": "ORG23-85",
+    "cat": "Odontología preventiva",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la prevención de problemas de salud oral durante el embarazo?",
+    "a": [
+      [
+        "mantener higiene oral",
+        45,
+        []
+      ],
+      [
+        "controlar riesgo de caries y gingivitis",
+        30,
+        []
+      ],
+      [
+        "orientación dietética",
+        15,
+        []
+      ],
+      [
+        "atención odontológica preventiva individualizada",
+        10,
+        []
+      ]
+    ],
+    "source": "American Dental Association (ADA); American Academy of Pediatric Dentistry (AAPD); guías de prevención y literatura odontológica basada en evidencia."
+  },
+  {
+    "id": "ORG23-89",
+    "cat": "Odontología preventiva",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la prevención odontológica en pacientes con necesidades especiales?",
+    "a": [
+      [
+        "adaptar comunicación y cuidados",
+        45,
+        []
+      ],
+      [
+        "evaluar factores médicos y funcionales",
+        30,
+        []
+      ],
+      [
+        "individualizar higiene y prevención",
+        15,
+        []
+      ],
+      [
+        "coordinar atención cuando sea necesario",
+        10,
+        []
+      ]
+    ],
+    "source": "American Dental Association (ADA); American Academy of Pediatric Dentistry (AAPD); guías de prevención y literatura odontológica basada en evidencia."
+  },
+  {
+    "id": "ORG23-93",
+    "cat": "Odontología preventiva",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la mejora de la adherencia a medidas preventivas?",
+    "a": [
+      [
+        "educación comprensible",
+        45,
+        []
+      ],
+      [
+        "metas realistas",
+        30,
+        []
+      ],
+      [
+        "adaptación a barreras individuales",
+        15,
+        []
+      ],
+      [
+        "seguimiento periódico",
+        10,
+        []
+      ]
+    ],
+    "source": "American Dental Association (ADA); American Academy of Pediatric Dentistry (AAPD); guías de prevención y literatura odontológica basada en evidencia."
+  },
+  {
+    "id": "ORG23-97",
+    "cat": "Odontología preventiva",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la periodicidad de los controles preventivos?",
+    "a": [
+      [
+        "riesgo individual",
+        45,
+        []
+      ],
+      [
+        "edad y etapa de desarrollo",
+        30,
+        []
+      ],
+      [
+        "actividad de enfermedad",
+        15,
+        []
+      ],
+      [
+        "respuesta a las medidas preventivas",
+        10,
+        []
+      ]
+    ],
+    "source": "American Dental Association (ADA); American Academy of Pediatric Dentistry (AAPD); guías de prevención y literatura odontológica basada en evidencia."
+  },
+  {
+    "id": "ORG24-1",
+    "cat": "Radiología oral y maxilofacial",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la selección del estudio radiográfico?",
+    "a": [
+      [
+        "pregunta clínica",
+        45,
+        []
+      ],
+      [
+        "historia y examen clínico",
+        30,
+        []
+      ],
+      [
+        "imágenes previas disponibles",
+        15,
+        []
+      ],
+      [
+        "riesgo y beneficio diagnóstico",
+        10,
+        []
+      ]
+    ],
+    "source": "ADA/AAOMR 2026; ADA 2024 sobre seguridad radiológica; FDA; literatura de radiología oral y maxilofacial."
+  },
+  {
+    "id": "ORG24-5",
+    "cat": "Radiología oral y maxilofacial",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la radiografía intraoral?",
+    "a": [
+      [
+        "receptor intraoral",
+        45,
+        []
+      ],
+      [
+        "posicionamiento correcto",
+        30,
+        []
+      ],
+      [
+        "angulación apropiada",
+        15,
+        []
+      ],
+      [
+        "exposición adecuada",
+        10,
+        []
+      ]
+    ],
+    "source": "ADA/AAOMR 2026; ADA 2024 sobre seguridad radiológica; FDA; literatura de radiología oral y maxilofacial."
+  },
+  {
+    "id": "ORG24-9",
+    "cat": "Radiología oral y maxilofacial",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en las radiografías bitewing?",
+    "a": [
+      [
+        "detección de caries proximales",
+        45,
+        []
+      ],
+      [
+        "evaluación de cresta alveolar",
+        30,
+        []
+      ],
+      [
+        "contactos interproximales abiertos en la imagen",
+        15,
+        []
+      ],
+      [
+        "posicionamiento paralelo al plano oclusal",
+        10,
+        []
+      ]
+    ],
+    "source": "ADA/AAOMR 2026; ADA 2024 sobre seguridad radiológica; FDA; literatura de radiología oral y maxilofacial."
+  },
+  {
+    "id": "ORG24-13",
+    "cat": "Radiología oral y maxilofacial",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la radiografía periapical?",
+    "a": [
+      [
+        "región apical",
+        45,
+        []
+      ],
+      [
+        "longitud radicular",
+        30,
+        []
+      ],
+      [
+        "hueso periapical",
+        15,
+        []
+      ],
+      [
+        "estructuras dentarias y periodontales de interés",
+        10,
+        []
+      ]
+    ],
+    "source": "ADA/AAOMR 2026; ADA 2024 sobre seguridad radiológica; FDA; literatura de radiología oral y maxilofacial."
+  },
+  {
+    "id": "ORG24-17",
+    "cat": "Radiología oral y maxilofacial",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la radiografía panorámica?",
+    "a": [
+      [
+        "visión amplia de maxilares",
+        45,
+        []
+      ],
+      [
+        "dentición y estructuras relacionadas",
+        30,
+        []
+      ],
+      [
+        "evaluación de terceros molares",
+        15,
+        []
+      ],
+      [
+        "localización general de alteraciones",
+        10,
+        []
+      ]
+    ],
+    "source": "ADA/AAOMR 2026; ADA 2024 sobre seguridad radiológica; FDA; literatura de radiología oral y maxilofacial."
+  },
+  {
+    "id": "ORG24-21",
+    "cat": "Radiología oral y maxilofacial",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la radiografía oclusal?",
+    "a": [
+      [
+        "área anatómica amplia",
+        45,
+        []
+      ],
+      [
+        "localización de estructuras",
+        30,
+        []
+      ],
+      [
+        "dientes incluidos o supernumerarios en casos indicados",
+        15,
+        []
+      ],
+      [
+        "evaluación complementaria seleccionada",
+        10,
+        []
+      ]
+    ],
+    "source": "ADA/AAOMR 2026; ADA 2024 sobre seguridad radiológica; FDA; literatura de radiología oral y maxilofacial."
+  },
+  {
+    "id": "ORG24-25",
+    "cat": "Radiología oral y maxilofacial",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la técnica del paralelismo?",
+    "a": [
+      [
+        "receptor paralelo al eje largo del diente",
+        45,
+        []
+      ],
+      [
+        "haz perpendicular al receptor",
+        30,
+        []
+      ],
+      [
+        "uso de posicionador cuando corresponda",
+        15,
+        []
+      ],
+      [
+        "reducción de distorsión",
+        10,
+        []
+      ]
+    ],
+    "source": "ADA/AAOMR 2026; ADA 2024 sobre seguridad radiológica; FDA; literatura de radiología oral y maxilofacial."
+  },
+  {
+    "id": "ORG24-29",
+    "cat": "Radiología oral y maxilofacial",
+    "difficulty": "facil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la técnica de la bisectriz?",
+    "a": [
+      [
+        "bisectriz del ángulo formado",
+        45,
+        []
+      ],
+      [
+        "haz central perpendicular a la bisectriz",
+        30,
+        []
+      ],
+      [
+        "posición estable del receptor",
+        15,
+        []
+      ],
+      [
+        "control de angulación",
+        10,
+        []
+      ]
+    ],
+    "source": "ADA/AAOMR 2026; ADA 2024 sobre seguridad radiológica; FDA; literatura de radiología oral y maxilofacial."
+  },
+  {
+    "id": "ORG24-33",
+    "cat": "Radiología oral y maxilofacial",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en los errores de posicionamiento radiográfico?",
+    "a": [
+      [
+        "imagen elongada",
+        45,
+        []
+      ],
+      [
+        "imagen acortada",
+        30,
+        []
+      ],
+      [
+        "superposición de contactos",
+        15,
+        []
+      ],
+      [
+        "corte de estructuras relevantes",
+        10,
+        []
+      ]
+    ],
+    "source": "ADA/AAOMR 2026; ADA 2024 sobre seguridad radiológica; FDA; literatura de radiología oral y maxilofacial."
+  },
+  {
+    "id": "ORG24-37",
+    "cat": "Radiología oral y maxilofacial",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la calidad diagnóstica de una radiografía?",
+    "a": [
+      [
+        "cobertura de la región de interés",
+        45,
+        []
+      ],
+      [
+        "densidad y contraste adecuados",
+        30,
+        []
+      ],
+      [
+        "nitidez suficiente",
+        15,
+        []
+      ],
+      [
+        "ausencia de errores que impidan interpretación",
+        10,
+        []
+      ]
+    ],
+    "source": "ADA/AAOMR 2026; ADA 2024 sobre seguridad radiológica; FDA; literatura de radiología oral y maxilofacial."
+  },
+  {
+    "id": "ORG24-41",
+    "cat": "Radiología oral y maxilofacial",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la radiografía digital?",
+    "a": [
+      [
+        "receptor digital",
+        45,
+        []
+      ],
+      [
+        "procesamiento electrónico de imagen",
+        30,
+        []
+      ],
+      [
+        "posibilidad de ajustes de visualización",
+        15,
+        []
+      ],
+      [
+        "archivo y recuperación de imágenes",
+        10,
+        []
+      ]
+    ],
+    "source": "ADA/AAOMR 2026; ADA 2024 sobre seguridad radiológica; FDA; literatura de radiología oral y maxilofacial."
+  },
+  {
+    "id": "ORG24-45",
+    "cat": "Radiología oral y maxilofacial",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la colimación radiográfica?",
+    "a": [
+      [
+        "restringir el haz al área de interés",
+        45,
+        []
+      ],
+      [
+        "reducir radiación innecesaria",
+        30,
+        []
+      ],
+      [
+        "mejorar protección del paciente",
+        15,
+        []
+      ],
+      [
+        "mantener cobertura diagnóstica suficiente",
+        10,
+        []
+      ]
+    ],
+    "source": "ADA/AAOMR 2026; ADA 2024 sobre seguridad radiológica; FDA; literatura de radiología oral y maxilofacial."
+  },
+  {
+    "id": "ORG24-49",
+    "cat": "Radiología oral y maxilofacial",
+    "difficulty": "medio",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en el principio ALARA?",
+    "a": [
+      [
+        "justificar la exposición",
+        45,
+        []
+      ],
+      [
+        "optimizar parámetros",
+        30,
+        []
+      ],
+      [
+        "usar la menor exposición razonablemente necesaria",
+        15,
+        []
+      ],
+      [
+        "evitar imágenes innecesarias",
+        10,
+        []
+      ]
+    ],
+    "source": "ADA/AAOMR 2026; ADA 2024 sobre seguridad radiológica; FDA; literatura de radiología oral y maxilofacial."
+  },
+  {
+    "id": "ORG24-53",
+    "cat": "Radiología oral y maxilofacial",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la tomografía computarizada de haz cónico?",
+    "a": [
+      [
+        "información tridimensional",
+        45,
+        []
+      ],
+      [
+        "campo de visión apropiado",
+        30,
+        []
+      ],
+      [
+        "justificación clínica",
+        15,
+        []
+      ],
+      [
+        "optimización de dosis",
+        10,
+        []
+      ]
+    ],
+    "source": "ADA/AAOMR 2026; ADA 2024 sobre seguridad radiológica; FDA; literatura de radiología oral y maxilofacial."
+  },
+  {
+    "id": "ORG24-57",
+    "cat": "Radiología oral y maxilofacial",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la selección del campo de visión en CBCT?",
+    "a": [
+      [
+        "cubrir únicamente la región necesaria",
+        45,
+        []
+      ],
+      [
+        "adaptarlo a la pregunta clínica",
+        30,
+        []
+      ],
+      [
+        "evitar volumen innecesariamente grande",
+        15,
+        []
+      ],
+      [
+        "considerar la anatomía de interés",
+        10,
+        []
+      ]
+    ],
+    "source": "ADA/AAOMR 2026; ADA 2024 sobre seguridad radiológica; FDA; literatura de radiología oral y maxilofacial."
+  },
+  {
+    "id": "ORG24-61",
+    "cat": "Radiología oral y maxilofacial",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en el uso de CBCT en planificación implantológica?",
+    "a": [
+      [
+        "anatomía tridimensional",
+        45,
+        []
+      ],
+      [
+        "relación con estructuras anatómicas",
+        30,
+        []
+      ],
+      [
+        "sitio y volumen óseo",
+        15,
+        []
+      ],
+      [
+        "planificación quirúrgica cuando esté indicada",
+        10,
+        []
+      ]
+    ],
+    "source": "ADA/AAOMR 2026; ADA 2024 sobre seguridad radiológica; FDA; literatura de radiología oral y maxilofacial."
+  },
+  {
+    "id": "ORG24-65",
+    "cat": "Radiología oral y maxilofacial",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en el uso de CBCT en endodoncia?",
+    "a": [
+      [
+        "casos con pregunta diagnóstica específica",
+        45,
+        []
+      ],
+      [
+        "anatomía compleja",
+        30,
+        []
+      ],
+      [
+        "lesiones periapicales seleccionadas",
+        15,
+        []
+      ],
+      [
+        "evaluación de traumatismos o complicaciones cuando esté indicada",
+        10,
+        []
+      ]
+    ],
+    "source": "ADA/AAOMR 2026; ADA 2024 sobre seguridad radiológica; FDA; literatura de radiología oral y maxilofacial."
+  },
+  {
+    "id": "ORG24-69",
+    "cat": "Radiología oral y maxilofacial",
+    "difficulty": "dificil",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en el uso de CBCT en ortodoncia?",
+    "a": [
+      [
+        "indicación clínica específica",
+        45,
+        []
+      ],
+      [
+        "dientes incluidos o alteraciones seleccionadas",
+        30,
+        []
+      ],
+      [
+        "relaciones tridimensionales relevantes",
+        15,
+        []
+      ],
+      [
+        "evitar uso rutinario sin beneficio adicional",
+        10,
+        []
+      ]
+    ],
+    "source": "ADA/AAOMR 2026; ADA 2024 sobre seguridad radiológica; FDA; literatura de radiología oral y maxilofacial."
+  },
+  {
+    "id": "ORG24-73",
+    "cat": "Radiología oral y maxilofacial",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la radiografía dental en niños?",
+    "a": [
+      [
+        "selección individualizada",
+        45,
+        []
+      ],
+      [
+        "parámetros adaptados al tamaño",
+        30,
+        []
+      ],
+      [
+        "receptor adecuado",
+        15,
+        []
+      ],
+      [
+        "evitar exposiciones innecesarias",
+        10,
+        []
+      ]
+    ],
+    "source": "ADA/AAOMR 2026; ADA 2024 sobre seguridad radiológica; FDA; literatura de radiología oral y maxilofacial."
+  },
+  {
+    "id": "ORG24-77",
+    "cat": "Radiología oral y maxilofacial",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la radiografía dental durante el embarazo?",
+    "a": [
+      [
+        "justificación clínica",
+        45,
+        []
+      ],
+      [
+        "optimización de exposición",
+        30,
+        []
+      ],
+      [
+        "consideración de alternativas",
+        15,
+        []
+      ],
+      [
+        "evitar estudios innecesarios",
+        10,
+        []
+      ]
+    ],
+    "source": "ADA/AAOMR 2026; ADA 2024 sobre seguridad radiológica; FDA; literatura de radiología oral y maxilofacial."
+  },
+  {
+    "id": "ORG24-81",
+    "cat": "Radiología oral y maxilofacial",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la protección radiológica del paciente?",
+    "a": [
+      [
+        "justificación",
+        45,
+        []
+      ],
+      [
+        "optimización",
+        30,
+        []
+      ],
+      [
+        "colimación",
+        15,
+        []
+      ],
+      [
+        "evitar repeticiones",
+        10,
+        []
+      ]
+    ],
+    "source": "ADA/AAOMR 2026; ADA 2024 sobre seguridad radiológica; FDA; literatura de radiología oral y maxilofacial."
+  },
+  {
+    "id": "ORG24-85",
+    "cat": "Radiología oral y maxilofacial",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la prevención de repeticiones radiográficas?",
+    "a": [
+      [
+        "posicionamiento correcto",
+        45,
+        []
+      ],
+      [
+        "parámetros de exposición adecuados",
+        30,
+        []
+      ],
+      [
+        "control de movimiento",
+        15,
+        []
+      ],
+      [
+        "evaluación de calidad antes de repetir",
+        10,
+        []
+      ]
+    ],
+    "source": "ADA/AAOMR 2026; ADA 2024 sobre seguridad radiológica; FDA; literatura de radiología oral y maxilofacial."
+  },
+  {
+    "id": "ORG24-89",
+    "cat": "Radiología oral y maxilofacial",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la detección radiográfica de caries?",
+    "a": [
+      [
+        "superficies proximales",
+        45,
+        []
+      ],
+      [
+        "profundidad aproximada de la lesión",
+        30,
+        []
+      ],
+      [
+        "relación con estructuras vecinas",
+        15,
+        []
+      ],
+      [
+        "correlación con examen clínico",
+        10,
+        []
+      ]
+    ],
+    "source": "ADA/AAOMR 2026; ADA 2024 sobre seguridad radiológica; FDA; literatura de radiología oral y maxilofacial."
+  },
+  {
+    "id": "ORG24-93",
+    "cat": "Radiología oral y maxilofacial",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la evaluación radiográfica periodontal?",
+    "a": [
+      [
+        "nivel óseo",
+        45,
+        []
+      ],
+      [
+        "patrón de pérdida ósea",
+        30,
+        []
+      ],
+      [
+        "cálculo cuando sea visible",
+        15,
+        []
+      ],
+      [
+        "correlación con sondaje clínico",
+        10,
+        []
+      ]
+    ],
+    "source": "ADA/AAOMR 2026; ADA 2024 sobre seguridad radiológica; FDA; literatura de radiología oral y maxilofacial."
+  },
+  {
+    "id": "ORG24-97",
+    "cat": "Radiología oral y maxilofacial",
+    "difficulty": "extremo",
+    "q": "¿Cuáles son cuatro aspectos que deben considerarse en la evaluación radiográfica endodóntica?",
+    "a": [
+      [
+        "anatomía radicular",
+        45,
+        []
+      ],
+      [
+        "región periapical",
+        30,
+        []
+      ],
+      [
+        "longitud y obturación cuando corresponda",
+        15,
+        []
+      ],
+      [
+        "correlación con signos y síntomas",
+        10,
+        []
+      ]
+    ],
+    "source": "ADA/AAOMR 2026; ADA 2024 sobre seguridad radiológica; FDA; literatura de radiología oral y maxilofacial."
+  }
+]

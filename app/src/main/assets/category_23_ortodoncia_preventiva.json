@@ -1,0 +1,1852 @@
+[
+  {
+    "id": "OPR-001",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "facil",
+    "q": "¿Qué debe considerarse en concepto de ortodoncia preventiva?",
+    "q_en": "What should be considered in preventive orthodontics concept?",
+    "a": [
+      [
+        "Identificar factores de riesgo y vigilar el desarrollo dentofacial para actuar oportunamente cuando exista indicación.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: identificar factores de riesgo y vigilar el desarrollo dentofacial para actuar oportunamente cuando exista indicación.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en identificar factores de riesgo y vigilar el desarrollo dentofacial para actuar oportunamente cuando exista indicación.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Identify risk factors and monitor dentofacial development so timely action can be taken when indicated.",
+      "Clinically: identify risk factors and monitor dentofacial development so timely action can be taken when indicated.",
+      "Preventive management involves identify risk factors and monitor dentofacial development so timely action can be taken when indicated."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-002",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "facil",
+    "q": "¿Qué debe considerarse en objetivo de la prevención ortodóncica?",
+    "q_en": "What should be considered in goal of orthodontic prevention?",
+    "a": [
+      [
+        "Favorecer el desarrollo oclusal adecuado mediante prevención, detección temprana y seguimiento individualizado.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: favorecer el desarrollo oclusal adecuado mediante prevención, detección temprana y seguimiento individualizado.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en favorecer el desarrollo oclusal adecuado mediante prevención, detección temprana y seguimiento individualizado.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Support appropriate occlusal development through prevention, early detection, and individualized follow-up.",
+      "Clinically: support appropriate occlusal development through prevention, early detection, and individualized follow-up.",
+      "Preventive management involves support appropriate occlusal development through prevention, early detection, and individualized follow-up."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-003",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "facil",
+    "q": "¿Qué debe considerarse en primera evaluación oclusal infantil?",
+    "q_en": "What should be considered in first childhood occlusal assessment?",
+    "a": [
+      [
+        "Registrar crecimiento, erupción, función y relaciones oclusales para contar con una referencia clínica.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: registrar crecimiento, erupción, función y relaciones oclusales para contar con una referencia clínica.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en registrar crecimiento, erupción, función y relaciones oclusales para contar con una referencia clínica.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Record growth, eruption, function, and occlusal relationships as a clinical baseline.",
+      "Clinically: record growth, eruption, function, and occlusal relationships as a clinical baseline.",
+      "Preventive management involves record growth, eruption, function, and occlusal relationships as a clinical baseline."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-004",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "facil",
+    "q": "¿Qué debe considerarse en dentición temporal y desarrollo oclusal?",
+    "q_en": "What should be considered in primary dentition and occlusal development?",
+    "a": [
+      [
+        "Reconocer las características normales de la oclusión temporal y sus variaciones relacionadas con la edad.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: reconocer las características normales de la oclusión temporal y sus variaciones relacionadas con la edad.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en reconocer las características normales de la oclusión temporal y sus variaciones relacionadas con la edad.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Recognize normal primary occlusion features and age-related variations.",
+      "Clinically: recognize normal primary occlusion features and age-related variations.",
+      "Preventive management involves recognize normal primary occlusion features and age-related variations."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-005",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "facil",
+    "q": "¿Qué debe considerarse en dentición mixta y vigilancia preventiva?",
+    "q_en": "What should be considered in mixed dentition and preventive monitoring?",
+    "a": [
+      [
+        "Vigilar la transición eruptiva, el espacio disponible y los cambios de las relaciones oclusales.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: vigilar la transición eruptiva, el espacio disponible y los cambios de las relaciones oclusales.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en vigilar la transición eruptiva, el espacio disponible y los cambios de las relaciones oclusales.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Monitor eruption transition, available space, and changes in occlusal relationships.",
+      "Clinically: monitor eruption transition, available space, and changes in occlusal relationships.",
+      "Preventive management involves monitor eruption transition, available space, and changes in occlusal relationships."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-006",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "facil",
+    "q": "¿Qué debe considerarse en historia familiar?",
+    "q_en": "What should be considered in family history?",
+    "a": [
+      [
+        "Considerar antecedentes familiares como parte de la evaluación, sin asumir que determinan por sí solos la maloclusión.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: considerar antecedentes familiares como parte de la evaluación, sin asumir que determinan por sí solos la maloclusión.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en considerar antecedentes familiares como parte de la evaluación, sin asumir que determinan por sí solos la maloclusión.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Consider family history as part of assessment without assuming it determines malocclusion.",
+      "Clinically: consider family history as part of assessment without assuming it determines malocclusion.",
+      "Preventive management involves consider family history as part of assessment without assuming it determines malocclusion."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-007",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "facil",
+    "q": "¿Qué debe considerarse en detección temprana de maloclusiones?",
+    "q_en": "What should be considered in early detection of malocclusions?",
+    "a": [
+      [
+        "Identificar signos tempranos y decidir entre observación, prevención o referencia especializada.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: identificar signos tempranos y decidir entre observación, prevención o referencia especializada.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en identificar signos tempranos y decidir entre observación, prevención o referencia especializada.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Identify early signs and decide between observation, prevention, or specialist referral.",
+      "Clinically: identify early signs and decide between observation, prevention, or specialist referral.",
+      "Preventive management involves identify early signs and decide between observation, prevention, or specialist referral."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-008",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "facil",
+    "q": "¿Qué debe considerarse en vigilancia del crecimiento craneofacial?",
+    "q_en": "What should be considered in monitoring craniofacial growth?",
+    "a": [
+      [
+        "Comparar cambios faciales y maxilomandibulares durante el crecimiento mediante controles clínicos.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: comparar cambios faciales y maxilomandibulares durante el crecimiento mediante controles clínicos.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en comparar cambios faciales y maxilomandibulares durante el crecimiento mediante controles clínicos.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Compare facial and maxillomandibular changes during growth through clinical reviews.",
+      "Clinically: compare facial and maxillomandibular changes during growth through clinical reviews.",
+      "Preventive management involves compare facial and maxillomandibular changes during growth through clinical reviews."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-009",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "facil",
+    "q": "¿Qué debe considerarse en control de hábitos orales?",
+    "q_en": "What should be considered in control of oral habits?",
+    "a": [
+      [
+        "Identificar hábitos persistentes y valorar frecuencia, intensidad, duración y posibles repercusiones.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: identificar hábitos persistentes y valorar frecuencia, intensidad, duración y posibles repercusiones.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en identificar hábitos persistentes y valorar frecuencia, intensidad, duración y posibles repercusiones.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Identify persistent habits and assess frequency, intensity, duration, and possible effects.",
+      "Clinically: identify persistent habits and assess frequency, intensity, duration, and possible effects.",
+      "Preventive management involves identify persistent habits and assess frequency, intensity, duration, and possible effects."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-010",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "facil",
+    "q": "¿Qué debe considerarse en succión no nutritiva?",
+    "q_en": "What should be considered in non-nutritive sucking?",
+    "a": [
+      [
+        "Evaluar persistencia y efectos potenciales según edad, frecuencia e intensidad del hábito.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: evaluar persistencia y efectos potenciales según edad, frecuencia e intensidad del hábito.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en evaluar persistencia y efectos potenciales según edad, frecuencia e intensidad del hábito.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Assess persistence and potential effects according to age, frequency, and intensity.",
+      "Clinically: assess persistence and potential effects according to age, frequency, and intensity.",
+      "Preventive management involves assess persistence and potential effects according to age, frequency, and intensity."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-011",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "facil",
+    "q": "¿Qué debe considerarse en uso prolongado de chupón?",
+    "q_en": "What should be considered in prolonged pacifier use?",
+    "a": [
+      [
+        "Orientar sobre el abandono oportuno del hábito considerando edad y recomendaciones pediátricas.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: orientar sobre el abandono oportuno del hábito considerando edad y recomendaciones pediátricas.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en orientar sobre el abandono oportuno del hábito considerando edad y recomendaciones pediátricas.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Provide guidance on timely habit discontinuation considering age and pediatric recommendations.",
+      "Clinically: provide guidance on timely habit discontinuation considering age and pediatric recommendations.",
+      "Preventive management involves provide guidance on timely habit discontinuation considering age and pediatric recommendations."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-012",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "facil",
+    "q": "¿Qué debe considerarse en succión digital?",
+    "q_en": "What should be considered in digit sucking?",
+    "a": [
+      [
+        "Valorar persistencia del hábito y posibles efectos sobre incisivos y relaciones oclusales.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: valorar persistencia del hábito y posibles efectos sobre incisivos y relaciones oclusales.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en valorar persistencia del hábito y posibles efectos sobre incisivos y relaciones oclusales.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Assess habit persistence and possible effects on incisors and occlusal relationships.",
+      "Clinically: assess habit persistence and possible effects on incisors and occlusal relationships.",
+      "Preventive management involves assess habit persistence and possible effects on incisors and occlusal relationships."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-013",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "facil",
+    "q": "¿Qué debe considerarse en interposición lingual?",
+    "q_en": "What should be considered in tongue interposition?",
+    "a": [
+      [
+        "Examinar postura y función lingual en reposo y durante actividades orales.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: examinar postura y función lingual en reposo y durante actividades orales.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en examinar postura y función lingual en reposo y durante actividades orales.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Examine tongue posture and function at rest and during oral activities.",
+      "Clinically: examine tongue posture and function at rest and during oral activities.",
+      "Preventive management involves examine tongue posture and function at rest and during oral activities."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-014",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "facil",
+    "q": "¿Qué debe considerarse en deglución atípica?",
+    "q_en": "What should be considered in atypical swallowing?",
+    "a": [
+      [
+        "Evaluar el patrón deglutorio y su relación con otras alteraciones funcionales.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: evaluar el patrón deglutorio y su relación con otras alteraciones funcionales.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en evaluar el patrón deglutorio y su relación con otras alteraciones funcionales.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Assess swallowing pattern and its relationship with other functional alterations.",
+      "Clinically: assess swallowing pattern and its relationship with other functional alterations.",
+      "Preventive management involves assess swallowing pattern and its relationship with other functional alterations."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-015",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "facil",
+    "q": "¿Qué debe considerarse en respiración oral?",
+    "q_en": "What should be considered in mouth breathing?",
+    "a": [
+      [
+        "Investigar factores respiratorios asociados y evitar atribuir causalidad sin evaluación.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: investigar factores respiratorios asociados y evitar atribuir causalidad sin evaluación.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en investigar factores respiratorios asociados y evitar atribuir causalidad sin evaluación.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Investigate associated respiratory factors and avoid assuming causation without assessment.",
+      "Clinically: investigate associated respiratory factors and avoid assuming causation without assessment.",
+      "Preventive management involves investigate associated respiratory factors and avoid assuming causation without assessment."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-016",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "media",
+    "q": "¿Qué debe considerarse en evaluación de función respiratoria?",
+    "q_en": "What should be considered in assessment of respiratory function?",
+    "a": [
+      [
+        "Referir para valoración médica si existen signos de obstrucción o trastorno respiratorio.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: referir para valoración médica si existen signos de obstrucción o trastorno respiratorio.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en referir para valoración médica si existen signos de obstrucción o trastorno respiratorio.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Refer for medical assessment when signs of obstruction or respiratory disorder are present.",
+      "Clinically: refer for medical assessment when signs of obstruction or respiratory disorder are present.",
+      "Preventive management involves refer for medical assessment when signs of obstruction or respiratory disorder are present."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-017",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "media",
+    "q": "¿Qué debe considerarse en masticación unilateral?",
+    "q_en": "What should be considered in unilateral chewing?",
+    "a": [
+      [
+        "Detectar asimetrías funcionales y explorar sus posibles causas clínicas.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: detectar asimetrías funcionales y explorar sus posibles causas clínicas.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en detectar asimetrías funcionales y explorar sus posibles causas clínicas.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Detect functional asymmetries and investigate possible clinical causes.",
+      "Clinically: detect functional asymmetries and investigate possible clinical causes.",
+      "Preventive management involves detect functional asymmetries and investigate possible clinical causes."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-018",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "media",
+    "q": "¿Qué debe considerarse en pérdida prematura de dientes temporales?",
+    "q_en": "What should be considered in premature loss of primary teeth?",
+    "a": [
+      [
+        "Valorar migración dentaria y riesgo de pérdida de espacio tras la pérdida temprana.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: valorar migración dentaria y riesgo de pérdida de espacio tras la pérdida temprana.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en valorar migración dentaria y riesgo de pérdida de espacio tras la pérdida temprana.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Assess tooth migration and risk of space loss after early tooth loss.",
+      "Clinically: assess tooth migration and risk of space loss after early tooth loss.",
+      "Preventive management involves assess tooth migration and risk of space loss after early tooth loss."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-019",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "media",
+    "q": "¿Qué debe considerarse en prevención de pérdida de espacio?",
+    "q_en": "What should be considered in prevention of space loss?",
+    "a": [
+      [
+        "Conservar el espacio cuando la evaluación indique riesgo de cierre o alteración eruptiva.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: conservar el espacio cuando la evaluación indique riesgo de cierre o alteración eruptiva.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en conservar el espacio cuando la evaluación indique riesgo de cierre o alteración eruptiva.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Preserve space when assessment indicates a risk of closure or eruption disturbance.",
+      "Clinically: preserve space when assessment indicates a risk of closure or eruption disturbance.",
+      "Preventive management involves preserve space when assessment indicates a risk of closure or eruption disturbance."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-020",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "media",
+    "q": "¿Qué debe considerarse en caries interproximal en dentición temporal?",
+    "q_en": "What should be considered in interproximal caries in primary dentition?",
+    "a": [
+      [
+        "Prevenir destrucción de contactos y pérdida de espacio mediante diagnóstico y tratamiento oportunos.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: prevenir destrucción de contactos y pérdida de espacio mediante diagnóstico y tratamiento oportunos.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en prevenir destrucción de contactos y pérdida de espacio mediante diagnóstico y tratamiento oportunos.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Prevent contact destruction and space loss through timely diagnosis and treatment.",
+      "Clinically: prevent contact destruction and space loss through timely diagnosis and treatment.",
+      "Preventive management involves prevent contact destruction and space loss through timely diagnosis and treatment."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-021",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "media",
+    "q": "¿Qué debe considerarse en restauración de contactos proximales?",
+    "q_en": "What should be considered in restoration of proximal contacts?",
+    "a": [
+      [
+        "Restablecer contactos proximales adecuados para limitar impactación alimentaria y pérdida de espacio.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: restablecer contactos proximales adecuados para limitar impactación alimentaria y pérdida de espacio.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en restablecer contactos proximales adecuados para limitar impactación alimentaria y pérdida de espacio.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Restore appropriate proximal contacts to limit food impaction and space loss.",
+      "Clinically: restore appropriate proximal contacts to limit food impaction and space loss.",
+      "Preventive management involves restore appropriate proximal contacts to limit food impaction and space loss."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-022",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "media",
+    "q": "¿Qué debe considerarse en mantenimiento de longitud de arcada?",
+    "q_en": "What should be considered in maintenance of arch length?",
+    "a": [
+      [
+        "Conservar el perímetro de arcada mediante control de factores locales y seguimiento.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: conservar el perímetro de arcada mediante control de factores locales y seguimiento.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en conservar el perímetro de arcada mediante control de factores locales y seguimiento.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Preserve arch perimeter by controlling local factors and monitoring.",
+      "Clinically: preserve arch perimeter by controlling local factors and monitoring.",
+      "Preventive management involves preserve arch perimeter by controlling local factors and monitoring."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-023",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "media",
+    "q": "¿Qué debe considerarse en control de erupción dentaria?",
+    "q_en": "What should be considered in monitoring tooth eruption?",
+    "a": [
+      [
+        "Registrar cronología y simetría eruptiva en controles periódicos.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: registrar cronología y simetría eruptiva en controles periódicos.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en registrar cronología y simetría eruptiva en controles periódicos.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Record eruption chronology and symmetry during periodic reviews.",
+      "Clinically: record eruption chronology and symmetry during periodic reviews.",
+      "Preventive management involves record eruption chronology and symmetry during periodic reviews."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-024",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "media",
+    "q": "¿Qué debe considerarse en secuencia eruptiva alterada?",
+    "q_en": "What should be considered in altered eruption sequence?",
+    "a": [
+      [
+        "Investigar factores locales o sistémicos cuando la secuencia se aparte de lo esperado.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: investigar factores locales o sistémicos cuando la secuencia se aparte de lo esperado.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en investigar factores locales o sistémicos cuando la secuencia se aparte de lo esperado.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Investigate local or systemic factors when the sequence deviates from expectations.",
+      "Clinically: investigate local or systemic factors when the sequence deviates from expectations.",
+      "Preventive management involves investigate local or systemic factors when the sequence deviates from expectations."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-025",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "media",
+    "q": "¿Qué debe considerarse en retención prolongada de dientes temporales?",
+    "q_en": "What should be considered in prolonged retention of primary teeth?",
+    "a": [
+      [
+        "Determinar si la retención interfiere con la erupción del sucesor permanente.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: determinar si la retención interfiere con la erupción del sucesor permanente.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en determinar si la retención interfiere con la erupción del sucesor permanente.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Determine whether retention interferes with permanent successor eruption.",
+      "Clinically: determine whether retention interferes with permanent successor eruption.",
+      "Preventive management involves determine whether retention interferes with permanent successor eruption."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-026",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "media",
+    "q": "¿Qué debe considerarse en anquilosis de dientes temporales?",
+    "q_en": "What should be considered in ankylosis of primary teeth?",
+    "a": [
+      [
+        "Reconocer infraoclusión y valorar evolución y repercusión sobre dientes vecinos.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: reconocer infraoclusión y valorar evolución y repercusión sobre dientes vecinos.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en reconocer infraoclusión y valorar evolución y repercusión sobre dientes vecinos.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Recognize infraocclusion and assess progression and effects on adjacent teeth.",
+      "Clinically: recognize infraocclusion and assess progression and effects on adjacent teeth.",
+      "Preventive management involves recognize infraocclusion and assess progression and effects on adjacent teeth."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-027",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "media",
+    "q": "¿Qué debe considerarse en dientes supernumerarios?",
+    "q_en": "What should be considered in supernumerary teeth?",
+    "a": [
+      [
+        "Detectar obstáculos eruptivos mediante exploración y estudios complementarios indicados.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: detectar obstáculos eruptivos mediante exploración y estudios complementarios indicados.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en detectar obstáculos eruptivos mediante exploración y estudios complementarios indicados.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Detect eruption obstacles through examination and indicated additional studies.",
+      "Clinically: detect eruption obstacles through examination and indicated additional studies.",
+      "Preventive management involves detect eruption obstacles through examination and indicated additional studies."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-028",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "media",
+    "q": "¿Qué debe considerarse en agenesia dental?",
+    "q_en": "What should be considered in dental agenesis?",
+    "a": [
+      [
+        "Identificar ausencia congénita y planificar vigilancia del espacio y dientes sucesores.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: identificar ausencia congénita y planificar vigilancia del espacio y dientes sucesores.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en identificar ausencia congénita y planificar vigilancia del espacio y dientes sucesores.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Identify congenital absence and plan monitoring of space and successor teeth.",
+      "Clinically: identify congenital absence and plan monitoring of space and successor teeth.",
+      "Preventive management involves identify congenital absence and plan monitoring of space and successor teeth."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-029",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "media",
+    "q": "¿Qué debe considerarse en alteraciones de número dentario?",
+    "q_en": "What should be considered in dental number anomalies?",
+    "a": [
+      [
+        "Registrar anomalías y valorar sus consecuencias sobre la oclusión y la erupción.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: registrar anomalías y valorar sus consecuencias sobre la oclusión y la erupción.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en registrar anomalías y valorar sus consecuencias sobre la oclusión y la erupción.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Record anomalies and assess their effects on occlusion and eruption.",
+      "Clinically: record anomalies and assess their effects on occlusion and eruption.",
+      "Preventive management involves record anomalies and assess their effects on occlusion and eruption."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-030",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "media",
+    "q": "¿Qué debe considerarse en alteraciones de tamaño dentario?",
+    "q_en": "What should be considered in dental size anomalies?",
+    "a": [
+      [
+        "Evaluar proporciones dentarias y su relación con el espacio disponible.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: evaluar proporciones dentarias y su relación con el espacio disponible.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en evaluar proporciones dentarias y su relación con el espacio disponible.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Assess tooth proportions and their relationship to available space.",
+      "Clinically: assess tooth proportions and their relationship to available space.",
+      "Preventive management involves assess tooth proportions and their relationship to available space."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-031",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "media",
+    "q": "¿Qué debe considerarse en discrepancia dentaria y longitud de arcada?",
+    "q_en": "What should be considered in tooth-size and arch-length discrepancy?",
+    "a": [
+      [
+        "Identificar discrepancias que puedan comprometer la alineación y erupción futuras.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: identificar discrepancias que puedan comprometer la alineación y erupción futuras.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en identificar discrepancias que puedan comprometer la alineación y erupción futuras.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Identify discrepancies that may compromise future alignment and eruption.",
+      "Clinically: identify discrepancies that may compromise future alignment and eruption.",
+      "Preventive management involves identify discrepancies that may compromise future alignment and eruption."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-032",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "media",
+    "q": "¿Qué debe considerarse en espacios fisiológicos en dentición temporal?",
+    "q_en": "What should be considered in physiologic spacing in primary dentition?",
+    "a": [
+      [
+        "Reconocer espacios fisiológicos como parte del desarrollo normal de muchas denticiones.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: reconocer espacios fisiológicos como parte del desarrollo normal de muchas denticiones.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en reconocer espacios fisiológicos como parte del desarrollo normal de muchas denticiones.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Recognize physiologic spaces as part of normal development in many dentitions.",
+      "Clinically: recognize physiologic spaces as part of normal development in many dentitions.",
+      "Preventive management involves recognize physiologic spaces as part of normal development in many dentitions."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-033",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "media",
+    "q": "¿Qué debe considerarse en espacio de deriva?",
+    "q_en": "What should be considered in leeway space?",
+    "a": [
+      [
+        "Considerar el espacio disponible durante la transición de dentición temporal a permanente.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: considerar el espacio disponible durante la transición de dentición temporal a permanente.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en considerar el espacio disponible durante la transición de dentición temporal a permanente.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Consider available space during transition from primary to permanent dentition.",
+      "Clinically: consider available space during transition from primary to permanent dentition.",
+      "Preventive management involves consider available space during transition from primary to permanent dentition."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-034",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "media",
+    "q": "¿Qué debe considerarse en desarrollo transversal maxilar?",
+    "q_en": "What should be considered in maxillary transverse development?",
+    "a": [
+      [
+        "Vigilar simetría y proporción transversal de las arcadas durante el crecimiento.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: vigilar simetría y proporción transversal de las arcadas durante el crecimiento.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en vigilar simetría y proporción transversal de las arcadas durante el crecimiento.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Monitor arch symmetry and transverse proportions during growth.",
+      "Clinically: monitor arch symmetry and transverse proportions during growth.",
+      "Preventive management involves monitor arch symmetry and transverse proportions during growth."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-035",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "media",
+    "q": "¿Qué debe considerarse en mordida cruzada en desarrollo?",
+    "q_en": "What should be considered in developing crossbite?",
+    "a": [
+      [
+        "Detectar relación transversal invertida y evaluar su origen dental o esqueletal.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: detectar relación transversal invertida y evaluar su origen dental o esqueletal.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en detectar relación transversal invertida y evaluar su origen dental o esqueletal.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Detect an inverted transverse relationship and assess its dental or skeletal origin.",
+      "Clinically: detect an inverted transverse relationship and assess its dental or skeletal origin.",
+      "Preventive management involves detect an inverted transverse relationship and assess its dental or skeletal origin."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-036",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "media",
+    "q": "¿Qué debe considerarse en relación molar en dentición mixta?",
+    "q_en": "What should be considered in molar relationship in mixed dentition?",
+    "a": [
+      [
+        "Registrar la relación de los primeros molares permanentes durante su erupción.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: registrar la relación de los primeros molares permanentes durante su erupción.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en registrar la relación de los primeros molares permanentes durante su erupción.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Record the first permanent molar relationship during eruption.",
+      "Clinically: record the first permanent molar relationship during eruption.",
+      "Preventive management involves record the first permanent molar relationship during eruption."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-037",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "media",
+    "q": "¿Qué debe considerarse en resalte aumentado?",
+    "q_en": "What should be considered in increased overjet?",
+    "a": [
+      [
+        "Medir y vigilar la relación horizontal entre incisivos superiores e inferiores.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: medir y vigilar la relación horizontal entre incisivos superiores e inferiores.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en medir y vigilar la relación horizontal entre incisivos superiores e inferiores.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Measure and monitor the horizontal relationship between upper and lower incisors.",
+      "Clinically: measure and monitor the horizontal relationship between upper and lower incisors.",
+      "Preventive management involves measure and monitor the horizontal relationship between upper and lower incisors."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-038",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "media",
+    "q": "¿Qué debe considerarse en sobremordida profunda?",
+    "q_en": "What should be considered in deep overbite?",
+    "a": [
+      [
+        "Evaluar el solapamiento vertical y posibles factores asociados.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: evaluar el solapamiento vertical y posibles factores asociados.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en evaluar el solapamiento vertical y posibles factores asociados.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Assess vertical overlap and possible associated factors.",
+      "Clinically: assess vertical overlap and possible associated factors.",
+      "Preventive management involves assess vertical overlap and possible associated factors."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-039",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "media",
+    "q": "¿Qué debe considerarse en mordida abierta anterior?",
+    "q_en": "What should be considered in anterior open bite?",
+    "a": [
+      [
+        "Detectar falta de contacto incisal y explorar hábitos o factores funcionales.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: detectar falta de contacto incisal y explorar hábitos o factores funcionales.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en detectar falta de contacto incisal y explorar hábitos o factores funcionales.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Detect lack of incisal contact and investigate habits or functional factors.",
+      "Clinically: detect lack of incisal contact and investigate habits or functional factors.",
+      "Preventive management involves detect lack of incisal contact and investigate habits or functional factors."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-040",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "media",
+    "q": "¿Qué debe considerarse en apiñamiento en dentición mixta?",
+    "q_en": "What should be considered in crowding in mixed dentition?",
+    "a": [
+      [
+        "Cuantificar espacio disponible y valorar la evolución del apiñamiento.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: cuantificar espacio disponible y valorar la evolución del apiñamiento.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en cuantificar espacio disponible y valorar la evolución del apiñamiento.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Quantify available space and assess crowding progression.",
+      "Clinically: quantify available space and assess crowding progression.",
+      "Preventive management involves quantify available space and assess crowding progression."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-041",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "dificil",
+    "q": "¿Qué debe considerarse en línea media desviada?",
+    "q_en": "What should be considered in deviated dental midline?",
+    "a": [
+      [
+        "Identificar desviaciones y determinar si su origen es dental, funcional o esqueletal.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: identificar desviaciones y determinar si su origen es dental, funcional o esqueletal.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en identificar desviaciones y determinar si su origen es dental, funcional o esqueletal.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Identify deviations and determine whether their origin is dental, functional, or skeletal.",
+      "Clinically: identify deviations and determine whether their origin is dental, functional, or skeletal.",
+      "Preventive management involves identify deviations and determine whether their origin is dental, functional, or skeletal."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-042",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "dificil",
+    "q": "¿Qué debe considerarse en prevención de traumatismos dentales?",
+    "q_en": "What should be considered in prevention of dental trauma?",
+    "a": [
+      [
+        "Reducir el riesgo de lesiones mediante educación y medidas preventivas apropiadas.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: reducir el riesgo de lesiones mediante educación y medidas preventivas apropiadas.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en reducir el riesgo de lesiones mediante educación y medidas preventivas apropiadas.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Reduce injury risk through education and appropriate preventive measures.",
+      "Clinically: reduce injury risk through education and appropriate preventive measures.",
+      "Preventive management involves reduce injury risk through education and appropriate preventive measures."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-043",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "dificil",
+    "q": "¿Qué debe considerarse en protección de incisivos protruidos?",
+    "q_en": "What should be considered in protection of protruded incisors?",
+    "a": [
+      [
+        "Valorar la necesidad de protección individual en pacientes con incisivos prominentes.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: valorar la necesidad de protección individual en pacientes con incisivos prominentes.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en valorar la necesidad de protección individual en pacientes con incisivos prominentes.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Assess the need for individual protection in patients with prominent incisors.",
+      "Clinically: assess the need for individual protection in patients with prominent incisors.",
+      "Preventive management involves assess the need for individual protection in patients with prominent incisors."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-044",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "dificil",
+    "q": "¿Qué debe considerarse en educación a padres y cuidadores?",
+    "q_en": "What should be considered in education for parents and caregivers?",
+    "a": [
+      [
+        "Explicar el desarrollo oclusal, los hábitos y los signos que ameritan consulta.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: explicar el desarrollo oclusal, los hábitos y los signos que ameritan consulta.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en explicar el desarrollo oclusal, los hábitos y los signos que ameritan consulta.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Explain occlusal development, habits, and signs that warrant consultation.",
+      "Clinically: explain occlusal development, habits, and signs that warrant consultation.",
+      "Preventive management involves explain occlusal development, habits, and signs that warrant consultation."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-045",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "dificil",
+    "q": "¿Qué debe considerarse en consejería sobre hábitos?",
+    "q_en": "What should be considered in habit counseling?",
+    "a": [
+      [
+        "Establecer estrategias positivas y realistas para modificar hábitos perjudiciales.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: establecer estrategias positivas y realistas para modificar hábitos perjudiciales.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en establecer estrategias positivas y realistas para modificar hábitos perjudiciales.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Establish positive and realistic strategies to modify harmful habits.",
+      "Clinically: establish positive and realistic strategies to modify harmful habits.",
+      "Preventive management involves establish positive and realistic strategies to modify harmful habits."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-046",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "dificil",
+    "q": "¿Qué debe considerarse en colaboración interdisciplinaria?",
+    "q_en": "What should be considered in interdisciplinary collaboration?",
+    "a": [
+      [
+        "Coordinar atención con pediatría, otorrinolaringología u otras disciplinas cuando proceda.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: coordinar atención con pediatría, otorrinolaringología u otras disciplinas cuando proceda.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en coordinar atención con pediatría, otorrinolaringología u otras disciplinas cuando proceda.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Coordinate care with pediatrics, otolaryngology, or other disciplines when appropriate.",
+      "Clinically: coordinate care with pediatrics, otolaryngology, or other disciplines when appropriate.",
+      "Preventive management involves coordinate care with pediatrics, otolaryngology, or other disciplines when appropriate."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-047",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "dificil",
+    "q": "¿Qué debe considerarse en registros para vigilancia ortodóncica?",
+    "q_en": "What should be considered in records for orthodontic monitoring?",
+    "a": [
+      [
+        "Documentar hallazgos comparables para evaluar cambios a lo largo del tiempo.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: documentar hallazgos comparables para evaluar cambios a lo largo del tiempo.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en documentar hallazgos comparables para evaluar cambios a lo largo del tiempo.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Document comparable findings to evaluate changes over time.",
+      "Clinically: document comparable findings to evaluate changes over time.",
+      "Preventive management involves document comparable findings to evaluate changes over time."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-048",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "dificil",
+    "q": "¿Qué debe considerarse en uso justificado de radiografías?",
+    "q_en": "What should be considered in justified use of radiographs?",
+    "a": [
+      [
+        "Solicitar imágenes solo cuando respondan una pregunta clínica y estén justificadas.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: solicitar imágenes solo cuando respondan una pregunta clínica y estén justificadas.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en solicitar imágenes solo cuando respondan una pregunta clínica y estén justificadas.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Request imaging only when it answers a clinical question and is justified.",
+      "Clinically: request imaging only when it answers a clinical question and is justified.",
+      "Preventive management involves request imaging only when it answers a clinical question and is justified."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-049",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "dificil",
+    "q": "¿Qué debe considerarse en intervalos de seguimiento?",
+    "q_en": "What should be considered in follow-up intervals?",
+    "a": [
+      [
+        "Ajustar controles al riesgo individual, etapa de desarrollo y hallazgos clínicos.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: ajustar controles al riesgo individual, etapa de desarrollo y hallazgos clínicos.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en ajustar controles al riesgo individual, etapa de desarrollo y hallazgos clínicos.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Adjust follow-up to individual risk, developmental stage, and clinical findings.",
+      "Clinically: adjust follow-up to individual risk, developmental stage, and clinical findings.",
+      "Preventive management involves adjust follow-up to individual risk, developmental stage, and clinical findings."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  },
+  {
+    "id": "OPR-050",
+    "cat": "Ortodoncia preventiva",
+    "difficulty": "dificil",
+    "q": "¿Qué debe considerarse en criterios de referencia al ortodoncista?",
+    "q_en": "What should be considered in criteria for orthodontic referral?",
+    "a": [
+      [
+        "Referir ante discrepancias complejas, progresión o necesidad de tratamiento especializado.",
+        40,
+        []
+      ],
+      [
+        "En términos clínicos: referir ante discrepancias complejas, progresión o necesidad de tratamiento especializado.",
+        35,
+        []
+      ],
+      [
+        "La conducta preventiva consiste en referir ante discrepancias complejas, progresión o necesidad de tratamiento especializado.",
+        25,
+        []
+      ]
+    ],
+    "a_en": [
+      "Refer cases involving complex discrepancies, progression, or need for specialist treatment.",
+      "Clinically: refer cases involving complex discrepancies, progression, or need for specialist treatment.",
+      "Preventive management involves refer cases involving complex discrepancies, progression, or need for specialist treatment."
+    ],
+    "a_aliases_en": [
+      [],
+      [],
+      []
+    ],
+    "source": "Proffit WR et al. Contemporary Orthodontics, 6th ed.; American Academy of Pediatric Dentistry (AAPD), Management of the Developing Dentition and Occlusion and relevant pediatric oral health policies.",
+    "translation_status": "requires_revision",
+    "review_status": "requires_revision"
+  }
+]
