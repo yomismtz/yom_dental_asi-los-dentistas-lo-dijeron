@@ -31,6 +31,10 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
     await page.evaluate(()=>window.DentistasQuestionsReady);
     const pool=await page.evaluate(()=>({count:window.DentistasQuestionsError?0:document.querySelectorAll('#studyList .studyCard').length,error:window.DentistasQuestionsError||null}));
     assert.equal(pool.error,null,'Question bank failed to load: '+pool.error);
+    await page.locator('#languageToggleHome').click();
+    assert.equal(await page.locator('html').getAttribute('lang'),'en','Home language toggle did not switch to English');
+    await page.locator('#languageToggleHome').click();
+    assert.equal(await page.locator('html').getAttribute('lang'),'es','Home language toggle did not switch back to Spanish');
 
     // Four home destinations and settings controls.
     const homeIds=await page.locator('#home .homeActions button').evaluateAll(xs=>xs.map(x=>x.id));
@@ -59,6 +63,10 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
     await page.locator('#studyStart').click();
     await page.waitForFunction(()=>!document.querySelector('#study').classList.contains('hidden'));
     await page.waitForFunction(()=>document.querySelectorAll('#studyList .studyCard').length>0);
+    await page.locator('#languageToggleStudy').click();
+    assert.equal(await page.locator('html').getAttribute('lang'),'en','Study language toggle did not switch to English');
+    await page.locator('#languageToggleStudy').click();
+    assert.equal(await page.locator('html').getAttribute('lang'),'es','Study language toggle did not switch back to Spanish');
     assert.equal(await page.locator('#studyCategory option').count(),28,'Study mode should expose exactly 27 categories plus All');
     const allStudyCards=await page.locator('#studyList .studyCard').count();
     await page.locator('#studyCategory').selectOption({index:1});
@@ -91,6 +99,14 @@ const mime = {'.html':'text/html','.js':'text/javascript','.css':'text/css','.js
     }
     try {
       await page.waitForFunction(()=>!document.querySelector('#game').classList.contains('hidden'),{timeout:45000});
+    await page.locator('#languageToggle').click();
+    assert.equal(await page.locator('html').getAttribute('lang'),'en','Game language toggle did not switch to English');
+    await page.locator('#languageToggle').click();
+    assert.equal(await page.locator('html').getAttribute('lang'),'es','Game language toggle did not switch back to Spanish');
+    const soundBefore=await page.locator('#soundToggle').getAttribute('aria-label');
+    await page.locator('#soundToggle').click();
+    assert.notEqual(await page.locator('#soundToggle').getAttribute('aria-label'),soundBefore,'Sound toggle did not change its state');
+    await page.locator('#soundToggle').click();
     } catch (error) {
       const diagnostic=await page.evaluate(()=>({
         gameClass:document.querySelector('#game')?.className,
