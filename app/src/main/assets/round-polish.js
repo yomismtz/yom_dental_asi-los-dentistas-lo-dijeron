@@ -38,7 +38,12 @@ function rpRemovePrompt(){
 }
 
 function rpRevealMissingBeforeAdvance(){
-  if(rpReviewing)return true;
+  // Si una revisión anterior fue interrumpida o su nodo se eliminó al cerrar
+  // un modal, no debemos dejar la ronda bloqueada con rpReviewing=true.
+  if(rpReviewing){
+    if($('#roundReviewPrompt'))return true;
+    rpReviewing=false;
+  }
   const missing=rpMissingIndices();
   if(!missing.length)return false;
 
