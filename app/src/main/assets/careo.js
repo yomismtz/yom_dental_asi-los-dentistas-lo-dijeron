@@ -198,7 +198,9 @@ function careoFail(team,isSecond,reason){
     if(close)close.classList.remove('careoNoClose');
     closeModal(false);
     careoLockBoard(true);
-    // nextRound activa la revisión locutada de las respuestas que faltaron.
+    // Al fallar ambos equipos, revelar y locutar las respuestas faltantes
+    // inmediatamente; no esperar a que el moderador pulse "Siguiente ronda".
+    if(typeof rpRevealMissingBeforeAdvance==='function' && rpRevealMissingBeforeAdvance()) return;
     nextRound();
   };
   $('#careoNextNow').onclick=go;
