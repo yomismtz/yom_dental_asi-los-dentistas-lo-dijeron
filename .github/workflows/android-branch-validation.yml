@@ -30,6 +30,9 @@ jobs:
       - name: Validate exact 47 runtime banks
         run: python3 scripts/validate_runtime_banks.py
 
+      - name: Run editorial audit across runtime banks
+        run: python3 scripts/audit_4700.py
+
       - name: Validate tournament rules and documentation
         run: python3 scripts/validate_tournament_rules.py
 
