@@ -95,7 +95,7 @@ Fecha: 2026-12-30. Cambios limitados a `feature/android-concurso-integral-2027`.
 - Incluye validadores existentes, validador de los 47 bancos y comprobaciones de sintaxis JavaScript.
 - Se añadió compilación `assembleDebug` sin subir APK/AAB ni ejecutar despliegues.
 - La ejecución de validación de bancos y sintaxis finalizó correctamente en la ejecución #5 de Actions.
-- La primera configuración del SDK falló porque el runner no tenía la ruta fija `/usr/local/android/sdk/cmdline-tools/latest/bin/sdkmanager`. Se reemplazó por `android-actions/setup-android@v3`; la ejecución posterior de compilación está pendiente de resultado.
+- La primera configuración del SDK falló porque el runner no tenía la ruta fija `/usr/local/android/sdk/cmdline-tools/latest/bin/sdkmanager`. Se reemplazó por `android-actions/setup-android@v4`, que evita solicitar el paquete obsoleto `tools`. La ejecución #9 completó correctamente `assembleDebug`; la ejecución #10 verifica la variante final del comando `sdkmanager` desde PATH.
 
 ### Límites de esta fase
 - No se modificó `main`, Pages, producción ni los PR #1 y #4.
