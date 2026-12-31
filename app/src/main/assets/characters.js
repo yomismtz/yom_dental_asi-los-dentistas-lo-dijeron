@@ -59,9 +59,16 @@ document.head.appendChild(characterStyle);
 function characterFor(teamIndex){return CHARACTERS[teamCharacters[teamIndex]]||CHARACTERS[0];}
 function characterArtHtml(teamIndex,className='winnerCharArt'){const c=characterFor(teamIndex);return `<img class="${className}" src="${c.art}" alt="${c.name}">`;}
 function saveCharacterSettings(){localStorage.setItem('dentistas-characters',JSON.stringify({teamCharacters}));}
+const birdAudioCache=new Map();
 function playCharacterSound(character){
  if(!character?.sound)return;
- try{const a=new Audio(character.sound);a.volume=.9;const p=a.play();if(p?.catch)p.catch(()=>{});}catch(_){}
+ try{
+  let a=birdAudioCache.get(character.sound);
+  if(!a){a=new Audio(character.sound);a.preload='auto';birdAudioCache.set(character.sound,a);}
+  a.pause();a.currentTime=0;a.volume=1;
+  const p=a.play();
+  if(p&&typeof p.catch==='function')p.catch(()=>{});
+ }catch(_){}
 }
 function applyCharacterPalette(){
  const c=characterFor(currentTeam),root=document.documentElement;
