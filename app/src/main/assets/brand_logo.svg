@@ -1,56 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 900" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-labelledby="title desc">
 <title id="title">Así los Dentistas lo Dijeron</title>
-<desc id="desc">Logotipo magenta brillante con un tucán, un diente y un libro abierto para el juego educativo de odontología.</desc>
+<desc id="desc">Emblema brillante de concurso odontológico: un diente sonriente con micrófono, globo de diálogo, instrumental dental y libro abierto sobre fondo magenta y morado. Sin tucán.</desc>
 <defs>
- <linearGradient id="pink" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#ff72d8"/><stop offset=".28" stop-color="#e51aa9"/><stop offset=".67" stop-color="#9c075f"/><stop offset="1" stop-color="#510333"/></linearGradient>
- <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff1fc" stop-opacity=".95"/><stop offset=".22" stop-color="#ff8de5" stop-opacity=".3"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/></linearGradient>
- <linearGradient id="deep" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#9d075f"/><stop offset=".55" stop-color="#5b0640"/><stop offset="1" stop-color="#290321"/></linearGradient>
- <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff08a"/><stop offset=".45" stop-color="#ff9f00"/><stop offset="1" stop-color="#df4200"/></linearGradient>
- <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#aaff49"/><stop offset=".5" stop-color="#20bd52"/><stop offset="1" stop-color="#087b55"/></linearGradient>
- <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffc5ff"/><stop offset=".45" stop-color="#d946d4"/><stop offset="1" stop-color="#6d0b78"/></linearGradient>
- <linearGradient id="cream" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#f3ddea"/></linearGradient>
- <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="10"/><feOffset dy="12"/><feComponentTransfer><feFuncA type="linear" slope=".55"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffb7f0"/><stop offset=".38" stop-color="#a72be0"/><stop offset=".72" stop-color="#5a168e"/><stop offset="1" stop-color="#2b0b51"/></linearGradient>
+ <linearGradient id="pink" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff83df"/><stop offset=".5" stop-color="#ed149f"/><stop offset="1" stop-color="#8b075c"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff5a5"/><stop offset=".5" stop-color="#ffbf27"/><stop offset="1" stop-color="#bd6200"/></linearGradient>
+ <linearGradient id="tooth" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".65" stop-color="#f5f1ff"/><stop offset="1" stop-color="#cfc4ee"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="12"/><feOffset dy="12"/><feComponentTransfer><feFuncA type="linear" slope=".5"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-<!-- Ornamental heart-like flourish -->
-<path d="M88 465C-2 265 89 96 257 86c102-6 167 42 204 118C486 57 591 9 704 49" fill="none" stroke="#57043d" stroke-width="34" stroke-linecap="round"/>
-<path d="M88 465C-2 265 89 96 257 86c102-6 167 42 204 118C486 57 591 9 704 49" fill="none" stroke="url(#pink)" stroke-width="25" stroke-linecap="round"/>
-<path d="M91 455C24 275 109 119 259 111c81-4 138 28 179 91" fill="none" stroke="url(#shine)" stroke-width="5" stroke-linecap="round"/>
-<path d="M70 694C190 846 754 858 891 695" fill="none" stroke="#54043a" stroke-width="22" stroke-linecap="round"/>
-<path d="M70 694C190 846 754 858 891 695" fill="none" stroke="url(#pink)" stroke-width="14" stroke-linecap="round"/>
-<!-- Toucan -->
-<g filter="url(#shadow)" transform="translate(565 30)">
- <path d="M85 175c-6-80 39-132 104-131 65 1 100 53 94 122-4 52-28 92-73 112-53 23-109-9-125-103z" fill="#111326" stroke="#3a1744" stroke-width="10"/>
- <path d="M103 178c-4-55 26-91 67-91 43 0 67 38 64 83-3 43-25 75-61 78-39 3-66-28-70-70z" fill="url(#cream)"/>
- <path d="M111 114c-19-44-8-85 19-104 22 31 25 54 16 82" fill="#111326"/>
- <path d="M148 82c35-43 85-51 120-19-30 5-52 24-67 51" fill="#111326"/>
- <path d="M180 107c-8-29 5-49 30-50 25-1 39 19 33 43-6 24-29 34-49 23z" fill="#fff"/>
- <ellipse cx="213" cy="105" rx="13" ry="17" fill="#171323"/><circle cx="218" cy="99" r="5" fill="#fff"/>
- <path d="M260 104c83-49 184-27 198 21 13 43-39 68-98 70-49 2-92-18-115-47-12-16-7-32 15-44z" fill="url(#gold)" stroke="#771d34" stroke-width="9"/>
- <path d="M276 129c58-18 120-14 165 4-34 29-83 42-130 28-21-7-35-17-35-32z" fill="#ed3d24"/>
- <path d="M282 118c65-22 116-18 153-6" fill="none" stroke="#fff4a8" stroke-width="8" stroke-linecap="round"/>
- <path d="M126 202c-22 31-13 72 19 91 30 18 65 12 89-12-34 0-61-25-70-58z" fill="url(#purple)"/>
- <path d="M125 213c22 12 46 17 73 13" fill="none" stroke="#ffb5f4" stroke-width="7" stroke-linecap="round"/>
- <path d="M168 259c-22 29-30 63-21 95 33-11 57-31 72-59" fill="url(#green)" stroke="#176a50" stroke-width="6"/>
- <path d="M163 286c14-4 27-14 38-28M161 307c19-5 37-19 52-39" fill="none" stroke="#c4ff70" stroke-width="6" stroke-linecap="round"/>
- <path d="M220 283c27 24 52 32 80 26" fill="none" stroke="#ffbb32" stroke-width="10" stroke-linecap="round"/>
- <path d="M210 304l-8 29m42-27-2 30" stroke="#e79a1a" stroke-width="8" stroke-linecap="round"/>
+<circle cx="450" cy="390" r="345" fill="#2b0754" stroke="#48106d" stroke-width="18"/>
+<circle cx="450" cy="390" r="320" fill="url(#ring)" stroke="#ffd65c" stroke-width="20"/>
+<circle cx="450" cy="390" r="285" fill="#8d0878" stroke="#ffb5ed" stroke-width="8"/>
+<g fill="#fff6a5" stroke="#ffb62b" stroke-width="9">
+ <circle cx="450" cy="110" r="22"/><circle cx="645" cy="190" r="22"/><circle cx="730" cy="390" r="22"/><circle cx="645" cy="590" r="22"/><circle cx="450" cy="675" r="22"/><circle cx="255" cy="590" r="22"/><circle cx="170" cy="390" r="22"/><circle cx="255" cy="190" r="22"/>
 </g>
-<!-- Title -->
 <g filter="url(#shadow)">
- <text x="160" y="400" font-family="Georgia, 'Times New Roman', serif" font-size="112" font-weight="bold" fill="url(#cream)" stroke="#650344" stroke-width="14" paint-order="stroke">Así los</text>
- <text x="480" y="555" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="164" font-weight="bold" letter-spacing="-8" fill="url(#pink)" stroke="#4b0333" stroke-width="17" paint-order="stroke">Dentistas</text>
- <text x="480" y="555" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="164" font-weight="bold" letter-spacing="-8" fill="url(#shine)" opacity=".6">Dentistas</text>
- <rect x="120" y="583" width="720" height="125" rx="58" fill="url(#deep)" stroke="#f24ac3" stroke-width="12"/>
- <rect x="132" y="592" width="696" height="105" rx="50" fill="none" stroke="#ffb2ee" stroke-width="4"/>
- <text x="480" y="675" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="92" font-style="italic" font-weight="bold" fill="#fff8ff" stroke="#6a0649" stroke-width="2" paint-order="stroke">lo Dijeron</text>
+ <path d="M450 205c-65-78-198-40-207 72-5 65 30 111 44 175l34 148c10 42 48 54 75 20l54-68 54 68c27 34 65 22 75-20l34-148c14-64 49-110 44-175-9-112-142-150-207-72z" fill="url(#tooth)" stroke="#512078" stroke-width="18" stroke-linejoin="round"/>
+ <path d="M332 300c20-35 57-42 84-19M484 281c27-23 64-16 84 19" fill="none" stroke="#48105f" stroke-width="22" stroke-linecap="round"/>
+ <ellipse cx="355" cy="365" rx="23" ry="29" fill="#ec7bc6"/><ellipse cx="545" cy="365" rx="23" ry="29" fill="#ec7bc6"/>
+ <path d="M390 400c30 43 90 43 120 0-2 61-118 61-120 0z" fill="#9d126f" stroke="#5a125e" stroke-width="10"/>
+ <path d="M530 485c64-10 96-55 96-106" fill="none" stroke="#5a1b8e" stroke-width="19" stroke-linecap="round"/>
+ <circle cx="627" cy="370" r="31" fill="#ed38c0" stroke="#541277" stroke-width="12"/>
 </g>
-<!-- Open book and tooth -->
-<g filter="url(#shadow)" transform="translate(260 710)">
- <path d="M0 67Q104 4 220 62Q336 4 440 67L440 135Q331 79 220 132Q109 79 0 135z" fill="url(#cream)" stroke="#8e155f" stroke-width="9"/>
- <path d="M220 62v70M18 84q94-47 183-8M422 84q-94-47-183-8" fill="none" stroke="#d89abb" stroke-width="6" stroke-linecap="round"/>
- <path d="M177 7c-30-18-64 2-61 39 3 33 20 50 30 81 9 26 20 26 29 0 10-30 26-48 29-81 3-37-31-57-57-39z" fill="#fff" stroke="#9b176d" stroke-width="9"/>
- <path d="M144 29q31-20 61 0" fill="none" stroke="#ffe2f6" stroke-width="7" stroke-linecap="round"/>
- <path d="M78 25l-25-20M363 25l25-20" stroke="#f16bcf" stroke-width="9" stroke-linecap="round"/>
-</g>
+<!-- Speech bubble -->
+<path d="M550 100h190c47 0 76 28 76 68v65c0 42-29 69-76 69h-62l-56 43 10-43h-82c-43 0-69-27-69-69v-65c0-40 26-68 69-68z" fill="#fff" stroke="#8e1599" stroke-width="16"/>
+<text x="652" y="239" text-anchor="middle" font-family="Arial,sans-serif" font-size="115" font-weight="900" fill="#52116f">”</text>
+<!-- Dental tools -->
+<g fill="none" stroke="#d8caff" stroke-width="18" stroke-linecap="round"><path d="M190 500l-50 105 32 18 56-105"/><path d="M700 510l62 100-28 18-68-98"/></g>
+<circle cx="180" cy="490" r="32" fill="#e8f6ff" stroke="#562080" stroke-width="12"/>
+<!-- Open book and buzzer -->
+<path d="M100 720c120-64 240-55 350 22 110-77 230-86 350-22l-22 104c-116-47-223-37-328 33-105-70-212-80-328-33z" fill="#fff" stroke="#6a168b" stroke-width="18" stroke-linejoin="round"/>
+<path d="M450 742v117" stroke="#c4a5e8" stroke-width="9"/>
+<ellipse cx="450" cy="733" rx="150" ry="62" fill="#4b126d" stroke="#ffd15b" stroke-width="15"/>
+<ellipse cx="450" cy="710" rx="120" ry="50" fill="url(#pink)" stroke="#ffd15b" stroke-width="13"/>
+<path d="M420 645l-18-42m48 36v-48m48 54 18-42" stroke="#fff36e" stroke-width="15" stroke-linecap="round"/>
+<text x="450" y="55" text-anchor="middle" font-family="Arial,sans-serif" font-size="36" font-weight="900" fill="#fff">ASÍ LOS DENTISTAS LO DIJERON</text>
 </svg>
