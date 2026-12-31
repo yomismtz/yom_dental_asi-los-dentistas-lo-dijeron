@@ -1,0 +1,39 @@
+name: Android branch validation
+
+on:
+  push:
+    branches:
+      - feature/android-concurso-integral-2027
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Validate 45 original categories
+        run: python3 scripts/validate_45_categories.py
+
+      - name: Validate legacy main question bank
+        run: python3 scripts/validate_main_question_bank.py
+
+      - name: Validate exact 47 runtime banks
+        run: python3 scripts/validate_runtime_banks.py
+
+      - name: Check JavaScript syntax
+        run: |
+          node --check app/src/main/assets/questions-loader.js
+          node --check app/src/main/assets/app.js
+          node --check app/src/main/assets/specialties.js
+          node --check app/src/main/assets/offline-remote.js
+          node --check app/src/main/assets/offline-modes.js
