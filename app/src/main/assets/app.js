@@ -337,7 +337,7 @@ function addStrike(reason = 'manual') {
       phase = 'over';
       updateStrikesUI();
       updateTurnUI();
-      if (typeof rpRevealMissingBeforeAdvance === 'function' && rpRevealMissingBeforeAdvance()) {
+      if (typeof rpStartManualReview === 'function' && rpStartManualReview()) {
         return;
       }
       openModal(
