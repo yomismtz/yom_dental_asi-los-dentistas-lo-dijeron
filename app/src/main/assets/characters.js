@@ -31,7 +31,7 @@ const CHARACTERS = [
  {name:'GOLONDRINA',art:'Golondrina.png',sound:'Golondrina.mp3',colors:['#263e5b','#9eb6c8','#b75c43'],icon:'🐦'},
  {name:'PAJARITO CANTOR',art:'Pajarito cantor sobre rama con hojas.png',sound:'Ruiseñor.mp3',colors:['#9a754d','#d8bd8d','#6f946a'],icon:'🐦'},
  {name:'URRACA',art:'Urraca colorida en una rama.png',sound:'Urraca.m4a',colors:['#315a70','#9db7bd','#d7a84d'],icon:'🐦'}
-].map(c=>({...c,art:'birds/'+encodeURI(c.art),sound:c.sound?encodeURI(c.sound):null}));
+].map(c=>({...c,cardArt:'aves-dentistas-seleccion/'+encodeURI({"AGAPORNIS":"Agaporni.png","AVESTRUZ":"avestruz.png","BUITRE":"buitre.png","BÚHO REAL":"buho.png","CACATÚA NINFA":"cacaua o ninfa.png","CARDENAL ROJO":"cardenal.png","CISNE":"cisne.png","COLIBRÍ":"colibri.png","COLORÍN SIETE COLORES":"colorin.png","CUERVO":"cuervo.png","CÓNDOR ANDINO":"condor.png","FAISÁN":"faisan.png","FLAMENCO":"flamenco.png","GALLO":"Gallo.png","GUACAMAYA ROJA":"guacamayo rojo.png","GUACAMAYO AZUL":"guacamayo azul.png","LORO CABEZA AMARILLA":"loro cabeza amarila.png","PALOMA":"paloma.png","PATO ÁNADE":"Pato.png","PAVO REAL":"Pavoreal.png","PELICANO":"Pelicano.png","PÁJARO CARPINTERO":"pajaro carpintero.png","QUETZAL":"Quetzal.png","TUCÁN":"tucan.png","TÁNGARA DEL PARAÍSO":"Tangara 7 colores.png","CENZONTLE":"cenzontle.png","CHACHALACA":"Chachalaca.png","GOLONDRINA":"golondrina.png","PAJARITO CANTOR":"Ruiseñor.png","URRACA":"Urraca.png"}[c.name]),art:'birds/'+encodeURI(c.art),sound:c.sound?encodeURI(c.sound):null}));
 
 let teamCharacters=[0,13];
 (function loadCharacterSettings(){
@@ -43,10 +43,10 @@ characterStyle.textContent=`
 .setupTeam{min-width:0;border:1px solid #9d743e;border-radius:16px;padding:.8rem;background:#0c0505}
 .setupTeam h3{margin:.1rem 0 .7rem;color:#ffe1a1}
 .teamInput{width:100%;padding:.75rem;border:1px solid #b99151;border-radius:10px;background:#240707;color:white;font:inherit;font-weight:800}
-.characterGrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.4rem;margin-top:.75rem;max-height:46vh;overflow-y:auto}
-.characterCard{min-width:0;min-height:88px;border:1px solid #704b28;border-radius:12px;background:#260808;padding:.35rem .15rem;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.18rem}
-.characterCard .charArt{width:100%;height:62px;object-fit:contain}
-.characterCard .charName{font-size:.62rem;font-weight:900;text-align:center;line-height:1.12}
+.characterGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.65rem;margin-top:.75rem;max-height:58vh;overflow-y:auto;padding:.15rem}
+.characterCard{min-width:0;min-height:168px;border:2px solid #704b28;border-radius:14px;background:#260808;padding:.45rem;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:.35rem;overflow:hidden}
+.characterCard .charArt{display:block;width:100%;height:128px;object-fit:contain;border-radius:9px}
+.characterCard .charName{font-size:.76rem;font-weight:900;text-align:center;line-height:1.15;min-height:1.8em;display:flex;align-items:center;justify-content:center}
 .characterCard.selected{border:2px solid #ffd36e;background:#493017;box-shadow:0 0 12px #b76b16}
 .characterCard.unavailable{opacity:.3}
 .setupStart{margin-top:1rem;width:100%;padding:1rem;border:2px solid #f1c56b;border-radius:14px;background:#a60b0b;font-weight:900;font-size:1.15rem}
@@ -54,15 +54,15 @@ characterStyle.textContent=`
 .teamName .avatarArt{width:30px;height:30px;object-fit:contain;vertical-align:middle;margin-right:.3rem}
 .winnerStage{text-align:center;padding:.5rem}
 .winnerCharacters{font-size:clamp(70px,13vw,150px);line-height:1.1;margin:.25rem 0}
-.winnerCharArt{width:clamp(92px,15vw,180px);height:clamp(92px,15vw,180px);object-fit:contain;vertical-align:middle}
+.winnerCharArt{width:clamp(130px,22vw,250px);height:clamp(150px,26vw,290px);object-fit:contain;vertical-align:middle;border-radius:16px}
 .winnerName{font-size:clamp(26px,4vw,48px);font-weight:900;color:#ffe09a;margin:.4rem 0}
 .winnerScore{font-size:clamp(22px,3vw,38px);font-weight:900}
-@media(max-width:760px){.setupTeams{grid-template-columns:1fr}.characterGrid{grid-template-columns:repeat(5,minmax(0,1fr));max-height:34vh}}
+@media(max-width:760px){.setupTeams{grid-template-columns:1fr}.characterGrid{grid-template-columns:repeat(2,minmax(0,1fr));max-height:48vh}.characterCard{min-height:158px}.characterCard .charArt{height:116px}}
 `;
 document.head.appendChild(characterStyle);
 
 function characterFor(teamIndex){return CHARACTERS[teamCharacters[teamIndex]]||CHARACTERS[0];}
-function characterArtHtml(teamIndex,className='winnerCharArt'){const c=characterFor(teamIndex);return `<img class="${className}" src="${c.art}" alt="${c.name}">`;}
+function characterArtHtml(teamIndex,className='winnerCharArt'){const c=characterFor(teamIndex);return `<img class="${className}" src="${c.cardArt}" alt="${c.name} y su dentista">`;}
 function saveCharacterSettings(){localStorage.setItem('dentistas-characters',JSON.stringify({teamCharacters}));}
 const birdAudioCache=new Map();
 function playCharacterSound(character){
@@ -92,7 +92,7 @@ updateTurnUI=function updateTurnUIWithBirds(){
  const c=characterFor(currentTeam);turn.textContent=(phase==='steal'?'ROBO: ':'TURNO: ')+c.icon+' '+teamNames[currentTeam];
 };
 function setupCharacterCards(teamIndex,container){
- container.innerHTML=CHARACTERS.map((c,i)=>`<button type="button" class="characterCard ${teamCharacters[teamIndex]===i?'selected':''}" data-character="${i}"><img class="charArt" src="${c.art}" alt="${c.name}"><span class="charName">${c.name}</span></button>`).join('');
+ container.innerHTML=CHARACTERS.map((c,i)=>`<button type="button" class="characterCard ${teamCharacters[teamIndex]===i?'selected':''}" data-character="${i}"><img class="charArt" src="${c.cardArt}" alt="${c.name} y su dentista"><span class="charName">${c.name}</span></button>`).join('');
  const refresh=()=>container.querySelectorAll('.characterCard').forEach(card=>{const i=Number(card.dataset.character);card.classList.toggle('selected',teamCharacters[teamIndex]===i);card.classList.toggle('unavailable',teamCharacters[1-teamIndex]===i&&teamCharacters[teamIndex]!==i);});
  container.querySelectorAll('.characterCard').forEach(card=>card.onclick=()=>{
   const i=Number(card.dataset.character);if(teamCharacters[1-teamIndex]===i)return;
