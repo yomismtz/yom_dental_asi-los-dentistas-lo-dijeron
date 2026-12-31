@@ -5,6 +5,7 @@ def uploadStorePassword = System.getenv('UPLOAD_STORE_PASSWORD')
 def uploadKeyAlias = System.getenv('UPLOAD_KEY_ALIAS')
 def uploadKeyPassword = System.getenv('UPLOAD_KEY_PASSWORD')
 def hasUploadSigning = uploadKeystorePath && uploadStorePassword && uploadKeyAlias && uploadKeyPassword
+def uploadKeystoreExists = uploadKeystorePath && file(uploadKeystorePath).isFile()
 
 android {
     namespace 'com.uam.cientodentistas'
@@ -19,7 +20,7 @@ android {
     }
 
     signingConfigs {
-        if (hasUploadSigning) {
+        if (hasUploadSigning && uploadKeystoreExists) {
             release {
                 storeFile file(uploadKeystorePath)
                 storePassword uploadStorePassword
@@ -32,12 +33,27 @@ android {
     buildTypes {
         release {
             minifyEnabled false
-            if (hasUploadSigning) {
+            if (hasUploadSigning && uploadKeystoreExists) {
                 signingConfig signingConfigs.release
-            } else {
-                // Fallback únicamente para generar un APK/AAB instalable de prueba; no es apto para Play Console.
-                signingConfig signingConfigs.debug
             }
+            // Sin credenciales válidas, Release no recibe la firma debug.
         }
+    }
+}
+
+// Evita producir APK/AAB Release sin la clave de distribución configurada.
+// assembleDebug sigue funcionando sin secretos ni keystore.
+gradle.taskGraph.whenReady { graph ->
+    def requestsRelease = graph.allTasks.any { task ->
+        task.name in ['assembleRelease', 'bundleRelease'] ||
+            task.name.startsWith('packageRelease') ||
+            task.name.startsWith('signRelease')
+    }
+    if (requestsRelease && (!hasUploadSigning || !uploadKeystoreExists)) {
+        throw new GradleException(
+            'No se puede compilar Release: configura UPLOAD_KEYSTORE_PATH, ' +
+            'UPLOAD_STORE_PASSWORD, UPLOAD_KEY_ALIAS y UPLOAD_KEY_PASSWORD ' +
+            'con un keystore de distribución válido. Debug no requiere estos datos.'
+        )
     }
 }
