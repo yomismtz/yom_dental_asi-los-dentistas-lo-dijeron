@@ -35,3 +35,34 @@ body{background:radial-gradient(circle at 82% 0,#48206b 0,#21113b 30%,var(--bg) 
 .score-orb{border-color:#ffd52e;background:#160c28;box-shadow:0 0 50px rgba(255,213,46,.2),inset 0 0 35px rgba(121,40,189,.18)}
 footer{background:#0d0719;border-top-color:#493064}
 footer a{color:#35d6ca}
+
+
+/* Identidad actual del concurso odontológico: magenta, violeta y oro */
+:root{
+ --bg:#160b25;--bg2:#25113d;--panel:#32164f;--panel2:#3b1a5c;
+ --gold:#ffd45c;--gold2:#f2a928;--text:#fffaff;--muted:#dfd0eb;
+ --line:#70418d;--sky:#e45ac2;--green:#65d9b5;
+ --purple:#8c28bd;--orange:#f2a928;
+}
+body{background:radial-gradient(circle at 82% 0,#55206f 0,#28113f 32%,var(--bg) 70%,#090611 100%)}
+.nav{background:rgba(18,7,31,.94);border-bottom-color:rgba(255,212,92,.3)}
+.brand-mark-image{background:#fff}
+.nav nav a:hover,.hero h1 span{color:#ffd45c}
+.button{border-color:#70418d;background:rgba(53,23,78,.9)}
+.button.primary{color:#fff;background:linear-gradient(135deg,#a52cba,#64218f);border-color:#d58be7}
+.logo-shell{background:radial-gradient(circle at 50% 35%,#70238c 0,#35134e 55%,#160923 100%);border-color:#ffd45c}
+.stats article{border-color:rgba(255,212,92,.3);background:linear-gradient(180deg,#3a1c55,#1b0e2d)}
+.section.alt{background:linear-gradient(180deg,rgba(22,9,38,.8),rgba(46,17,68,.93));border-color:rgba(228,90,194,.2)}
+.card{border-color:#63377e;background:linear-gradient(180deg,#3b1b58,#1d0e30)}
+.card .icon,.progress-path article>span{background:rgba(228,90,194,.14);color:#f18bd8}
+.rounds div{background:#1c0e2d;border-color:#59316f}
+.content-pills span{border-color:#70418d;background:#321747}
+.notice{border-left-color:#e45ac2;background:#321747}
+.progress-path article{border-color:#63377e;background:linear-gradient(90deg,#3b1b58,#1d0e30)}
+.progress-path strong,.policy h2{color:#ffd45c}
+.final-card{border-color:rgba(255,212,92,.6);background:radial-gradient(circle at 90% 50%,rgba(228,90,194,.15),transparent 28%),linear-gradient(135deg,#55206f,#1b0d2d)}
+.score-orb{border-color:#ffd45c;background:#180b28}
+footer{background:#100719;border-top-color:#56316d}
+footer a{color:#f18bd8}
+.site-slogan-text{font-size:clamp(1.1rem,2vw,1.45rem);font-weight:850;color:#f3c8ec;letter-spacing:.02em;margin:1rem 0}
+@media(max-width:650px){.site-slogan-text{font-size:1.05rem}}
