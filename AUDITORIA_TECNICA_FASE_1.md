@@ -69,3 +69,35 @@ El reconocimiento usa `RecognizerIntent.ACTION_RECOGNIZE_SPEECH`, es decir, un s
 ## Estado
 Fase 0: rama creada y verificada.
 Fase 1: auditoría estática y de CI documentada. No se han aplicado correcciones funcionales ni se ha publicado ningún artefacto.
+
+
+## Fase 2 — Correcciones P1 aplicadas en rama de trabajo
+
+Fecha: 2026-12-30. Cambios limitados a `feature/android-concurso-integral-2027`.
+
+### Android / WebView
+- Se corrigió la comprobación de permisos de Bluetooth y Wi-Fi cercano para que Android 13+ no quede excluido por una condición anterior.
+- La solicitud de permisos ahora construye la lista según la versión de Android.
+- Se deshabilitó el acceso de un origen `file://` a otros archivos `file://`, el acceso universal desde archivos y el contenido mixto.
+- Se agregó política de navegación: se permiten únicamente recursos bajo `file:///android_asset/`; las URL HTTPS se derivan al navegador externo y los demás esquemas se bloquean.
+- Se restringió `AndroidAssets.readText` a nombres de bancos JSON previstos, en lugar de permitir leer cualquier asset por nombre.
+- No se modificaron los bancos ni la lógica de juego.
+
+### Validación de los bancos runtime
+- Se añadió `scripts/validate_runtime_banks.py`, que valida los 47 archivos declarados por `BANK_FILES`.
+- El validador admite los dos formatos que existen en el árbol: listas de preguntas y objetos con `questions[]`; también valida respuestas en pares `[texto, puntos]`, objetos `{text, points}` y bancos con `accepted_answers/game_weights`.
+- Se verificaron 5,100 registros brutos (4,500 en los 45 bancos originales y 600 en los dos bancos ampliados).
+- Se detectaron 262 prompts repetidos entre los registros ampliados; el runtime ya elimina duplicados al normalizar el conjunto. El validador los informa, no los trata como fallo estructural.
+- Se detectó una respuesta duplicada en `bank44_original_13.json`, pregunta 12 («procedimiento autorizado»). Se deja como advertencia editorial; no se cambió el contenido clínico sin revisión académica.
+
+### CI de desarrollo
+- Se añadió `.github/workflows/android-branch-validation.yml`, limitado a esta rama y a ejecución manual.
+- Incluye validadores existentes, validador de los 47 bancos y comprobaciones de sintaxis JavaScript.
+- Se añadió compilación `assembleDebug` sin subir APK/AAB ni ejecutar despliegues.
+- La ejecución de validación de bancos y sintaxis finalizó correctamente en la ejecución #5 de Actions.
+- La primera configuración del SDK falló porque el runner no tenía la ruta fija `/usr/local/android/sdk/cmdline-tools/latest/bin/sdkmanager`. Se reemplazó por `android-actions/setup-android@v3`; la ejecución posterior de compilación está pendiente de resultado.
+
+### Límites de esta fase
+- No se modificó `main`, Pages, producción ni los PR #1 y #4.
+- No se generó ni publicó un APK/AAB de distribución.
+- La compilación Android y las pruebas de WebView en dispositivos físicos todavía no se consideran verificadas hasta que concluya el workflow y se prueben los flujos en Android real.
