@@ -190,4 +190,66 @@ startNewGame=function(){
   rpBaseStartNewGame();
 };
 
+
+// Revisión manual cuando ninguno de los dos equipos encuentra respuestas.
+// El tablero permanece visible y el moderador toca cada casilla para descubrirla.
+function rpStartManualReview(){
+  if(rpReviewing)return true;
+  const missing=rpMissingIndices();
+  if(!missing.length)return false;
+  rpReviewing=true;
+  stopTimer();
+  if(typeof careoStopClock==='function')careoStopClock();
+  try{if(window.Android&&Android.closeRemoteBuzz)Android.closeRemoteBuzz();}catch(_){}
+  closeModal(false);
+  phase='over';
+  updateTurnUI();
+  rpRemovePrompt();
+  const prompt=document.createElement('div');
+  prompt.id='roundReviewPrompt';
+  prompt.className='roundReviewPrompt';
+  prompt.innerHTML='<div><b>📋 RONDA SIN ACIERTOS</b><span id="roundReviewStatus">Toca las respuestas ocultas del tablero para descubrirlas.</span></div><button id="roundReviewContinue" disabled>'+(roundIndex>=questions.length-1?'VER RESULTADO FINAL ▶':'SIGUIENTE RONDA ▶')+'</button>';
+  document.body.appendChild(prompt);
+  const box=$('#answers');
+  if(box)box.classList.add('roundManualReview');
+  const update=()=>{
+    const left=rpMissingIndices().length;
+    const status=$('#roundReviewStatus');
+    if(status)status.textContent=left?('Faltan '+left+' respuesta'+(left===1?'':'s')+'. Toca otra casilla.'):'✓ Todas las respuestas fueron descubiertas.';
+    const next=$('#roundReviewContinue');
+    if(next)next.disabled=left>0;
+  };
+  if(box){
+    Array.from(box.children).forEach((btn,idx)=>{
+      if(!missing.includes(idx))return;
+      btn.classList.remove('covered');
+      btn.classList.add('covered','manualReviewAnswer');
+      btn.disabled=false;
+      btn.style.pointerEvents='auto';
+      btn.setAttribute('aria-label','Tocar para revelar respuesta '+(idx+1));
+      btn.onclick=()=>{
+        if(revealed[idx])return;
+        revealed[idx]=true;
+        btn.classList.remove('covered','manualReviewAnswer');
+        btn.classList.add('revealed','missedAnswer');
+        btn.setAttribute('aria-label','Respuesta revelada: '+String(rpCurrentAnswers()[idx]?.[0]||''));
+        if(typeof tvSfx==='function')tvSfx('review');
+        else if(typeof play==='function'&&audio?.good)play(audio.good);
+        update();
+        if(typeof orSync==='function')orSync();
+      };
+    });
+  }
+  update();
+  $('#roundReviewContinue').onclick=()=>{
+    if(rpMissingIndices().length)return;
+    rpRemovePrompt();
+    if(box)box.classList.remove('roundManualReview');
+    rpReviewing=false;
+    rpSkipReviewOnce=true;
+    nextRound();
+  };
+  return true;
+}
+
 rpSyncAnswerCount();
