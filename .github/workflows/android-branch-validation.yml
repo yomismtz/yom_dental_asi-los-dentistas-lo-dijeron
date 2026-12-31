@@ -67,8 +67,16 @@ jobs:
         with:
           gradle-version: '8.13'
 
-      - name: Compile debug variant (no release artifacts)
+      - name: Compile debug variant
         run: gradle --no-daemon assembleDebug
+
+      - name: Upload Debug APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: asi-los-dentistas-debug-apk
+          path: app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
+          retention-days: 14
 
       - name: Verify Release refuses to build without distribution signing
         shell: bash
