@@ -101,3 +101,16 @@ Fecha: 2026-12-30. Cambios limitados a `feature/android-concurso-integral-2027`.
 - No se modificó `main`, Pages, producción ni los PR #1 y #4.
 - No se generó ni publicó un APK/AAB de distribución.
 - La compilación Android y las pruebas de WebView en dispositivos físicos todavía no se consideran verificadas hasta que concluya el workflow y se prueben los flujos en Android real.
+
+
+## Fase 3 — Reglas del concurso y documentación unificadas
+
+Fecha: 2026-12-30. Cambios limitados a `feature/android-concurso-integral-2027`.
+
+- Se estableció como referencia documental el contrato implementado por `app.js`, `v2.js`, `specialties.js` y `careo.js`: 8 rondas; multiplicadores ×1 (rondas 1–2), ×2 (3–4) y ×3 (5–8); cronómetro predeterminado de 30 segundos.
+- Se documentó que el cronómetro puede configurarse en 10, 15, 20 o 30 segundos. Por tanto, «30 segundos» es el valor inicial, no una duración invariable.
+- Se describieron strikes, cambio de turno, robo de una sola respuesta, pérdida del Banco, asignación manual y desempate sin modificar la lógica de puntuación.
+- Se corrigió el inventario documental: el runtime carga 47 archivos y 5,100 registros brutos; el número efectivo de preguntas únicas puede ser menor por deduplicación y filtros.
+- Se corrigieron los requisitos de compilación para coincidir con el workflow de esta rama (JDK 17, Android SDK 36, Gradle 8.13) y se retiró la afirmación de que el workflow actual sube un APK como artefacto.
+- Se añadió `scripts/validate_tournament_rules.py` y se integró al workflow branch-only para comprobar que constantes, multiplicadores, opciones de tiempo e instrucciones no vuelvan a divergir.
+- No se modificaron preguntas, respuestas, ponderaciones, algoritmos de puntuación, tiempos predeterminados ni lógica de turnos.
