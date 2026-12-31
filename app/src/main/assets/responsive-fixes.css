@@ -131,3 +131,78 @@ html,body{min-height:100%;min-height:100dvh}
  #game .team strong{font-size:clamp(17px,3vw,24px)}
  #game .teamName,#game .award,#game .centerControls button{font-size:clamp(8px,1.3vw,11px);min-height:25px;padding:.15rem .25rem}
 }
+
+
+/* Marcador adaptable: controles con salto de línea en ventanas estrechas. */
+@media(max-width:760px){
+  #game .scorebar{
+    display:grid;
+    grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+    grid-template-rows:minmax(0,1fr) auto;
+    grid-template-areas:"one two" "controls controls";
+    align-items:stretch;
+    gap:clamp(3px,1vw,8px);
+    padding:clamp(3px,1vh,8px);
+    overflow:visible;
+  }
+  #game .teamOne{grid-area:one;min-width:0}
+  #game .teamTwo{grid-area:two;min-width:0}
+  #game .team{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto;align-content:center;min-width:0}
+  #game .teamName{grid-column:1/-1;width:100%;min-width:0;overflow:hidden;text-overflow:ellipsis}
+  #game .team .award{min-width:0;white-space:normal;line-height:1.05}
+  #game .centerControls{
+    grid-area:controls;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    align-items:center;
+    width:100%;
+    min-width:0;
+    gap:clamp(4px,1.2vw,10px);
+  }
+  #game .centerControls button{
+    flex:1 1 30%;
+    min-width:0;
+    max-width:220px;
+    min-height:34px;
+    white-space:normal;
+    overflow-wrap:anywhere;
+    line-height:1.05;
+  }
+}
+@media(max-width:420px){
+  #game .scorebar{flex-basis:25%;height:25%;grid-template-rows:minmax(0,1fr) auto}
+  #game .team{padding:2px;gap:2px}
+  #game .teamName{font-size:clamp(9px,2.8vw,12px);min-height:25px}
+  #game .team strong{font-size:clamp(18px,5.5vw,26px)}
+  #game .team .award{font-size:clamp(8px,2.4vw,10px);min-height:27px;padding:3px 2px}
+  #game .centerControls button{flex-basis:30%;font-size:clamp(9px,2.7vw,12px);padding:5px 3px}
+}
+
+/* En vertical, el tablero usa el alto disponible y el marcador pasa a dos filas. */
+@media(orientation:portrait) and (max-width:760px){
+  #game .topbar{flex-basis:8%;height:8%;min-height:36px;gap:clamp(2px,.7vw,6px);padding-inline:1%}
+  #game .iconBtn{min-width:clamp(30px,8vw,42px);height:34px;padding:2px;font-size:clamp(15px,4vw,20px)}
+  #game .roundInfo{gap:clamp(3px,1vw,8px);min-width:0;flex-wrap:wrap;line-height:1}
+  #game .roundInfo #round{font-size:clamp(11px,3.1vw,17px)}
+  #game .roundInfo #progress{font-size:clamp(9px,2.5vw,12px)}
+  #game .roundInfo #turn{font-size:clamp(8px,2.2vw,11px);padding:2px 5px}
+  #game .board{flex:1 1 auto;min-height:0;height:auto;padding:clamp(5px,1.4vh,12px) clamp(6px,2vw,14px);border-radius:14px}
+  #game .questionRow{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:5px}
+  #game .questionRow h1{grid-column:1/-1;font-size:clamp(14px,4vw,21px);overflow-wrap:anywhere}
+  #game .timerBox,#game .bank{min-width:0;padding:3px 5px}
+  #game .timerBox strong,#game .bank strong{font-size:clamp(17px,5vw,26px)}
+  #game .answers{min-height:0;overflow:hidden;gap:clamp(3px,.7vh,7px)}
+  #game .answer,#game .answers[data-count="4"] .answer,#game .answers[data-count="5"] .answer{
+    min-height:0;flex:1 1 0;font-size:clamp(11px,3.2vw,16px);line-height:1.08;padding:3px 5px;gap:5px
+  }
+  #game .scorebar{flex:0 0 25%;height:25%;min-height:0}
+  #game .centerControls{flex-wrap:wrap}
+}
+@media(orientation:portrait) and (max-height:700px){
+  #game .topbar{flex-basis:9%;height:9%}
+  #game .scorebar{flex-basis:27%;height:27%}
+  #game .board{padding-block:4px}
+  #game .questionRow{margin-bottom:2px}
+  #game .strikes{font-size:clamp(13px,3.5vw,20px)}
+}
