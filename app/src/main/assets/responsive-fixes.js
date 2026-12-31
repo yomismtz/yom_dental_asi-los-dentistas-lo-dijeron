@@ -47,9 +47,9 @@
     return result;
   };
   function reviewWhenRoundEnds(previousPhase){
-    if(previousPhase==='over'||window.phase!=='over')return;
+    if(previousPhase==='over'||phase!=='over')return;
     setTimeout(()=>{
-      if(window.phase==='over')window.rpRevealMissingBeforeAdvance();
+      if(phase==='over')rpRevealMissingBeforeAdvance();
     },0);
   }
   if(typeof window.addStrike==='function'){
