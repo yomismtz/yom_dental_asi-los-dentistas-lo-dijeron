@@ -25,7 +25,12 @@ const CHARACTERS = [
  {name:'PÁJARO CARPINTERO',art:'Pájaro Carpintero en el Tronco.png',sound:'Pajaro carpintero.m4a',colors:['#c94335','#252d36','#e2b36b'],icon:'🐦'},
  {name:'QUETZAL',art:'Quetzal Adorable de Plumas Esmeralda.png',sound:'quetzal.mp3',colors:['#087f65','#18a58b','#e04b3f'],icon:'🐦'},
  {name:'TUCÁN',art:'Tucán colorido de estilo mascotín.png',sound:'tucan.mp3',colors:['#25283a','#f0a52c','#e34b49'],icon:'🦜'},
- {name:'TÁNGARA DEL PARAÍSO',art:'Tángara del paraíso sobre una rama.png',sound:'Tángara del paraíso.mp3',colors:['#269a74','#e1b63d','#4376b8'],icon:'🐦'}
+ {name:'TÁNGARA DEL PARAÍSO',art:'Tángara del paraíso sobre una rama.png',sound:'Tángara del paraíso.mp3',colors:['#269a74','#e1b63d','#4376b8'],icon:'🐦'},
+ {name:'CENZONTLE',art:'Cenzontle cantor sobre rama.png',sound:'Cenzontle (mp3cut.net).mp3',colors:['#8a7764','#c8b69b','#6d8b78'],icon:'🐦'},
+ {name:'CHACHALACA',art:'Chachalaca caricaturesca con plumaje colorido.png',sound:'Chachalaca.mp3',colors:['#9a7048','#d7ad6c','#527b52'],icon:'🐦'},
+ {name:'GOLONDRINA',art:'Golondrina.png',sound:'Golondrina.mp3',colors:['#263e5b','#9eb6c8','#b75c43'],icon:'🐦'},
+ {name:'PAJARITO CANTOR',art:'Pajarito cantor sobre rama con hojas.png',sound:'Ruiseñor.mp3',colors:['#9a754d','#d8bd8d','#6f946a'],icon:'🐦'},
+ {name:'URRACA',art:'Urraca colorida en una rama.png',sound:'Urraca.m4a',colors:['#315a70','#9db7bd','#d7a84d'],icon:'🐦'}
 ].map(c=>({...c,art:'birds/'+encodeURI(c.art),sound:c.sound?encodeURI(c.sound):null}));
 
 let teamCharacters=[0,13];
