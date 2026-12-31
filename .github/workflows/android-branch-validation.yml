@@ -69,3 +69,21 @@ jobs:
 
       - name: Compile debug variant (no release artifacts)
         run: gradle --no-daemon assembleDebug
+
+      - name: Verify Release refuses to build without distribution signing
+        shell: bash
+        run: |
+          set +e
+          output=$(gradle --no-daemon bundleRelease 2>&1)
+          status=$?
+          set -e
+          echo "$output"
+          if [ "$status" -eq 0 ]; then
+            echo "ERROR: Release built without a configured distribution keystore."
+            exit 1
+          fi
+          if ! grep -q "No se puede compilar Release" <<< "$output"; then
+            echo "ERROR: Release failed for an unexpected reason; signing guard was not confirmed."
+            exit 1
+          fi
+          echo "OK: Release correctly refuses to build without distribution signing."
