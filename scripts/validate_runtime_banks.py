@@ -18,7 +18,7 @@ errors = []
 total = 0
 
 def normalized(value):
-    return re.sub(r"\\s+", " ", str(value or "").strip().casefold())
+    return re.sub(r"\s+", " ", str(value or "").strip().casefold())
 
 def validate_answers(item, path, index):
     answers = item.get("a")
@@ -97,6 +97,6 @@ for filename in EXPECTED:
         validate_answers(item, filename, index)
 
 if errors:
-    print("\\n".join(errors))
+    print("\n".join(errors))
     sys.exit(1)
 print(f"OK: {len(EXPECTED)} archivos runtime y {total} registros; formatos y pesos válidos.")
