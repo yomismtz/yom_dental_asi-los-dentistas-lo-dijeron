@@ -2,30 +2,30 @@
 
 const CHARACTERS = [
  {name:'AGAPORNIS',art:'Agapornis colorido en rama (1).png',sound:'agaporni.mp3',colors:['#f05b55','#2e9d72','#ffd36a'],icon:'🐦'},
- {name:'AVESTRUZ',art:'Avestruz.png',colors:['#76513d','#d7b28b','#f2d6ae'],icon:'🐦'},
- {name:'BUITRE',art:'Buitre.png',colors:['#6b5948','#b69b7b','#e2c7a2'],icon:'🦅'},
+ {name:'AVESTRUZ',art:'Avestruz.png',sound:'avestruz.m4a',colors:['#76513d','#d7b28b','#f2d6ae'],icon:'🐦'},
+ {name:'BUITRE',art:'Buitre.png',sound:'Buitre.m4a',colors:['#6b5948','#b69b7b','#e2c7a2'],icon:'🦅'},
  {name:'BÚHO REAL',art:'Búho real sobre rama con hojas.png',sound:'buho real.mp3',colors:['#8b5e3c','#d6a96b','#f3dfb5'],icon:'🦉'},
  {name:'CACATÚA NINFA',art:'Cacatúa Ninfa Adorable en Perfil.png',sound:'ninfa.mp3',colors:['#e9a83e','#f3d7a2','#e66d55'],icon:'🐦'},
- {name:'CARDENAL ROJO',art:'Cardenal rojo sobre rama verde.png',colors:['#bd2635','#264d36','#f2d4a1'],icon:'🐦'},
- {name:'CISNE',art:'Cisne blanco.png',colors:['#e9edf2','#a9c7d8','#d9b86c'],icon:'🦢'},
+ {name:'CARDENAL ROJO',art:'Cardenal rojo sobre rama verde.png',sound:'Cardenal.m4a',colors:['#bd2635','#264d36','#f2d4a1'],icon:'🐦'},
+ {name:'CISNE',art:'Cisne blanco.png',sound:'Cisne.m4a',colors:['#e9edf2','#a9c7d8','#d9b86c'],icon:'🦢'},
  {name:'COLIBRÍ',art:'Colibrí.png',sound:'colibri.mp3',colors:['#13a99a','#087b91','#e8c75a'],icon:'🐦'},
- {name:'COLORÍN SIETE COLORES',art:'Colorín Siete Colores en Rama.png',colors:['#e94d55','#2c8eae','#f1c64f'],icon:'🐦'},
+ {name:'COLORÍN SIETE COLORES',art:'Colorín Siete Colores en Rama.png',sound:'Colorin.mp3',colors:['#e94d55','#2c8eae','#f1c64f'],icon:'🐦'},
  {name:'CUERVO',art:'Cuervo caricaturesco en rama.png',sound:'cuervo.mp3',colors:['#34364c','#6b638b','#b9a9d0'],icon:'🐦‍⬛'},
- {name:'CÓNDOR ANDINO',art:'Cóndor Andino.png',colors:['#34343a','#a6a3a0','#c54d42'],icon:'🦅'},
+ {name:'CÓNDOR ANDINO',art:'Cóndor Andino.png',sound:'Condor.m4a',colors:['#34343a','#a6a3a0','#c54d42'],icon:'🦅'},
  {name:'FAISÁN',art:'Faisán colorido de estilo caricaturesco.png',sound:'faisan.mp3',colors:['#b64a2b','#e3b34f','#286b54'],icon:'🐦'},
- {name:'FLAMENCO',art:'Flamenco rosa de estilo adhesivo.png',colors:['#ed8eaa','#f4c2ce','#397d91'],icon:'🦩'},
+ {name:'FLAMENCO',art:'Flamenco rosa de estilo adhesivo.png',sound:'Flamingo.mp3',colors:['#ed8eaa','#f4c2ce','#397d91'],icon:'🦩'},
  {name:'GALLO',art:'Gallo caricaturesco multicolor con cola majestuosa.png',sound:'gallo.mp3',colors:['#bd3032','#e5a83c','#2c805a'],icon:'🐓'},
  {name:'GUACAMAYA ROJA',art:'Guacamaya roja colorida en vuelo (1).png',sound:'guacamaya roja.mp3',colors:['#d93232','#e9c33c','#278b68'],icon:'🦜'},
  {name:'GUACAMAYO AZUL',art:'Guacamayo azul y amarillo caricaturesco.png',sound:'guacamayo azul.mp3',colors:['#168bc1','#e9c63e','#dc733b'],icon:'🦜'},
- {name:'LORO CABEZA AMARILLA',art:'Loro cabeza amarilla.png',colors:['#e9c83d','#2b9864','#2685aa'],icon:'🦜'},
- {name:'PALOMA',art:'Paloma lavanda sobre rama verde.png',colors:['#8c79b8','#c5b9dc','#678d69'],icon:'🕊️'},
- {name:'PATO ÁNADE',art:'Pato ánade.png',colors:['#327d58','#9b653c','#e2b84e'],icon:'🦆'},
+ {name:'LORO CABEZA AMARILLA',art:'Loro cabeza amarilla.png',sound:'Loro cabeza amarilla.m4a',colors:['#e9c83d','#2b9864','#2685aa'],icon:'🦜'},
+ {name:'PALOMA',art:'Paloma lavanda sobre rama verde.png',sound:'Paloma.m4a',colors:['#8c79b8','#c5b9dc','#678d69'],icon:'🕊️'},
+ {name:'PATO ÁNADE',art:'Pato ánade.png',sound:'Pato anade.mp3',colors:['#327d58','#9b653c','#e2b84e'],icon:'🦆'},
  {name:'PAVO REAL',art:'Pavo caricaturesco con cola vibrante.png',sound:'pavo real.mp3',colors:['#087b83','#168eb1','#d5a63d'],icon:'🦚'},
- {name:'PELICANO',art:'Pelícano.png',colors:['#e8e1d1','#e5a044','#6a91aa'],icon:'🐦'},
- {name:'PÁJARO CARPINTERO',art:'Pájaro Carpintero en el Tronco.png',colors:['#c94335','#252d36','#e2b36b'],icon:'🐦'},
+ {name:'PELICANO',art:'Pelícano.png',sound:'pelicano.m4a',colors:['#e8e1d1','#e5a044','#6a91aa'],icon:'🐦'},
+ {name:'PÁJARO CARPINTERO',art:'Pájaro Carpintero en el Tronco.png',sound:'Pajaro carpintero.m4a',colors:['#c94335','#252d36','#e2b36b'],icon:'🐦'},
  {name:'QUETZAL',art:'Quetzal Adorable de Plumas Esmeralda.png',sound:'quetzal.mp3',colors:['#087f65','#18a58b','#e04b3f'],icon:'🐦'},
  {name:'TUCÁN',art:'Tucán colorido de estilo mascotín.png',sound:'tucan.mp3',colors:['#25283a','#f0a52c','#e34b49'],icon:'🦜'},
- {name:'TÁNGARA DEL PARAÍSO',art:'Tángara del paraíso sobre una rama.png',colors:['#269a74','#e1b63d','#4376b8'],icon:'🐦'}
+ {name:'TÁNGARA DEL PARAÍSO',art:'Tángara del paraíso sobre una rama.png',sound:'Tángara del paraíso.mp3',colors:['#269a74','#e1b63d','#4376b8'],icon:'🐦'}
 ].map(c=>({...c,art:'birds/'+encodeURI(c.art),sound:c.sound?encodeURI(c.sound):null}));
 
 let teamCharacters=[0,13];
