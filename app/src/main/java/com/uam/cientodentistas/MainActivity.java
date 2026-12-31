@@ -9,9 +9,11 @@ import android.speech.RecognizerIntent;
 import android.content.Intent;
 import android.content.pm.PackageManager;
 import android.Manifest;
+import android.net.Uri;
 import org.json.JSONObject;
 import android.view.View;
 import android.webkit.JavascriptInterface;
+import android.webkit.WebResourceRequest;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
@@ -65,16 +67,59 @@ public class MainActivity extends Activity {
         settings.setDomStorageEnabled(true);
         settings.setMediaPlaybackRequiresUserGesture(false);
         settings.setAllowFileAccess(true);
-        settings.setAllowFileAccessFromFileURLs(true);
+        settings.setAllowFileAccessFromFileURLs(false);
         settings.setAllowUniversalAccessFromFileURLs(false);
         settings.setAllowContentAccess(false);
+        settings.setJavaScriptCanOpenWindowsAutomatically(false);
+        settings.setSupportMultipleWindows(false);
+        settings.setMixedContentMode(WebSettings.MIXED_CONTENT_NEVER_ALLOW);
 
         webView.addJavascriptInterface(new NarratorBridge(), "AndroidNarrator");
         webView.addJavascriptInterface(new VoiceBridge(), "AndroidVoice");
         webView.addJavascriptInterface(new ConnectivityBridge(), "AndroidConnectivity");
         webView.addJavascriptInterface(new AssetBridge(), "AndroidAssets");
-        webView.setWebViewClient(new WebViewClient());
+        webView.setWebViewClient(new WebViewClient() {
+            @Override
+            public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
+                return handleNavigation(request.getUrl().toString());
+            }
+
+            @Override
+            @SuppressWarnings("deprecation")
+            public boolean shouldOverrideUrlLoading(WebView view, String url) {
+                return handleNavigation(url);
+            }
+        });
         webView.loadUrl("file:///android_asset/index.html");
+    }
+
+    private boolean handleNavigation(String rawUrl) {
+        if (rawUrl == null) return true;
+        Uri uri = Uri.parse(rawUrl);
+        String scheme = uri.getScheme();
+        if ("file".equalsIgnoreCase(scheme)) {
+            return !isTrustedAssetUrl(uri);
+        }
+        if ("about".equalsIgnoreCase(scheme) && "blank".equalsIgnoreCase(uri.getSchemeSpecificPart())) {
+            return false;
+        }
+        if ("https".equalsIgnoreCase(scheme)) {
+            try {
+                startActivity(new Intent(Intent.ACTION_VIEW, uri));
+            } catch (Exception ignored) {
+                // No se permite abrir contenido externo dentro del WebView con bridges nativos.
+            }
+        }
+        return true;
+    }
+
+    private boolean isTrustedAssetUrl(Uri uri) {
+        if (uri == null || uri.getHost() != null || !"/android_asset".equals(uri.getPathSegments().isEmpty()
+                ? "" : "/" + uri.getPathSegments().get(0))) return false;
+        for (String segment : uri.getPathSegments()) {
+            if ("..".equals(segment) || ".".equals(segment)) return false;
+        }
+        return uri.getPathSegments().size() >= 2;
     }
 
     private void notifyNarrationFinished(String utteranceId, boolean ok) {
@@ -90,15 +135,11 @@ public class MainActivity extends Activity {
         }
         @JavascriptInterface public void start(String languageTag) {
             pendingVoiceLanguage = (languageTag == null || languageTag.trim().isEmpty()) ? "es-MX" : languageTag;
-            // Las solicitudes de permisos y el lanzador de reconocimiento deben ejecutarse
-            // en el hilo principal de Android, no en el hilo de JavaScript del WebView.
             runOnUiThread(() -> {
                 if (android.os.Build.VERSION.SDK_INT >= 23
                         && checkSelfPermission(Manifest.permission.RECORD_AUDIO) != PackageManager.PERMISSION_GRANTED) {
                     MainActivity.this.requestPermissions(
-                            new String[]{Manifest.permission.RECORD_AUDIO},
-                            AUDIO_PERMISSION_REQUEST
-                    );
+                            new String[]{Manifest.permission.RECORD_AUDIO}, AUDIO_PERMISSION_REQUEST);
                     return;
                 }
                 launchVoiceRecognizer();
@@ -108,25 +149,34 @@ public class MainActivity extends Activity {
 
     private class ConnectivityBridge {
         @JavascriptInterface public boolean needsRuntimePermission() {
+            if (android.os.Build.VERSION.SDK_INT < 23) return false;
+            boolean bluetoothMissing = false;
+            boolean wifiMissing = false;
             if (android.os.Build.VERSION.SDK_INT >= 31) {
-                return checkSelfPermission(Manifest.permission.BLUETOOTH_SCAN) != PackageManager.PERMISSION_GRANTED
+                bluetoothMissing = checkSelfPermission(Manifest.permission.BLUETOOTH_SCAN) != PackageManager.PERMISSION_GRANTED
                         || checkSelfPermission(Manifest.permission.BLUETOOTH_CONNECT) != PackageManager.PERMISSION_GRANTED
                         || checkSelfPermission(Manifest.permission.BLUETOOTH_ADVERTISE) != PackageManager.PERMISSION_GRANTED;
             }
             if (android.os.Build.VERSION.SDK_INT >= 33) {
-                return checkSelfPermission(Manifest.permission.NEARBY_WIFI_DEVICES) != PackageManager.PERMISSION_GRANTED;
+                wifiMissing = checkSelfPermission(Manifest.permission.NEARBY_WIFI_DEVICES) != PackageManager.PERMISSION_GRANTED;
             }
-            return false;
+            return bluetoothMissing || wifiMissing;
         }
+
         @JavascriptInterface public void requestPermissions() {
+            if (android.os.Build.VERSION.SDK_INT < 23) return;
+            java.util.ArrayList<String> requested = new java.util.ArrayList<>();
             if (android.os.Build.VERSION.SDK_INT >= 31) {
-                MainActivity.this.requestPermissions(new String[]{
-                        Manifest.permission.BLUETOOTH_SCAN,
-                        Manifest.permission.BLUETOOTH_CONNECT,
-                        Manifest.permission.BLUETOOTH_ADVERTISE
-                }, CONNECTIVITY_PERMISSION_REQUEST);
-            } else if (android.os.Build.VERSION.SDK_INT >= 33) {
-                MainActivity.this.requestPermissions(new String[]{Manifest.permission.NEARBY_WIFI_DEVICES}, CONNECTIVITY_PERMISSION_REQUEST);
+                requested.add(Manifest.permission.BLUETOOTH_SCAN);
+                requested.add(Manifest.permission.BLUETOOTH_CONNECT);
+                requested.add(Manifest.permission.BLUETOOTH_ADVERTISE);
+            }
+            if (android.os.Build.VERSION.SDK_INT >= 33) {
+                requested.add(Manifest.permission.NEARBY_WIFI_DEVICES);
+            }
+            if (!requested.isEmpty()) {
+                MainActivity.this.requestPermissions(
+                        requested.toArray(new String[0]), CONNECTIVITY_PERMISSION_REQUEST);
             }
         }
     }
@@ -175,7 +225,7 @@ public class MainActivity extends Activity {
     private class AssetBridge {
         @JavascriptInterface
         public String readText(String name) {
-            if (name == null || name.trim().isEmpty() || name.contains("..") || name.startsWith("/")) return "";
+            if (name == null || !name.matches("(?i)^(questions(?:_[a-z0-9_]+)?|bank44_original_[0-9]{2}|primer_parcial_[0-9]{2}|nomenclatura_etimologia_300|expediente_clinico_300|laboratorio_ortodoncia_ortopedia_300)\\.json$")) return "";
             try (InputStream in = getAssets().open(name);
                  ByteArrayOutputStream out = new ByteArrayOutputStream()) {
                 byte[] buffer = new byte[8192];
@@ -188,7 +238,6 @@ public class MainActivity extends Activity {
         }
     }
 
-
     private Locale configureNarratorVoice(Locale requested) {
         if (textToSpeech == null) return requested;
         Locale selected = requested;
@@ -199,8 +248,6 @@ public class MainActivity extends Activity {
             textToSpeech.setLanguage(selected);
         }
 
-        // Prefer the best installed voice for the requested language/region.
-        // A phone may expose only one voice; in that case Android keeps its default.
         if (android.os.Build.VERSION.SDK_INT >= 21) {
             try {
                 java.util.Set<Voice> available = textToSpeech.getVoices();
@@ -211,7 +258,6 @@ public class MainActivity extends Activity {
                         if (candidate == null || candidate.getLocale() == null) continue;
                         Locale voiceLocale = candidate.getLocale();
                         if (!selected.getLanguage().equalsIgnoreCase(voiceLocale.getLanguage())) continue;
-
                         int score = 100;
                         String region = voiceLocale.getCountry().toUpperCase(Locale.ROOT);
                         if ("MX".equals(region)) score += 520;
@@ -221,18 +267,12 @@ public class MainActivity extends Activity {
                         score += Math.max(0, candidate.getQuality()) / 2;
                         String voiceName = String.valueOf(candidate.getName()).toLowerCase(Locale.ROOT);
                         if (voiceName.matches(".*(female|feminine|mujer|sabina|paulina|zira|samantha|victoria|aria|jenny).*")) score += 90;
-                        // Enhanced/network voices can sound less synthetic than basic offline voices.
                         if (candidate.isNetworkConnectionRequired()) score += 20;
-                        if (score > bestScore) {
-                            bestScore = score;
-                            best = candidate;
-                        }
+                        if (score > bestScore) { bestScore = score; best = candidate; }
                     }
                 }
                 if (best != null) textToSpeech.setVoice(best);
-            } catch (Exception ignored) {
-                // Retain the language selected by Android when voice metadata is unavailable.
-            }
+            } catch (Exception ignored) {}
         }
         return selected;
     }
@@ -261,20 +301,12 @@ public class MainActivity extends Activity {
         @JavascriptInterface
         public void speak(String text, String languageTag) {
             if (!ttsReady || textToSpeech == null || text == null || text.trim().isEmpty()) return;
-
             runOnUiThread(() -> {
-                Locale requested = Locale.forLanguageTag(
-                        languageTag == null || languageTag.trim().isEmpty() ? "es-MX" : languageTag
-                );
+                Locale requested = Locale.forLanguageTag(languageTag == null || languageTag.trim().isEmpty() ? "es-MX" : languageTag);
                 configureNarratorVoice(requested);
                 textToSpeech.setSpeechRate(0.90f);
                 textToSpeech.setPitch(1.0f);
-                textToSpeech.speak(
-                        text.trim(),
-                        TextToSpeech.QUEUE_FLUSH,
-                        null,
-                        "dentistas-" + UUID.randomUUID()
-                );
+                textToSpeech.speak(text.trim(), TextToSpeech.QUEUE_FLUSH, null, "dentistas-" + UUID.randomUUID());
             });
         }
 
@@ -292,15 +324,10 @@ public class MainActivity extends Activity {
 
         @JavascriptInterface
         public void stop() {
-            if (textToSpeech != null) {
-                runOnUiThread(() -> textToSpeech.stop());
-            }
+            if (textToSpeech != null) runOnUiThread(() -> textToSpeech.stop());
         }
 
-        @JavascriptInterface
-        public boolean isReady() {
-            return ttsReady;
-        }
+        @JavascriptInterface public boolean isReady() { return ttsReady; }
     }
 
     @Override
@@ -327,20 +354,9 @@ public class MainActivity extends Activity {
             super.onBackPressed();
             return;
         }
-
-        String script =
-                "(function(){" +
-                "try{" +
-                "if(window.DentistasStudyBack && window.DentistasStudyBack()) return 'handled';" +
-                "if(window.DentistasAppBack && window.DentistasAppBack()) return 'handled';" +
-                "}catch(e){}" +
-                "return 'exit';" +
-                "})()";
-
+        String script = "(function(){try{if(window.DentistasStudyBack&&window.DentistasStudyBack())return 'handled';if(window.DentistasAppBack&&window.DentistasAppBack())return 'handled';}catch(e){}return 'exit';})()";
         webView.evaluateJavascript(script, value -> {
-            if (value == null || value.contains("exit")) {
-                finish();
-            }
+            if (value == null || value.contains("exit")) finish();
         });
     }
 }
