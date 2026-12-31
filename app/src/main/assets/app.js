@@ -332,10 +332,14 @@ function addStrike(reason = 'manual') {
       );
     } else {
       // Ambos equipos agotaron sus oportunidades sin sumar al banco.
-      // round-polish.js revelará y locutará las respuestas faltantes al avanzar.
+      // Revela y locuta las respuestas faltantes inmediatamente, sin esperar
+      // a que el moderador pulse el control de siguiente ronda.
       phase = 'over';
       updateStrikesUI();
       updateTurnUI();
+      if (typeof rpRevealMissingBeforeAdvance === 'function' && rpRevealMissingBeforeAdvance()) {
+        return;
+      }
       openModal(
         `<h2>RONDA SIN ACIERTOS</h2>
          <p>Los dos equipos agotaron sus oportunidades sin encontrar una respuesta del tablero.</p>
