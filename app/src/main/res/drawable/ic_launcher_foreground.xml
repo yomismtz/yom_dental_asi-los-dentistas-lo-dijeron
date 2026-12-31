@@ -1,4 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
-<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-  <item android:drawable="@drawable/ic_launcher_tucan" android:gravity="center" android:width="72dp" android:height="72dp"/>
-</layer-list>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+ <path android:fillColor="#8D0878" android:pathData="M54,4A50,50 0,1 0,54 104A50,50 0,1 0,54 4"/>
+ <path android:fillColor="#5A168E" android:strokeColor="#FFD65C" android:strokeWidth="3" android:pathData="M54,10A44,44 0,1 0,54 98A44,44 0,1 0,54 10"/>
+ <path android:fillColor="#FFFFFF" android:strokeColor="#512078" android:strokeWidth="2" android:pathData="M54,30C44,18 25,24 25,40C24,50 31,58 34,68L39,83C41,89 46,90 50,85L54,78L58,85C62,90 67,89 69,83L74,68C77,58 84,50 83,40C83,24 64,18 54,30Z"/>
+ <path android:fillColor="#48105F" android:pathData="M36,43C40,37 46,37 49,42L47,45C43,42 40,43 38,46ZM59,42C62,37 68,37 72,43L70,46C68,43 65,42 61,45Z"/>
+ <path android:fillColor="#EC7BC6" android:pathData="M34,53A4,5 0,1 0,42 53A4,5 0,1 0,34 53M66,53A4,5 0,1 0,74 53A4,5 0,1 0,66 53"/>
+ <path android:fillColor="#9D126F" android:pathData="M44,60C48,67 60,67 64,60C63,71 45,71 44,60Z"/>
+ <path android:fillColor="#FFFFFF" android:strokeColor="#8E1599" android:strokeWidth="2" android:pathData="M66,13h27v20h-12l-9,7 2,-7h-8z"/>
+ <path android:fillColor="#52116F" android:pathData="M76,17h5v12h-5z"/>
+ <path android:fillColor="#FFFFFF" android:strokeColor="#6A168B" android:strokeWidth="2" android:pathData="M13,83C27,76 41,78 54,88C67,78 81,76 95,83L93,98C79,92 66,94 54,103C42,94 29,92 15,98Z"/>
+ <path android:fillColor="#ED38C0" android:strokeColor="#FFD15B" android:strokeWidth="2" android:pathData="M34,82A20,8 0,1 0,74 82A20,8 0,1 0,34 82"/>
+</vector>
