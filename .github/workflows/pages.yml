@@ -2,7 +2,7 @@ name: Deploy website and playable game to GitHub Pages
 
 on:
   push:
-    branches: [ main ]
+    branches: [ main, feature/android-concurso-integral-2027 ]
     paths:
       - 'docs/**'
       - 'app/src/main/assets/**'
