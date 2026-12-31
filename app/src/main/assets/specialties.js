@@ -365,16 +365,20 @@ showHelp=function(){
   openModal(`
     <h2>¿CÓMO SE JUEGA?</h2>
     <ol>
-      <li>Elige <b>dos equipos y personajes</b>.</li>
-      <li>Después selecciona una <b>especialidad</b> o <b>Todas las especialidades</b>.</li>
-      <li>Cada partida tiene <b>8 rondas</b> y 8 preguntas diferentes.</li>
-      <li>Rondas 1–2: <b>×1</b>; rondas 3–4: <b>×2</b>; rondas 5–8: <b>×3</b>.</li>
-      <li>La ronda 8 es la <b>Gran Final</b>.</li>
-      <li>Cada especialidad mezcla preguntas y cambia su orden en cada partida. Todas las especialidades combina además áreas diferentes.</li>
-      <li>Cada banco recuerda preguntas recientes para reducir repeticiones.</li>
-      <li>Careo, cronómetro, 3 strikes y robo siguen funcionando igual.</li>
+      <li>Elige <b>dos equipos y personajes</b>. También puedes practicar contra la computadora desde la portada.</li>
+      <li>Selecciona una <b>especialidad</b> o <b>Todas las especialidades</b>.</li>
+      <li>Cada partida tiene <b>8 rondas</b>, con una pregunta distinta por ronda. La ronda 8 es la <b>Gran Final</b>.</li>
+      <li>Multiplicadores: rondas 1–2 <b>×1</b>; rondas 3–4 <b>×2</b>; rondas 5–8 <b>×3</b>.</li>
+      <li>El tiempo inicial es de <b>30 segundos</b> por respuesta. En Configuración puedes elegir <b>10, 15, 20 o 30 segundos</b>.</li>
+      <li>Una respuesta correcta revela su casilla y suma al <b>Banco</b> sus puntos base multiplicados por el valor de la ronda.</li>
+      <li>Cada equipo puede cometer hasta <b>3 strikes</b> en su turno. Al tercer strike, el control pasa al rival.</li>
+      <li>Si hay puntos en el Banco, el rival dispone de <b>una sola respuesta</b> y del tiempo configurado para intentar robarlo.</li>
+      <li>Si acierta una respuesta aún oculta, gana el Banco completo. Si falla o se agota el tiempo, el Banco se pierde.</li>
+      <li>Si no hay puntos en el Banco, el rival recibe su turno. Si ambos equipos agotan sus oportunidades sin acertar, la ronda termina sin puntos.</li>
+      <li>El moderador puede usar <b>DAR BANCO</b> para asignar manualmente los puntos acumulados.</li>
+      <li>El marcador final suma los bancos ganados durante las 8 rondas. Si hay empate, se habilita el desempate del modo.</li>
     </ol>
-    <p><b>Meta:</b> 100 preguntas verificadas por cada especialidad.</p>
+    <p>Los bancos se filtran por especialidad y dificultad. Se necesitan al menos <b>8 preguntas disponibles</b> para iniciar.</p>
   `);
 };
 
